@@ -30,3 +30,6 @@ logs/
 /sportsline_projections_clean.csv
 /slates/
 
+
+# HAR uploads
+inbox/*.har
