@@ -1,128 +1,69 @@
-﻿import re, json, sys
+﻿import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-engine_path = ROOT / "engine.py"
-composites_path = ROOT / "composites" / "pick6_composites.json"
+p = Path("engine.py")
+src = p.read_text(encoding="utf-8")
 
-# --- backup ---
-engine_bak = engine_path.with_suffix(".py.bak")
-if engine_path.exists():
-    engine_bak.write_text(engine_path.read_text(encoding="utf-8"), encoding="utf-8")
+changed = False
 
-src = engine_path.read_text(encoding="utf-8")
+def sub_once(pattern, repl, flags=re.DOTALL):
+    global src, changed
+    new, n = re.subn(pattern, repl, src, count=1, flags=flags)
+    if n:
+        src = new
+        changed = True
+    return n
 
-# --- ensure numpy import ---
-if "import numpy as np" not in src:
-    src = re.sub(r"(import pandas as pd\s*\n)", r"\1import numpy as np\n", src, count=1)
-
-# --- canonical composites function ---
-func_text = '''
-def _evaluate_composites_inplace(wide: pd.DataFrame, composites: List[dict], verbose: bool = False) -> None:
+# 1) Empty-board safety: return a headered DF instead of raw empty
+sub_once(
+    r"\n\s*if\s+out\.empty:\s*return\s+out\s*\n",
     """
-    For each composite:
-      - Build local variables as Series from wide[stat_name]
-      - Apply missing policy
-      - Safely eval arithmetic expression using a tiny whitelist:
-        +, -, *, /, parentheses
-        min(a,b), max(a,b)   # two-arg versions
-        clamp(x, lo, hi)     # clip Series to [lo, hi]
-      - Write result into wide[name]
-    """
-    if not composites or wide.empty:
-        return
+    if out.empty:
+        return pd.DataFrame(columns=[
+            "Prop","Player","Pos","Team","Opp","Projection","Threshold",
+            "Edge","Team Total","Spread","Source",
+        ])
+    \n"""
+)
 
-    def s_min(a: pd.Series, b: pd.Series) -> pd.Series:
-        a = pd.to_numeric(a, errors="coerce")
-        b = pd.to_numeric(b, errors="coerce")
-        return pd.concat([a, b], axis=1).min(axis=1)
+# 2) Menu JSON BOM-tolerant read + friendly error if object (wrong capture)
+# Replace any json.loads(p.read_text(...)) in _load_menu JSON branch
+sub_once(
+    r"data\s*=\s*json\.loads\(\s*p\.read_text\(.*?\)\s*\)",
+    r"data = json.loads(p.read_text(encoding='utf-8-sig').lstrip('\\ufeff'))"
+)
 
-    def s_max(a: pd.Series, b: pd.Series) -> pd.Series:
-        a = pd.to_numeric(a, errors="coerce")
-        b = pd.to_numeric(b, errors="coerce")
-        return pd.concat([a, b], axis=1).max(axis=1)
+# Insert object guard after the data= line (only if not present)
+if "Menu JSON must be a list of items; got an object" not in src:
+    src = re.sub(
+        r"(if\s+p\.suffix\.lower\(\)\s*==\s*\"\.json\":\s*\n\s*data\s*=\s*json\.loads\(.*?\)\s*\n)",
+        r"""\\1        if isinstance(data, dict):
+            raise SystemExit("Menu JSON must be a list of items; got an object. You likely captured a non-offers JSON.")\n""",
+        src, count=1, flags=re.DOTALL
+    )
+    changed = True
 
-    def clamp(x: pd.Series, lo: float, hi: float) -> pd.Series:
-        x = pd.to_numeric(x, errors="coerce")
-        return x.clip(lower=float(lo), upper=float(hi))
+# 3) Safer CSV write in cli_evaluate (guard missing cols)
+sub_once(
+    r"board\.to_csv\(out_path,\s*index=False\)",
+    """# friendly column guard before writing
+    cols = ["Prop","Player","Pos","Team","Opp","Projection","Threshold","Edge","Source"]
+    missing = [c for c in cols if c not in board.columns]
+    if missing:
+        print(f"[warn] board missing columns: {missing} (rows={len(board)})")
+    cols = [c for c in cols if c in board.columns]
+    if cols:
+        board = board[cols + [c for c in board.columns if c not in cols]]
+    board.to_csv(out_path, index=False)"""
+)
 
-    safe_funcs = {"min": s_min, "max": s_max, "clamp": clamp}
+# 4) Sort: push NaNs last (more deterministic)
+if 'na_position="last"' not in src:
+    src = re.sub(r'kind="mergesort",', 'na_position="last", kind="mergesort",', src, count=1)
+    changed = True
 
-    for comp in composites:
-        name = comp["name"]
-        expr = comp["expr"]
-        vars_map: Dict[str, str] = comp["vars"]
-        policy = comp["missing_policy"]
-
-        # Build locals dict {var: Series}
-        local_vars: Dict[str, pd.Series] = {}
-        for var, stat_col in vars_map.items():
-            col = str(stat_col).strip()
-            if col in wide.columns:
-                s = wide[col]
-            else:
-                # column missing -> all NaN (float-safe)
-                s = pd.Series(np.nan, index=wide.index, dtype="float64")
-
-            # normalize to numeric and apply missing policy
-            s = pd.to_numeric(s, errors="coerce")
-            if policy == "zero":
-                s = s.fillna(0.0)
-            # else: keep NaNs to propagate
-
-            local_vars[var] = s
-
-        # Safe eval: only allow our functions and locals; no builtins.
-        try:
-            result = eval(expr, {"__builtins__": {}, **safe_funcs}, local_vars)  # type: ignore[eval-used]
-        except Exception as e:
-            raise SystemExit(f"Composite '{name}' failed to evaluate: {e}")
-
-        result = pd.to_numeric(result, errors="coerce")
-        wide[name] = result
-        if verbose:
-            print(f"[composite] computed '{name}' from expr='{expr}' (policy={policy})")
-'''.lstrip("\n")
-
-# replace existing function block (from its def to next top-level def or EOF)
-pat = re.compile(r'(?ms)^def\s+_evaluate_composites_inplace\s*\(.*?\):\n.*?(?=^\s*def\s|\Z)')
-if pat.search(src):
-    src = pat.sub(func_text, src, count=1)
+if changed:
+    p.write_text(src, encoding="utf-8")
+    print("Patch applied to engine.py")
 else:
-    # if not found, just append (shouldn't happen, but safe)
-    src += "\n\n" + func_text
-
-# also replace any old placeholder pd.NA->np.nan if present elsewhere
-src = src.replace('pd.Series([pd.NA] * len(wide), index=wide.index, dtype="float64")',
-                  'pd.Series(np.nan, index=wide.index, dtype="float64")')
-
-engine_path.write_text(src, encoding="utf-8")
-
-# --- fix composites JSON: avoid 'pass' keyword var ---
-if composites_path.exists():
-    try:
-        data = json.loads(composites_path.read_text(encoding="utf-8-sig").lstrip("\ufeff"))
-        changed = False
-        for item in data:
-            if not isinstance(item, dict):
-                continue
-            name = item.get("name", "")
-            expr = item.get("expr", "")
-            vars_map = item.get("vars", {})
-            if not isinstance(vars_map, dict):
-                continue
-            # heuristic: if expr uses 'pass + rush' or vars has key 'pass'
-            if name == "Pass + Rush Yards" or "pass + rush" in expr or "pass" in vars_map:
-                # rename var
-                if "pass" in vars_map:
-                    vars_map["pass_"] = vars_map.pop("pass")
-                # ensure expr uses pass_
-                item["expr"] = expr.replace("pass +", "pass_ +")
-                item["vars"] = vars_map
-                changed = True
-        if changed:
-            composites_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
-    except Exception as e:
-        print(f"[warn] composites JSON not updated: {e}")
-
-print("OK: engine.py patched and composites checked. Backup at:", engine_bak)
+    print("Nothing to change; engine.py already patched")

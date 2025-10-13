@@ -57,7 +57,7 @@ def _load_composites(path: Optional[str]) -> List[dict]:
         raise SystemExit(f"Composites file not found: {p}")
     try:
         # tolerate BOM
-        data = json.loads(p.read_text(encoding="utf-8-sig").lstrip("\ufeff"))
+        data = json.loads(p.read_text(encoding='utf-8-sig').lstrip('\ufeff'))
     except Exception as e:
         raise SystemExit(f"Failed to read composites JSON: {e}")
     out = []
@@ -140,39 +140,93 @@ def _evaluate_composites_inplace(wide: pd.DataFrame, composites: List[dict], ver
         if verbose:
             print(f"[composite] computed '{name}' from expr='{expr}' (policy={policy})")
 
+
 def _load_menu(path: Optional[str]) -> List[MenuItem]:
+    """Load menu from JSON or CSV. Falls back to DEFAULT_ENGINE_MENU.
+
+    Tolerant JSON loader:
+      - Accepts top-level list of items
+      - Accepts object and extracts list under keys: menu/items/props/board/selections
+      - BOM tolerant; empty-file safe
+      - Skips invalid items with a warning instead of crashing
+    """
+    def _norm_item_from_dict(d) -> Optional[MenuItem]:
+        # common key variants
+        prop = d.get("prop") or d.get("Prop") or d.get("name") or d.get("prop_name")
+        stat = d.get("stat") or d.get("Stat") or d.get("stat_name")
+        thr  = d.get("threshold") or d.get("Threshold") or d.get("line") or d.get("limit")
+        if prop is None or thr is None:
+            return None
+        try:
+            return MenuItem(prop_name=str(prop),
+                            stat_name=(str(stat) if stat is not None else None),
+                            threshold=float(thr))
+        except Exception:
+            return None
+
     if not path:
         return _to_menu(DEFAULT_ENGINE_MENU)
-    p = Path(path)
-    if not p.exists():
-        raise SystemExit(f"Menu file not found: {p}")
 
-    if p.suffix.lower() == ".json":
-        # tolerate BOM
-        data = json.loads(p.read_text(encoding="utf-8-sig").lstrip("\ufeff"))
-        out: List[MenuItem] = []
-        for item in data:
-            if isinstance(item, dict):
-                out.append(MenuItem(
-                    prop_name=str(item["prop"]),
-                    stat_name=(str(item["stat"]) if item.get("stat") is not None else None),
-                    threshold=float(item["threshold"]),
-                ))
-            elif isinstance(item, (list, tuple)) and len(item) == 3:
-                prop, stat, thr = item
-                out.append(MenuItem(str(prop), (str(stat) if stat is not None else None), float(thr)))
+    pth = Path(path)
+    if not pth.exists():
+        raise SystemExit(f"Menu file not found: {pth}")
+
+    suffix = pth.suffix.lower()
+    if suffix == ".json":
+        txt = pth.read_text(encoding="utf-8-sig").lstrip("\\ufeff").strip()
+        data = [] if not txt else json.loads(txt)
+
+        # normalize top-level
+        if isinstance(data, dict):
+            for key in ("menu", "items", "props", "board", "selections"):
+                seq = data.get(key)
+                if isinstance(seq, list):
+                    data = seq
+                    break
             else:
-                raise SystemExit(f"Invalid menu JSON item: {item!r}")
+                keys = list(data.keys())[:10]
+                raise SystemExit(f"Menu JSON must be a list (or object with a list field); got object with keys={keys}")
+
+        if not isinstance(data, list):
+            raise SystemExit("Menu JSON must be a list of items.")
+
+        out: List[MenuItem] = []
+        bad = 0
+        for it in data:
+            mi = None
+            if isinstance(it, dict):
+                mi = _norm_item_from_dict(it)
+            elif isinstance(it, (list, tuple)) and len(it) == 3:
+                prop, stat, thr = it
+                try:
+                    mi = MenuItem(str(prop), (str(stat) if stat is not None else None), float(thr))
+                except Exception:
+                    mi = None
+            else:
+                mi = None
+
+            if mi is None:
+                bad += 1
+            else:
+                out.append(mi)
+
+        if bad:
+            print(f"[menu] skipped {bad} invalid item(s) while reading {pth.name}")
+        if not out:
+            print(f"[menu] loaded 0 items from {pth.name}; engine will likely produce an empty board.")
+
         return out
 
-    if p.suffix.lower() in (".csv", ".tsv"):
-        df = pd.read_csv(p)
+    if suffix in (".csv", ".tsv"):
+        df = pd.read_csv(pth)
         cols = {c.lower(): c for c in df.columns}
         need = {"prop", "threshold"}
         if not need.issubset(cols):
             raise SystemExit(f"Menu CSV must include columns: {sorted(need)}")
-        prop_col = cols["prop"]; thr_col = cols["threshold"]; stat_col = cols.get("stat")
-        return [
+        prop_col = cols["prop"]
+        thr_col = cols["threshold"]
+        stat_col = cols.get("stat")
+        out = [
             MenuItem(
                 prop_name=str(r[prop_col]),
                 stat_name=(str(r[stat_col]) if (stat_col and pd.notna(r[stat_col])) else None),
@@ -180,8 +234,11 @@ def _load_menu(path: Optional[str]) -> List[MenuItem]:
             )
             for _, r in df.iterrows()
         ]
+        if not out:
+            print(f"[menu] CSV has headers but 0 usable rows: {pth.name}")
+        return out
 
-    raise SystemExit(f"Unsupported menu file type: {p.suffix} (use .json or .csv)")
+    raise SystemExit(f"Unsupported menu file type: {pth.suffix} (use .json or .csv)")
 
 def _validate_df(df: pd.DataFrame) -> pd.DataFrame:
     missing = REQUIRED_COLS - set(df.columns)
@@ -259,12 +316,15 @@ def build_board(
                 })
 
     out = pd.DataFrame.from_records(rows)
-    if out.empty: return out
+    if out.empty:
+        return pd.DataFrame(columns=[
+            "Prop","Player","Pos","Team","Opp",
+            "Projection","Threshold","Edge","Team Total","Spread","Source",
+        ])
     out = out.sort_values(
         by=["Prop","Edge","Team Total","Player"],
         ascending=[True, False, False, True],
-        kind="mergesort",
-    ).reset_index(drop=True)
+        na_position="last", kind="mergesort",).reset_index(drop=True)
     return out
 
 def _read_projections(path: str) -> pd.DataFrame:
@@ -305,110 +365,75 @@ def _apply_filters(
 def cli_evaluate(args: argparse.Namespace) -> None:
     df = _read_projections(args.projections)
     df = _validate_df(df)
-    if args.verbose: print(f"[evaluate] loaded rows={len(df)}")
-    if df.empty: raise SystemExit("Projections CSV is empty after validation.")
 
-    df = _apply_filters(df, args.date, args.source, args.pos, args.team, args.opp)
-    if args.verbose: print(f"[evaluate] after filters rows={len(df)}")
-    if df.empty: raise SystemExit("No rows left after applying filters.")
+    if df.empty:
+        raise SystemExit("Projections CSV is empty after validation.")
 
-    menu = _load_menu(args.menu)
-    composites = _load_composites(args.composites)
-    board = build_board(df, menu, agg=args.agg, composites=composites, verbose=args.verbose)
+    # Optional filtering for convenience.
+    df = _apply_filters(df, getattr(args, "date", None), getattr(args, "source", None))
 
-    if args.preview:
-        print(board.head(args.preview).to_string(index=False))
+    if df.empty:
+        raise SystemExit("No rows left after applying filters (date/source).")
 
-    if args.dry_run:
-        print("[evaluate] dry-run: not writing CSVs")
+    # Menu (BOM tolerant)
+    menu = _load_menu(getattr(args, "menu", None))
+
+    # Build board
+    board = build_board(df, menu)
+
+    # Dry-run / preview (do not write files)
+    if getattr(args, "dry_run", False):
+        prev = int(getattr(args, "preview", 10) or 10)
+        try:
+            print(board.head(prev).to_string(index=False))
+        except Exception:
+            print(board.head(prev))
+        print(f"[dry-run] rows={len(board)}")
         return
 
-    if not args.export:
-        raise SystemExit("--export is required unless --dry-run is set")
+    out_path = Path(args.export)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
 
-    out_path = Path(args.export); out_path.parent.mkdir(parents=True, exist_ok=True)
+    # Friendly column guard before writing
+    cols = ["Prop","Player","Pos","Team","Opp","Projection","Threshold","Edge","Source"]
+    if not board.empty:
+        missing = [c for c in cols if c not in board.columns]
+        if missing:
+            print(f"[warn] board missing columns: {missing} (rows={len(board)})")
+        keep = [c for c in cols if c in board.columns]
+        if keep:
+            board = board[keep + [c for c in board.columns if c not in keep]]
+
     board.to_csv(out_path, index=False)
     print(f"Wrote evaluation board -> {out_path} (rows={len(board)})")
 
-    # ---- summary-out (compact CSV of top-K) ----
-    if args.summary_out:
-        cols = ["Prop","Player","Pos","Team","Opp","Projection","Threshold","Edge","Source"]
-        for c in ["Team Total","Spread"]:
-            if c in board.columns: cols.append(c)
-        summary = (
-            board[cols]
-            .sort_values(by=["Edge","Team","Player"], ascending=[False, True, True])
-            .head(args.summary_top)
-        )
-        s_path = Path(args.summary_out); s_path.parent.mkdir(parents=True, exist_ok=True)
-        summary.to_csv(s_path, index=False)
-        print(f"Wrote summary -> {s_path} (rows={len(summary)})")
 
-def _ticket_ev(
-    win_prob: List[float],
-    void_prob: List[float],
-    min_multipliers: Dict[int, Dict[int, float]],
-    stake: float,
-    entry_sizes: Iterable[int],
-):
-    dp: Dict[int, Dict[int, float]] = {0:{0:1.0}}
-    for w, v in zip(win_prob, void_prob):
-        hit = (1.0 - v) * max(0.0, min(1.0, w))
-        voi = max(0.0, min(1.0, v))
-        mis = max(0.0, 1.0 - voi - hit)
-        nxt: Dict[int, Dict[int, float]] = {}
-        for m,row in dp.items():
-            for k,p in row.items():
-                nxt.setdefault(m,   {}).setdefault(k,   0.0); nxt[m][k]   += p*voi
-                nxt.setdefault(m+1, {}).setdefault(k+1, 0.0); nxt[m+1][k+1] += p*hit
-                nxt.setdefault(m+1, {}).setdefault(k,   0.0); nxt[m+1][k]   += p*mis
-        dp = nxt
-
-    allowed = set(int(x) for x in entry_sizes)
-    ev = 0.0
-    for m,row in dp.items():
-        if m not in allowed: continue
-        mults = {int(k): float(v) for k,v in (min_multipliers.get(m, {}) or {}).items()}
-        for k,p in row.items():
-            mult = mults.get(k, 0.0)
-            if mult>0 and p>0:
-                ev += p * (mult * stake)
-    return ev, dp
 
 def cli_ticket_ev(args: argparse.Namespace) -> None:
-    cfg = json.loads(Path(args.provider_config).read_text(encoding="utf-8-sig").lstrip("\ufeff"))
-    entry_sizes = cfg.get("entry_sizes", [])
-    min_multipliers: Dict[int, Dict[int, float]] = {
-        int(m): {int(k): float(v) for k, v in d.items()}
-        for m, d in cfg.get("min_multipliers", {}).items()
-    }
-    stake = float(cfg.get("stake", 0.0))
+    """
+    Temporary shim: ticket-ev lives in tools/ticket_ev.py.
+    Keeps engine CLI working; if invoked, tries to delegate, else prints how to run it.
+    """
+    try:
+        import importlib, sys
+        tev = importlib.import_module("tools.ticket_ev")
+        if hasattr(tev, "main"):
+            argv = ["tools/ticket_ev.py"]
+            if getattr(args, "provider_config", None): argv += ["--provider-config", args.provider_config]
+            if getattr(args, "ticket", None):          argv += ["--ticket", args.ticket]
+            if getattr(args, "export", None):          argv += ["--export", args.export]
+            if getattr(args, "dist_export", None):     argv += ["--dist-export", args.dist_export]
+            sys.argv = argv
+            return tev.main()
+    except Exception:
+        pass
+    raise SystemExit(
+        "ticket-ev moved: run directly:\n"
+        "  python .\\tools\\ticket_ev.py --provider-config .\\cfg\\provider.pick6.json "
+        "--ticket .\\data\\ticket.from_board.csv --export .\\out\\ticket_ev.csv "
+        "--dist-export .\\out\\ticket_dist.csv"
+    )
 
-    tdf = pd.read_csv(args.ticket)
-    need = {"Prop","Player","win_prob","void_prob"}
-    if not need.issubset(tdf.columns):
-        raise SystemExit(f"Ticket CSV must include columns: {sorted(need)}")
-
-    wins = [float(x) for x in tdf["win_prob"].tolist()]
-    voids = [float(x) for x in tdf["void_prob"].tolist()]
-    ev, dist = _ticket_ev(wins, voids, min_multipliers, stake=stake, entry_sizes=entry_sizes)
-
-    if args.preview:
-        print(f"[ticket-ev] legs={len(wins)} stake={stake} EV={ev:.6f}")
-        top = sorted([(m,k,p) for m,row in dist.items() for k,p in row.items()], key=lambda x: -x[2])[:args.preview]
-        print("[ticket-ev] top outcomes:")
-        for m,k,p in top:
-            print(f"  non_void={m}, correct={k}, prob={p:.6f}")
-
-    if args.dry_run:
-        print("[ticket-ev] dry-run: not writing CSVs")
-        return
-
-    out = Path(args.export); out.parent.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame([{"legs": len(wins), "stake": stake, "ev": ev}]).to_csv(out, index=False)
-    if args.dist_export:
-        rows = [{"non_void": m, "correct": k, "prob": p} for m, row in sorted(dist.items()) for k, p in sorted(row.items())]
-        pd.DataFrame(rows).to_csv(args.dist_export, index=False)
 
 def _build_arg_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(description="Minimal CFB/NFL engine")
@@ -448,10 +473,15 @@ def main() -> None:
     args = _build_arg_parser().parse_args()
     args.func(args)
 
-__version__ = open('VERSION').read().strip() if Path('VERSION').exists() else '0.0.0'
+from pathlib import Path
+__version__ = (Path(__file__).resolve().parent / "VERSION").read_text(encoding="utf-8").strip() if Path('VERSION').exists() else '0.0.0'
 
 if __name__ == "__main__":
     main()
+
+
+
+
 
 
 

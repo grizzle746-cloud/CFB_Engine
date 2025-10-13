@@ -1,35 +1,31 @@
-﻿# venv
+﻿# venv & Python cache
 .venv/
-
-# Python cache
 __pycache__/
 *.pyc
 
-# OS/editor
-.DS_Store
-Thumbs.db
-.vscode/
+# local configs / secrets
+*.env
+*secret*.json
+*api_key*.txt
 
-# build/output/data
-/out/
-data/*.csv
+# build/output & logs
 logs/
-*.zip
+out/
+slates/
+inbox/
+.receiver_port
+*.bak
+*.backup*
+*.json.bak
 
-# local spreadsheets/shortcuts
-*.xlsx
-*.lnk
+# data (keep aliases + preflight issues, ignore the rest)
+data/**/*
+!data/**/aliases/
+!data/preflight_issues_*.csv
 
-# local csv outputs
-/autosave_slate.csv
-/cfb_engine_menu_board.csv
-/normalized_cfb_projections.csv
-/sportsline_cfb_single_export.csv
-/sportsline_fixed.csv
-/sportsline_projections.csv
-/sportsline_projections_clean.csv
-/slates/
-
-
-# HAR uploads
-inbox/*.har
+# app exports / scratch
+menus/*.auto.json
+autosave_slate.csv
+normalized_cfb_projections.csv
+sportsline_*.csv
+engine_long.csv

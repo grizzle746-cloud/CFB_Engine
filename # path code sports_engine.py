@@ -1,364 +1,323 @@
-# path: sports_engine.py
+# path: engine.py
 from __future__ import annotations
 
+import argparse
+import json
 from dataclasses import dataclass
-from itertools import combinations
-from typing import Iterable, List, Optional, Sequence, Tuple, Set, Dict
+from pathlib import Path
+from typing import Iterable, List, Optional, Sequence, Tuple
 
-import numpy as np
 import pandas as pd
 
 
-# -------------------- config & types --------------------
-DEFAULT_BASE_WIN_PROB: float = 0.55  # fallback when Prob missing
-REQUIRED_DISPLAY_COLS: Tuple[str, ...] = (
-    "Player",
-    "Team",
-    "Market",
-    "Pick",
-    "Line",
-    "DKLine",
-    "Multiplier",
-    "WinProb",
-    "Edge",
-    "EV",
-    "RankScore",
-    "KellyFrac",
-    "Reason",
-    "League",
-    "Source",
-    "Mode",
-)
+# Default menu, mirrors original behavior.
+DEFAULT_ENGINE_MENU: List[Tuple[str, Optional[str], float]] = [
+    ("60+ Receiving Yards", "Receiving Yards", 60.0),
+    ("80+ Rushing Yards", "Rushing Yards", 80.0),
+    ("250+ Passing Yards", "Passing Yards", 250.0),
+    ("4+ Receptions", "Receptions", 4.0),
+    ("20+ Completions", "Completions", 20.0),
+    ("32+ Passing Attempts", "Passing Attempts", 32.0),
+    ("14+ Rush Attempts", "Rushing Attempts", 14.0),
+    ("2+ Passing Touchdowns", "Passing TDs", 2.0),
+    ("Passing Touchdowns", "Passing TDs", 1.0),
+    ("Rush + Rec TDs", None, 1.0),  # special: rush+rec
+]
+
+
+REQUIRED_COLS = {
+    "player_name",
+    "pos",
+    "team",
+    "opponent",
+    "game_date",
+    "kickoff_et",
+    "stat_name",
+    "projection",
+    "source",
+}
 
 
 @dataclass(frozen=True)
-class TicketSettings:
-    ticket_size: int = 6
-    num_tickets: int = 3
-    diversity_penalty: float = 0.97  # cross-ticket mild penalty when player reused
-    per_team_limit: Optional[int] = None  # None = unlimited; typical: 2
-    seed: Optional[int] = None  # reproducibility
+class MenuItem:
+    prop_name: str
+    stat_name: Optional[str]  # None for composite
+    threshold: float
 
 
-# -------------------- helpers --------------------
-def _norm_num(x: pd.Series) -> pd.Series:
-    return pd.to_numeric(x, errors="coerce")
+def _to_menu(items: Sequence[Tuple[str, Optional[str], float]]) -> List[MenuItem]:
+    return [MenuItem(*t) for t in items]
 
 
-def _norm_text(s: pd.Series) -> pd.Series:
-    return s.astype(str).str.strip()
+def _load_menu(path: Optional[str]) -> List[MenuItem]:
+    """Load menu from JSON or CSV. Falls back to DEFAULT_ENGINE_MENU."""
+    if not path:
+        return _to_menu(DEFAULT_ENGINE_MENU)
+
+    p = Path(path)
+    if not p.exists():
+        raise SystemExit(f"Menu file not found: {p}")
+
+    if p.suffix.lower() == ".json":
+        data = json.loads(p.read_text())
+        # Expect list of {prop, stat, threshold} or [prop, stat, threshold]
+        out: List[MenuItem] = []
+        for item in data:
+            if isinstance(item, dict):
+                out.append(
+                    MenuItem(
+                        prop_name=item["prop"],
+                        stat_name=item.get("stat"),
+                        threshold=float(item["threshold"]),
+                    )
+                )
+            elif isinstance(item, (list, tuple)) and len(item) == 3:
+                prop, stat, thr = item
+                out.append(MenuItem(str(prop), (str(stat) if stat is not None else None), float(thr)))
+            else:
+                raise SystemExit(f"Invalid menu JSON item: {item!r}")
+        return out
+
+    if p.suffix.lower() in (".csv", ".tsv"):
+        df = pd.read_csv(p)
+        cols = {c.lower(): c for c in df.columns}
+        need = {"prop", "threshold"}
+        if not need.issubset(cols):
+            raise SystemExit(f"Menu CSV must include columns: {sorted(need)}")
+        prop_col = cols["prop"]
+        thr_col = cols["threshold"]
+        stat_col = cols.get("stat")
+        out = [
+            MenuItem(
+                prop_name=str(r[prop_col]),
+                stat_name=(str(r[stat_col]) if (stat_col and pd.notna(r[stat_col])) else None),
+                threshold=float(r[thr_col]),
+            )
+            for _, r in df.iterrows()
+        ]
+        return out
+
+    raise SystemExit(f"Unsupported menu file type: {p.suffix} (use .json or .csv)")
 
 
-def _safe_prod(arr: Iterable[float]) -> float:
-    # Why: numerical stability for empty or all-NaN sequences
-    vals = [float(v) for v in arr if pd.notna(v)]
-    return float(np.prod(vals)) if vals else 0.0
+def _validate_df(df: pd.DataFrame) -> pd.DataFrame:
+    missing = REQUIRED_COLS - set(df.columns)
+    if missing:
+        raise SystemExit(f"Missing columns in projections: {sorted(missing)}")
+
+    # Trim common string columns for stability.
+    for col in ["player_name", "pos", "team", "opponent", "game_date", "kickoff_et", "stat_name", "source"]:
+        if col in df.columns:
+            df[col] = df[col].astype(str).str.strip()
+
+    # Coerce numerics.
+    df["projection"] = pd.to_numeric(df["projection"], errors="coerce")
+    if "team_total" in df.columns:
+        df["team_total"] = pd.to_numeric(df["team_total"], errors="coerce")
+    if "spread" in df.columns:
+        df["spread"] = pd.to_numeric(df["spread"], errors="coerce")
+    return df
 
 
-def _safe_mean(arr: Iterable[float], default: float = 0.0) -> float:
-    vals = [float(v) for v in arr if pd.notna(v)]
-    return float(np.mean(vals)) if vals else default
-
-
-# -------------------- standardization & metrics --------------------
-def _standardize(df: pd.DataFrame) -> pd.DataFrame:
-    out = df.copy()
-
-    # Normalize columns and add missing expected ones
-    out.columns = [_norm_text(pd.Series([c]))[0] for c in out.columns]
-    for col in ("Player", "Market", "Line"):
-        if col not in out.columns:
-            out[col] = np.nan
-
-    # Normalize text columns if present
-    for col in ("Player", "Team", "Market"):
-        if col in out.columns:
-            out[col] = _norm_text(out[col])
-
-    # Normalize numerics
-    for c in ("Line", "DKLine", "Multiplier", "Prob"):
-        if c in out.columns:
-            out[c] = _norm_num(out[c])
-
-    if "DKLine" not in out.columns:
-        out["DKLine"] = out["Line"]
-    if "Multiplier" not in out.columns:
-        out["Multiplier"] = 1.0
-
-    return out
-
-
-def _calc_metrics(df: pd.DataFrame, base_win_prob: float = DEFAULT_BASE_WIN_PROB) -> pd.DataFrame:
-    out = df.copy()
-
-    if "Prob" in out.columns:
-        out["WinProb"] = out["Prob"].clip(0.0, 1.0).fillna(base_win_prob)
-    else:
-        out["WinProb"] = base_win_prob
-
-    # EV under parlay-style multiplier semantics
-    out["EV"] = out["WinProb"] * out["Multiplier"]
-
-    # Edge & Pick relative to the book line
-    diff = _norm_num(out["Line"]) - _norm_num(out["DKLine"])
-    out["Edge"] = diff.fillna(0.0)
-    out["Pick"] = np.where(diff >= 0, "MORE", "LESS")
-
-    return out
-
-
-def _dedupe_players(df: pd.DataFrame) -> pd.DataFrame:
-    if "Player" not in df.columns:
-        return df
-    # Deterministic ordering for stability
-    ordered = df.sort_values(
-        ["Player", "EV", "WinProb", "Market", "DKLine"],
-        ascending=[True, False, False, True, True],
-        kind="mergesort",
-    )
-    return ordered.groupby("Player", as_index=False, sort=False).head(1)
-
-
-def _rank(df: pd.DataFrame, mode: str) -> pd.DataFrame:
-    out = df.copy()
-    mult = out["Multiplier"].replace(0, np.nan)
-
-    if mode == "balanced":
-        # Reward hit rate slightly more than payout, normalized by multiplier
-        out["RankScore"] = 0.6 * out["WinProb"] + 0.4 * (out["EV"] / mult)
-    else:  # "max"
-        out["RankScore"] = 0.4 * out["WinProb"] + 0.6 * out["EV"]
-
-    out["RankScore"] = out["RankScore"].fillna(0.0)
-
-    # Deterministic tie-breakers
-    out = out.sort_values(
-        ["RankScore", "EV", "WinProb", "Player", "Market"],
-        ascending=[False, False, False, True, True],
-        kind="mergesort",
-    )
-    return out
-
-
-def _market_group(market: str) -> str:
-    m = (market or "").lower()
-    if "rushing" in m:
-        return "rush"
-    if "receiving" in m or "receptions" in m:
-        return "recv"
-    if "pass" in m or "attempt" in m or "complet" in m:
-        return "pass"
-    if "td" in m or "touchdown" in m:
-        return "td"
-    return "misc"
-
-
-def _pairwise_corr_penalty(p1: pd.Series, p2: pd.Series) -> float:
-    # Same player: strong penalty
-    if str(p1.get("Player", "")) == str(p2.get("Player", "")):
-        return 0.25
-
-    team1 = str(p1.get("Team", "") or "").strip()
-    team2 = str(p2.get("Team", "") or "").strip()
-    g1 = _market_group(str(p1.get("Market", "")))
-    g2 = _market_group(str(p2.get("Market", "")))
-
-    pen = 0.0
-    if team1 and (team1 == team2):
-        pen += 0.10 if g1 == g2 else 0.05
-    # QB pass ↔ WR receptions mildly positive → no penalty
-    return float(np.clip(pen, 0.0, 0.9))
-
-
-def _kelly_fraction(win_prob: float, payout_mult: float) -> float:
-    b = float(max(payout_mult - 1.0, 0.0))
-    p = float(np.clip(win_prob, 0.0, 1.0))
-    q = 1.0 - p
-    if b <= 0.0:
-        return 0.0
-    f = (b * p - q) / b
-    return float(np.clip(f, 0.0, 1.0))
-
-
-# -------------------- public API --------------------
-def run_engine(df: pd.DataFrame, league: str = "CFB", source: str = "sportsline", mode: str = "max") -> pd.DataFrame:
+def build_board(long_df: pd.DataFrame, menu: Optional[Sequence[MenuItem | Tuple[str, Optional[str], float]]] = None) -> pd.DataFrame:
     """
-    Build a ranked pick table from a normalized props CSV-like DataFrame.
-    Expected columns (best-effort): Player, Team, Market, Line, DKLine, Multiplier, Prob.
-    """
-    data = _standardize(df)
-    data = _calc_metrics(data)
-    data = _dedupe_players(data)
-
-    # Drop low-quality rows
-    data = data.dropna(subset=["Player", "Market", "DKLine"])
-    data = data[data["Player"].astype(str).str.len() > 0]
-    data = data[data["Market"].astype(str).str.len() > 0]
-
-    ranked = _rank(data, mode)
-
-    # Metadata
-    ranked["League"] = league
-    ranked["Source"] = source
-    ranked["Mode"] = mode
-    ranked["Reason"] = np.where(
-        ranked["Pick"].eq("MORE"),
-        "Proj ≥ DKLine (lean OVER/MORE)",
-        "Proj < DKLine (lean UNDER/LESS)",
-    )
-    ranked["KellyFrac"] = [
-        _kelly_fraction(p, m) for p, m in zip(ranked["WinProb"].astype(float), ranked["Multiplier"].astype(float))
-    ]
-
-    # Column pruning
-    existing = [c for c in REQUIRED_DISPLAY_COLS if c in ranked.columns]
-    return ranked[existing].reset_index(drop=True)
-
-
-def _ticket_score(rows: pd.DataFrame) -> float:
-    """Ticket quality: product(WinProb) × correlation penalties × (1 + 0.15 * mean(EV))."""
-    probs = rows["WinProb"].clip(0.0, 1.0).tolist() if "WinProb" in rows.columns else []
-    base = _safe_prod(probs)
-    # Correlation penalties
-    pen = 1.0
-    n = len(rows)
-    for i, j in combinations(range(n), 2):
-        pen *= (1.0 - _pairwise_corr_penalty(rows.iloc[i], rows.iloc[j]))
-    ev_boost = _safe_mean(rows["EV"].tolist(), default=0.0) if "EV" in rows.columns and n else 0.0
-    return base * pen * (1.0 + 0.15 * ev_boost)
-
-
-def build_tickets(
-    picks: pd.DataFrame,
-    ticket_size: int = 6,
-    num_tickets: int = 3,
-    mode: str = "max",
-    *,
-    diversity_penalty: float = 0.97,
-    per_team_limit: Optional[int] = None,
-    seed: Optional[int] = None,
-) -> pd.DataFrame:
-    """
-    Greedy ticket assembly with mild cross-ticket diversity and optional per-team cap.
+    Turn normalized (long) projections into a menu-aligned board.
 
     Parameters
     ----------
-    picks : DataFrame
-        Output of `run_engine`.
-    ticket_size : int
-        Legs per ticket (>=1).
-    num_tickets : int
-        Number of tickets to build (>=1).
-    mode : str
-        Ranking mode; forwarded for compatibility.
-    diversity_penalty : float
-        Multiplier (<1) applied when a player already used in previous tickets.
-    per_team_limit : Optional[int]
-        Max legs from the same team per ticket. None for unlimited.
-    seed : Optional[int]
-        RNG seed for deterministic tie-breaking.
+    long_df : DataFrame
+        Long/normalized projections with REQUIRED_COLS + optional 'team_total', 'spread'.
+    menu : Sequence[MenuItem or tuple], optional
+        Custom menu. Defaults to DEFAULT_ENGINE_MENU.
 
     Returns
     -------
     DataFrame
-        Ticket rows with TicketID, Leg, core pick fields, and TicketScore.
+        Columns: Prop, Player, Pos, Team, Opp, Projection, Threshold, Edge, Team Total, Spread, Source
     """
-    if ticket_size < 1 or num_tickets < 1:
-        return pd.DataFrame(columns=["TicketID", "Leg", "Player", "Market", "Pick", "WinProb", "EV", "TicketScore"])
+    if long_df.empty:
+        return pd.DataFrame(
+            columns=[
+                "Prop",
+                "Player",
+                "Pos",
+                "Team",
+                "Opp",
+                "Projection",
+                "Threshold",
+                "Edge",
+                "Team Total",
+                "Spread",
+                "Source",
+            ]
+        )
 
-    df = picks.copy().reset_index(drop=True)
-    if df.empty:
-        return pd.DataFrame(columns=["TicketID", "Leg", "Player", "Market", "Pick", "WinProb", "EV", "TicketScore"])
+    menu_items: List[MenuItem]
+    if menu is None:
+        menu_items = _to_menu(DEFAULT_ENGINE_MENU)
+    else:
+        # Normalize tuples -> MenuItem
+        menu_items = [mi if isinstance(mi, MenuItem) else MenuItem(*mi) for mi in menu]
 
-    rng = np.random.default_rng(seed)  # Why: stable, reproducible selection among ties
-    used_players: Set[str] = set()
-    tickets: List[pd.DataFrame] = []
+    df = _validate_df(long_df.copy())
 
-    # Static candidate pool with deterministic shuffle to break hard ties
-    pool_records: List[Dict] = df.to_dict("records")
-    # Shuffle once with RNG to avoid deterministic bias toward early rows
-    if seed is not None:
-        rng.shuffle(pool_records)
-
-    for t in range(num_tickets):
-        chosen: List[Dict] = []
-        local_used: Set[str] = set()
-        team_counts: Dict[str, int] = {}
-
-        for _ in range(ticket_size):
-            best_idx: Optional[int] = None
-            best_score: float = -1e18
-
-            for idx, r in enumerate(pool_records):
-                player = str(r.get("Player", "") or "")
-                team = str(r.get("Team", "") or "")
-                if not player:
-                    continue
-                if player in local_used:
-                    continue  # no repeats within a ticket
-                if per_team_limit is not None and team:
-                    if team_counts.get(team, 0) >= per_team_limit:
-                        continue
-
-                tmp_rows = pd.DataFrame(chosen + [r])
-                score = _ticket_score(tmp_rows)
-                if player in used_players:
-                    score *= float(diversity_penalty)
-
-                # Deterministic tie-break: prefer higher WinProb, then EV, then Player asc
-                if score > best_score:
-                    best_score = score
-                    best_idx = idx
-                elif np.isclose(score, best_score, rtol=0, atol=1e-12) and best_idx is not None:
-                    rb = pool_records[best_idx]
-                    wp_a, wp_b = r.get("WinProb", 0.0), rb.get("WinProb", 0.0)
-                    if wp_a > wp_b:
-                        best_idx = idx
-                    elif np.isclose(wp_a, wp_b) and r.get("EV", 0.0) > rb.get("EV", 0.0):
-                        best_idx = idx
-                    elif (
-                        np.isclose(wp_a, wp_b)
-                        and np.isclose(r.get("EV", 0.0), rb.get("EV", 0.0))
-                        and str(player) < str(rb.get("Player", ""))
-                    ):
-                        best_idx = idx
-
-            if best_idx is None:
-                break
-
-            chosen.append(pool_records[best_idx])
-            pl = str(pool_records[best_idx].get("Player", ""))
-            tm = str(pool_records[best_idx].get("Team", "") or "")
-            local_used.add(pl)
-            if tm:
-                team_counts[tm] = team_counts.get(tm, 0) + 1
-
-        if len(chosen) == ticket_size:
-            used_players.update(local_used)
-            rows = pd.DataFrame(chosen)
-            rows["TicketID"] = f"T{t+1}"
-            rows["Leg"] = list(range(1, ticket_size + 1))
-            rows["TicketScore"] = _ticket_score(rows)
-            tickets.append(rows)
-
-    if not tickets:
-        return pd.DataFrame(columns=["TicketID", "Leg", "Player", "Market", "Pick", "WinProb", "EV", "TicketScore"])
-
-    out = pd.concat(tickets, ignore_index=True)
-    cols = [
-        "TicketID",
-        "Leg",
-        "Player",
-        "Team",
-        "Market",
-        "Pick",
-        "Line",
-        "DKLine",
-        "Multiplier",
-        "WinProb",
-        "Edge",
-        "EV",
-        "TicketScore",
+    # Pivot to wide; mean aggregation handles multiple rows per player/stat/source.
+    index_cols = [
+        "player_name",
+        "pos",
+        "team",
+        "opponent",
+        "game_date",
+        "kickoff_et",
+        "source",
     ]
-    existing = [c for c in cols if c in out.columns]
-    return out[existing].sort_values(["TicketID", "Leg"]).reset_index(drop=True)
+    if "team_total" in df.columns:
+        index_cols.append("team_total")
+    else:
+        df["team_total"] = pd.NA
+        index_cols.append("team_total")
+    if "spread" in df.columns:
+        index_cols.append("spread")
+    else:
+        df["spread"] = pd.NA
+        index_cols.append("spread")
+
+    wide = (
+        df.pivot_table(
+            index=index_cols,
+            columns="stat_name",
+            values="projection",
+            aggfunc="mean",
+            observed=False,
+        )
+        .reset_index()
+    )
+
+    rows = []
+    # Iterate wide rows and compute edges for each menu item.
+    for _, r in wide.iterrows():
+        rushing_tds = r.get("Rushing TDs", pd.NA)
+        receiving_tds = r.get("Receiving TDs", pd.NA)
+
+        for mi in menu_items:
+            if mi.prop_name == "Rush + Rec TDs":
+                # Why: composite prop not present as a single stat.
+                comp = 0.0
+                if pd.notna(rushing_tds):
+                    comp += float(rushing_tds)
+                if pd.notna(receiving_tds):
+                    comp += float(receiving_tds)
+                proj = comp
+            else:
+                proj = r.get(mi.stat_name, float("nan")) if mi.stat_name else float("nan")
+
+            if pd.notna(proj):
+                edge = float(proj) - float(mi.threshold)
+                rows.append(
+                    {
+                        "Prop": mi.prop_name,
+                        "Player": r["player_name"],
+                        "Pos": r["pos"],
+                        "Team": r["team"],
+                        "Opp": r["opponent"],
+                        "Projection": round(float(proj), 3),
+                        "Threshold": float(mi.threshold),
+                        "Edge": round(edge, 3),
+                        "Team Total": pd.to_numeric(r.get("team_total"), errors="coerce"),
+                        "Spread": pd.to_numeric(r.get("spread"), errors="coerce"),
+                        "Source": r["source"],
+                    }
+                )
+
+    out = pd.DataFrame.from_records(rows)
+
+    if out.empty:
+        return out
+
+    # Deterministic sort; ties broken by Player for stability.
+    out = out.sort_values(
+        by=["Prop", "Edge", "Team Total", "Player"],
+        ascending=[True, False, False, True],
+        kind="mergesort",
+    ).reset_index(drop=True)
+    return out
+
+
+def _read_projections(path: str) -> pd.DataFrame:
+    p = Path(path)
+    if not p.exists():
+        raise SystemExit(f"Projections file not found: {p}")
+    try:
+        df = pd.read_csv(p)
+    except Exception as e:
+        raise SystemExit(f"Failed to read projections CSV: {p} ({e})")
+    return df
+
+
+def _apply_filters(df: pd.DataFrame, game_date: Optional[str], sources: Optional[List[str]]) -> pd.DataFrame:
+    out = df
+    if game_date:
+        out = out[out["game_date"].astype(str).str.strip() == str(game_date).strip()]
+    if sources:
+        srcs = {s.strip() for s in sources if s and str(s).strip()}
+        if srcs:
+            out = out[out["source"].isin(srcs)]
+    return out
+
+
+def cli_evaluate(args: argparse.Namespace) -> None:
+    df = _read_projections(args.projections)
+    df = _validate_df(df)
+
+    # Basic sanity after validation.
+    if df.empty:
+        raise SystemExit("Projections CSV is empty after validation.")
+
+    # Optional filtering for convenience.
+    df = _apply_filters(df, args.date, args.source)
+
+    if df.empty:
+        raise SystemExit("No rows left after applying filters (date/source).")
+
+    menu = _load_menu(args.menu)
+
+    board = build_board(df, menu)
+
+    out_path = Path(args.export)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    board.to_csv(out_path, index=False)
+    print(f"Wrote evaluation board -> {out_path} (rows={len(board)})")
+
+
+def _build_arg_parser() -> argparse.ArgumentParser:
+    ap = argparse.ArgumentParser(description="Minimal CFB engine for test evaluation.")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    ap_eval = sub.add_parser("evaluate", help="Evaluate projections to engine-menu board")
+    ap_eval.add_argument("--league", required=True, choices=["cfb"], help="League (cfb)")
+    ap_eval.add_argument("--projections", required=True, help="Path to normalized projections CSV")
+    ap_eval.add_argument("--export", required=True, help="Where to write the evaluation CSV")
+    ap_eval.add_argument(
+        "--menu",
+        required=False,
+        default=None,
+        help="Optional custom menu file (.json or .csv) with columns/keys: prop, stat (optional), threshold",
+    )
+    ap_eval.add_argument("--date", required=False, default=None, help="Optional exact game_date filter (e.g., 2025-09-28)")
+    ap_eval.add_argument(
+        "--source",
+        required=False,
+        action="append",
+        help="Optional projection source filter; can be repeated (e.g., --source MyModel --source Market)",
+    )
+    ap_eval.set_defaults(func=cli_evaluate)
+    return ap
+
+
+def main() -> None:
+    args = _build_arg_parser().parse_args()
+    args.func(args)
+
+
+if __name__ == "__main__":
+    main()
