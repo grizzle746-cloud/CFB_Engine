@@ -1,31 +1,37 @@
-﻿# venv & Python cache
+﻿# --- env & caches ---
 .venv/
 __pycache__/
 *.pyc
+*.pyo
 
-# local configs / secrets
-*.env
-*secret*.json
-*api_key*.txt
-
-# build/output & logs
+# --- logs/output/temp/junk ---
 logs/
 out/
 slates/
 inbox/
-.receiver_port
-*.bak
-*.backup*
+*.tmp
+*.log
 *.json.bak
+*.bak
+*backup*.py
+autosave_slate.csv
 
-# data (keep aliases + preflight issues, ignore the rest)
-data/**/*
-!data/**/aliases/
+# --- default: ignore almost all data ---
+data/*
+
+# keep curated subsets (un-ignore) ----------
+!data/aliases/
+!data/aliases/**
+
+!data/snapshots/
+!data/snapshots/**
+
+# keep preflight issue CSVs for provenance
 !data/preflight_issues_*.csv
 
-# app exports / scratch
-menus/*.auto.json
-autosave_slate.csv
-normalized_cfb_projections.csv
-sportsline_*.csv
-engine_long.csv
+# keep a few CFBD artifacts your updater writes
+!data/cfbd/
+!data/cfbd/**/
+!data/cfbd/**/aliases/**
+!data/cfbd/**/teams_*.json
+!data/cfbd/**/games_regular_*.json
