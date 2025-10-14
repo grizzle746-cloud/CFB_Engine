@@ -1,71 +1,74 @@
 ﻿name: ci
+
 on:
   push:
+    branches: ['**']             # run on any branch push
   pull_request:
+    branches: ['main']           # run on PRs targeting main
+
+permissions:
+  contents: read
 
 jobs:
-  python:
+  lint:
     name: Python lint + byte-compile
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-
-      # Style is informational only
-      - run: python -m pip install --upgrade pip ruff
+          python-version: '3.11'
+      - run: python -m pip install --upgrade pip
+      - run: pip install ruff
       - name: Ruff (non-fatal style report)
-        run: ruff check . --output-format=github --exit-zero
-
-      # Compile ONLY first-class code (skip backups, caches, etc.)
-      - name: Verify Python compiles
+        run: ruff check . --output-format=github || true
+      - name: Verify Python compiles (skip backups, data, venv, userscripts)
         run: |
           python - <<'PY'
-          import pathlib, py_compile, sys
+          import compileall, pathlib, re, sys
 
-          ALLOW_NAMES = {"engine.py","engine_main.py","sports_engine.py"}
-          SKIP_SUBSTR = {"backup","__pycache__",".venv",".github",".pytest_cache"}
+          root = pathlib.Path('.')
+          skip_dirs = {
+              'data','out','logs','inbox','.venv','__pycache__','tests','tools/userscripts'
+          }
+          skip_re = re.compile(r'(^|/).*backup.*\.py$|\.bak$')
 
           files = []
-          for p in pathlib.Path(".").rglob("*.py"):
-              sp = str(p).replace("\\","/")
-              if any(s in sp for s in SKIP_SUBSTR):
+          for p in root.rglob('*.py'):
+              rel = p.relative_to(root).as_posix()
+              if any(rel == d or rel.startswith(d + '/') for d in skip_dirs):
                   continue
-              if p.parts and p.parts[0] == "tools":
-                  files.append(p)
-              elif p.name in ALLOW_NAMES:
-                  files.append(p)
+              if skip_re.search(rel):
+                  continue
+              files.append(p)
 
-          failed = False
-          for f in sorted(files):
-              try:
-                  py_compile.compile(str(f), doraise=True)
-                  print("OK ", f)
-              except py_compile.PyCompileError as e:
-                  print("ERROR", f, "\n", e.msg)
-                  failed = True
-          sys.exit(1 if failed else 0)
+          ok = True
+          for p in files:
+              if not compileall.compile_file(str(p), force=True, quiet=1):
+                  print(f"::error file={p}::Failed to compile {p}")
+                  ok = False
+          sys.exit(0 if ok else 1)
           PY
 
-  pwsh:
+  ps-parse:
     name: Parse PowerShell scripts (no execution)
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
         run: |
-          $ErrorActionPreference = 'Stop'
+          $global:failed = $false
           function Assert-Parse([string]$Path) {
-            [System.Management.Automation.Language.Token[]]$toks = @()
-            [System.Management.Automation.Language.ParseError[]]$errs = @()
-            [void][System.Management.Automation.Language.Parser]::ParseFile($Path, [ref]$toks, [ref]$errs)
-            if ($errs.Count -gt 0) {
-              foreach ($e in $errs) {
-                Write-Host "::error file=$Path,line=$($e.Extent.StartLineNumber),col=$($e.Extent.StartColumnNumber)::$($e.Message)"
-              }
-              throw "Parse errors in $Path"
+            $tokens = $null; $errs = $null
+            $null = [System.Management.Automation.Language.Parser]::ParseFile($Path, [ref]$tokens, [ref]$errs)
+            if ($errs -and $errs.Count -gt 0) {
+              Write-Host "::error file=$Path::parse errors:"
+              $errs | ForEach-Object { Write-Host "  $_" }
+              $global:failed = $true
+            } else {
+              Write-Host "OK  $Path"
             }
           }
-          $files = Get-ChildItem -Recurse -Path tools -Filter *.ps1 -File -ErrorAction SilentlyContinue
-          if ($files) { $files | ForEach-Object { Assert-Parse $_.FullName } } else { Write-Host "No .ps1 files found under tools/." }
+          $files = Get-ChildItem -Path tools -Recurse -Filter *.ps1 | Select-Object -ExpandProperty FullName
+          foreach ($f in $files) { Assert-Parse $f }
+          if ($global:failed) { exit 1 }
