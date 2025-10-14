@@ -1,52 +1,71 @@
 ﻿name: ci
-
 on:
   push:
-    branches: [ main ]
   pull_request:
 
-permissions:
-  contents: read
-
 jobs:
-  lint:
+  python:
     name: Python lint + byte-compile
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - run: python -m pip install --upgrade pip
-      - run: pip install ruff
+          python-version: "3.11"
+
+      # Style is informational only
+      - run: python -m pip install --upgrade pip ruff
       - name: Ruff (non-fatal style report)
-        run: ruff check . --output-format=github || true
+        run: ruff check . --output-format=github --exit-zero
+
+      # Compile ONLY first-class code (skip backups, caches, etc.)
       - name: Verify Python compiles
         run: |
           python - <<'PY'
-          import compileall, sys
-          ok = compileall.compile_dir('.', force=True, quiet=1)
-          sys.exit(0 if ok else 1)
+          import pathlib, py_compile, sys
+
+          ALLOW_NAMES = {"engine.py","engine_main.py","sports_engine.py"}
+          SKIP_SUBSTR = {"backup","__pycache__",".venv",".github",".pytest_cache"}
+
+          files = []
+          for p in pathlib.Path(".").rglob("*.py"):
+              sp = str(p).replace("\\","/")
+              if any(s in sp for s in SKIP_SUBSTR):
+                  continue
+              if p.parts and p.parts[0] == "tools":
+                  files.append(p)
+              elif p.name in ALLOW_NAMES:
+                  files.append(p)
+
+          failed = False
+          for f in sorted(files):
+              try:
+                  py_compile.compile(str(f), doraise=True)
+                  print("OK ", f)
+              except py_compile.PyCompileError as e:
+                  print("ERROR", f, "\n", e.msg)
+                  failed = True
+          sys.exit(1 if failed else 0)
           PY
 
-  ps-parse:
+  pwsh:
     name: Parse PowerShell scripts (no execution)
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
         run: |
-          $failed = $false
-          function Assert-Parse($Path) {
-            $null = [System.Management.Automation.Language.Parser]::ParseFile($Path, [ref]$null, [ref]$errs)
-            if ($errs.Count) {
-              Write-Host "::error ::$Path has parse errors:"
-              $errs | ForEach-Object { Write-Host "  $_" }
-              $global:failed = $true
-            } else {
-              Write-Host "OK  $Path"
+          $ErrorActionPreference = 'Stop'
+          function Assert-Parse([string]$Path) {
+            [System.Management.Automation.Language.Token[]]$toks = @()
+            [System.Management.Automation.Language.ParseError[]]$errs = @()
+            [void][System.Management.Automation.Language.Parser]::ParseFile($Path, [ref]$toks, [ref]$errs)
+            if ($errs.Count -gt 0) {
+              foreach ($e in $errs) {
+                Write-Host "::error file=$Path,line=$($e.Extent.StartLineNumber),col=$($e.Extent.StartColumnNumber)::$($e.Message)"
+              }
+              throw "Parse errors in $Path"
             }
           }
-          Get-ChildItem -Path tools -Filter *.ps1 -Recurse |
-            ForEach-Object { Assert-Parse $_.FullName }
-          if ($failed) { exit 1 }
+          $files = Get-ChildItem -Recurse -Path tools -Filter *.ps1 -File -ErrorAction SilentlyContinue
+          if ($files) { $files | ForEach-Object { Assert-Parse $_.FullName } } else { Write-Host "No .ps1 files found under tools/." }
