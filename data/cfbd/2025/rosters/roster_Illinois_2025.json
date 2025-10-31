@@ -1,0 +1,2362 @@
+﻿[
+    {
+        "id":  "4429960",
+        "firstName":  "Gentle",
+        "lastName":  "Hunt",
+        "team":  "Illinois",
+        "weight":  305,
+        "height":  71,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "High Springs",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432357",
+        "firstName":  "Leon",
+        "lastName":  "Lowery Jr.",
+        "team":  "Illinois",
+        "weight":  245,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Elizabeth",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6639916,
+        "homeLongitude":  -74.2107006,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+                           "119837"
+                       ]
+    },
+    {
+        "id":  "4597679",
+        "firstName":  "Luke",
+        "lastName":  "Altmyer",
+        "team":  "Illinois",
+        "weight":  205,
+        "height":  74,
+        "jersey":  9,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Starkville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4503998,
+        "homeLongitude":  -88.8183872,
+        "homeCountyFIPS":  "28105",
+        "recruitIds":  [
+                           "115937"
+                       ]
+    },
+    {
+        "id":  "4618083",
+        "firstName":  "Ethan",
+        "lastName":  "Hampton",
+        "team":  "Illinois",
+        "weight":  220,
+        "height":  75,
+        "jersey":  10,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Elburn",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8922499,
+        "homeLongitude":  -88.4723014,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+                           "117404"
+                       ]
+    },
+    {
+        "id":  "4683308",
+        "firstName":  "Tanner",
+        "lastName":  "Arkin",
+        "team":  "Illinois",
+        "weight":  265,
+        "height":  76,
+        "jersey":  85,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Fort Collins",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5508527,
+        "homeLongitude":  -105.0668085,
+        "homeCountyFIPS":  "08069",
+        "recruitIds":  [
+                           "117731"
+                       ]
+    },
+    {
+        "id":  "4684004",
+        "firstName":  "Dylan",
+        "lastName":  "Rosiek",
+        "team":  "Illinois",
+        "weight":  235,
+        "height":  73,
+        "jersey":  28,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "East Lake",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.1083705,
+        "homeLongitude":  -82.696848,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "117302"
+                       ]
+    },
+    {
+        "id":  "4685478",
+        "firstName":  "Curt",
+        "lastName":  "Neal",
+        "team":  "Illinois",
+        "weight":  300,
+        "height":  72,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "114014"
+                       ]
+    },
+    {
+        "id":  "4686564",
+        "firstName":  "Tyler",
+        "lastName":  "Strain",
+        "team":  "Illinois",
+        "weight":  195,
+        "height":  69,
+        "jersey":  20,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "117236"
+                       ]
+    },
+    {
+        "id":  "4687706",
+        "firstName":  "Josh",
+        "lastName":  "Gesky",
+        "team":  "Illinois",
+        "weight":  325,
+        "height":  77,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Manteno",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2506759,
+        "homeLongitude":  -87.8314299,
+        "homeCountyFIPS":  "17091",
+        "recruitIds":  [
+                           "117598"
+                       ]
+    },
+    {
+        "id":  "4693371",
+        "firstName":  "James",
+        "lastName":  "Thompson Jr.",
+        "team":  "Illinois",
+        "weight":  300,
+        "height":  78,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "119695"
+                       ]
+    },
+    {
+        "id":  "4696753",
+        "firstName":  "Alec",
+        "lastName":  "Bryant",
+        "team":  "Illinois",
+        "weight":  250,
+        "height":  75,
+        "jersey":  3,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709386",
+        "firstName":  "Josh",
+        "lastName":  "Kreutz",
+        "team":  "Illinois",
+        "weight":  290,
+        "height":  74,
+        "jersey":  64,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Bannockburn",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1933581,
+        "homeLongitude":  -87.8664579,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709783",
+        "firstName":  "Torrie",
+        "lastName":  "Cox Jr.",
+        "team":  "Illinois",
+        "weight":  170,
+        "height":  69,
+        "jersey":  5,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Miami Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.9423108,
+        "homeLongitude":  -80.23976495072381,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "117733"
+                       ]
+    },
+    {
+        "id":  "4709804",
+        "firstName":  "Cole",
+        "lastName":  "Rusk",
+        "team":  "Illinois",
+        "weight":  250,
+        "height":  77,
+        "jersey":  14,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Rock Island",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5094771,
+        "homeLongitude":  -90.5787477,
+        "homeCountyFIPS":  "17161",
+        "recruitIds":  [
+                           "117829"
+                       ]
+    },
+    {
+        "id":  "4814930",
+        "firstName":  "Hank",
+        "lastName":  "Beatty",
+        "team":  "Illinois",
+        "weight":  185,
+        "height":  71,
+        "jersey":  80,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Rochester",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7494943,
+        "homeLongitude":  -89.5317603,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+                           "114894"
+                       ]
+    },
+    {
+        "id":  "4816072",
+        "firstName":  "Clayton",
+        "lastName":  "Leonard",
+        "team":  "Illinois",
+        "weight":  290,
+        "height":  76,
+        "jersey":  41,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Danforth",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115215"
+                       ]
+    },
+    {
+        "id":  "4826636",
+        "firstName":  "Jordan",
+        "lastName":  "Anderson",
+        "team":  "Illinois",
+        "weight":  240,
+        "height":  76,
+        "jersey":  23,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Naperville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7728699,
+        "homeLongitude":  -88.1479278,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "114678"
+                       ]
+    },
+    {
+        "id":  "4827047",
+        "firstName":  "Aidan",
+        "lastName":  "Laughery",
+        "team":  "Illinois",
+        "weight":  200,
+        "height":  71,
+        "jersey":  21,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Gibson City",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4653118,
+        "homeLongitude":  -88.3758875,
+        "homeCountyFIPS":  "17053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837244",
+        "firstName":  "Gabe",
+        "lastName":  "Jacas",
+        "team":  "Illinois",
+        "weight":  275,
+        "height":  75,
+        "jersey":  17,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Port Saint Lucie",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.2939333,
+        "homeLongitude":  -80.3503283,
+        "homeCountyFIPS":  "12111",
+        "recruitIds":  [
+                           "114770"
+                       ]
+    },
+    {
+        "id":  "4868405",
+        "firstName":  "Malachi",
+        "lastName":  "Hood",
+        "team":  "Illinois",
+        "weight":  225,
+        "height":  74,
+        "jersey":  45,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Plainfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6086711,
+        "homeLongitude":  -88.2054345,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869962",
+        "firstName":  "Ashton",
+        "lastName":  "Hollins",
+        "team":  "Illinois",
+        "weight":  190,
+        "height":  77,
+        "jersey":  2,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lucedale",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9251869,
+        "homeLongitude":  -88.5900235,
+        "homeCountyFIPS":  "28039",
+        "recruitIds":  [
+                           "114756"
+                       ]
+    },
+    {
+        "id":  "4870696",
+        "firstName":  "Malik",
+        "lastName":  "Elzy",
+        "team":  "Illinois",
+        "weight":  215,
+        "height":  74,
+        "jersey":  8,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "111475"
+                       ]
+    },
+    {
+        "id":  "4870728",
+        "firstName":  "Kaden",
+        "lastName":  "Feagin",
+        "team":  "Illinois",
+        "weight":  250,
+        "height":  75,
+        "jersey":  3,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Atwood",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111626"
+                       ]
+    },
+    {
+        "id":  "4873317",
+        "firstName":  "Lane",
+        "lastName":  "Hansen",
+        "team":  "Illinois",
+        "weight":  215,
+        "height":  72,
+        "jersey":  36,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "East Lake",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.1083705,
+        "homeLongitude":  -82.696848,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873319",
+        "firstName":  "Kenenna",
+        "lastName":  "Odeluga",
+        "team":  "Illinois",
+        "weight":  235,
+        "height":  73,
+        "jersey":  39,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "South Holland",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6008681,
+        "homeLongitude":  -87.6069894,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873322",
+        "firstName":  "Luke",
+        "lastName":  "Zardzin",
+        "team":  "Illinois",
+        "weight":  225,
+        "height":  72,
+        "jersey":  42,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mount Prospect",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0664167,
+        "homeLongitude":  -87.9372908,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878232",
+        "firstName":  "Tomiwa",
+        "lastName":  "Durojaiye",
+        "team":  "Illinois",
+        "weight":  300,
+        "height":  77,
+        "jersey":  36,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878849",
+        "firstName":  "Carter",
+        "lastName":  "Hewitt",
+        "team":  "Illinois",
+        "weight":  290,
+        "height":  77,
+        "jersey":  null,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Jewell",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3069254,
+        "homeLongitude":  -93.6402159,
+        "homeCountyFIPS":  "19079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880014",
+        "firstName":  "Miles",
+        "lastName":  "Scott",
+        "team":  "Illinois",
+        "weight":  210,
+        "height":  71,
+        "jersey":  10,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Dolton",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6389236,
+        "homeLongitude":  -87.607268,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4896022",
+        "firstName":  "Tyler",
+        "lastName":  "McMillan",
+        "team":  "Illinois",
+        "weight":  320,
+        "height":  78,
+        "jersey":  null,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "118246"
+                       ]
+    },
+    {
+        "id":  "4912120",
+        "firstName":  "James",
+        "lastName":  "Kreutz",
+        "team":  "Illinois",
+        "weight":  225,
+        "height":  74,
+        "jersey":  41,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Bannockburn",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1933581,
+        "homeLongitude":  -87.8664579,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+                           "115230"
+                       ]
+    },
+    {
+        "id":  "4912143",
+        "firstName":  "Tyson",
+        "lastName":  "Rooks",
+        "team":  "Illinois",
+        "weight":  205,
+        "height":  76,
+        "jersey":  19,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Saint Simons Island",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1505097,
+        "homeLongitude":  -81.3695404,
+        "homeCountyFIPS":  "13127",
+        "recruitIds":  [
+                           "114776"
+                       ]
+    },
+    {
+        "id":  "4915710",
+        "firstName":  "Matthew",
+        "lastName":  "Bailey",
+        "team":  "Illinois",
+        "weight":  215,
+        "height":  74,
+        "jersey":  7,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Moline",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5067003,
+        "homeLongitude":  -90.5151342,
+        "homeCountyFIPS":  "17161",
+        "recruitIds":  [
+                           "115232"
+                       ]
+    },
+    {
+        "id":  "4917004",
+        "firstName":  "Xavier",
+        "lastName":  "Scott",
+        "team":  "Illinois",
+        "weight":  190,
+        "height":  71,
+        "jersey":  14,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Riviera Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.7753405,
+        "homeLongitude":  -80.0580969,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "114873"
+                       ]
+    },
+    {
+        "id":  "4917235",
+        "firstName":  "Melvin",
+        "lastName":  "Priestly",
+        "team":  "Illinois",
+        "weight":  315,
+        "height":  76,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "East Saint Louis",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6244952,
+        "homeLongitude":  -90.1509429,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921262",
+        "firstName":  "TJ",
+        "lastName":  "McMillen",
+        "team":  "Illinois",
+        "weight":  295,
+        "height":  75,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Naperville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7728699,
+        "homeLongitude":  -88.1479278,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921407",
+        "firstName":  "Brandon",
+        "lastName":  "Henderson",
+        "team":  "Illinois",
+        "weight":  335,
+        "height":  77,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "East Saint Louis",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6244952,
+        "homeLongitude":  -90.1509429,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923226",
+        "firstName":  "Collin",
+        "lastName":  "Dixon",
+        "team":  "Illinois",
+        "weight":  210,
+        "height":  73,
+        "jersey":  17,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Tallmadge",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1014616,
+        "homeLongitude":  -81.4417989,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923255",
+        "firstName":  "Pat",
+        "lastName":  "Farrell",
+        "team":  "Illinois",
+        "weight":  280,
+        "height":  77,
+        "jersey":  52,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Oak Lawn",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7108662,
+        "homeLongitude":  -87.7581081,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4924137",
+        "firstName":  "Saboor",
+        "lastName":  "Karriem",
+        "team":  "Illinois",
+        "weight":  195,
+        "height":  75,
+        "jersey":  2,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "West Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7987113,
+        "homeLongitude":  -74.2390353,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "111594"
+                       ]
+    },
+    {
+        "id":  "5076651",
+        "firstName":  "Christian",
+        "lastName":  "Abney",
+        "team":  "Illinois",
+        "weight":  255,
+        "height":  78,
+        "jersey":  null,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Zionsville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.950724,
+        "homeLongitude":  -86.2616968,
+        "homeCountyFIPS":  "18011",
+        "recruitIds":  [
+                           "113413"
+                       ]
+    },
+    {
+        "id":  "5077223",
+        "firstName":  "David",
+        "lastName":  "Olano",
+        "team":  "Illinois",
+        "weight":  180,
+        "height":  71,
+        "jersey":  24,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Naperville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7728699,
+        "homeLongitude":  -88.1479278,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "113238"
+                       ]
+    },
+    {
+        "id":  "5077284",
+        "firstName":  "Jaheim",
+        "lastName":  "Clarke",
+        "team":  "Illinois",
+        "weight":  175,
+        "height":  73,
+        "jersey":  6,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+                           "112582"
+                       ]
+    },
+    {
+        "id":  "5077504",
+        "firstName":  "Mason",
+        "lastName":  "Muragin",
+        "team":  "Illinois",
+        "weight":  245,
+        "height":  76,
+        "jersey":  18,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Macomb",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6652,
+        "homeLongitude":  -82.9286,
+        "homeCountyFIPS":  "17109",
+        "recruitIds":  [
+                           "112522"
+                       ]
+    },
+    {
+        "id":  "5079433",
+        "firstName":  "Brandon",
+        "lastName":  "Hansen",
+        "team":  "Illinois",
+        "weight":  335,
+        "height":  78,
+        "jersey":  66,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Mundelein",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.263079,
+        "homeLongitude":  -88.0039653,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+                           "110293"
+                       ]
+    },
+    {
+        "id":  "5079448",
+        "firstName":  "Tysean",
+        "lastName":  "Griffin",
+        "team":  "Illinois",
+        "weight":  165,
+        "height":  70,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "109225"
+                       ]
+    },
+    {
+        "id":  "5079746",
+        "firstName":  "Eddie",
+        "lastName":  "Tuerk",
+        "team":  "Illinois",
+        "weight":  325,
+        "height":  76,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "La Grange",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8054577,
+        "homeLongitude":  -87.8748644,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082353",
+        "firstName":  "J.C.",
+        "lastName":  "Davis",
+        "team":  "Illinois",
+        "weight":  320,
+        "height":  77,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083192",
+        "firstName":  "Ayden",
+        "lastName":  "Knapik",
+        "team":  "Illinois",
+        "weight":  295,
+        "height":  78,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Kennewick",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.2087066,
+        "homeLongitude":  -119.1199192,
+        "homeCountyFIPS":  "53005",
+        "recruitIds":  [
+                           "110081"
+                       ]
+    },
+    {
+        "id":  "5083747",
+        "firstName":  "Justin",
+        "lastName":  "Bowick",
+        "team":  "Illinois",
+        "weight":  200,
+        "height":  76,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Powder Springs",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8595492,
+        "homeLongitude":  -84.683824,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084934",
+        "firstName":  "TJ",
+        "lastName":  "Griffin",
+        "team":  "Illinois",
+        "weight":  220,
+        "height":  72,
+        "jersey":  29,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Hickory Hills",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7255879,
+        "homeLongitude":  -87.825055,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "115078"
+                       ]
+    },
+    {
+        "id":  "5084935",
+        "firstName":  "Grayson",
+        "lastName":  "Griffin",
+        "team":  "Illinois",
+        "weight":  200,
+        "height":  71,
+        "jersey":  35,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Aurora",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7571701,
+        "homeLongitude":  -88.3147539,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092451",
+        "firstName":  "Ben",
+        "lastName":  "Clawson",
+        "team":  "Illinois",
+        "weight":  205,
+        "height":  72,
+        "jersey":  21,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Arlington Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0811563,
+        "homeLongitude":  -87.9802164,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5100582",
+        "firstName":  "Hudson",
+        "lastName":  "Clement",
+        "team":  "Illinois",
+        "weight":  205,
+        "height":  73,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Martinsburg",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4562528,
+        "homeLongitude":  -77.9639604,
+        "homeCountyFIPS":  "54003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5106299",
+        "firstName":  "Ca\u0027Lil",
+        "lastName":  "Valentine",
+        "team":  "Illinois",
+        "weight":  190,
+        "height":  71,
+        "jersey":  5,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Hayward",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6688205,
+        "homeLongitude":  -122.0807964,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+                           "109114"
+                       ]
+    },
+    {
+        "id":  "5120369",
+        "firstName":  "Keelan",
+        "lastName":  "Crimmins",
+        "team":  "Illinois",
+        "weight":  225,
+        "height":  75,
+        "jersey":  40,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121617",
+        "firstName":  "Jeremiah",
+        "lastName":  "Warren",
+        "team":  "Illinois",
+        "weight":  305,
+        "height":  75,
+        "jersey":  8,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Belleville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2048414,
+        "homeLongitude":  -83.4852106,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+                           "112576"
+                       ]
+    },
+    {
+        "id":  "5125740",
+        "firstName":  "Mac",
+        "lastName":  "Resetich",
+        "team":  "Illinois",
+        "weight":  205,
+        "height":  72,
+        "jersey":  0,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Spring Valley",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126475",
+        "firstName":  "Trey",
+        "lastName":  "Petty",
+        "team":  "Illinois",
+        "weight":  210,
+        "height":  72,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Starkville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4503998,
+        "homeLongitude":  -88.8183872,
+        "homeCountyFIPS":  "28105",
+        "recruitIds":  [
+                           "109475"
+                       ]
+    },
+    {
+        "id":  "5141799",
+        "firstName":  "Easton",
+        "lastName":  "Baker",
+        "team":  "Illinois",
+        "weight":  200,
+        "height":  72,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Stansbury Park",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.640429,
+        "homeLongitude":  -112.30212957757347,
+        "homeCountyFIPS":  "49045",
+        "recruitIds":  [
+                           "110010"
+                       ]
+    },
+    {
+        "id":  "5142705",
+        "firstName":  "Angelo",
+        "lastName":  "McCullom",
+        "team":  "Illinois",
+        "weight":  290,
+        "height":  74,
+        "jersey":  44,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+                           "109986"
+                       ]
+    },
+    {
+        "id":  "5146579",
+        "firstName":  "Vernon",
+        "lastName":  "Woodward III",
+        "team":  "Illinois",
+        "weight":  195,
+        "height":  73,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "DeLand",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.0283213,
+        "homeLongitude":  -81.3031098,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146787",
+        "firstName":  "Nathan",
+        "lastName":  "Knapik",
+        "team":  "Illinois",
+        "weight":  290,
+        "height":  79,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kennewick",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.2087066,
+        "homeLongitude":  -119.1199192,
+        "homeCountyFIPS":  "53005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146852",
+        "firstName":  "Zafir",
+        "lastName":  "Stewart",
+        "team":  "Illinois",
+        "weight":  355,
+        "height":  78,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "109784"
+                       ]
+    },
+    {
+        "id":  "5146952",
+        "firstName":  "Demetrius",
+        "lastName":  "John",
+        "team":  "Illinois",
+        "weight":  270,
+        "height":  75,
+        "jersey":  54,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146980",
+        "firstName":  "Joe",
+        "lastName":  "Barna",
+        "team":  "Illinois",
+        "weight":  265,
+        "height":  76,
+        "jersey":  43,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Wheaton",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8646959,
+        "homeLongitude":  -88.1101709,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "110020"
+                       ]
+    },
+    {
+        "id":  "5147732",
+        "firstName":  "Lucas",
+        "lastName":  "Osada",
+        "team":  "Illinois",
+        "weight":  200,
+        "height":  73,
+        "jersey":  null,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Charlottesville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.029306,
+        "homeLongitude":  -78.4766781,
+        "homeCountyFIPS":  "51540",
+        "recruitIds":  [
+                           "110999"
+                       ]
+    },
+    {
+        "id":  "5148652",
+        "firstName":  "Grant",
+        "lastName":  "Beerman",
+        "team":  "Illinois",
+        "weight":  220,
+        "height":  77,
+        "jersey":  33,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "West Chester",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3303357,
+        "homeLongitude":  -84.408275,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+                           "106618"
+                       ]
+    },
+    {
+        "id":  "5148944",
+        "firstName":  "Amar",
+        "lastName":  "Reynolds",
+        "team":  "Illinois",
+        "weight":  180,
+        "height":  72,
+        "jersey":  12,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Fort Pierce",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4467056,
+        "homeLongitude":  -80.3256056,
+        "homeCountyFIPS":  "12111",
+        "recruitIds":  [
+                           "110303"
+                       ]
+    },
+    {
+        "id":  "5149909",
+        "firstName":  "Tanner",
+        "lastName":  "Hollinger",
+        "team":  "Illinois",
+        "weight":  225,
+        "height":  77,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Stromsburg",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1135884,
+        "homeLongitude":  -97.5977434,
+        "homeCountyFIPS":  "31143",
+        "recruitIds":  [
+                           "110584"
+                       ]
+    },
+    {
+        "id":  "5154321",
+        "firstName":  "Alexander",
+        "lastName":  "Capka-Jones",
+        "team":  "Illinois",
+        "weight":  190,
+        "height":  76,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Oak Park",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1792025,
+        "homeLongitude":  -118.7619719,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154323",
+        "firstName":  "Kaleb",
+        "lastName":  "Patterson",
+        "team":  "Illinois",
+        "weight":  190,
+        "height":  73,
+        "jersey":  1,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+                           "183263"
+                       ]
+    },
+    {
+        "id":  "5154324",
+        "firstName":  "Jojo",
+        "lastName":  "Hayden",
+        "team":  "Illinois",
+        "weight":  220,
+        "height":  74,
+        "jersey":  30,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "East Saint Louis",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6244952,
+        "homeLongitude":  -90.1509429,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+                           "112264"
+                       ]
+    },
+    {
+        "id":  "5154330",
+        "firstName":  "Patrick",
+        "lastName":  "Mahoney III",
+        "team":  "Illinois",
+        "weight":  210,
+        "height":  74,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Northbrook",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.128704,
+        "homeLongitude":  -87.8265089,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154332",
+        "firstName":  "Dezmond",
+        "lastName":  "Schuster",
+        "team":  "Illinois",
+        "weight":  335,
+        "height":  77,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Gonzales",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2385294,
+        "homeLongitude":  -90.9200987,
+        "homeCountyFIPS":  "48177",
+        "recruitIds":  [
+                           "183277"
+                       ]
+    },
+    {
+        "id":  "5154334",
+        "firstName":  "Tyler",
+        "lastName":  "McClure",
+        "team":  "Illinois",
+        "weight":  200,
+        "height":  74,
+        "jersey":  87,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Champaign",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1164205,
+        "homeLongitude":  -88.2433829,
+        "homeCountyFIPS":  "17019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154335",
+        "firstName":  "Henry",
+        "lastName":  "Engel",
+        "team":  "Illinois",
+        "weight":  295,
+        "height":  74,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Lena",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3804975,
+        "homeLongitude":  -89.8220784,
+        "homeCountyFIPS":  "17177",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154729",
+        "firstName":  "Davin",
+        "lastName":  "Stoffel",
+        "team":  "Illinois",
+        "weight":  260,
+        "height":  78,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Mosinee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161909",
+        "firstName":  "Corey",
+        "lastName":  "Rashad",
+        "team":  "Illinois",
+        "weight":  185,
+        "height":  68,
+        "jersey":  27,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164653",
+        "firstName":  "Andre",
+        "lastName":  "Lovett Jr.",
+        "team":  "Illinois",
+        "weight":  175,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Blue Island",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107033"
+                       ]
+    },
+    {
+        "id":  "5191859",
+        "firstName":  "Carter",
+        "lastName":  "Smith",
+        "team":  "Illinois",
+        "weight":  215,
+        "height":  75,
+        "jersey":  48,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Rolling Meadows",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0841936,
+        "homeLongitude":  -88.0131275,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "112185"
+                       ]
+    },
+    {
+        "id":  "5195736",
+        "firstName":  "Michael",
+        "lastName":  "McDonough",
+        "team":  "Illinois",
+        "weight":  295,
+        "height":  75,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Tinley Park",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5733669,
+        "homeLongitude":  -87.7844944,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196352",
+        "firstName":  "Carson",
+        "lastName":  "Boyd",
+        "team":  "Illinois",
+        "weight":  185,
+        "height":  72,
+        "jersey":  4,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196419",
+        "firstName":  "Griffin",
+        "lastName":  "Rousseau",
+        "team":  "Illinois",
+        "weight":  325,
+        "height":  79,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Stoughton",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9167389,
+        "homeLongitude":  -89.2178997,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196972",
+        "firstName":  "Tanner",
+        "lastName":  "Heckel",
+        "team":  "Illinois",
+        "weight":  185,
+        "height":  71,
+        "jersey":  16,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Lyndon",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6100099,
+        "homeLongitude":  -95.684429,
+        "homeCountyFIPS":  "20139",
+        "recruitIds":  [
+                           "110228"
+                       ]
+    },
+    {
+        "id":  "5203609",
+        "firstName":  "Cedric",
+        "lastName":  "Wyche II",
+        "team":  "Illinois",
+        "weight":  205,
+        "height":  70,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5203718",
+        "firstName":  "Dylan",
+        "lastName":  "Frechette",
+        "team":  "Illinois",
+        "weight":  310,
+        "height":  78,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Central Falls",
+        "homeState":  "RI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108035"
+                       ]
+    },
+    {
+        "id":  "5205456",
+        "firstName":  "Xanai",
+        "lastName":  "Scott",
+        "team":  "Illinois",
+        "weight":  185,
+        "height":  71,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Riviera Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.7753405,
+        "homeLongitude":  -80.0580969,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "107884"
+                       ]
+    },
+    {
+        "id":  "5209796",
+        "firstName":  "Erik",
+        "lastName":  "Gayle",
+        "team":  "Illinois",
+        "weight":  215,
+        "height":  75,
+        "jersey":  34,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "107157"
+                       ]
+    },
+    {
+        "id":  "5211769",
+        "firstName":  "Brayden",
+        "lastName":  "Trimble",
+        "team":  "Illinois",
+        "weight":  175,
+        "height":  73,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Decatur",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8454163,
+        "homeLongitude":  -88.9524151,
+        "homeCountyFIPS":  "17115",
+        "recruitIds":  [
+                           "106706"
+                       ]
+    },
+    {
+        "id":  "5214493",
+        "firstName":  "Cameron",
+        "lastName":  "Brooks",
+        "team":  "Illinois",
+        "weight":  305,
+        "height":  75,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214494",
+        "firstName":  "Tywan",
+        "lastName":  "Cox",
+        "team":  "Illinois",
+        "weight":  175,
+        "height":  70,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215243",
+        "firstName":  "Isaiah",
+        "lastName":  "White",
+        "team":  "Illinois",
+        "weight":  320,
+        "height":  74,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "107037"
+                       ]
+    },
+    {
+        "id":  "5215424",
+        "firstName":  "JJ",
+        "lastName":  "Hirdes",
+        "team":  "Illinois",
+        "weight":  280,
+        "height":  78,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Coopersville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108052"
+                       ]
+    },
+    {
+        "id":  "5217444",
+        "firstName":  "Jershaun",
+        "lastName":  "Newton",
+        "team":  "Illinois",
+        "weight":  220,
+        "height":  72,
+        "jersey":  null,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218891",
+        "firstName":  "Mario",
+        "lastName":  "Sanders II",
+        "team":  "Illinois",
+        "weight":  190,
+        "height":  70,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Minneapolis",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9772995,
+        "homeLongitude":  -93.2654692,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+                           "183062"
+                       ]
+    },
+    {
+        "id":  "5218892",
+        "firstName":  "Daniel",
+        "lastName":  "Brown",
+        "team":  "Illinois",
+        "weight":  250,
+        "height":  73,
+        "jersey":  4,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Kansas City",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1134562,
+        "homeLongitude":  -94.626497,
+        "homeCountyFIPS":  "20209",
+        "recruitIds":  [
+                           "183042"
+                       ]
+    },
+    {
+        "id":  "5218893",
+        "firstName":  "Michael",
+        "lastName":  "Bartolotta",
+        "team":  "Illinois",
+        "weight":  215,
+        "height":  74,
+        "jersey":  18,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Orland Park",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.602686500000004,
+        "homeLongitude":  -87.85572251521427,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218894",
+        "firstName":  "Petey",
+        "lastName":  "Olaleye",
+        "team":  "Illinois",
+        "weight":  205,
+        "height":  67,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Frankfort",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4958665,
+        "homeLongitude":  -87.8486613,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218896",
+        "firstName":  "Kellen",
+        "lastName":  "Francis",
+        "team":  "Illinois",
+        "weight":  320,
+        "height":  77,
+        "jersey":  65,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Princeville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220917",
+        "firstName":  "Lars",
+        "lastName":  "Rau",
+        "team":  "Illinois",
+        "weight":  200,
+        "height":  74,
+        "jersey":  null,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Novato",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.1061979,
+        "homeLongitude":  -122.5681191,
+        "homeCountyFIPS":  "06041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221304",
+        "firstName":  "Aaron",
+        "lastName":  "Ball",
+        "team":  "Illinois",
+        "weight":  195,
+        "height":  71,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221305",
+        "firstName":  "Zach",
+        "lastName":  "Barrett",
+        "team":  "Illinois",
+        "weight":  280,
+        "height":  75,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Orland Park",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.602686500000004,
+        "homeLongitude":  -87.85572251521427,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221306",
+        "firstName":  "Jake",
+        "lastName":  "Furtney",
+        "team":  "Illinois",
+        "weight":  235,
+        "height":  76,
+        "jersey":  39,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "St. Charles",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9139509,
+        "homeLongitude":  -88.31253,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221307",
+        "firstName":  "Guillermo",
+        "lastName":  "Gallardo",
+        "team":  "Illinois",
+        "weight":  315,
+        "height":  75,
+        "jersey":  56,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Bloomington",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4731073,
+        "homeLongitude":  -88.9941403,
+        "homeCountyFIPS":  "17113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221310",
+        "firstName":  "Harrysson",
+        "lastName":  "Ngassa",
+        "team":  "Illinois",
+        "weight":  210,
+        "height":  76,
+        "jersey":  49,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228203",
+        "firstName":  "Murphy",
+        "lastName":  "Clement",
+        "team":  "Illinois",
+        "weight":  205,
+        "height":  72,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Martinsburg",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4562528,
+        "homeLongitude":  -77.9639604,
+        "homeCountyFIPS":  "54003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229357",
+        "firstName":  "Karson",
+        "lastName":  "Kaiser",
+        "team":  "Illinois",
+        "weight":  170,
+        "height":  73,
+        "jersey":  28,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Weston",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.103632,
+        "homeLongitude":  -80.40310198173701,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5237342",
+        "firstName":  "Grant",
+        "lastName":  "Smith",
+        "team":  "Illinois",
+        "weight":  225,
+        "height":  77,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Forsyth",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9325368,
+        "homeLongitude":  -88.9511912,
+        "homeCountyFIPS":  "17115",
+        "recruitIds":  [
+                           "107886"
+                       ]
+    },
+    {
+        "id":  "5265272",
+        "firstName":  "Jack",
+        "lastName":  "Paris",
+        "team":  "Illinois",
+        "weight":  215,
+        "height":  74,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "River Forest",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8978091,
+        "homeLongitude":  -87.8139483,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294099",
+        "firstName":  "Logan",
+        "lastName":  "Farrell",
+        "team":  "Illinois",
+        "weight":  240,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Arlington Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0811563,
+        "homeLongitude":  -87.9802164,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "106894"
+                       ]
+    },
+    {
+        "id":  "5294100",
+        "firstName":  "John",
+        "lastName":  "Forster",
+        "team":  "Illinois",
+        "weight":  190,
+        "height":  70,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Montvale",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0467635,
+        "homeLongitude":  -74.0229173,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294101",
+        "firstName":  "RJ",
+        "lastName":  "Jones III",
+        "team":  "Illinois",
+        "weight":  175,
+        "height":  72,
+        "jersey":  22,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Fort Pierce",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4467056,
+        "homeLongitude":  -80.3256056,
+        "homeCountyFIPS":  "12111",
+        "recruitIds":  [
+                           "107431"
+                       ]
+    },
+    {
+        "id":  "5294102",
+        "firstName":  "Ismael",
+        "lastName":  "Kante",
+        "team":  "Illinois",
+        "weight":  225,
+        "height":  74,
+        "jersey":  26,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Brooklyn Park",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.1004807,
+        "homeLongitude":  -93.3443585,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+                           "182932"
+                       ]
+    },
+    {
+        "id":  "5294103",
+        "firstName":  "Des",
+        "lastName":  "Straughton",
+        "team":  "Illinois",
+        "weight":  195,
+        "height":  72,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297777",
+        "firstName":  "Trey",
+        "lastName":  "Peters",
+        "team":  "Illinois",
+        "weight":  220,
+        "height":  77,
+        "jersey":  39,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Mahomet",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.195142,
+        "homeLongitude":  -88.4052266,
+        "homeCountyFIPS":  "17019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297778",
+        "firstName":  "Eli",
+        "lastName":  "Coenen",
+        "team":  "Illinois",
+        "weight":  275,
+        "height":  79,
+        "jersey":  96,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Baldwin",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.1831051,
+        "homeLongitude":  -89.8426029,
+        "homeCountyFIPS":  "17157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306775",
+        "firstName":  "Donovan",
+        "lastName":  "Turner",
+        "team":  "Illinois",
+        "weight":  190,
+        "height":  74,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    }
+]

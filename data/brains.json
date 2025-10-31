@@ -1,0 +1,27 @@
+{
+  "corr": {
+    "draws": 3000,
+    "max_from_team": 2,
+    "mode": "positive_only",
+    "rho_cap": 0.35,
+    "shrink": 0.15
+  },
+  "mgcm": {
+    "3": 6.0,
+    "4": 11,
+    "5": null,
+    "6": 20.0
+  },
+  "sigma": {
+    "cfb": {
+      "pass_yds": null,
+      "rec_yds": 25.0,
+      "rush_yds": 21.0
+    },
+    "nfl": {
+      "pass_yds": 45.0,
+      "rec_yds": 22.0,
+      "rush_yds": 18.0
+    }
+  }
+}

@@ -1,0 +1,2262 @@
+﻿[
+    {
+        "id":  "4429529",
+        "firstName":  "Ivan",
+        "lastName":  "Davis",
+        "team":  "Northern Illinois",
+        "weight":  244,
+        "height":  75,
+        "jersey":  52,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Canton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3076547,
+        "homeLongitude":  -83.4868961,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+                           "120369"
+                       ]
+    },
+    {
+        "id":  "4608751",
+        "firstName":  "Pierce",
+        "lastName":  "Oppong",
+        "team":  "Northern Illinois",
+        "weight":  264,
+        "height":  75,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Bloomington",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8322405,
+        "homeLongitude":  -93.3204872,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+                           "120794"
+                       ]
+    },
+    {
+        "id":  "4683282",
+        "firstName":  "Justin",
+        "lastName":  "Lynch",
+        "team":  "Northern Illinois",
+        "weight":  205,
+        "height":  73,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "117189"
+                       ]
+    },
+    {
+        "id":  "4683589",
+        "firstName":  "Jalonnie",
+        "lastName":  "Williams",
+        "team":  "Northern Illinois",
+        "weight":  286,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Milwaukee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0349931,
+        "homeLongitude":  -87.922497,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684884",
+        "firstName":  "Ty",
+        "lastName":  "Myles",
+        "team":  "Northern Illinois",
+        "weight":  191,
+        "height":  70,
+        "jersey":  1,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Blackshear",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3060513,
+        "homeLongitude":  -82.2420661,
+        "homeCountyFIPS":  "13229",
+        "recruitIds":  [
+                           "118170"
+                       ]
+    },
+    {
+        "id":  "4694464",
+        "firstName":  "Danny",
+        "lastName":  "Cronin",
+        "team":  "Northern Illinois",
+        "weight":  225,
+        "height":  75,
+        "jersey":  19,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Elmhurst",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8994745,
+        "homeLongitude":  -87.9403418,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696475",
+        "firstName":  "Quinn",
+        "lastName":  "Urwiler",
+        "team":  "Northern Illinois",
+        "weight":  226,
+        "height":  72,
+        "jersey":  32,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mooseheart",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "117972"
+                       ]
+    },
+    {
+        "id":  "4705000",
+        "firstName":  "Muhammed",
+        "lastName":  "Jammeh",
+        "team":  "Northern Illinois",
+        "weight":  201,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "117899"
+                       ]
+    },
+    {
+        "id":  "4710853",
+        "firstName":  "Cyrus",
+        "lastName":  "McGarrell",
+        "team":  "Northern Illinois",
+        "weight":  197,
+        "height":  74,
+        "jersey":  2,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Windsor",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "118166"
+                       ]
+    },
+    {
+        "id":  "4784597",
+        "firstName":  "Jake",
+        "lastName":  "Gassaway",
+        "team":  "Northern Illinois",
+        "weight":  225,
+        "height":  72,
+        "jersey":  25,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "114897"
+                       ]
+    },
+    {
+        "id":  "4808720",
+        "firstName":  "Trey",
+        "lastName":  "Porter",
+        "team":  "Northern Illinois",
+        "weight":  198,
+        "height":  72,
+        "jersey":  27,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5910641,
+        "homeLongitude":  -93.6037149,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "115140"
+                       ]
+    },
+    {
+        "id":  "4836468",
+        "firstName":  "Reggie",
+        "lastName":  "Jean",
+        "team":  "Northern Illinois",
+        "weight":  298,
+        "height":  73,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Ocoee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5695186,
+        "homeLongitude":  -81.544117,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "115126"
+                       ]
+    },
+    {
+        "id":  "4869294",
+        "firstName":  "Jake",
+        "lastName":  "Appleget",
+        "team":  "Northern Illinois",
+        "weight":  242,
+        "height":  76,
+        "jersey":  80,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875739",
+        "firstName":  "Andrew",
+        "lastName":  "Glass",
+        "team":  "Northern Illinois",
+        "weight":  184,
+        "height":  70,
+        "jersey":  60,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Wheeling",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0639616,
+        "homeLongitude":  -80.7209149,
+        "homeCountyFIPS":  "54069",
+        "recruitIds":  [
+                           "121070"
+                       ]
+    },
+    {
+        "id":  "4878223",
+        "firstName":  "Jackson",
+        "lastName":  "Proctor",
+        "team":  "Northern Illinois",
+        "weight":  210,
+        "height":  74,
+        "jersey":  12,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Kent",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.3826903,
+        "homeLongitude":  -122.2270272,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879806",
+        "firstName":  "Malik",
+        "lastName":  "Armstrong",
+        "team":  "Northern Illinois",
+        "weight":  192,
+        "height":  72,
+        "jersey":  14,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Joliet",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5263603,
+        "homeLongitude":  -88.0840212,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "115678"
+                       ]
+    },
+    {
+        "id":  "4879815",
+        "firstName":  "Evan",
+        "lastName":  "Malcore",
+        "team":  "Northern Illinois",
+        "weight":  305,
+        "height":  78,
+        "jersey":  54,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Sun Prairie",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1834579,
+        "homeLongitude":  -89.2134359,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+                           "115628"
+                       ]
+    },
+    {
+        "id":  "4879823",
+        "firstName":  "Roy",
+        "lastName":  "Williams",
+        "team":  "Northern Illinois",
+        "weight":  257,
+        "height":  78,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Crestwood",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6611444,
+        "homeLongitude":  -87.7525511,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "117623"
+                       ]
+    },
+    {
+        "id":  "4883106",
+        "firstName":  "Alvin",
+        "lastName":  "Gulley Jr.",
+        "team":  "Northern Illinois",
+        "weight":  302,
+        "height":  72,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Belleville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5200504,
+        "homeLongitude":  -89.9839935,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4884086",
+        "firstName":  "Jalen",
+        "lastName":  "Macon",
+        "team":  "Northern Illinois",
+        "weight":  230,
+        "height":  77,
+        "jersey":  14,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4886077",
+        "firstName":  "Ross",
+        "lastName":  "Pedro",
+        "team":  "Northern Illinois",
+        "weight":  220,
+        "height":  72,
+        "jersey":  44,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Schaumburg",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0333608,
+        "homeLongitude":  -88.083406,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4889943",
+        "firstName":  "Izuchukwu",
+        "lastName":  "Ozoh",
+        "team":  "Northern Illinois",
+        "weight":  285,
+        "height":  76,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hazel Crest",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.571701,
+        "homeLongitude":  -87.6944915,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4910237",
+        "firstName":  "Abiathar",
+        "lastName":  "Curry",
+        "team":  "Northern Illinois",
+        "weight":  307,
+        "height":  75,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Janesville",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6829765,
+        "homeLongitude":  -89.0226793,
+        "homeCountyFIPS":  "55105",
+        "recruitIds":  [
+                           "115418"
+                       ]
+    },
+    {
+        "id":  "4912182",
+        "firstName":  "Jacob",
+        "lastName":  "Finley",
+        "team":  "Northern Illinois",
+        "weight":  184,
+        "height":  71,
+        "jersey":  3,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "115400"
+                       ]
+    },
+    {
+        "id":  "4921415",
+        "firstName":  "Jacob",
+        "lastName":  "Welch",
+        "team":  "Northern Illinois",
+        "weight":  316,
+        "height":  78,
+        "jersey":  78,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Johnsburg",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3800209,
+        "homeLongitude":  -88.2420315,
+        "homeCountyFIPS":  "17111",
+        "recruitIds":  [
+                           "113278"
+                       ]
+    },
+    {
+        "id":  "5067879",
+        "firstName":  "Mark",
+        "lastName":  "Hensley",
+        "team":  "Northern Illinois",
+        "weight":  290,
+        "height":  75,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Labadie",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113475"
+                       ]
+    },
+    {
+        "id":  "5075594",
+        "firstName":  "Miles",
+        "lastName":  "Thompson",
+        "team":  "Northern Illinois",
+        "weight":  180,
+        "height":  71,
+        "jersey":  37,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Cedar Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9758872,
+        "homeLongitude":  -91.6704053,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+                           "112833"
+                       ]
+    },
+    {
+        "id":  "5084310",
+        "firstName":  "Kenji",
+        "lastName":  "Lewis",
+        "team":  "Northern Illinois",
+        "weight":  200,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086188",
+        "firstName":  "Marc",
+        "lastName":  "Pretto",
+        "team":  "Northern Illinois",
+        "weight":  225,
+        "height":  74,
+        "jersey":  23,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Montclair",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8164458,
+        "homeLongitude":  -74.2210643,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092254",
+        "firstName":  "Thomas",
+        "lastName":  "Paasch",
+        "team":  "Northern Illinois",
+        "weight":  306,
+        "height":  77,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Green Bay",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.5126379,
+        "homeLongitude":  -88.0125794,
+        "homeCountyFIPS":  "55009",
+        "recruitIds":  [
+                           "112900"
+                       ]
+    },
+    {
+        "id":  "5092259",
+        "firstName":  "Luke",
+        "lastName":  "Skartvedt",
+        "team":  "Northern Illinois",
+        "weight":  321,
+        "height":  75,
+        "jersey":  53,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "113482"
+                       ]
+    },
+    {
+        "id":  "5121469",
+        "firstName":  "Landon",
+        "lastName":  "Hron",
+        "team":  "Northern Illinois",
+        "weight":  318,
+        "height":  75,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Hartford",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.3177776,
+        "homeLongitude":  -88.378857,
+        "homeCountyFIPS":  "55131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122043",
+        "firstName":  "Jaylen",
+        "lastName":  "Poe",
+        "team":  "Northern Illinois",
+        "weight":  212,
+        "height":  70,
+        "jersey":  28,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Dallas",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9237141,
+        "homeLongitude":  -84.8407732,
+        "homeCountyFIPS":  "13223",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122070",
+        "firstName":  "Jay\u0027shon",
+        "lastName":  "Thomas",
+        "team":  "Northern Illinois",
+        "weight":  246,
+        "height":  76,
+        "jersey":  16,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Cataula",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.655414,
+        "homeLongitude":  -84.8685418,
+        "homeCountyFIPS":  "13145",
+        "recruitIds":  [
+                           "113490"
+                       ]
+    },
+    {
+        "id":  "5134552",
+        "firstName":  "Taylor",
+        "lastName":  "Powell",
+        "team":  "Northern Illinois",
+        "weight":  198,
+        "height":  76,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Belleville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5200504,
+        "homeLongitude":  -89.9839935,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+                           "110498"
+                       ]
+    },
+    {
+        "id":  "5141806",
+        "firstName":  "Ross",
+        "lastName":  "Liegel",
+        "team":  "Northern Illinois",
+        "weight":  278,
+        "height":  78,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Rock Springs",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110429"
+                       ]
+    },
+    {
+        "id":  "5148416",
+        "firstName":  "Ben",
+        "lastName":  "Gustafson",
+        "team":  "Northern Illinois",
+        "weight":  302,
+        "height":  80,
+        "jersey":  61,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Elkhorn",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2860699,
+        "homeLongitude":  -96.2346121,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "110230"
+                       ]
+    },
+    {
+        "id":  "5148885",
+        "firstName":  "Grey",
+        "lastName":  "Rumohr",
+        "team":  "Northern Illinois",
+        "weight":  305,
+        "height":  77,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Wales",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0044549,
+        "homeLongitude":  -88.3767626,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+                           "110886"
+                       ]
+    },
+    {
+        "id":  "5151481",
+        "firstName":  "Quinn",
+        "lastName":  "Kelly",
+        "team":  "Northern Illinois",
+        "weight":  215,
+        "height":  73,
+        "jersey":  42,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151506",
+        "firstName":  "Josh",
+        "lastName":  "Holst",
+        "team":  "Northern Illinois",
+        "weight":  204,
+        "height":  76,
+        "jersey":  15,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Marengo",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2525476,
+        "homeLongitude":  -88.6078921,
+        "homeCountyFIPS":  "17111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151508",
+        "firstName":  "Michael",
+        "lastName":  "Jimmar",
+        "team":  "Northern Illinois",
+        "weight":  312,
+        "height":  77,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Plainfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6086711,
+        "homeLongitude":  -88.2054345,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "113028"
+                       ]
+    },
+    {
+        "id":  "5151511",
+        "firstName":  "Filip",
+        "lastName":  "Maciorowski",
+        "team":  "Northern Illinois",
+        "weight":  225,
+        "height":  75,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Carol Stream",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9125286,
+        "homeLongitude":  -88.1347927,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151522",
+        "firstName":  "Danny",
+        "lastName":  "Vuckovic",
+        "team":  "Northern Illinois",
+        "weight":  206,
+        "height":  73,
+        "jersey":  90,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Kildeer",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1705807,
+        "homeLongitude":  -88.0478532,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155444",
+        "firstName":  "Davonte",
+        "lastName":  "Murray",
+        "team":  "Northern Illinois",
+        "weight":  256,
+        "height":  75,
+        "jersey":  5,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162852",
+        "firstName":  "Owen",
+        "lastName":  "Belman",
+        "team":  "Northern Illinois",
+        "weight":  195,
+        "height":  73,
+        "jersey":  31,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Davenport",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5236436,
+        "homeLongitude":  -90.5776368,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166890",
+        "firstName":  "James",
+        "lastName":  "Little IV",
+        "team":  "Northern Illinois",
+        "weight":  170,
+        "height":  71,
+        "jersey":  34,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5179117",
+        "firstName":  "Ivan",
+        "lastName":  "Moore Jr.",
+        "team":  "Northern Illinois",
+        "weight":  228,
+        "height":  76,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "110111"
+                       ]
+    },
+    {
+        "id":  "5186591",
+        "firstName":  "Devon",
+        "lastName":  "Akers",
+        "team":  "Northern Illinois",
+        "weight":  223,
+        "height":  79,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Ankeny",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7318715,
+        "homeLongitude":  -93.6003837,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "111066"
+                       ]
+    },
+    {
+        "id":  "5193277",
+        "firstName":  "George",
+        "lastName":  "Dimopoulos",
+        "team":  "Northern Illinois",
+        "weight":  200,
+        "height":  74,
+        "jersey":  9,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Crystal Lake",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2411344,
+        "homeLongitude":  -88.3161965,
+        "homeCountyFIPS":  "17111",
+        "recruitIds":  [
+                           "110779"
+                       ]
+    },
+    {
+        "id":  "5193278",
+        "firstName":  "Lane",
+        "lastName":  "Mahnesmith",
+        "team":  "Northern Illinois",
+        "weight":  320,
+        "height":  80,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Troy",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7292147,
+        "homeLongitude":  -89.8831541,
+        "homeCountyFIPS":  "36083",
+        "recruitIds":  [
+                           "111018"
+                       ]
+    },
+    {
+        "id":  "5193285",
+        "firstName":  "Joe",
+        "lastName":  "Stein",
+        "team":  "Northern Illinois",
+        "weight":  252,
+        "height":  78,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Grand Island",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.924271,
+        "homeLongitude":  -98.338685,
+        "homeCountyFIPS":  "31079",
+        "recruitIds":  [
+                           "111081"
+                       ]
+    },
+    {
+        "id":  "5193292",
+        "firstName":  "La\u0027Don",
+        "lastName":  "Bryant",
+        "team":  "Northern Illinois",
+        "weight":  204,
+        "height":  76,
+        "jersey":  0,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "111027"
+                       ]
+    },
+    {
+        "id":  "5193302",
+        "firstName":  "Telly",
+        "lastName":  "Johnson Jr.",
+        "team":  "Northern Illinois",
+        "weight":  209,
+        "height":  71,
+        "jersey":  1,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Augusta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4709714,
+        "homeLongitude":  -81.9748429,
+        "homeCountyFIPS":  "13245",
+        "recruitIds":  [
+                           "111029"
+                       ]
+    },
+    {
+        "id":  "5194688",
+        "firstName":  "Lance",
+        "lastName":  "Ingold",
+        "team":  "Northern Illinois",
+        "weight":  258,
+        "height":  77,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Rochester",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7494943,
+        "homeLongitude":  -89.5317603,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+                           "110685"
+                       ]
+    },
+    {
+        "id":  "5194699",
+        "firstName":  "Dev\u0027ion",
+        "lastName":  "Reynolds",
+        "team":  "Northern Illinois",
+        "weight":  190,
+        "height":  73,
+        "jersey":  9,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Zion",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4461322,
+        "homeLongitude":  -87.8328505,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+                           "111193"
+                       ]
+    },
+    {
+        "id":  "5208841",
+        "firstName":  "Casey",
+        "lastName":  "Popish",
+        "team":  "Northern Illinois",
+        "weight":  235,
+        "height":  76,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Papillion",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1544433,
+        "homeLongitude":  -96.0422378,
+        "homeCountyFIPS":  "31153",
+        "recruitIds":  [
+                           "108462"
+                       ]
+    },
+    {
+        "id":  "5209940",
+        "firstName":  "Fawzy",
+        "lastName":  "Omotoso",
+        "team":  "Northern Illinois",
+        "weight":  251,
+        "height":  75,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Avon",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7628227,
+        "homeLongitude":  -86.3997168,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+                           "108237"
+                       ]
+    },
+    {
+        "id":  "5210128",
+        "firstName":  "Brady",
+        "lastName":  "Davidson",
+        "team":  "Northern Illinois",
+        "weight":  224,
+        "height":  77,
+        "jersey":  2,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Columbia",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.951883,
+        "homeLongitude":  -92.3337366,
+        "homeCountyFIPS":  "29019",
+        "recruitIds":  [
+                           "108453"
+                       ]
+    },
+    {
+        "id":  "5211478",
+        "firstName":  "Trenton",
+        "lastName":  "Nixon",
+        "team":  "Northern Illinois",
+        "weight":  233,
+        "height":  74,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Merrillville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4828144,
+        "homeLongitude":  -87.3328139,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+                           "108546"
+                       ]
+    },
+    {
+        "id":  "5211749",
+        "firstName":  "James",
+        "lastName":  "Finley",
+        "team":  "Northern Illinois",
+        "weight":  183,
+        "height":  73,
+        "jersey":  26,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Portage",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5758708,
+        "homeLongitude":  -87.1761455,
+        "homeCountyFIPS":  "18127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212988",
+        "firstName":  "Austin",
+        "lastName":  "Tillman",
+        "team":  "Northern Illinois",
+        "weight":  179,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "108239"
+                       ]
+    },
+    {
+        "id":  "5214639",
+        "firstName":  "Lazaro",
+        "lastName":  "Rogers",
+        "team":  "Northern Illinois",
+        "weight":  200,
+        "height":  70,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+                           "107895"
+                       ]
+    },
+    {
+        "id":  "5214939",
+        "firstName":  "Triston",
+        "lastName":  "White",
+        "team":  "Northern Illinois",
+        "weight":  209,
+        "height":  70,
+        "jersey":  34,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Nashville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2074197,
+        "homeLongitude":  -83.2501548,
+        "homeCountyFIPS":  "13019",
+        "recruitIds":  [
+                           "108446"
+                       ]
+    },
+    {
+        "id":  "5215176",
+        "firstName":  "Liam",
+        "lastName":  "Russo",
+        "team":  "Northern Illinois",
+        "weight":  226,
+        "height":  77,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "108093"
+                       ]
+    },
+    {
+        "id":  "5216570",
+        "firstName":  "Tyler",
+        "lastName":  "Rindels",
+        "team":  "Northern Illinois",
+        "weight":  282,
+        "height":  76,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Iowa City",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6612561,
+        "homeLongitude":  -91.5299106,
+        "homeCountyFIPS":  "19103",
+        "recruitIds":  [
+                           "108400"
+                       ]
+    },
+    {
+        "id":  "5219930",
+        "firstName":  "Jamari",
+        "lastName":  "McIvory",
+        "team":  "Northern Illinois",
+        "weight":  185,
+        "height":  72,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Guyton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3363045,
+        "homeLongitude":  -81.3914992,
+        "homeCountyFIPS":  "13103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219931",
+        "firstName":  "Romelo",
+        "lastName":  "Ware",
+        "team":  "Northern Illinois",
+        "weight":  190,
+        "height":  69,
+        "jersey":  11,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219932",
+        "firstName":  "Elijah",
+        "lastName":  "Porter",
+        "team":  "Northern Illinois",
+        "weight":  202,
+        "height":  71,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Ankeny",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7318715,
+        "homeLongitude":  -93.6003837,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219934",
+        "firstName":  "Tristan",
+        "lastName":  "Hunter",
+        "team":  "Northern Illinois",
+        "weight":  203,
+        "height":  74,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219936",
+        "firstName":  "Rickey",
+        "lastName":  "Taylor Jr.",
+        "team":  "Northern Illinois",
+        "weight":  180,
+        "height":  73,
+        "jersey":  3,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219939",
+        "firstName":  "Romelo",
+        "lastName":  "Walker",
+        "team":  "Northern Illinois",
+        "weight":  195,
+        "height":  73,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219940",
+        "firstName":  "CJ",
+        "lastName":  "Wade",
+        "team":  "Northern Illinois",
+        "weight":  239,
+        "height":  75,
+        "jersey":  46,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Cedar Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9758872,
+        "homeLongitude":  -91.6704053,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219942",
+        "firstName":  "KJ",
+        "lastName":  "McRae",
+        "team":  "Northern Illinois",
+        "weight":  222,
+        "height":  75,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+                           "111189"
+                       ]
+    },
+    {
+        "id":  "5219943",
+        "firstName":  "Chidu",
+        "lastName":  "Bekee",
+        "team":  "Northern Illinois",
+        "weight":  227,
+        "height":  75,
+        "jersey":  59,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Plainfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6086711,
+        "homeLongitude":  -88.2054345,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219944",
+        "firstName":  "Samir",
+        "lastName":  "Senenat",
+        "team":  "Northern Illinois",
+        "weight":  278,
+        "height":  76,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Carol Stream",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9125286,
+        "homeLongitude":  -88.1347927,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219945",
+        "firstName":  "Logan",
+        "lastName":  "Gross",
+        "team":  "Northern Illinois",
+        "weight":  296,
+        "height":  76,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Sun Prairie",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1834579,
+        "homeLongitude":  -89.2134359,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219946",
+        "firstName":  "Jason",
+        "lastName":  "Fowler",
+        "team":  "Northern Illinois",
+        "weight":  252,
+        "height":  77,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Skokie",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0333694,
+        "homeLongitude":  -87.7333972,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219947",
+        "firstName":  "Tanner",
+        "lastName":  "Phelps",
+        "team":  "Northern Illinois",
+        "weight":  271,
+        "height":  75,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Milwaukee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0349931,
+        "homeLongitude":  -87.922497,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219949",
+        "firstName":  "Austin",
+        "lastName":  "Bullock",
+        "team":  "Northern Illinois",
+        "weight":  185,
+        "height":  70,
+        "jersey":  99,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Bettendorf",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5252761,
+        "homeLongitude":  -90.5096386,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220406",
+        "firstName":  "Thomas",
+        "lastName":  "McCoy",
+        "team":  "Northern Illinois",
+        "weight":  208,
+        "height":  73,
+        "jersey":  26,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222584",
+        "firstName":  "Amari",
+        "lastName":  "Williams",
+        "team":  "Northern Illinois",
+        "weight":  172,
+        "height":  73,
+        "jersey":  38,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Wheaton",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8646959,
+        "homeLongitude":  -88.1101709,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "108581"
+                       ]
+    },
+    {
+        "id":  "5222595",
+        "firstName":  "Tyler",
+        "lastName":  "Chambers",
+        "team":  "Northern Illinois",
+        "weight":  297,
+        "height":  77,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Western Springs",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8096132,
+        "homeLongitude":  -87.900671,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "108679"
+                       ]
+    },
+    {
+        "id":  "5222596",
+        "firstName":  "Charles",
+        "lastName":  "Brooks III",
+        "team":  "Northern Illinois",
+        "weight":  220,
+        "height":  77,
+        "jersey":  53,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "108575"
+                       ]
+    },
+    {
+        "id":  "5222599",
+        "firstName":  "Devin",
+        "lastName":  "Habermehl",
+        "team":  "Northern Illinois",
+        "weight":  246,
+        "height":  73,
+        "jersey":  49,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Collinsville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6703267,
+        "homeLongitude":  -89.9845476,
+        "homeCountyFIPS":  "17119",
+        "recruitIds":  [
+                           "108608"
+                       ]
+    },
+    {
+        "id":  "5223607",
+        "firstName":  "Keshawn",
+        "lastName":  "Lyons",
+        "team":  "Northern Illinois",
+        "weight":  180,
+        "height":  73,
+        "jersey":  12,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Cahokia",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5713356,
+        "homeLongitude":  -90.1876115,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226511",
+        "firstName":  "Gary",
+        "lastName":  "Givens",
+        "team":  "Northern Illinois",
+        "weight":  200,
+        "height":  73,
+        "jersey":  7,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229242",
+        "firstName":  "Dasean",
+        "lastName":  "Dixon",
+        "team":  "Northern Illinois",
+        "weight":  296,
+        "height":  74,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236364",
+        "firstName":  "Micah",
+        "lastName":  "Cook",
+        "team":  "Northern Illinois",
+        "weight":  251,
+        "height":  78,
+        "jersey":  87,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Johnston",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6731523,
+        "homeLongitude":  -93.6973395,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "108167"
+                       ]
+    },
+    {
+        "id":  "5236365",
+        "firstName":  "Andruw",
+        "lastName":  "Ellis",
+        "team":  "Northern Illinois",
+        "weight":  196,
+        "height":  72,
+        "jersey":  30,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Roxana",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107867"
+                       ]
+    },
+    {
+        "id":  "5236381",
+        "firstName":  "Amari",
+        "lastName":  "Washington",
+        "team":  "Northern Illinois",
+        "weight":  283,
+        "height":  75,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Bettendorf",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5252761,
+        "homeLongitude":  -90.5096386,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+                           "108465"
+                       ]
+    },
+    {
+        "id":  "5244226",
+        "firstName":  "Caleb",
+        "lastName":  "Haack",
+        "team":  "Northern Illinois",
+        "weight":  220,
+        "height":  81,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Marengo",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "106675"
+                       ]
+    },
+    {
+        "id":  "5248177",
+        "firstName":  "Kimar",
+        "lastName":  "Nelson",
+        "team":  "Northern Illinois",
+        "weight":  220,
+        "height":  74,
+        "jersey":  57,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5254182",
+        "firstName":  "Zach",
+        "lastName":  "Morrisroe",
+        "team":  "Northern Illinois",
+        "weight":  291,
+        "height":  74,
+        "jersey":  54,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Oswego",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6789932,
+        "homeLongitude":  -88.3550216,
+        "homeCountyFIPS":  "17093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258463",
+        "firstName":  "Jordan",
+        "lastName":  "Bellamy",
+        "team":  "Northern Illinois",
+        "weight":  310,
+        "height":  74,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258465",
+        "firstName":  "Montrel",
+        "lastName":  "Canion",
+        "team":  "Northern Illinois",
+        "weight":  295,
+        "height":  74,
+        "jersey":  44,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5264660",
+        "firstName":  "Afy",
+        "lastName":  "Ibekwe",
+        "team":  "Northern Illinois",
+        "weight":  190,
+        "height":  73,
+        "jersey":  20,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Anoka",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.1977428,
+        "homeLongitude":  -93.3871758,
+        "homeCountyFIPS":  "27003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5264765",
+        "firstName":  "Eliot",
+        "lastName":  "Hummer",
+        "team":  "Northern Illinois",
+        "weight":  222,
+        "height":  74,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "O\u0027 Fallon",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.368831,
+        "homeLongitude":  -92.526022,
+        "homeCountyFIPS":  "29131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265497",
+        "firstName":  "JJ",
+        "lastName":  "Schlenhardt",
+        "team":  "Northern Illinois",
+        "weight":  185,
+        "height":  71,
+        "jersey":  33,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Park Ridge",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0112329,
+        "homeLongitude":  -87.8406031,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265501",
+        "firstName":  "Landon",
+        "lastName":  "Tate",
+        "team":  "Northern Illinois",
+        "weight":  181,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296144",
+        "firstName":  "Jasper",
+        "lastName":  "Beeler",
+        "team":  "Northern Illinois",
+        "weight":  194,
+        "height":  74,
+        "jersey":  22,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Farmington",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4644795,
+        "homeLongitude":  -83.3763219,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296145",
+        "firstName":  "Andrew",
+        "lastName":  "Bond",
+        "team":  "Northern Illinois",
+        "weight":  187,
+        "height":  71,
+        "jersey":  88,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lexington",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.98390015,
+        "homeLongitude":  -81.22601082617007,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296146",
+        "firstName":  "Reginald",
+        "lastName":  "Craig",
+        "team":  "Northern Illinois",
+        "weight":  210,
+        "height":  71,
+        "jersey":  32,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296147",
+        "firstName":  "Jake",
+        "lastName":  "Ference",
+        "team":  "Northern Illinois",
+        "weight":  188,
+        "height":  72,
+        "jersey":  36,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296148",
+        "firstName":  "Donte",
+        "lastName":  "Harrison",
+        "team":  "Northern Illinois",
+        "weight":  185,
+        "height":  73,
+        "jersey":  7,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296149",
+        "firstName":  "Dane",
+        "lastName":  "Hatfield",
+        "team":  "Northern Illinois",
+        "weight":  194,
+        "height":  74,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Elkview",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296150",
+        "firstName":  "DeAree",
+        "lastName":  "Rogers",
+        "team":  "Northern Illinois",
+        "weight":  200,
+        "height":  71,
+        "jersey":  6,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lexington",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.98390015,
+        "homeLongitude":  -81.22601082617007,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296151",
+        "firstName":  "Keagan",
+        "lastName":  "Ruane-Martino",
+        "team":  "Northern Illinois",
+        "weight":  183,
+        "height":  71,
+        "jersey":  30,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Frankfort",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4958665,
+        "homeLongitude":  -87.8486613,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296152",
+        "firstName":  "Aidan",
+        "lastName":  "Tweedy",
+        "team":  "Northern Illinois",
+        "weight":  301,
+        "height":  74,
+        "jersey":  64,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Oswego",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6789932,
+        "homeLongitude":  -88.3550216,
+        "homeCountyFIPS":  "17093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296153",
+        "firstName":  "Broderick",
+        "lastName":  "Windham",
+        "team":  "Northern Illinois",
+        "weight":  200,
+        "height":  74,
+        "jersey":  24,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Corona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8752945,
+        "homeLongitude":  -117.5664449,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296154",
+        "firstName":  "Chavon",
+        "lastName":  "Wright",
+        "team":  "Northern Illinois",
+        "weight":  212,
+        "height":  68,
+        "jersey":  10,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Opa Locka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.896733849999997,
+        "homeLongitude":  -80.25949640850294,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304418",
+        "firstName":  "Erik",
+        "lastName":  "Murray",
+        "team":  "Northern Illinois",
+        "weight":  260,
+        "height":  77,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Arlington Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0811563,
+        "homeLongitude":  -87.9802164,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304419",
+        "firstName":  "Tanner",
+        "lastName":  "Rinderknecht",
+        "team":  "Northern Illinois",
+        "weight":  345,
+        "height":  78,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Whitmore Lake",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306287",
+        "firstName":  "Gary",
+        "lastName":  "Givens Iii",
+        "team":  "Northern Illinois",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "WR",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

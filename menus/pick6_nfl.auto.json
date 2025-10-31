@@ -1,0 +1,250 @@
+{
+  "league": "nfl",
+  "items": [
+    {
+      "prop": "3+ Completions",
+      "stat": "Completions",
+      "threshold": 3.0
+    },
+    {
+      "prop": "22+ Completions",
+      "stat": "Completions",
+      "threshold": 22.0
+    },
+    {
+      "prop": "3+ Passing Attempts",
+      "stat": "Passing Attempts",
+      "threshold": 3.0
+    },
+    {
+      "prop": "34+ Passing Attempts",
+      "stat": "Passing Attempts",
+      "threshold": 34.0
+    },
+    {
+      "prop": "2+ Passing TDs",
+      "stat": "Passing TDs",
+      "threshold": 2.0
+    },
+    {
+      "prop": "3+ Passing TDs",
+      "stat": "Passing TDs",
+      "threshold": 3.0
+    },
+    {
+      "prop": "3+ Passing Yards",
+      "stat": "Passing Yards",
+      "threshold": 3.0
+    },
+    {
+      "prop": "250+ Passing Yards",
+      "stat": "Passing Yards",
+      "threshold": 250.0
+    },
+    {
+      "prop": "0+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 0.0
+    },
+    {
+      "prop": "2+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 2.0
+    },
+    {
+      "prop": "3+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 3.0
+    },
+    {
+      "prop": "4+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 4.0
+    },
+    {
+      "prop": "5+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 5.0
+    },
+    {
+      "prop": "9+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 9.0
+    },
+    {
+      "prop": "11+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 11.0
+    },
+    {
+      "prop": "12+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 12.0
+    },
+    {
+      "prop": "14+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 14.0
+    },
+    {
+      "prop": "15+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 15.0
+    },
+    {
+      "prop": "18+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 18.0
+    },
+    {
+      "prop": "21+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 21.0
+    },
+    {
+      "prop": "22+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 22.0
+    },
+    {
+      "prop": "23+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 23.0
+    },
+    {
+      "prop": "24+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 24.0
+    },
+    {
+      "prop": "30+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 30.0
+    },
+    {
+      "prop": "31+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 31.0
+    },
+    {
+      "prop": "33+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 33.0
+    },
+    {
+      "prop": "34+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 34.0
+    },
+    {
+      "prop": "37+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 37.0
+    },
+    {
+      "prop": "40+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 40.0
+    },
+    {
+      "prop": "42+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 42.0
+    },
+    {
+      "prop": "45+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 45.0
+    },
+    {
+      "prop": "52+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 52.0
+    },
+    {
+      "prop": "59+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 59.0
+    },
+    {
+      "prop": "60+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 60.0
+    },
+    {
+      "prop": "68+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 68.0
+    },
+    {
+      "prop": "70+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 70.0
+    },
+    {
+      "prop": "100+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 100.0
+    },
+    {
+      "prop": "134+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 134.0
+    },
+    {
+      "prop": "2025+ Receiving Yards",
+      "stat": "Receiving Yards",
+      "threshold": 2025.0
+    },
+    {
+      "prop": "3+ Receptions",
+      "stat": "Receptions",
+      "threshold": 3.0
+    },
+    {
+      "prop": "4+ Receptions",
+      "stat": "Receptions",
+      "threshold": 4.0
+    },
+    {
+      "prop": "5+ Receptions",
+      "stat": "Receptions",
+      "threshold": 5.0
+    },
+    {
+      "prop": "3+ Rushing Attempts",
+      "stat": "Rushing Attempts",
+      "threshold": 3.0
+    },
+    {
+      "prop": "16+ Rushing Attempts",
+      "stat": "Rushing Attempts",
+      "threshold": 16.0
+    },
+    {
+      "prop": "2+ Rushing TDs",
+      "stat": "Rushing TDs",
+      "threshold": 2.0
+    },
+    {
+      "prop": "3+ Rushing TDs",
+      "stat": "Rushing TDs",
+      "threshold": 3.0
+    },
+    {
+      "prop": "3+ Rushing Yards",
+      "stat": "Rushing Yards",
+      "threshold": 3.0
+    },
+    {
+      "prop": "60+ Rushing Yards",
+      "stat": "Rushing Yards",
+      "threshold": 60.0
+    },
+    {
+      "prop": "100+ Rushing Yards",
+      "stat": "Rushing Yards",
+      "threshold": 100.0
+    }
+  ]
+}

@@ -1,0 +1,2183 @@
+﻿[
+    {
+        "id":  "4428167",
+        "firstName":  "Justin",
+        "lastName":  "Olson",
+        "team":  "Charlotte",
+        "weight":  210,
+        "height":  75,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Huntersville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.410845,
+        "homeLongitude":  -80.8429094,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429841",
+        "firstName":  "Jalar",
+        "lastName":  "Holley",
+        "team":  "Charlotte",
+        "weight":  315,
+        "height":  75,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Auburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0136622,
+        "homeLongitude":  -83.8273503,
+        "homeCountyFIPS":  "13013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431591",
+        "firstName":  "Zion",
+        "lastName":  "Shockley",
+        "team":  "Charlotte",
+        "weight":  285,
+        "height":  76,
+        "jersey":  18,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Berlin",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3226154,
+        "homeLongitude":  -75.2176892,
+        "homeCountyFIPS":  "24047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4585067",
+        "firstName":  "Mason",
+        "lastName":  "Bowers",
+        "team":  "Charlotte",
+        "weight":  310,
+        "height":  76,
+        "jersey":  57,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "High Point",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9556924,
+        "homeLongitude":  -80.0053176,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+                           "120805"
+                       ]
+    },
+    {
+        "id":  "4601078",
+        "firstName":  "Derrick",
+        "lastName":  "Edwards",
+        "team":  "Charlotte",
+        "weight":  185,
+        "height":  71,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4613268",
+        "firstName":  "Joey",
+        "lastName":  "Bearns III",
+        "team":  "Charlotte",
+        "weight":  280,
+        "height":  73,
+        "jersey":  0,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Huntingtown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6129305,
+        "homeLongitude":  -76.61752759026258,
+        "homeCountyFIPS":  "24009",
+        "recruitIds":  [
+                           "117118"
+                       ]
+    },
+    {
+        "id":  "4683170",
+        "firstName":  "Macyo",
+        "lastName":  "Williams",
+        "team":  "Charlotte",
+        "weight":  280,
+        "height":  73,
+        "jersey":  15,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "117752"
+                       ]
+    },
+    {
+        "id":  "4685535",
+        "firstName":  "CJ",
+        "lastName":  "Stokes",
+        "team":  "Charlotte",
+        "weight":  200,
+        "height":  70,
+        "jersey":  23,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4687355",
+        "firstName":  "Thai",
+        "lastName":  "Baldwin",
+        "team":  "Charlotte",
+        "weight":  180,
+        "height":  71,
+        "jersey":  16,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Hampton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0520315,
+        "homeLongitude":  -76.2856365,
+        "homeCountyFIPS":  "51650",
+        "recruitIds":  [
+                           "117773"
+                       ]
+    },
+    {
+        "id":  "4688812",
+        "firstName":  "Ja\u0027Qurious",
+        "lastName":  "Conley",
+        "team":  "Charlotte",
+        "weight":  215,
+        "height":  73,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7494749,
+        "homeLongitude":  -77.4208221,
+        "homeCountyFIPS":  "37133",
+        "recruitIds":  [
+                           "118558"
+                       ]
+    },
+    {
+        "id":  "4689594",
+        "firstName":  "Colby",
+        "lastName":  "Garfield",
+        "team":  "Charlotte",
+        "weight":  235,
+        "height":  74,
+        "jersey":  39,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Clemmons",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0215258,
+        "homeLongitude":  -80.3819984,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4689595",
+        "firstName":  "Jonny",
+        "lastName":  "King",
+        "team":  "Charlotte",
+        "weight":  295,
+        "height":  75,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+                           "121878"
+                       ]
+    },
+    {
+        "id":  "4698623",
+        "firstName":  "Breon",
+        "lastName":  "Noel",
+        "team":  "Charlotte",
+        "weight":  200,
+        "height":  70,
+        "jersey":  21,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4708099",
+        "firstName":  "Gus",
+        "lastName":  "McGee",
+        "team":  "Charlotte",
+        "weight":  250,
+        "height":  77,
+        "jersey":  17,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Newburyport",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8125913,
+        "homeLongitude":  -70.8772751,
+        "homeCountyFIPS":  "25009",
+        "recruitIds":  [
+                           "117348"
+                       ]
+    },
+    {
+        "id":  "4709809",
+        "firstName":  "Andrew",
+        "lastName":  "Adair",
+        "team":  "Charlotte",
+        "weight":  320,
+        "height":  76,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Warrenton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7135498,
+        "homeLongitude":  -77.795367,
+        "homeCountyFIPS":  "51061",
+        "recruitIds":  [
+                           "117714"
+                       ]
+    },
+    {
+        "id":  "4710764",
+        "firstName":  "Shay",
+        "lastName":  "Taylor",
+        "team":  "Charlotte",
+        "weight":  235,
+        "height":  75,
+        "jersey":  35,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mount Perry",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "118263"
+                       ]
+    },
+    {
+        "id":  "4784594",
+        "firstName":  "CJ",
+        "lastName":  "Clinkscales Jr.",
+        "team":  "Charlotte",
+        "weight":  175,
+        "height":  68,
+        "jersey":  12,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "114783"
+                       ]
+    },
+    {
+        "id":  "4801306",
+        "firstName":  "Conner",
+        "lastName":  "Harrell",
+        "team":  "Charlotte",
+        "weight":  210,
+        "height":  74,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4808719",
+        "firstName":  "Zach",
+        "lastName":  "Wilcke",
+        "team":  "Charlotte",
+        "weight":  205,
+        "height":  75,
+        "jersey":  1,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Hernando",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.823987,
+        "homeLongitude":  -89.9937018,
+        "homeCountyFIPS":  "28033",
+        "recruitIds":  [
+                           "115149"
+                       ]
+    },
+    {
+        "id":  "4837377",
+        "firstName":  "Mo",
+        "lastName":  "Clipper Jr.",
+        "team":  "Charlotte",
+        "weight":  315,
+        "height":  77,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4838552",
+        "firstName":  "Eli",
+        "lastName":  "Samples",
+        "team":  "Charlotte",
+        "weight":  290,
+        "height":  77,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Cumming",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2073196,
+        "homeLongitude":  -84.1401926,
+        "homeCountyFIPS":  "13117",
+        "recruitIds":  [
+                           "115389"
+                       ]
+    },
+    {
+        "id":  "4869241",
+        "firstName":  "DJ",
+        "lastName":  "Burgess",
+        "team":  "Charlotte",
+        "weight":  270,
+        "height":  74,
+        "jersey":  7,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Oxford",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3664127,
+        "homeLongitude":  -89.5187664,
+        "homeCountyFIPS":  "28071",
+        "recruitIds":  [
+                           "115607",
+                           "182981"
+                       ]
+    },
+    {
+        "id":  "4869496",
+        "firstName":  "Tyler",
+        "lastName":  "Gibson",
+        "team":  "Charlotte",
+        "weight":  310,
+        "height":  77,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "114081"
+                       ]
+    },
+    {
+        "id":  "4870618",
+        "firstName":  "Dwight",
+        "lastName":  "Bootle II",
+        "team":  "Charlotte",
+        "weight":  180,
+        "height":  70,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870747",
+        "firstName":  "Adam",
+        "lastName":  "Hopkins IV",
+        "team":  "Charlotte",
+        "weight":  180,
+        "height":  72,
+        "jersey":  14,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Thomasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8365815,
+        "homeLongitude":  -83.9787808,
+        "homeCountyFIPS":  "13275",
+        "recruitIds":  [
+                           "111513"
+                       ]
+    },
+    {
+        "id":  "4877761",
+        "firstName":  "Caleb",
+        "lastName":  "Curtain",
+        "team":  "Charlotte",
+        "weight":  195,
+        "height":  73,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878222",
+        "firstName":  "Braden",
+        "lastName":  "Mullen",
+        "team":  "Charlotte",
+        "weight":  245,
+        "height":  76,
+        "jersey":  44,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Glenview",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0700662,
+        "homeLongitude":  -87.8114044,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878236",
+        "firstName":  "Gavin",
+        "lastName":  "Shipman",
+        "team":  "Charlotte",
+        "weight":  180,
+        "height":  71,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879655",
+        "firstName":  "Henry",
+        "lastName":  "Rutledge",
+        "team":  "Charlotte",
+        "weight":  185,
+        "height":  68,
+        "jersey":  21,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880362",
+        "firstName":  "Reid",
+        "lastName":  "Williford",
+        "team":  "Charlotte",
+        "weight":  235,
+        "height":  74,
+        "jersey":  40,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+                           "115248"
+                       ]
+    },
+    {
+        "id":  "4880676",
+        "firstName":  "Randy",
+        "lastName":  "Franklin",
+        "team":  "Charlotte",
+        "weight":  200,
+        "height":  72,
+        "jersey":  43,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0525759,
+        "homeLongitude":  -78.878292,
+        "homeCountyFIPS":  "37051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4883774",
+        "firstName":  "Jayden",
+        "lastName":  "McGowan",
+        "team":  "Charlotte",
+        "weight":  180,
+        "height":  67,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Laurens",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4989248,
+        "homeLongitude":  -82.0156362,
+        "homeCountyFIPS":  "45059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4884373",
+        "firstName":  "Jesse",
+        "lastName":  "Ramil",
+        "team":  "Charlotte",
+        "weight":  300,
+        "height":  76,
+        "jersey":  68,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Binghamton",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.096968,
+        "homeLongitude":  -75.914341,
+        "homeCountyFIPS":  "36007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4886015",
+        "firstName":  "Kristos",
+        "lastName":  "Fernandez",
+        "team":  "Charlotte",
+        "weight":  300,
+        "height":  77,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "New Hyde Park",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7308451,
+        "homeLongitude":  -73.6805499,
+        "homeCountyFIPS":  "36059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4888151",
+        "firstName":  "Rod",
+        "lastName":  "Green",
+        "team":  "Charlotte",
+        "weight":  315,
+        "height":  77,
+        "jersey":  50,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "183084"
+                       ]
+    },
+    {
+        "id":  "4899358",
+        "firstName":  "Antonio",
+        "lastName":  "Cotman Jr.",
+        "team":  "Charlotte",
+        "weight":  200,
+        "height":  74,
+        "jersey":  5,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912222",
+        "firstName":  "Boston",
+        "lastName":  "Brinkley",
+        "team":  "Charlotte",
+        "weight":  315,
+        "height":  75,
+        "jersey":  65,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Fort Mill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0073697,
+        "homeLongitude":  -80.9450759,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+                           "115454"
+                       ]
+    },
+    {
+        "id":  "4915837",
+        "firstName":  "Grayson",
+        "lastName":  "Loftis",
+        "team":  "Charlotte",
+        "weight":  215,
+        "height":  75,
+        "jersey":  12,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Gaffney",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0717945,
+        "homeLongitude":  -81.6498195,
+        "homeCountyFIPS":  "45021",
+        "recruitIds":  [
+                           "112120"
+                       ]
+    },
+    {
+        "id":  "4917092",
+        "firstName":  "Jamarrion",
+        "lastName":  "Solomon",
+        "team":  "Charlotte",
+        "weight":  270,
+        "height":  72,
+        "jersey":  51,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921434",
+        "firstName":  "Collin",
+        "lastName":  "Gill",
+        "team":  "Charlotte",
+        "weight":  210,
+        "height":  72,
+        "jersey":  3,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Fort Washington",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7125305,
+        "homeLongitude":  -77.0124598,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "112501"
+                       ]
+    },
+    {
+        "id":  "5081077",
+        "firstName":  "Ayo",
+        "lastName":  "Tifase",
+        "team":  "Charlotte",
+        "weight":  285,
+        "height":  76,
+        "jersey":  50,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081131",
+        "firstName":  "Javen",
+        "lastName":  "Nicholas",
+        "team":  "Charlotte",
+        "weight":  190,
+        "height":  69,
+        "jersey":  9,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081247",
+        "firstName":  "Isaiah",
+        "lastName":  "Bullerdick",
+        "team":  "Charlotte",
+        "weight":  300,
+        "height":  74,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Harrisburg",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3262523,
+        "homeLongitude":  -80.6446563,
+        "homeCountyFIPS":  "37025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081250",
+        "firstName":  "Sean",
+        "lastName":  "Brown",
+        "team":  "Charlotte",
+        "weight":  200,
+        "height":  76,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081427",
+        "firstName":  "Jake",
+        "lastName":  "Young",
+        "team":  "Charlotte",
+        "weight":  240,
+        "height":  75,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081440",
+        "firstName":  "Liam",
+        "lastName":  "Boyd",
+        "team":  "Charlotte",
+        "weight":  200,
+        "height":  73,
+        "jersey":  37,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Asheville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6009498,
+        "homeLongitude":  -82.5540161,
+        "homeCountyFIPS":  "37021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081860",
+        "firstName":  "Treyveon",
+        "lastName":  "McGee",
+        "team":  "Charlotte",
+        "weight":  200,
+        "height":  75,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084177",
+        "firstName":  "Ta\u0027ir",
+        "lastName":  "Brooks",
+        "team":  "Charlotte",
+        "weight":  210,
+        "height":  75,
+        "jersey":  10,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+                           "183565"
+                       ]
+    },
+    {
+        "id":  "5084663",
+        "firstName":  "Evan",
+        "lastName":  "Austin",
+        "team":  "Charlotte",
+        "weight":  175,
+        "height":  73,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Ijamsville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3603809,
+        "homeLongitude":  -77.3227621,
+        "homeCountyFIPS":  "24021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089256",
+        "firstName":  "Jorel",
+        "lastName":  "Liverpool",
+        "team":  "Charlotte",
+        "weight":  255,
+        "height":  78,
+        "jersey":  10,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Brooklyn",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6501038,
+        "homeLongitude":  -73.9495823,
+        "homeCountyFIPS":  "36047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096598",
+        "firstName":  "Cameren",
+        "lastName":  "Smith",
+        "team":  "Charlotte",
+        "weight":  225,
+        "height":  72,
+        "jersey":  25,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Claymont",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8006685,
+        "homeLongitude":  -75.4596404,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147196",
+        "firstName":  "Curtis",
+        "lastName":  "Simpson",
+        "team":  "Charlotte",
+        "weight":  230,
+        "height":  76,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Shelby",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2919489,
+        "homeLongitude":  -81.5402112,
+        "homeCountyFIPS":  "37045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148820",
+        "firstName":  "Cornell",
+        "lastName":  "Allen",
+        "team":  "Charlotte",
+        "weight":  190,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Ashland",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7594012,
+        "homeLongitude":  -77.4806603,
+        "homeCountyFIPS":  "51085",
+        "recruitIds":  [
+                           "110600"
+                       ]
+    },
+    {
+        "id":  "5149156",
+        "firstName":  "Parker",
+        "lastName":  "Startz",
+        "team":  "Charlotte",
+        "weight":  240,
+        "height":  75,
+        "jersey":  36,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Mokena",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5261437,
+        "homeLongitude":  -87.8892189,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "110493"
+                       ]
+    },
+    {
+        "id":  "5151037",
+        "firstName":  "Jason",
+        "lastName":  "Jeffares",
+        "team":  "Charlotte",
+        "weight":  230,
+        "height":  75,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151045",
+        "firstName":  "Dominick",
+        "lastName":  "Kelley",
+        "team":  "Charlotte",
+        "weight":  290,
+        "height":  77,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151047",
+        "firstName":  "Bronson",
+        "lastName":  "Long",
+        "team":  "Charlotte",
+        "weight":  200,
+        "height":  76,
+        "jersey":  95,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Gothenburg",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9277324,
+        "homeLongitude":  -100.1619896,
+        "homeCountyFIPS":  "31047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152266",
+        "firstName":  "Gavin",
+        "lastName":  "Willis",
+        "team":  "Charlotte",
+        "weight":  230,
+        "height":  72,
+        "jersey":  13,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155288",
+        "firstName":  "Cheick",
+        "lastName":  "Kaba",
+        "team":  "Charlotte",
+        "weight":  285,
+        "height":  74,
+        "jersey":  55,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Minneapolis",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9772995,
+        "homeLongitude":  -93.2654692,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156065",
+        "firstName":  "Kadin",
+        "lastName":  "Schmitz",
+        "team":  "Charlotte",
+        "weight":  235,
+        "height":  73,
+        "jersey":  19,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Ashland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8686675,
+        "homeLongitude":  -82.3182178,
+        "homeCountyFIPS":  "39005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156162",
+        "firstName":  "E. Jai",
+        "lastName":  "Mason",
+        "team":  "Charlotte",
+        "weight":  205,
+        "height":  73,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156879",
+        "firstName":  "Jaylen",
+        "lastName":  "Hampton",
+        "team":  "Charlotte",
+        "weight":  200,
+        "height":  74,
+        "jersey":  2,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "110500"
+                       ]
+    },
+    {
+        "id":  "5168677",
+        "firstName":  "Justin",
+        "lastName":  "Hayes",
+        "team":  "Charlotte",
+        "weight":  215,
+        "height":  73,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Advance",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9412482,
+        "homeLongitude":  -80.4092217,
+        "homeCountyFIPS":  "37059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193091",
+        "firstName":  "Stellan",
+        "lastName":  "Bowman",
+        "team":  "Charlotte",
+        "weight":  230,
+        "height":  72,
+        "jersey":  30,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Grand Rapids",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9632405,
+        "homeLongitude":  -85.6678639,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+                           "110932"
+                       ]
+    },
+    {
+        "id":  "5193102",
+        "firstName":  "Miles",
+        "lastName":  "Burris",
+        "team":  "Charlotte",
+        "weight":  200,
+        "height":  74,
+        "jersey":  88,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "110169"
+                       ]
+    },
+    {
+        "id":  "5193134",
+        "firstName":  "Umar",
+        "lastName":  "Rockhead",
+        "team":  "Charlotte",
+        "weight":  285,
+        "height":  77,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "110808"
+                       ]
+    },
+    {
+        "id":  "5196845",
+        "firstName":  "DeQuinder",
+        "lastName":  "Williams II",
+        "team":  "Charlotte",
+        "weight":  180,
+        "height":  72,
+        "jersey":  22,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212700",
+        "firstName":  "Jariel",
+        "lastName":  "Cobb",
+        "team":  "Charlotte",
+        "weight":  185,
+        "height":  70,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Reidsville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3548586,
+        "homeLongitude":  -79.6644748,
+        "homeCountyFIPS":  "37157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216676",
+        "firstName":  "Jeremiah",
+        "lastName":  "Hoffman",
+        "team":  "Charlotte",
+        "weight":  175,
+        "height":  73,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Severance",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108583"
+                       ]
+    },
+    {
+        "id":  "5219099",
+        "firstName":  "Caleb",
+        "lastName":  "Irving",
+        "team":  "Charlotte",
+        "weight":  290,
+        "height":  73,
+        "jersey":  85,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Glenn Heights",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219477",
+        "firstName":  "Cary",
+        "lastName":  "Grant",
+        "team":  "Charlotte",
+        "weight":  180,
+        "height":  74,
+        "jersey":  9,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "183113"
+                       ]
+    },
+    {
+        "id":  "5219479",
+        "firstName":  "Seth",
+        "lastName":  "Franklin",
+        "team":  "Charlotte",
+        "weight":  170,
+        "height":  70,
+        "jersey":  33,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0525759,
+        "homeLongitude":  -78.878292,
+        "homeCountyFIPS":  "37051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219480",
+        "firstName":  "Connor",
+        "lastName":  "Adair",
+        "team":  "Charlotte",
+        "weight":  240,
+        "height":  75,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Warrenton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7135498,
+        "homeLongitude":  -77.795367,
+        "homeCountyFIPS":  "51061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219485",
+        "firstName":  "Dom",
+        "lastName":  "Silvia",
+        "team":  "Charlotte",
+        "weight":  320,
+        "height":  78,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bridgewater",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9903787,
+        "homeLongitude":  -70.9750426,
+        "homeCountyFIPS":  "25023",
+        "recruitIds":  [
+                           "111109"
+                       ]
+    },
+    {
+        "id":  "5219517",
+        "firstName":  "Yamil",
+        "lastName":  "Talib",
+        "team":  "Charlotte",
+        "weight":  240,
+        "height":  74,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220891",
+        "firstName":  "Xavier",
+        "lastName":  "Miles",
+        "team":  "Charlotte",
+        "weight":  320,
+        "height":  75,
+        "jersey":  58,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.77117355,
+        "homeLongitude":  -74.23102475098881,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "111002"
+                       ]
+    },
+    {
+        "id":  "5222352",
+        "firstName":  "Devon",
+        "lastName":  "St. Clair",
+        "team":  "Charlotte",
+        "weight":  190,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "108565"
+                       ]
+    },
+    {
+        "id":  "5228645",
+        "firstName":  "Jake",
+        "lastName":  "Davids",
+        "team":  "Charlotte",
+        "weight":  180,
+        "height":  69,
+        "jersey":  41,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228646",
+        "firstName":  "Rod",
+        "lastName":  "Gainey Jr.",
+        "team":  "Charlotte",
+        "weight":  185,
+        "height":  72,
+        "jersey":  6,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228647",
+        "firstName":  "Duke",
+        "lastName":  "Guenther",
+        "team":  "Charlotte",
+        "weight":  185,
+        "height":  69,
+        "jersey":  37,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Ocean City",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2776156,
+        "homeLongitude":  -74.5746001,
+        "homeCountyFIPS":  "34009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228652",
+        "firstName":  "Grant",
+        "lastName":  "Laskey",
+        "team":  "Charlotte",
+        "weight":  240,
+        "height":  77,
+        "jersey":  80,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "110800"
+                       ]
+    },
+    {
+        "id":  "5228653",
+        "firstName":  "Brady",
+        "lastName":  "Rhoads",
+        "team":  "Charlotte",
+        "weight":  230,
+        "height":  76,
+        "jersey":  81,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Sun Prairie",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1834579,
+        "homeLongitude":  -89.2134359,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228655",
+        "firstName":  "Kendal",
+        "lastName":  "Brown",
+        "team":  "Charlotte",
+        "weight":  235,
+        "height":  76,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "111092"
+                       ]
+    },
+    {
+        "id":  "5228656",
+        "firstName":  "Aydan",
+        "lastName":  "Cannon",
+        "team":  "Charlotte",
+        "weight":  175,
+        "height":  70,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228658",
+        "firstName":  "Kameron",
+        "lastName":  "Manley",
+        "team":  "Charlotte",
+        "weight":  170,
+        "height":  69,
+        "jersey":  17,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228659",
+        "firstName":  "JJ",
+        "lastName":  "Okate",
+        "team":  "Charlotte",
+        "weight":  215,
+        "height":  75,
+        "jersey":  42,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "183164"
+                       ]
+    },
+    {
+        "id":  "5228660",
+        "firstName":  "Darius",
+        "lastName":  "Wallace",
+        "team":  "Charlotte",
+        "weight":  235,
+        "height":  75,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "183352"
+                       ]
+    },
+    {
+        "id":  "5228760",
+        "firstName":  "Derrick",
+        "lastName":  "Eley",
+        "team":  "Charlotte",
+        "weight":  170,
+        "height":  72,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Huntersville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.410845,
+        "homeLongitude":  -80.8429094,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228814",
+        "firstName":  "Andrew",
+        "lastName":  "Bennett",
+        "team":  "Charlotte",
+        "weight":  180,
+        "height":  73,
+        "jersey":  92,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265477",
+        "firstName":  "Jaylen",
+        "lastName":  "Doss",
+        "team":  "Charlotte",
+        "weight":  270,
+        "height":  74,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Petal",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3465627,
+        "homeLongitude":  -89.2600605,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265500",
+        "firstName":  "Isaac",
+        "lastName":  "Sikes-Rasby",
+        "team":  "Charlotte",
+        "weight":  275,
+        "height":  77,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293889",
+        "firstName":  "Aiden",
+        "lastName":  "Bui",
+        "team":  "Charlotte",
+        "weight":  160,
+        "height":  69,
+        "jersey":  84,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293891",
+        "firstName":  "Devin",
+        "lastName":  "Davis",
+        "team":  "Charlotte",
+        "weight":  310,
+        "height":  75,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293892",
+        "firstName":  "Omarion",
+        "lastName":  "Davis",
+        "team":  "Charlotte",
+        "weight":  305,
+        "height":  77,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Vero Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.6387163,
+        "homeLongitude":  -80.3975399,
+        "homeCountyFIPS":  "12061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293893",
+        "firstName":  "KD",
+        "lastName":  "Hunter-Gibson",
+        "team":  "Charlotte",
+        "weight":  190,
+        "height":  72,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Tupelo",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2576067,
+        "homeLongitude":  -88.7033859,
+        "homeCountyFIPS":  "28081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293894",
+        "firstName":  "Jaylon",
+        "lastName":  "Johnson",
+        "team":  "Charlotte",
+        "weight":  250,
+        "height":  76,
+        "jersey":  24,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Antioch",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0806394,
+        "homeLongitude":  -83.7799037,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293895",
+        "firstName":  "Ian",
+        "lastName":  "Kelly",
+        "team":  "Charlotte",
+        "weight":  160,
+        "height":  72,
+        "jersey":  44,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Bluffton",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2371465,
+        "homeLongitude":  -80.8603868,
+        "homeCountyFIPS":  "45013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293896",
+        "firstName":  "Luke",
+        "lastName":  "McNulty",
+        "team":  "Charlotte",
+        "weight":  185,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293897",
+        "firstName":  "Chris",
+        "lastName":  "Morton",
+        "team":  "Charlotte",
+        "weight":  220,
+        "height":  75,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Wilmington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2257282,
+        "homeLongitude":  -77.9447107,
+        "homeCountyFIPS":  "37129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293898",
+        "firstName":  "Dallas",
+        "lastName":  "Shirley",
+        "team":  "Charlotte",
+        "weight":  290,
+        "height":  76,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Simpsonville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7370639,
+        "homeLongitude":  -82.2542834,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293899",
+        "firstName":  "Dy\u0027Lon",
+        "lastName":  "Womack",
+        "team":  "Charlotte",
+        "weight":  180,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Powder Springs",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8595492,
+        "homeLongitude":  -84.683824,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306137",
+        "firstName":  "Andrew",
+        "lastName":  "Cunningham",
+        "team":  "Charlotte",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306138",
+        "firstName":  "Tyson",
+        "lastName":  "Craig",
+        "team":  "Charlotte",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306139",
+        "firstName":  "Takeo",
+        "lastName":  "Massey",
+        "team":  "Charlotte",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306140",
+        "firstName":  "Chris",
+        "lastName":  "Rivens",
+        "team":  "Charlotte",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306141",
+        "firstName":  "Tristen",
+        "lastName":  "Brown",
+        "team":  "Charlotte",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306142",
+        "firstName":  "Elijah",
+        "lastName":  "Reed",
+        "team":  "Charlotte",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306143",
+        "firstName":  "Will",
+        "lastName":  "Estes",
+        "team":  "Charlotte",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306175",
+        "firstName":  "Kyle",
+        "lastName":  "Arnholt",
+        "team":  "Charlotte",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,2162 @@
+﻿[
+    {
+        "id":  "4429173",
+        "firstName":  "Bryce",
+        "lastName":  "Farrell",
+        "team":  "Stanford",
+        "weight":  175,
+        "height":  70,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Thousand Oaks",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.17142715,
+        "homeLongitude":  -118.91058772974445,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+                           "118902"
+                       ]
+    },
+    {
+        "id":  "4431114",
+        "firstName":  "Ben",
+        "lastName":  "Gulbranson",
+        "team":  "Stanford",
+        "weight":  220,
+        "height":  75,
+        "jersey":  15,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Newbury Park",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.183671,
+        "homeLongitude":  -118.9118302,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4573701",
+        "firstName":  "Clay",
+        "lastName":  "Patterson",
+        "team":  "Stanford",
+        "weight":  280,
+        "height":  75,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4595022",
+        "firstName":  "Hunter",
+        "lastName":  "Barth",
+        "team":  "Stanford",
+        "weight":  230,
+        "height":  74,
+        "jersey":  23,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "116502"
+                       ]
+    },
+    {
+        "id":  "4602927",
+        "firstName":  "Mitch",
+        "lastName":  "Leigber",
+        "team":  "Stanford",
+        "weight":  200,
+        "height":  73,
+        "jersey":  32,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Laguna Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5948758,
+        "homeLongitude":  -117.6882067,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4608755",
+        "firstName":  "Anson",
+        "lastName":  "Pulsipher",
+        "team":  "Stanford",
+        "weight":  220,
+        "height":  72,
+        "jersey":  41,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Temecula",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4946353,
+        "homeLongitude":  -117.1473661,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "121228"
+                       ]
+    },
+    {
+        "id":  "4682935",
+        "firstName":  "Jack",
+        "lastName":  "Leyrer",
+        "team":  "Stanford",
+        "weight":  300,
+        "height":  77,
+        "jersey":  76,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "116503"
+                       ]
+    },
+    {
+        "id":  "4685245",
+        "firstName":  "Wilfredo",
+        "lastName":  "Aybar",
+        "team":  "Stanford",
+        "weight":  260,
+        "height":  74,
+        "jersey":  14,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Fall River",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7010642,
+        "homeLongitude":  -71.1546367,
+        "homeCountyFIPS":  "25005",
+        "recruitIds":  [
+                           "115895"
+                       ]
+    },
+    {
+        "id":  "4685251",
+        "firstName":  "Fisher",
+        "lastName":  "Anderson",
+        "team":  "Stanford",
+        "weight":  315,
+        "height":  78,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+                           "113811"
+                       ]
+    },
+    {
+        "id":  "4685308",
+        "firstName":  "Ernest",
+        "lastName":  "Cooper",
+        "team":  "Stanford",
+        "weight":  245,
+        "height":  76,
+        "jersey":  44,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "113697"
+                       ]
+    },
+    {
+        "id":  "4685504",
+        "firstName":  "Sam",
+        "lastName":  "Roush",
+        "team":  "Stanford",
+        "weight":  260,
+        "height":  77,
+        "jersey":  86,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "113839"
+                       ]
+    },
+    {
+        "id":  "4685544",
+        "firstName":  "Tevarua",
+        "lastName":  "Tafiti",
+        "team":  "Stanford",
+        "weight":  240,
+        "height":  74,
+        "jersey":  11,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Waipahu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.3866667,
+        "homeLongitude":  -158.0091667,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "113807"
+                       ]
+    },
+    {
+        "id":  "4693394",
+        "firstName":  "Zach",
+        "lastName":  "Buckey",
+        "team":  "Stanford",
+        "weight":  270,
+        "height":  75,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Bakersfield",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3738712,
+        "homeLongitude":  -119.0194639,
+        "homeCountyFIPS":  "06029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694814",
+        "firstName":  "Anthony",
+        "lastName":  "Franklin",
+        "team":  "Stanford",
+        "weight":  285,
+        "height":  75,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "117277"
+                       ]
+    },
+    {
+        "id":  "4709052",
+        "firstName":  "Nathan",
+        "lastName":  "Mejia",
+        "team":  "Stanford",
+        "weight":  305,
+        "height":  75,
+        "jersey":  53,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Arcadia",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1362075,
+        "homeLongitude":  -118.0401497,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "118280"
+                       ]
+    },
+    {
+        "id":  "4710334",
+        "firstName":  "Ese",
+        "lastName":  "Dubre",
+        "team":  "Stanford",
+        "weight":  260,
+        "height":  74,
+        "jersey":  30,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Powder Springs",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8595492,
+        "homeLongitude":  -84.683824,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4804886",
+        "firstName":  "Zach",
+        "lastName":  "Rowell",
+        "team":  "Stanford",
+        "weight":  280,
+        "height":  75,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4819256",
+        "firstName":  "Matt",
+        "lastName":  "Rose",
+        "team":  "Stanford",
+        "weight":  225,
+        "height":  74,
+        "jersey":  35,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Brecksville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3197763,
+        "homeLongitude":  -81.6267904,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "114944"
+                       ]
+    },
+    {
+        "id":  "4833376",
+        "firstName":  "Collin",
+        "lastName":  "Wright",
+        "team":  "Stanford",
+        "weight":  195,
+        "height":  72,
+        "jersey":  6,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Manvel",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4664706,
+        "homeLongitude":  -95.355714,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870802",
+        "firstName":  "Sedrick",
+        "lastName":  "Irvin",
+        "team":  "Stanford",
+        "weight":  205,
+        "height":  70,
+        "jersey":  26,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111770"
+                       ]
+    },
+    {
+        "id":  "4875315",
+        "firstName":  "Emmet",
+        "lastName":  "Kenney",
+        "team":  "Stanford",
+        "weight":  220,
+        "height":  75,
+        "jersey":  13,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Fargo",
+        "homeState":  "ND",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.877229,
+        "homeLongitude":  -96.789821,
+        "homeCountyFIPS":  "38017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875351",
+        "firstName":  "Griffin",
+        "lastName":  "Waiss",
+        "team":  "Stanford",
+        "weight":  240,
+        "height":  77,
+        "jersey":  89,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876144",
+        "firstName":  "Tuna",
+        "lastName":  "Altahir",
+        "team":  "Stanford",
+        "weight":  225,
+        "height":  72,
+        "jersey":  6,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Kennewick",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.2087066,
+        "homeLongitude":  -119.1199192,
+        "homeCountyFIPS":  "53005",
+        "recruitIds":  [
+                           "118065"
+                       ]
+    },
+    {
+        "id":  "4878228",
+        "firstName":  "Jordan",
+        "lastName":  "Washington",
+        "team":  "Stanford",
+        "weight":  190,
+        "height":  72,
+        "jersey":  10,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Westlake Village",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1460234,
+        "homeLongitude":  -118.8061794,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4883119",
+        "firstName":  "David",
+        "lastName":  "Pantelis",
+        "team":  "Stanford",
+        "weight":  195,
+        "height":  71,
+        "jersey":  19,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912454",
+        "firstName":  "Jason",
+        "lastName":  "Thompson",
+        "team":  "Stanford",
+        "weight":  180,
+        "height":  70,
+        "jersey":  40,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Stevenson Ranch",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3864721,
+        "homeLongitude":  -118.5826635,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "114888"
+                       ]
+    },
+    {
+        "id":  "4914482",
+        "firstName":  "Charlie",
+        "lastName":  "Mirer",
+        "team":  "Stanford",
+        "weight":  225,
+        "height":  78,
+        "jersey":  17,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Rancho Santa Fe",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.024194949999995,
+        "homeLongitude":  -117.19815158464624,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917046",
+        "firstName":  "Jay",
+        "lastName":  "Green",
+        "team":  "Stanford",
+        "weight":  215,
+        "height":  75,
+        "jersey":  5,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "114972"
+                       ]
+    },
+    {
+        "id":  "4920156",
+        "firstName":  "Dylan",
+        "lastName":  "Rizk",
+        "team":  "Stanford",
+        "weight":  220,
+        "height":  74,
+        "jersey":  10,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Delray Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.4614625,
+        "homeLongitude":  -80.0728201,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921443",
+        "firstName":  "Simione",
+        "lastName":  "Pale",
+        "team":  "Stanford",
+        "weight":  320,
+        "height":  76,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Elk Grove",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4087993,
+        "homeLongitude":  -121.3716178,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921454",
+        "firstName":  "Charlie",
+        "lastName":  "Symonds",
+        "team":  "Stanford",
+        "weight":  305,
+        "height":  80,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "South Kent",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4954505",
+        "firstName":  "Tre",
+        "lastName":  "Williams",
+        "team":  "Stanford",
+        "weight":  235,
+        "height":  74,
+        "jersey":  36,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Farmers Branch",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114392"
+                       ]
+    },
+    {
+        "id":  "5031156",
+        "firstName":  "Gavin",
+        "lastName":  "Geweniger",
+        "team":  "Stanford",
+        "weight":  240,
+        "height":  76,
+        "jersey":  90,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "112159"
+                       ]
+    },
+    {
+        "id":  "5077804",
+        "firstName":  "Chico",
+        "lastName":  "Holt",
+        "team":  "Stanford",
+        "weight":  250,
+        "height":  77,
+        "jersey":  84,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "111968"
+                       ]
+    },
+    {
+        "id":  "5078531",
+        "firstName":  "Nick",
+        "lastName":  "Fattig",
+        "team":  "Stanford",
+        "weight":  300,
+        "height":  76,
+        "jersey":  60,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "League City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5074538,
+        "homeLongitude":  -95.0949303,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+                           "111657"
+                       ]
+    },
+    {
+        "id":  "5079318",
+        "firstName":  "Elijah",
+        "lastName":  "Brown",
+        "team":  "Stanford",
+        "weight":  205,
+        "height":  74,
+        "jersey":  2,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "108945"
+                       ]
+    },
+    {
+        "id":  "5079371",
+        "firstName":  "Chris",
+        "lastName":  "Davis Jr.",
+        "team":  "Stanford",
+        "weight":  195,
+        "height":  70,
+        "jersey":  5,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Picayune",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5254692,
+        "homeLongitude":  -89.6795084,
+        "homeCountyFIPS":  "28109",
+        "recruitIds":  [
+                           "109304"
+                       ]
+    },
+    {
+        "id":  "5079520",
+        "firstName":  "Myles",
+        "lastName":  "Jackson",
+        "team":  "Stanford",
+        "weight":  195,
+        "height":  74,
+        "jersey":  9,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Lakewood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8503463,
+        "homeLongitude":  -118.1171914,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111710"
+                       ]
+    },
+    {
+        "id":  "5079599",
+        "firstName":  "Dylan",
+        "lastName":  "Stephenson",
+        "team":  "Stanford",
+        "weight":  235,
+        "height":  76,
+        "jersey":  2,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "109051"
+                       ]
+    },
+    {
+        "id":  "5081566",
+        "firstName":  "Peyton",
+        "lastName":  "Warford",
+        "team":  "Stanford",
+        "weight":  220,
+        "height":  75,
+        "jersey":  93,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Mountain View",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3893889,
+        "homeLongitude":  -122.0832101,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081694",
+        "firstName":  "Scotty",
+        "lastName":  "Edwards",
+        "team":  "Stanford",
+        "weight":  200,
+        "height":  73,
+        "jersey":  21,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Holladay",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6688363,
+        "homeLongitude":  -111.8246557,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081695",
+        "firstName":  "Alejandro",
+        "lastName":  "Chavez",
+        "team":  "Stanford",
+        "weight":  225,
+        "height":  74,
+        "jersey":  47,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "West Covina",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0686208,
+        "homeLongitude":  -117.9389526,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084299",
+        "firstName":  "Brandon",
+        "lastName":  "Nicholson",
+        "team":  "Stanford",
+        "weight":  190,
+        "height":  72,
+        "jersey":  9,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+                           "109541"
+                       ]
+    },
+    {
+        "id":  "5085024",
+        "firstName":  "C.J.",
+        "lastName":  "Williams",
+        "team":  "Stanford",
+        "weight":  205,
+        "height":  73,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "113616"
+                       ]
+    },
+    {
+        "id":  "5085761",
+        "firstName":  "Jahsiah",
+        "lastName":  "Galvan",
+        "team":  "Stanford",
+        "weight":  230,
+        "height":  74,
+        "jersey":  0,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "West Liberty",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5700231,
+        "homeLongitude":  -91.2637695,
+        "homeCountyFIPS":  "19139",
+        "recruitIds":  [
+                           "114995"
+                       ]
+    },
+    {
+        "id":  "5086031",
+        "firstName":  "Niki",
+        "lastName":  "Prongos",
+        "team":  "Stanford",
+        "weight":  310,
+        "height":  79,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Novato",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.1061979,
+        "homeLongitude":  -122.5681191,
+        "homeCountyFIPS":  "06041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086468",
+        "firstName":  "Aaron",
+        "lastName":  "Morris",
+        "team":  "Stanford",
+        "weight":  195,
+        "height":  71,
+        "jersey":  31,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Lowell",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6334247,
+        "homeLongitude":  -71.3161718,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+                           "112692"
+                       ]
+    },
+    {
+        "id":  "5092214",
+        "firstName":  "Aidan",
+        "lastName":  "Flintoft",
+        "team":  "Stanford",
+        "weight":  210,
+        "height":  74,
+        "jersey":  37,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Pacific Palisades",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0480643,
+        "homeLongitude":  -118.5264706,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "113203"
+                       ]
+    },
+    {
+        "id":  "5107875",
+        "firstName":  "Cole",
+        "lastName":  "Tabb",
+        "team":  "Stanford",
+        "weight":  200,
+        "height":  68,
+        "jersey":  33,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fort Walton Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4057552,
+        "homeLongitude":  -86.618842,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+                           "109389"
+                       ]
+    },
+    {
+        "id":  "5114313",
+        "firstName":  "Jordan",
+        "lastName":  "Onovughe",
+        "team":  "Stanford",
+        "weight":  210,
+        "height":  74,
+        "jersey":  4,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Pomona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0553813,
+        "homeLongitude":  -117.7517496,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121883",
+        "firstName":  "Omar",
+        "lastName":  "Staples",
+        "team":  "Stanford",
+        "weight":  270,
+        "height":  75,
+        "jersey":  45,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125153",
+        "firstName":  "Che",
+        "lastName":  "Ojarikre",
+        "team":  "Stanford",
+        "weight":  205,
+        "height":  74,
+        "jersey":  22,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "112283"
+                       ]
+    },
+    {
+        "id":  "5125732",
+        "firstName":  "Braden",
+        "lastName":  "Marceau-Olayinka",
+        "team":  "Stanford",
+        "weight":  300,
+        "height":  75,
+        "jersey":  75,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Melrose",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4564323,
+        "homeLongitude":  -71.064182,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+                           "112584"
+                       ]
+    },
+    {
+        "id":  "5125795",
+        "firstName":  "Tyler",
+        "lastName":  "Kuo",
+        "team":  "Stanford",
+        "weight":  205,
+        "height":  75,
+        "jersey":  82,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5127807",
+        "firstName":  "Jaylen\u0027Dai",
+        "lastName":  "Sumlin",
+        "team":  "Stanford",
+        "weight":  200,
+        "height":  74,
+        "jersey":  3,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Castaic",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4888822,
+        "homeLongitude":  -118.6228656,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "110166"
+                       ]
+    },
+    {
+        "id":  "5128062",
+        "firstName":  "Kai",
+        "lastName":  "Greer",
+        "team":  "Stanford",
+        "weight":  295,
+        "height":  78,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5138634",
+        "firstName":  "Jacobi",
+        "lastName":  "Murray",
+        "team":  "Stanford",
+        "weight":  315,
+        "height":  73,
+        "jersey":  42,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Conyers",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6676103,
+        "homeLongitude":  -84.0176904,
+        "homeCountyFIPS":  "13247",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5139059",
+        "firstName":  "Benedict",
+        "lastName":  "Umeh",
+        "team":  "Stanford",
+        "weight":  275,
+        "height":  77,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Toronto",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108855"
+                       ]
+    },
+    {
+        "id":  "5140699",
+        "firstName":  "Sam",
+        "lastName":  "Neely III",
+        "team":  "Stanford",
+        "weight":  185,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "110063"
+                       ]
+    },
+    {
+        "id":  "5141383",
+        "firstName":  "Kole",
+        "lastName":  "Briehler",
+        "team":  "Stanford",
+        "weight":  275,
+        "height":  74,
+        "jersey":  57,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Pennington",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3284403,
+        "homeLongitude":  -74.790718,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+                           "106892"
+                       ]
+    },
+    {
+        "id":  "5141458",
+        "firstName":  "Omari",
+        "lastName":  "Gaines",
+        "team":  "Stanford",
+        "weight":  200,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141551",
+        "firstName":  "Gabe",
+        "lastName":  "Kaminski",
+        "team":  "Stanford",
+        "weight":  225,
+        "height":  75,
+        "jersey":  49,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Riverside",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8323474,
+        "homeLongitude":  -87.8153195,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141680",
+        "firstName":  "Adam",
+        "lastName":  "Shovlin",
+        "team":  "Stanford",
+        "weight":  270,
+        "height":  76,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Wilkes-barre",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2464824,
+        "homeLongitude":  -75.8817316,
+        "homeCountyFIPS":  "42079",
+        "recruitIds":  [
+                           "106798"
+                       ]
+    },
+    {
+        "id":  "5143191",
+        "firstName":  "Micah",
+        "lastName":  "Ford",
+        "team":  "Stanford",
+        "weight":  220,
+        "height":  72,
+        "jersey":  20,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Toms River",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9537359,
+        "homeLongitude":  -74.1979576,
+        "homeCountyFIPS":  "34029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5144020",
+        "firstName":  "Connor",
+        "lastName":  "Bachhuber",
+        "team":  "Stanford",
+        "weight":  275,
+        "height":  77,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "San Clemente",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4270275,
+        "homeLongitude":  -117.6124179,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "110251"
+                       ]
+    },
+    {
+        "id":  "5146764",
+        "firstName":  "Benji",
+        "lastName":  "Blackburn",
+        "team":  "Stanford",
+        "weight":  260,
+        "height":  78,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "109691"
+                       ]
+    },
+    {
+        "id":  "5146778",
+        "firstName":  "Hayden",
+        "lastName":  "Gunter",
+        "team":  "Stanford",
+        "weight":  295,
+        "height":  79,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146819",
+        "firstName":  "Joe",
+        "lastName":  "Asiain",
+        "team":  "Stanford",
+        "weight":  275,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Edison",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5382375,
+        "homeLongitude":  -74.39451734508772,
+        "homeCountyFIPS":  "34023",
+        "recruitIds":  [
+                           "110370"
+                       ]
+    },
+    {
+        "id":  "5146827",
+        "firstName":  "Ziron",
+        "lastName":  "Brown",
+        "team":  "Stanford",
+        "weight":  305,
+        "height":  75,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Waveland",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2868632,
+        "homeLongitude":  -89.3761587,
+        "homeCountyFIPS":  "28045",
+        "recruitIds":  [
+                           "109329"
+                       ]
+    },
+    {
+        "id":  "5146831",
+        "firstName":  "Kahlil",
+        "lastName":  "House",
+        "team":  "Stanford",
+        "weight":  305,
+        "height":  77,
+        "jersey":  58,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147109",
+        "firstName":  "Darrius",
+        "lastName":  "Davis",
+        "team":  "Stanford",
+        "weight":  200,
+        "height":  72,
+        "jersey":  29,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Metairie",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.001852,
+        "homeLongitude":  -90.1767149159888,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+                           "109999"
+                       ]
+    },
+    {
+        "id":  "5147183",
+        "firstName":  "Sam",
+        "lastName":  "Mattingly",
+        "team":  "Stanford",
+        "weight":  235,
+        "height":  74,
+        "jersey":  51,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Magnolia",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2093794,
+        "homeLongitude":  -95.7507815,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148423",
+        "firstName":  "Cam",
+        "lastName":  "Richardson",
+        "team":  "Stanford",
+        "weight":  195,
+        "height":  74,
+        "jersey":  8,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Irvington",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7323235,
+        "homeLongitude":  -74.2348684,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "110097"
+                       ]
+    },
+    {
+        "id":  "5148649",
+        "firstName":  "Landon",
+        "lastName":  "McComber",
+        "team":  "Stanford",
+        "weight":  225,
+        "height":  74,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149252",
+        "firstName":  "Maxwell",
+        "lastName":  "Richardson",
+        "team":  "Stanford",
+        "weight":  230,
+        "height":  75,
+        "jersey":  52,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Ada",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9582975,
+        "homeLongitude":  -85.5004645,
+        "homeCountyFIPS":  "081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149255",
+        "firstName":  "Bo",
+        "lastName":  "Tate",
+        "team":  "Stanford",
+        "weight":  220,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152167",
+        "firstName":  "Brendan",
+        "lastName":  "Doyle",
+        "team":  "Stanford",
+        "weight":  255,
+        "height":  76,
+        "jersey":  80,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Gilroy",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0065078,
+        "homeLongitude":  -121.5631723,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "183399"
+                       ]
+    },
+    {
+        "id":  "5152986",
+        "firstName":  "Javion",
+        "lastName":  "Randall",
+        "team":  "Stanford",
+        "weight":  190,
+        "height":  71,
+        "jersey":  34,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "110980"
+                       ]
+    },
+    {
+        "id":  "5156054",
+        "firstName":  "R.J.",
+        "lastName":  "Gaskins",
+        "team":  "Stanford",
+        "weight":  265,
+        "height":  75,
+        "jersey":  50,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Mclean",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9342888,
+        "homeLongitude":  -77.1776327,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156056",
+        "firstName":  "Champ",
+        "lastName":  "Hampton",
+        "team":  "Stanford",
+        "weight":  220,
+        "height":  70,
+        "jersey":  34,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Ooltewah",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.072036,
+        "homeLongitude":  -85.08885976005197,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+                           "112496"
+                       ]
+    },
+    {
+        "id":  "5156057",
+        "firstName":  "Myles",
+        "lastName":  "Libman",
+        "team":  "Stanford",
+        "weight":  195,
+        "height":  72,
+        "jersey":  18,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "113133"
+                       ]
+    },
+    {
+        "id":  "5156058",
+        "firstName":  "Miles",
+        "lastName":  "McGee",
+        "team":  "Stanford",
+        "weight":  220,
+        "height":  74,
+        "jersey":  56,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Boston",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3602534,
+        "homeLongitude":  -71.0582912,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165113",
+        "firstName":  "Zach",
+        "lastName":  "Johnson",
+        "team":  "Stanford",
+        "weight":  230,
+        "height":  75,
+        "jersey":  38,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Coeur d\u0027Alene",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6742994,
+        "homeLongitude":  -116.7811531,
+        "homeCountyFIPS":  "16055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196433",
+        "firstName":  "Zach",
+        "lastName":  "Giuliano",
+        "team":  "Stanford",
+        "weight":  235,
+        "height":  78,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Corona Del Mar",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.599523,
+        "homeLongitude":  -117.8724843,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5205004",
+        "firstName":  "Emeka",
+        "lastName":  "Ugorji",
+        "team":  "Stanford",
+        "weight":  295,
+        "height":  77,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Oak Cliff",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7392973,
+        "homeLongitude":  -96.8111126,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5208218",
+        "firstName":  "Jonanthony",
+        "lastName":  "Hall",
+        "team":  "Stanford",
+        "weight":  180,
+        "height":  73,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209788",
+        "firstName":  "Lonnie",
+        "lastName":  "McAllister III",
+        "team":  "Stanford",
+        "weight":  170,
+        "height":  70,
+        "jersey":  24,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210018",
+        "firstName":  "Mickey",
+        "lastName":  "Vaccarello",
+        "team":  "Stanford",
+        "weight":  230,
+        "height":  74,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211422",
+        "firstName":  "Donte",
+        "lastName":  "Utu",
+        "team":  "Stanford",
+        "weight":  170,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Manoa",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107821"
+                       ]
+    },
+    {
+        "id":  "5212732",
+        "firstName":  "Liam",
+        "lastName":  "Thorpe",
+        "team":  "Stanford",
+        "weight":  195,
+        "height":  72,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "New York",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7127281,
+        "homeLongitude":  -74.0060152,
+        "homeCountyFIPS":  "36061",
+        "recruitIds":  [
+                           "107545"
+                       ]
+    },
+    {
+        "id":  "5214452",
+        "firstName":  "Reiman",
+        "lastName":  "Zebert",
+        "team":  "Stanford",
+        "weight":  220,
+        "height":  78,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Springfield",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219242",
+        "firstName":  "Marcus",
+        "lastName":  "Brown",
+        "team":  "Stanford",
+        "weight":  170,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219243",
+        "firstName":  "Owen",
+        "lastName":  "van Loben Sels",
+        "team":  "Stanford",
+        "weight":  200,
+        "height":  75,
+        "jersey":  32,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Menlo Park",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4519671,
+        "homeLongitude":  -122.1779927,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219244",
+        "firstName":  "Charlie",
+        "lastName":  "Eckhardt",
+        "team":  "Stanford",
+        "weight":  205,
+        "height":  74,
+        "jersey":  39,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Centennial",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5680644,
+        "homeLongitude":  -104.97783081285026,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219245",
+        "firstName":  "Drew",
+        "lastName":  "Cunningham",
+        "team":  "Stanford",
+        "weight":  240,
+        "height":  75,
+        "jersey":  48,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Orinda",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8771476,
+        "homeLongitude":  -122.1796888,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219246",
+        "firstName":  "Preston",
+        "lastName":  "Jernegan",
+        "team":  "Stanford",
+        "weight":  225,
+        "height":  74,
+        "jersey":  54,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Altadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1863161,
+        "homeLongitude":  -118.1352329,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219247",
+        "firstName":  "Brendan",
+        "lastName":  "Delaney",
+        "team":  "Stanford",
+        "weight":  275,
+        "height":  77,
+        "jersey":  58,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219248",
+        "firstName":  "Charlie",
+        "lastName":  "Hoitink",
+        "team":  "Stanford",
+        "weight":  300,
+        "height":  76,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Slinger",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.3333862,
+        "homeLongitude":  -88.2857631,
+        "homeCountyFIPS":  "55131",
+        "recruitIds":  [
+                           "109303"
+                       ]
+    },
+    {
+        "id":  "5219249",
+        "firstName":  "Carson",
+        "lastName":  "Caplan",
+        "team":  "Stanford",
+        "weight":  300,
+        "height":  75,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Colorado Springs",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8339578,
+        "homeLongitude":  -104.8253485,
+        "homeCountyFIPS":  "08041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219250",
+        "firstName":  "Aiden",
+        "lastName":  "Black",
+        "team":  "Stanford",
+        "weight":  240,
+        "height":  76,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Dingmans Ferry",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2200946,
+        "homeLongitude":  -74.8712799,
+        "homeCountyFIPS":  "42103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219251",
+        "firstName":  "AJ",
+        "lastName":  "Seidler",
+        "team":  "Stanford",
+        "weight":  230,
+        "height":  73,
+        "jersey":  92,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Appleton",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.2611337,
+        "homeLongitude":  -88.4067604,
+        "homeCountyFIPS":  "55087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227532",
+        "firstName":  "Breylan",
+        "lastName":  "Thompson",
+        "team":  "Stanford",
+        "weight":  185,
+        "height":  73,
+        "jersey":  27,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231354",
+        "firstName":  "Caden",
+        "lastName":  "High",
+        "team":  "Stanford",
+        "weight":  165,
+        "height":  70,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5255254",
+        "firstName":  "London",
+        "lastName":  "Bironas",
+        "team":  "Stanford",
+        "weight":  180,
+        "height":  70,
+        "jersey":  19,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "108562"
+                       ]
+    },
+    {
+        "id":  "5257984",
+        "firstName":  "Chris",
+        "lastName":  "Garland",
+        "team":  "Stanford",
+        "weight":  180,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "107810"
+                       ]
+    },
+    {
+        "id":  "5258297",
+        "firstName":  "Zak",
+        "lastName":  "Yamauchi",
+        "team":  "Stanford",
+        "weight":  325,
+        "height":  76,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294078",
+        "firstName":  "Josh",
+        "lastName":  "Williams",
+        "team":  "Stanford",
+        "weight":  310,
+        "height":  76,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Radnor",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0463001,
+        "homeLongitude":  -75.3595487,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+                           "106815"
+                       ]
+    },
+    {
+        "id":  "5303282",
+        "firstName":  "Carter",
+        "lastName":  "Davis",
+        "team":  "Stanford",
+        "weight":  225,
+        "height":  76,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Eagle",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6954424,
+        "homeLongitude":  -116.3540138,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    }
+]

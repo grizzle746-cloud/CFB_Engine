@@ -1,0 +1,2462 @@
+﻿[
+    {
+        "id":  "4429465",
+        "firstName":  "Devyn",
+        "lastName":  "Curtis",
+        "team":  "Arkansas State",
+        "weight":  237,
+        "height":  74,
+        "jersey":  31,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432693",
+        "firstName":  "Avante",
+        "lastName":  "Dickerson",
+        "team":  "Arkansas State",
+        "weight":  181,
+        "height":  71,
+        "jersey":  9,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "115863"
+                       ]
+    },
+    {
+        "id":  "4433901",
+        "firstName":  "Corey",
+        "lastName":  "Rucker",
+        "team":  "Arkansas State",
+        "weight":  213,
+        "height":  72,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Yazoo City",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8551326,
+        "homeLongitude":  -90.4056469,
+        "homeCountyFIPS":  "28163",
+        "recruitIds":  [
+                           "119857"
+                       ]
+    },
+    {
+        "id":  "4597005",
+        "firstName":  "Marcus",
+        "lastName":  "Bradley",
+        "team":  "Arkansas State",
+        "weight":  247,
+        "height":  75,
+        "jersey":  12,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Gaithersburg",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1434406,
+        "homeLongitude":  -77.2013705,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "115936"
+                       ]
+    },
+    {
+        "id":  "4684960",
+        "firstName":  "Chris",
+        "lastName":  "Boti",
+        "team":  "Arkansas State",
+        "weight":  274,
+        "height":  73,
+        "jersey":  17,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Columbia",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.193919550000004,
+        "homeLongitude":  -76.87477229012376,
+        "homeCountyFIPS":  "24027",
+        "recruitIds":  [
+                           "117928"
+                       ]
+    },
+    {
+        "id":  "4685972",
+        "firstName":  "Noah",
+        "lastName":  "Smith",
+        "team":  "Arkansas State",
+        "weight":  304,
+        "height":  79,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Locust Fork",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9075992,
+        "homeLongitude":  -86.6152685,
+        "homeCountyFIPS":  "01009",
+        "recruitIds":  [
+                           "121082"
+                       ]
+    },
+    {
+        "id":  "4688932",
+        "firstName":  "Ethan",
+        "lastName":  "Hassler",
+        "team":  "Arkansas State",
+        "weight":  247,
+        "height":  74,
+        "jersey":  32,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Collierville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.042036,
+        "homeLongitude":  -89.6645266,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690096",
+        "firstName":  "BJ",
+        "lastName":  "Wagner",
+        "team":  "Arkansas State",
+        "weight":  199,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4700811",
+        "firstName":  "Ja\u0027Quez",
+        "lastName":  "Cross",
+        "team":  "Arkansas State",
+        "weight":  190,
+        "height":  69,
+        "jersey":  2,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Hampton",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.537892,
+        "homeLongitude":  -92.4698762,
+        "homeCountyFIPS":  "05013",
+        "recruitIds":  [
+                           "117154"
+                       ]
+    },
+    {
+        "id":  "4702574",
+        "firstName":  "Quan",
+        "lastName":  "Lee",
+        "team":  "Arkansas State",
+        "weight":  184,
+        "height":  71,
+        "jersey":  21,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+                           "115648"
+                       ]
+    },
+    {
+        "id":  "4702919",
+        "firstName":  "Quincy",
+        "lastName":  "Wright",
+        "team":  "Arkansas State",
+        "weight":  315,
+        "height":  74,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4868928",
+        "firstName":  "Wil",
+        "lastName":  "Saxton",
+        "team":  "Arkansas State",
+        "weight":  309,
+        "height":  75,
+        "jersey":  50,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Benton",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8265223,
+        "homeLongitude":  -90.259533,
+        "homeCountyFIPS":  "28163",
+        "recruitIds":  [
+                           "115027"
+                       ]
+    },
+    {
+        "id":  "4869240",
+        "firstName":  "Aaron",
+        "lastName":  "Alexander",
+        "team":  "Arkansas State",
+        "weight":  234,
+        "height":  73,
+        "jersey":  25,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Belleville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2048414,
+        "homeLongitude":  -83.4852106,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869550",
+        "firstName":  "AG",
+        "lastName":  "McGhee",
+        "team":  "Arkansas State",
+        "weight":  187,
+        "height":  70,
+        "jersey":  6,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Chipley",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7818584,
+        "homeLongitude":  -85.538541,
+        "homeCountyFIPS":  "12133",
+        "recruitIds":  [
+                           "115408"
+                       ]
+    },
+    {
+        "id":  "4869967",
+        "firstName":  "James",
+        "lastName":  "Reed III",
+        "team":  "Arkansas State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  19,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "114998"
+                       ]
+    },
+    {
+        "id":  "4870601",
+        "firstName":  "Jaylen",
+        "lastName":  "Bonelli",
+        "team":  "Arkansas State",
+        "weight":  177,
+        "height":  71,
+        "jersey":  10,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870697",
+        "firstName":  "Daniel",
+        "lastName":  "Demery",
+        "team":  "Arkansas State",
+        "weight":  227,
+        "height":  71,
+        "jersey":  28,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Flower Mound",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0283854,
+        "homeLongitude":  -97.0867203,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877014",
+        "firstName":  "Nana",
+        "lastName":  "Burris",
+        "team":  "Arkansas State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Union",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7151939,
+        "homeLongitude":  -81.6237462,
+        "homeCountyFIPS":  "45087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880081",
+        "firstName":  "Andrew",
+        "lastName":  "Agapos",
+        "team":  "Arkansas State",
+        "weight":  226,
+        "height":  72,
+        "jersey":  30,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Cordova",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1556451,
+        "homeLongitude":  -89.7761955,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4882082",
+        "firstName":  "Kyle",
+        "lastName":  "Taylor",
+        "team":  "Arkansas State",
+        "weight":  228,
+        "height":  73,
+        "jersey":  20,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "The Colony",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0890094,
+        "homeLongitude":  -96.8863922,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4885668",
+        "firstName":  "Gavin",
+        "lastName":  "Ransaw",
+        "team":  "Arkansas State",
+        "weight":  307,
+        "height":  75,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Harvest",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.857193249999995,
+        "homeLongitude":  -86.74907012252524,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4888886",
+        "firstName":  "Kenyon",
+        "lastName":  "Clay",
+        "team":  "Arkansas State",
+        "weight":  220,
+        "height":  73,
+        "jersey":  5,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Union",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5715272,
+        "homeLongitude":  -89.1214478,
+        "homeCountyFIPS":  "28101",
+        "recruitIds":  [
+                           "115074"
+                       ]
+    },
+    {
+        "id":  "4891852",
+        "firstName":  "Jordan",
+        "lastName":  "Smart",
+        "team":  "Arkansas State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Round Rock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.508235,
+        "homeLongitude":  -97.6788934,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4896030",
+        "firstName":  "Lucas",
+        "lastName":  "Banks",
+        "team":  "Arkansas State",
+        "weight":  287,
+        "height":  74,
+        "jersey":  47,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899344",
+        "firstName":  "Aleric",
+        "lastName":  "Watson",
+        "team":  "Arkansas State",
+        "weight":  313,
+        "height":  76,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Murfreesboro",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.845999,
+        "homeLongitude":  -86.3920452,
+        "homeCountyFIPS":  "47149",
+        "recruitIds":  [
+                           "115600"
+                       ]
+    },
+    {
+        "id":  "4904970",
+        "firstName":  "Javante",
+        "lastName":  "Mackey",
+        "team":  "Arkansas State",
+        "weight":  245,
+        "height":  73,
+        "jersey":  3,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "115018"
+                       ]
+    },
+    {
+        "id":  "4920193",
+        "firstName":  "Ethan",
+        "lastName":  "Crawford",
+        "team":  "Arkansas State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  6,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+                           "112620"
+                       ]
+    },
+    {
+        "id":  "5077785",
+        "firstName":  "Cedric",
+        "lastName":  "Hawkins",
+        "team":  "Arkansas State",
+        "weight":  196,
+        "height":  67,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Stuttgart",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5003748,
+        "homeLongitude":  -91.5526281,
+        "homeCountyFIPS":  "05001",
+        "recruitIds":  [
+                           "113421"
+                       ]
+    },
+    {
+        "id":  "5078044",
+        "firstName":  "Walker",
+        "lastName":  "Davis",
+        "team":  "Arkansas State",
+        "weight":  301,
+        "height":  75,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Benton",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5645372,
+        "homeLongitude":  -92.586828,
+        "homeCountyFIPS":  "05125",
+        "recruitIds":  [
+                           "113165"
+                       ]
+    },
+    {
+        "id":  "5078221",
+        "firstName":  "Mason",
+        "lastName":  "Myers",
+        "team":  "Arkansas State",
+        "weight":  298,
+        "height":  76,
+        "jersey":  52,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Moody",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5909365,
+        "homeLongitude":  -86.4908168,
+        "homeCountyFIPS":  "01115",
+        "recruitIds":  [
+                           "112960"
+                       ]
+    },
+    {
+        "id":  "5079455",
+        "firstName":  "Josh",
+        "lastName":  "Flowers",
+        "team":  "Arkansas State",
+        "weight":  215,
+        "height":  75,
+        "jersey":  8,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "109396"
+                       ]
+    },
+    {
+        "id":  "5080403",
+        "firstName":  "Jaylen",
+        "lastName":  "Raynor",
+        "team":  "Arkansas State",
+        "weight":  202,
+        "height":  72,
+        "jersey":  1,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Kernersville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1198589,
+        "homeLongitude":  -80.0736533,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085348",
+        "firstName":  "Jordan",
+        "lastName":  "Sample",
+        "team":  "Arkansas State",
+        "weight":  223,
+        "height":  74,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "113007"
+                       ]
+    },
+    {
+        "id":  "5085496",
+        "firstName":  "Chauncy",
+        "lastName":  "Cobb",
+        "team":  "Arkansas State",
+        "weight":  163,
+        "height":  66,
+        "jersey":  16,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Clewiston",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.7542312,
+        "homeLongitude":  -80.9336753,
+        "homeCountyFIPS":  "12051",
+        "recruitIds":  [
+                           "113342"
+                       ]
+    },
+    {
+        "id":  "5091003",
+        "firstName":  "Cameron",
+        "lastName":  "Ambrose",
+        "team":  "Arkansas State",
+        "weight":  295,
+        "height":  76,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Pinson",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.706205,
+        "homeLongitude":  -86.67007895992774,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091355",
+        "firstName":  "Tristian",
+        "lastName":  "Smith",
+        "team":  "Arkansas State",
+        "weight":  321,
+        "height":  75,
+        "jersey":  68,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Crossett",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1281779,
+        "homeLongitude":  -91.9612427,
+        "homeCountyFIPS":  "05003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091834",
+        "firstName":  "Chris",
+        "lastName":  "Pearson",
+        "team":  "Arkansas State",
+        "weight":  194,
+        "height":  74,
+        "jersey":  2,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Orange Beach",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.28285585,
+        "homeLongitude":  -87.62437700622718,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+                           "112743"
+                       ]
+    },
+    {
+        "id":  "5099611",
+        "firstName":  "Brandon",
+        "lastName":  "Greil",
+        "team":  "Arkansas State",
+        "weight":  182,
+        "height":  71,
+        "jersey":  15,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "113227"
+                       ]
+    },
+    {
+        "id":  "5109668",
+        "firstName":  "Gabe",
+        "lastName":  "Fortson",
+        "team":  "Arkansas State",
+        "weight":  324,
+        "height":  75,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "112025"
+                       ]
+    },
+    {
+        "id":  "5121601",
+        "firstName":  "Hunter",
+        "lastName":  "Summers",
+        "team":  "Arkansas State",
+        "weight":  161,
+        "height":  75,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Prosper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2385763,
+        "homeLongitude":  -96.7866058,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "112955"
+                       ]
+    },
+    {
+        "id":  "5122081",
+        "firstName":  "Tyler",
+        "lastName":  "Little",
+        "team":  "Arkansas State",
+        "weight":  237,
+        "height":  76,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Galena",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "112917"
+                       ]
+    },
+    {
+        "id":  "5125839",
+        "firstName":  "Clune",
+        "lastName":  "Van Andel",
+        "team":  "Arkansas State",
+        "weight":  215,
+        "height":  72,
+        "jersey":  34,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Grand Rapids",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9632405,
+        "homeLongitude":  -85.6678639,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5127805",
+        "firstName":  "JJ",
+        "lastName":  "Harrell",
+        "team":  "Arkansas State",
+        "weight":  199,
+        "height":  73,
+        "jersey":  4,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Sardis",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4370511,
+        "homeLongitude":  -89.9159227,
+        "homeCountyFIPS":  "28107",
+        "recruitIds":  [
+                           "108915"
+                       ]
+    },
+    {
+        "id":  "5141382",
+        "firstName":  "Jax",
+        "lastName":  "Brown",
+        "team":  "Arkansas State",
+        "weight":  195,
+        "height":  75,
+        "jersey":  26,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Pflugerville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4393696,
+        "homeLongitude":  -97.6200043,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146834",
+        "firstName":  "Zuri",
+        "lastName":  "Madison",
+        "team":  "Arkansas State",
+        "weight":  300,
+        "height":  75,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "109466"
+                       ]
+    },
+    {
+        "id":  "5146865",
+        "firstName":  "Kobe",
+        "lastName":  "Williams",
+        "team":  "Arkansas State",
+        "weight":  323,
+        "height":  75,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Aberdeen",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8251139,
+        "homeLongitude":  -88.5436553,
+        "homeCountyFIPS":  "28095",
+        "recruitIds":  [
+                           "109782"
+                       ]
+    },
+    {
+        "id":  "5147222",
+        "firstName":  "Cedric",
+        "lastName":  "Franklin",
+        "team":  "Arkansas State",
+        "weight":  184,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Mableton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8188333,
+        "homeLongitude":  -84.5822632,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "110052"
+                       ]
+    },
+    {
+        "id":  "5147235",
+        "firstName":  "Kemari",
+        "lastName":  "Nix",
+        "team":  "Arkansas State",
+        "weight":  210,
+        "height":  73,
+        "jersey":  26,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "110463"
+                       ]
+    },
+    {
+        "id":  "5147682",
+        "firstName":  "Gideon",
+        "lastName":  "Herbert",
+        "team":  "Arkansas State",
+        "weight":  242,
+        "height":  75,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Rabun Gap",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.97479,
+        "homeLongitude":  -83.30549,
+        "homeCountyFIPS":  "13241",
+        "recruitIds":  [
+                           "110717"
+                       ]
+    },
+    {
+        "id":  "5149058",
+        "firstName":  "Devin",
+        "lastName":  "Spencer",
+        "team":  "Arkansas State",
+        "weight":  185,
+        "height":  68,
+        "jersey":  24,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Riverview",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.871197,
+        "homeLongitude":  -82.3269883,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "111026"
+                       ]
+    },
+    {
+        "id":  "5151082",
+        "firstName":  "Terry",
+        "lastName":  "Kirksey",
+        "team":  "Arkansas State",
+        "weight":  242,
+        "height":  75,
+        "jersey":  5,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Theodore",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.547295,
+        "homeLongitude":  -88.18020367595204,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "183255"
+                       ]
+    },
+    {
+        "id":  "5151949",
+        "firstName":  "Trenton Alan",
+        "lastName":  "Yowe",
+        "team":  "Arkansas State",
+        "weight":  182,
+        "height":  74,
+        "jersey":  0,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Calera",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1117845,
+        "homeLongitude":  -86.71671470297731,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+                           "183374"
+                       ]
+    },
+    {
+        "id":  "5153602",
+        "firstName":  "Drew",
+        "lastName":  "Nicolson",
+        "team":  "Arkansas State",
+        "weight":  221,
+        "height":  72,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Tempe",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4255056,
+        "homeLongitude":  -111.9400125,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158747",
+        "firstName":  "Aaron",
+        "lastName":  "Blancas",
+        "team":  "Arkansas State",
+        "weight":  186,
+        "height":  69,
+        "jersey":  20,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Selma",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5707838,
+        "homeLongitude":  -119.6120765,
+        "homeCountyFIPS":  "06019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159913",
+        "firstName":  "Noland",
+        "lastName":  "Asberry",
+        "team":  "Arkansas State",
+        "weight":  227,
+        "height":  73,
+        "jersey":  27,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161612",
+        "firstName":  "Reed",
+        "lastName":  "Linder",
+        "team":  "Arkansas State",
+        "weight":  176,
+        "height":  70,
+        "jersey":  84,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162400",
+        "firstName":  "Bryan",
+        "lastName":  "Whitehead",
+        "team":  "Arkansas State",
+        "weight":  265,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Bartlett",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2045329,
+        "homeLongitude":  -89.8739753,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166882",
+        "firstName":  "Courtney",
+        "lastName":  "Patterson",
+        "team":  "Arkansas State",
+        "weight":  169,
+        "height":  71,
+        "jersey":  7,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+                           "107724"
+                       ]
+    },
+    {
+        "id":  "5176730",
+        "firstName":  "Chase",
+        "lastName":  "Bogle",
+        "team":  "Arkansas State",
+        "weight":  213,
+        "height":  74,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lucas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0842854,
+        "homeLongitude":  -96.5766577,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "110860"
+                       ]
+    },
+    {
+        "id":  "5184576",
+        "firstName":  "Drew",
+        "lastName":  "Collins",
+        "team":  "Arkansas State",
+        "weight":  238,
+        "height":  76,
+        "jersey":  11,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Adamsville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6009389,
+        "homeLongitude":  -86.9561059,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "110737"
+                       ]
+    },
+    {
+        "id":  "5184581",
+        "firstName":  "Obi",
+        "lastName":  "Udom",
+        "team":  "Arkansas State",
+        "weight":  275,
+        "height":  75,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "110598"
+                       ]
+    },
+    {
+        "id":  "5189536",
+        "firstName":  "Baker",
+        "lastName":  "North",
+        "team":  "Arkansas State",
+        "weight":  328,
+        "height":  75,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mission",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0277832,
+        "homeLongitude":  -94.6557914,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "110812"
+                       ]
+    },
+    {
+        "id":  "5189805",
+        "firstName":  "Royce",
+        "lastName":  "Baucom",
+        "team":  "Arkansas State",
+        "weight":  280,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Guntersville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3581474,
+        "homeLongitude":  -86.2947041,
+        "homeCountyFIPS":  "01095",
+        "recruitIds":  [
+                           "110866"
+                       ]
+    },
+    {
+        "id":  "5193054",
+        "firstName":  "Trason",
+        "lastName":  "Hunt",
+        "team":  "Arkansas State",
+        "weight":  298,
+        "height":  77,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bentonville",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3728538,
+        "homeLongitude":  -94.2088172,
+        "homeCountyFIPS":  "05007",
+        "recruitIds":  [
+                           "113536"
+                       ]
+    },
+    {
+        "id":  "5193342",
+        "firstName":  "Luke",
+        "lastName":  "Wisham",
+        "team":  "Arkansas State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  29,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Zachary",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6485191,
+        "homeLongitude":  -91.1564961,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "110561"
+                       ]
+    },
+    {
+        "id":  "5196100",
+        "firstName":  "Riley",
+        "lastName":  "McGehee",
+        "team":  "Arkansas State",
+        "weight":  307,
+        "height":  78,
+        "jersey":  78,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "New Hope",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5370339,
+        "homeLongitude":  -86.3944308,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+                           "111069"
+                       ]
+    },
+    {
+        "id":  "5201594",
+        "firstName":  "Nigel",
+        "lastName":  "Nelson",
+        "team":  "Arkansas State",
+        "weight":  226,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pensacola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.421309,
+        "homeLongitude":  -87.2169149,
+        "homeCountyFIPS":  "12033",
+        "recruitIds":  [
+                           "107648"
+                       ]
+    },
+    {
+        "id":  "5207661",
+        "firstName":  "Romel",
+        "lastName":  "Stevens",
+        "team":  "Arkansas State",
+        "weight":  211,
+        "height":  76,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Willis",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4241219,
+        "homeLongitude":  -95.4796587,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "107442"
+                       ]
+    },
+    {
+        "id":  "5207889",
+        "firstName":  "Andre",
+        "lastName":  "Feast",
+        "team":  "Arkansas State",
+        "weight":  174,
+        "height":  70,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "108030"
+                       ]
+    },
+    {
+        "id":  "5209930",
+        "firstName":  "Cade",
+        "lastName":  "Channell",
+        "team":  "Arkansas State",
+        "weight":  294,
+        "height":  77,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Dora",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.728717,
+        "homeLongitude":  -87.0902772,
+        "homeCountyFIPS":  "01127",
+        "recruitIds":  [
+                           "108530"
+                       ]
+    },
+    {
+        "id":  "5209934",
+        "firstName":  "Noah",
+        "lastName":  "Hacker",
+        "team":  "Arkansas State",
+        "weight":  284,
+        "height":  79,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "107853"
+                       ]
+    },
+    {
+        "id":  "5209965",
+        "firstName":  "Tony",
+        "lastName":  "Carter",
+        "team":  "Arkansas State",
+        "weight":  268,
+        "height":  74,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214407",
+        "firstName":  "Tyrell",
+        "lastName":  "Lewis",
+        "team":  "Arkansas State",
+        "weight":  198,
+        "height":  73,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "107845"
+                       ]
+    },
+    {
+        "id":  "5214828",
+        "firstName":  "Demarcus",
+        "lastName":  "Baker",
+        "team":  "Arkansas State",
+        "weight":  183,
+        "height":  73,
+        "jersey":  36,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+                           "107836"
+                       ]
+    },
+    {
+        "id":  "5217106",
+        "firstName":  "Malekhi",
+        "lastName":  "Weedon",
+        "team":  "Arkansas State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  18,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "108121"
+                       ]
+    },
+    {
+        "id":  "5218664",
+        "firstName":  "Tyler",
+        "lastName":  "Fortenberry",
+        "team":  "Arkansas State",
+        "weight":  240,
+        "height":  77,
+        "jersey":  19,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Brookhaven",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5790588,
+        "homeLongitude":  -90.4406506,
+        "homeCountyFIPS":  "28085",
+        "recruitIds":  [
+                           "183110"
+                       ]
+    },
+    {
+        "id":  "5219235",
+        "firstName":  "Jackson",
+        "lastName":  "Waller",
+        "team":  "Arkansas State",
+        "weight":  206,
+        "height":  75,
+        "jersey":  29,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219597",
+        "firstName":  "Aiden",
+        "lastName":  "Kehm",
+        "team":  "Arkansas State",
+        "weight":  314,
+        "height":  77,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lake Oswego",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.4206749,
+        "homeLongitude":  -122.6706498,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220670",
+        "firstName":  "Malik",
+        "lastName":  "McConico",
+        "team":  "Arkansas State",
+        "weight":  197,
+        "height":  74,
+        "jersey":  21,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221045",
+        "firstName":  "Brandon",
+        "lastName":  "Barnes",
+        "team":  "Arkansas State",
+        "weight":  183,
+        "height":  73,
+        "jersey":  8,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "110348"
+                       ]
+    },
+    {
+        "id":  "5221048",
+        "firstName":  "Jabari",
+        "lastName":  "Bush",
+        "team":  "Arkansas State",
+        "weight":  228,
+        "height":  76,
+        "jersey":  17,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "110809"
+                       ]
+    },
+    {
+        "id":  "5221050",
+        "firstName":  "Kyle",
+        "lastName":  "Williams",
+        "team":  "Arkansas State",
+        "weight":  188,
+        "height":  72,
+        "jersey":  13,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Slidell",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2751945,
+        "homeLongitude":  -89.7811745,
+        "homeCountyFIPS":  "22103",
+        "recruitIds":  [
+                           "113236"
+                       ]
+    },
+    {
+        "id":  "5221052",
+        "firstName":  "Braden",
+        "lastName":  "Jackson",
+        "team":  "Arkansas State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  1,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Gulf Shores",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.259257,
+        "homeLongitude":  -87.71199293967432,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+                           "110611"
+                       ]
+    },
+    {
+        "id":  "5221054",
+        "firstName":  "Josh",
+        "lastName":  "Stone",
+        "team":  "Arkansas State",
+        "weight":  187,
+        "height":  72,
+        "jersey":  24,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "110948"
+                       ]
+    },
+    {
+        "id":  "5221055",
+        "firstName":  "Clayton",
+        "lastName":  "Amaya",
+        "team":  "Arkansas State",
+        "weight":  199,
+        "height":  70,
+        "jersey":  25,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Spring Branch",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.885073249999998,
+        "homeLongitude":  -98.4196833729311,
+        "homeCountyFIPS":  "48091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221056",
+        "firstName":  "TJ",
+        "lastName":  "Hill",
+        "team":  "Arkansas State",
+        "weight":  197,
+        "height":  74,
+        "jersey":  33,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221058",
+        "firstName":  "Damon",
+        "lastName":  "Sisa",
+        "team":  "Arkansas State",
+        "weight":  160,
+        "height":  68,
+        "jersey":  30,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Germantown",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0867577,
+        "homeLongitude":  -89.8100858,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221059",
+        "firstName":  "Xavier",
+        "lastName":  "Ross",
+        "team":  "Arkansas State",
+        "weight":  211,
+        "height":  72,
+        "jersey":  31,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Reidsville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0868611,
+        "homeLongitude":  -82.1178978,
+        "homeCountyFIPS":  "13267",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221060",
+        "firstName":  "Kameron",
+        "lastName":  "Thomas",
+        "team":  "Arkansas State",
+        "weight":  191,
+        "height":  70,
+        "jersey":  33,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Zachary",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6485191,
+        "homeLongitude":  -91.1564961,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221063",
+        "firstName":  "Jaxson",
+        "lastName":  "Dunn",
+        "team":  "Arkansas State",
+        "weight":  187,
+        "height":  73,
+        "jersey":  40,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Bensalem",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1045549,
+        "homeLongitude":  -74.951279,
+        "homeCountyFIPS":  "42017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221070",
+        "firstName":  "Ezra",
+        "lastName":  "Burgess",
+        "team":  "Arkansas State",
+        "weight":  236,
+        "height":  76,
+        "jersey":  82,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Rabun Gap",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.97479,
+        "homeLongitude":  -83.30549,
+        "homeCountyFIPS":  "13241",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221071",
+        "firstName":  "TJ",
+        "lastName":  "Starks",
+        "team":  "Arkansas State",
+        "weight":  174,
+        "height":  73,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Jonesboro",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8428646,
+        "homeLongitude":  -90.7034522,
+        "homeCountyFIPS":  "05031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221073",
+        "firstName":  "Alex",
+        "lastName":  "Martin",
+        "team":  "Arkansas State",
+        "weight":  295,
+        "height":  74,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "110629"
+                       ]
+    },
+    {
+        "id":  "5222574",
+        "firstName":  "Aidan",
+        "lastName":  "Wright",
+        "team":  "Arkansas State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+                           "107887"
+                       ]
+    },
+    {
+        "id":  "5224662",
+        "firstName":  "AJ",
+        "lastName":  "Carlson",
+        "team":  "Arkansas State",
+        "weight":  235,
+        "height":  74,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Lemont",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6737149,
+        "homeLongitude":  -88.0016263,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226387",
+        "firstName":  "Simeon",
+        "lastName":  "Mitchell",
+        "team":  "Arkansas State",
+        "weight":  291,
+        "height":  75,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5233180",
+        "firstName":  "Jacob",
+        "lastName":  "Walker",
+        "team":  "Arkansas State",
+        "weight":  204,
+        "height":  71,
+        "jersey":  27,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "North Augusta",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.520849999999996,
+        "homeLongitude":  -81.96696923114902,
+        "homeCountyFIPS":  "45003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236290",
+        "firstName":  "Dan\u0027tay",
+        "lastName":  "Ward Jr.",
+        "team":  "Arkansas State",
+        "weight":  328,
+        "height":  78,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Waco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.549333,
+        "homeLongitude":  -97.1466695,
+        "homeCountyFIPS":  "48309",
+        "recruitIds":  [
+                           "108380"
+                       ]
+    },
+    {
+        "id":  "5246591",
+        "firstName":  "Nasir",
+        "lastName":  "Allen",
+        "team":  "Arkansas State",
+        "weight":  175,
+        "height":  71,
+        "jersey":  32,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+                           "108010"
+                       ]
+    },
+    {
+        "id":  "5256923",
+        "firstName":  "Javeon",
+        "lastName":  "Fricks",
+        "team":  "Arkansas State",
+        "weight":  234,
+        "height":  77,
+        "jersey":  81,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Mineral Springs",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108026"
+                       ]
+    },
+    {
+        "id":  "5258292",
+        "firstName":  "DD",
+        "lastName":  "Murray",
+        "team":  "Arkansas State",
+        "weight":  209,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Bellville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9502253,
+        "homeLongitude":  -96.2571858,
+        "homeCountyFIPS":  "48015",
+        "recruitIds":  [
+                           "108471"
+                       ]
+    },
+    {
+        "id":  "5258442",
+        "firstName":  "Ryan",
+        "lastName":  "Reese",
+        "team":  "Arkansas State",
+        "weight":  249,
+        "height":  74,
+        "jersey":  54,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258449",
+        "firstName":  "Marquis",
+        "lastName":  "Williams",
+        "team":  "Arkansas State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  34,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Madison",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4618086,
+        "homeLongitude":  -90.1153638,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258450",
+        "firstName":  "Shaun",
+        "lastName":  "Williams",
+        "team":  "Arkansas State",
+        "weight":  265,
+        "height":  75,
+        "jersey":  42,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Columbus",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4956744,
+        "homeLongitude":  -88.4272627,
+        "homeCountyFIPS":  "28087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5262647",
+        "firstName":  "Lincoln",
+        "lastName":  "Stueve",
+        "team":  "Arkansas State",
+        "weight":  243,
+        "height":  75,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Stilwell",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7691755,
+        "homeLongitude":  -94.6563454,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265582",
+        "firstName":  "Ronnie",
+        "lastName":  "Blossom",
+        "team":  "Arkansas State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Vicksburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3528418,
+        "homeLongitude":  -90.8777342,
+        "homeCountyFIPS":  "28149",
+        "recruitIds":  [
+                           "107533"
+                       ]
+    },
+    {
+        "id":  "5265583",
+        "firstName":  "Landon",
+        "lastName":  "Canady",
+        "team":  "Arkansas State",
+        "weight":  316,
+        "height":  73,
+        "jersey":  75,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265584",
+        "firstName":  "Andrew",
+        "lastName":  "Jones",
+        "team":  "Arkansas State",
+        "weight":  155,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Jonesboro",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8428646,
+        "homeLongitude":  -90.7034522,
+        "homeCountyFIPS":  "05031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294510",
+        "firstName":  "Demarcco",
+        "lastName":  "Blanton",
+        "team":  "Arkansas State",
+        "weight":  172,
+        "height":  72,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Summit",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2837867,
+        "homeLongitude":  -90.4684315,
+        "homeCountyFIPS":  "28113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294511",
+        "firstName":  "Ethan",
+        "lastName":  "Bowman",
+        "team":  "Arkansas State",
+        "weight":  160,
+        "height":  69,
+        "jersey":  39,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Allen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1031744,
+        "homeLongitude":  -96.6705503,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294512",
+        "firstName":  "Omarion",
+        "lastName":  "Brown",
+        "team":  "Arkansas State",
+        "weight":  180,
+        "height":  67,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294513",
+        "firstName":  "Caleb",
+        "lastName":  "Donaldson",
+        "team":  "Arkansas State",
+        "weight":  190,
+        "height":  69,
+        "jersey":  23,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Eads",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2045325,
+        "homeLongitude":  -89.6492471,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294514",
+        "firstName":  "Joe",
+        "lastName":  "Drew",
+        "team":  "Arkansas State",
+        "weight":  190,
+        "height":  75,
+        "jersey":  38,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Blackshear",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3060513,
+        "homeLongitude":  -82.2420661,
+        "homeCountyFIPS":  "13229",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294515",
+        "firstName":  "Demarcus",
+        "lastName":  "Hendricks",
+        "team":  "Arkansas State",
+        "weight":  246,
+        "height":  74,
+        "jersey":  10,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294516",
+        "firstName":  "Jerry",
+        "lastName":  "Horne",
+        "team":  "Arkansas State",
+        "weight":  170,
+        "height":  73,
+        "jersey":  null,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Denham Springs",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4868564,
+        "homeLongitude":  -90.9562125,
+        "homeCountyFIPS":  "22063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294517",
+        "firstName":  "Adam",
+        "lastName":  "Hickerson",
+        "team":  "Arkansas State",
+        "weight":  310,
+        "height":  75,
+        "jersey":  null,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Murfreesboro",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.845999,
+        "homeLongitude":  -86.3920452,
+        "homeCountyFIPS":  "47149",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294518",
+        "firstName":  "Nick",
+        "lastName":  "Miller",
+        "team":  "Arkansas State",
+        "weight":  210,
+        "height":  74,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Bryant",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5959265,
+        "homeLongitude":  -92.4890469,
+        "homeCountyFIPS":  "05125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294519",
+        "firstName":  "Kyle",
+        "lastName":  "Nill",
+        "team":  "Arkansas State",
+        "weight":  197,
+        "height":  73,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294520",
+        "firstName":  "Coleman",
+        "lastName":  "Parmer",
+        "team":  "Arkansas State",
+        "weight":  200,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Baxley",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7782514,
+        "homeLongitude":  -82.3484618,
+        "homeCountyFIPS":  "13001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294521",
+        "firstName":  "Cody",
+        "lastName":  "Sigler",
+        "team":  "Arkansas State",
+        "weight":  297,
+        "height":  75,
+        "jersey":  94,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "New Hope",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5370339,
+        "homeLongitude":  -86.3944308,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294522",
+        "firstName":  "Andrew",
+        "lastName":  "Staten",
+        "team":  "Arkansas State",
+        "weight":  220,
+        "height":  76,
+        "jersey":  88,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294523",
+        "firstName":  "Chace",
+        "lastName":  "Stratford",
+        "team":  "Arkansas State",
+        "weight":  321,
+        "height":  76,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294524",
+        "firstName":  "DJ",
+        "lastName":  "Watkins",
+        "team":  "Arkansas State",
+        "weight":  184,
+        "height":  72,
+        "jersey":  14,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Madison",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4618086,
+        "homeLongitude":  -90.1153638,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+
+                       ]
+    }
+]

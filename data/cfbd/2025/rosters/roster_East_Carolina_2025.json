@@ -1,0 +1,2482 @@
+﻿[
+    {
+        "id":  "4430798",
+        "firstName":  "Kyler",
+        "lastName":  "Pearson",
+        "team":  "East Carolina",
+        "weight":  150,
+        "height":  68,
+        "jersey":  24,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "121080"
+                       ]
+    },
+    {
+        "id":  "4431494",
+        "firstName":  "Dameon",
+        "lastName":  "Wilson",
+        "team":  "East Carolina",
+        "weight":  234,
+        "height":  73,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Grover",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1745756,
+        "homeLongitude":  -81.4498097,
+        "homeCountyFIPS":  "37045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431510",
+        "firstName":  "TyMir",
+        "lastName":  "Brown",
+        "team":  "East Carolina",
+        "weight":  180,
+        "height":  72,
+        "jersey":  24,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7494749,
+        "homeLongitude":  -77.4208221,
+        "homeCountyFIPS":  "37133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432635",
+        "firstName":  "Teagan",
+        "lastName":  "Wilk",
+        "team":  "East Carolina",
+        "weight":  196,
+        "height":  72,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Berwick",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0602024,
+        "homeLongitude":  -76.2461259,
+        "homeCountyFIPS":  "42037",
+        "recruitIds":  [
+                           "120034"
+                       ]
+    },
+    {
+        "id":  "4433861",
+        "firstName":  "Xavier",
+        "lastName":  "McIver",
+        "team":  "East Carolina",
+        "weight":  320,
+        "height":  75,
+        "jersey":  52,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Cheraw",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6976564,
+        "homeLongitude":  -79.8833971,
+        "homeCountyFIPS":  "45025",
+        "recruitIds":  [
+                           "119882"
+                       ]
+    },
+    {
+        "id":  "4433932",
+        "firstName":  "Mike",
+        "lastName":  "Wright Jr.",
+        "team":  "East Carolina",
+        "weight":  195,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4573460",
+        "firstName":  "Noah",
+        "lastName":  "Holmes",
+        "team":  "East Carolina",
+        "weight":  217,
+        "height":  73,
+        "jersey":  25,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Williamsburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2708788,
+        "homeLongitude":  -76.7074042,
+        "homeCountyFIPS":  "51830",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4604008",
+        "firstName":  "Kelan",
+        "lastName":  "Robinson",
+        "team":  "East Carolina",
+        "weight":  210,
+        "height":  75,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Grand Prairie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.657368000000005,
+        "homeLongitude":  -97.02846624175038,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "117047"
+                       ]
+    },
+    {
+        "id":  "4608789",
+        "firstName":  "Panda",
+        "lastName":  "Askew",
+        "team":  "East Carolina",
+        "weight":  300,
+        "height":  75,
+        "jersey":  53,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Greenville",
+        "homeState":  "RI",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.886476,
+        "homeLongitude":  -71.55374635211268,
+        "homeCountyFIPS":  "44007",
+        "recruitIds":  [
+                           "120508"
+                       ]
+    },
+    {
+        "id":  "4611524",
+        "firstName":  "Jasiyah",
+        "lastName":  "Robinson",
+        "team":  "East Carolina",
+        "weight":  252,
+        "height":  75,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Groveport",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8522449,
+        "homeLongitude":  -82.8868636,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "183857"
+                       ]
+    },
+    {
+        "id":  "4683217",
+        "firstName":  "Ryheem",
+        "lastName":  "Craig",
+        "team":  "East Carolina",
+        "weight":  231,
+        "height":  75,
+        "jersey":  5,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Taylorsville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9219402,
+        "homeLongitude":  -81.1763421,
+        "homeCountyFIPS":  "37003",
+        "recruitIds":  [
+                           "117169"
+                       ]
+    },
+    {
+        "id":  "4683251",
+        "firstName":  "Kyle",
+        "lastName":  "Long",
+        "team":  "East Carolina",
+        "weight":  328,
+        "height":  78,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "117879"
+                       ]
+    },
+    {
+        "id":  "4685110",
+        "firstName":  "Anthony",
+        "lastName":  "Smith",
+        "team":  "East Carolina",
+        "weight":  189,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Huntingtown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6129305,
+        "homeLongitude":  -76.61752759026258,
+        "homeCountyFIPS":  "24009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4692826",
+        "firstName":  "Payton",
+        "lastName":  "Mangrum",
+        "team":  "East Carolina",
+        "weight":  201,
+        "height":  71,
+        "jersey":  19,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "121932"
+                       ]
+    },
+    {
+        "id":  "4695272",
+        "firstName":  "Ryan",
+        "lastName":  "Leavy",
+        "team":  "East Carolina",
+        "weight":  185,
+        "height":  73,
+        "jersey":  37,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696215",
+        "firstName":  "Chance",
+        "lastName":  "Graves",
+        "team":  "East Carolina",
+        "weight":  185,
+        "height":  73,
+        "jersey":  12,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Culpeper",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4733823,
+        "homeLongitude":  -77.9961275,
+        "homeCountyFIPS":  "51047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702917",
+        "firstName":  "Jacob",
+        "lastName":  "Sacra",
+        "team":  "East Carolina",
+        "weight":  309,
+        "height":  78,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Madison",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709662",
+        "firstName":  "Jonathan",
+        "lastName":  "Jean",
+        "team":  "East Carolina",
+        "weight":  191,
+        "height":  70,
+        "jersey":  22,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4794107",
+        "firstName":  "Marlon",
+        "lastName":  "Gunn Jr.",
+        "team":  "East Carolina",
+        "weight":  207,
+        "height":  72,
+        "jersey":  21,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4795295",
+        "firstName":  "Katin",
+        "lastName":  "Houser",
+        "team":  "East Carolina",
+        "weight":  225,
+        "height":  75,
+        "jersey":  4,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Anaheim",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8347516,
+        "homeLongitude":  -117.911732,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "113758"
+                       ]
+    },
+    {
+        "id":  "4812379",
+        "firstName":  "Jordy",
+        "lastName":  "Lowery",
+        "team":  "East Carolina",
+        "weight":  189,
+        "height":  71,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Bartow",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.885186599999997,
+        "homeLongitude":  -81.81408775862916,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "115432"
+                       ]
+    },
+    {
+        "id":  "4869324",
+        "firstName":  "Tyler",
+        "lastName":  "Johnson",
+        "team":  "East Carolina",
+        "weight":  183,
+        "height":  72,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Martinsville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.6915262,
+        "homeLongitude":  -79.8725386,
+        "homeCountyFIPS":  "51690",
+        "recruitIds":  [
+                           "114191"
+                       ]
+    },
+    {
+        "id":  "4869340",
+        "firstName":  "Brock",
+        "lastName":  "Spalding",
+        "team":  "East Carolina",
+        "weight":  193,
+        "height":  71,
+        "jersey":  10,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lorton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7043397,
+        "homeLongitude":  -77.220343,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+                           "115338"
+                       ]
+    },
+    {
+        "id":  "4869657",
+        "firstName":  "J.D.",
+        "lastName":  "Lampley",
+        "team":  "East Carolina",
+        "weight":  270,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Rockingham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9393201,
+        "homeLongitude":  -79.7739457,
+        "homeCountyFIPS":  "37153",
+        "recruitIds":  [
+                           "115146"
+                       ]
+    },
+    {
+        "id":  "4870614",
+        "firstName":  "Justin",
+        "lastName":  "Benton",
+        "team":  "East Carolina",
+        "weight":  300,
+        "height":  73,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870687",
+        "firstName":  "Ayden",
+        "lastName":  "Duncanson",
+        "team":  "East Carolina",
+        "weight":  191,
+        "height":  72,
+        "jersey":  35,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "112099"
+                       ]
+    },
+    {
+        "id":  "4870798",
+        "firstName":  "Malik",
+        "lastName":  "Leverett",
+        "team":  "East Carolina",
+        "weight":  189,
+        "height":  75,
+        "jersey":  89,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Evans",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5143065,
+        "homeLongitude":  -82.1387819734912,
+        "homeCountyFIPS":  "13073",
+        "recruitIds":  [
+                           "112117"
+                       ]
+    },
+    {
+        "id":  "4870951",
+        "firstName":  "Jaquaize",
+        "lastName":  "Pettaway",
+        "team":  "East Carolina",
+        "weight":  194,
+        "height":  72,
+        "jersey":  12,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "111327"
+                       ]
+    },
+    {
+        "id":  "4872850",
+        "firstName":  "Zion",
+        "lastName":  "Wilson",
+        "team":  "East Carolina",
+        "weight":  318,
+        "height":  75,
+        "jersey":  54,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Belhaven",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875149",
+        "firstName":  "Karson",
+        "lastName":  "Jones",
+        "team":  "East Carolina",
+        "weight":  298,
+        "height":  76,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lubbock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5635206,
+        "homeLongitude":  -101.879336,
+        "homeCountyFIPS":  "48303",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877454",
+        "firstName":  "Jayson",
+        "lastName":  "Tarpeh",
+        "team":  "East Carolina",
+        "weight":  328,
+        "height":  79,
+        "jersey":  61,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Woodbridge",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6581723,
+        "homeLongitude":  -77.2497049,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+                           "183198"
+                       ]
+    },
+    {
+        "id":  "4877874",
+        "firstName":  "Darius",
+        "lastName":  "Bell",
+        "team":  "East Carolina",
+        "weight":  300,
+        "height":  77,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hamilton",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879871",
+        "firstName":  "Triston",
+        "lastName":  "O\u0027Brien",
+        "team":  "East Carolina",
+        "weight":  225,
+        "height":  75,
+        "jersey":  85,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Jefferson",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.738666,
+        "homeLongitude":  -80.769807,
+        "homeCountyFIPS":  "39007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890204",
+        "firstName":  "Nick",
+        "lastName":  "Mazzie",
+        "team":  "East Carolina",
+        "weight":  227,
+        "height":  74,
+        "jersey":  30,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Boxford",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.677746850000005,
+        "homeLongitude":  -71.00127464149776,
+        "homeCountyFIPS":  "25009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4906210",
+        "firstName":  "Samuel",
+        "lastName":  "Dankah",
+        "team":  "East Carolina",
+        "weight":  225,
+        "height":  78,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Lorton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7043397,
+        "homeLongitude":  -77.220343,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+                           "190071"
+                       ]
+    },
+    {
+        "id":  "4912864",
+        "firstName":  "Raheim",
+        "lastName":  "Jeter",
+        "team":  "East Carolina",
+        "weight":  226,
+        "height":  76,
+        "jersey":  2,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Spartanburg",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9498007,
+        "homeLongitude":  -81.9320157,
+        "homeCountyFIPS":  "45083",
+        "recruitIds":  [
+                           "112629"
+                       ]
+    },
+    {
+        "id":  "4923290",
+        "firstName":  "Parker",
+        "lastName":  "Jenkins",
+        "team":  "East Carolina",
+        "weight":  209,
+        "height":  71,
+        "jersey":  5,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4941012",
+        "firstName":  "London",
+        "lastName":  "Montgomery",
+        "team":  "East Carolina",
+        "weight":  197,
+        "height":  71,
+        "jersey":  7,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Scranton",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4086874,
+        "homeLongitude":  -75.6621294,
+        "homeCountyFIPS":  "42069",
+        "recruitIds":  [
+                           "111662"
+                       ]
+    },
+    {
+        "id":  "5041960",
+        "firstName":  "Jayvontay",
+        "lastName":  "Conner",
+        "team":  "East Carolina",
+        "weight":  231,
+        "height":  76,
+        "jersey":  8,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Winston-Salem",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0998131,
+        "homeLongitude":  -80.2440518,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077368",
+        "firstName":  "Jonathan",
+        "lastName":  "Akins",
+        "team":  "East Carolina",
+        "weight":  177,
+        "height":  71,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Madison",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4693772,
+        "homeLongitude":  -83.4129254,
+        "homeCountyFIPS":  "12079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077961",
+        "firstName":  "Bryce",
+        "lastName":  "Weaver",
+        "team":  "East Carolina",
+        "weight":  327,
+        "height":  76,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Greenville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.612661,
+        "homeLongitude":  -77.3663538,
+        "homeCountyFIPS":  "37147",
+        "recruitIds":  [
+                           "113292"
+                       ]
+    },
+    {
+        "id":  "5078009",
+        "firstName":  "Julien",
+        "lastName":  "Davis",
+        "team":  "East Carolina",
+        "weight":  224,
+        "height":  74,
+        "jersey":  42,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+                           "113146"
+                       ]
+    },
+    {
+        "id":  "5078217",
+        "firstName":  "Kieran",
+        "lastName":  "Davis",
+        "team":  "East Carolina",
+        "weight":  250,
+        "height":  74,
+        "jersey":  35,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "112909"
+                       ]
+    },
+    {
+        "id":  "5079419",
+        "firstName":  "TJ",
+        "lastName":  "Engleman Jr.",
+        "team":  "East Carolina",
+        "weight":  179,
+        "height":  69,
+        "jersey":  20,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "110162"
+                       ]
+    },
+    {
+        "id":  "5081157",
+        "firstName":  "Gage",
+        "lastName":  "Reale",
+        "team":  "East Carolina",
+        "weight":  228,
+        "height":  74,
+        "jersey":  82,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082102",
+        "firstName":  "Andrew",
+        "lastName":  "Conrad",
+        "team":  "East Carolina",
+        "weight":  170,
+        "height":  70,
+        "jersey":  95,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Kernersville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1198589,
+        "homeLongitude":  -80.0736533,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082111",
+        "firstName":  "Ladarian",
+        "lastName":  "Paulk",
+        "team":  "East Carolina",
+        "weight":  186,
+        "height":  71,
+        "jersey":  28,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Apopka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6779683,
+        "homeLongitude":  -81.5115214,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "183519"
+                       ]
+    },
+    {
+        "id":  "5084705",
+        "firstName":  "Trenton",
+        "lastName":  "Cloud",
+        "team":  "East Carolina",
+        "weight":  186,
+        "height":  73,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088134",
+        "firstName":  "Dru",
+        "lastName":  "McClough",
+        "team":  "East Carolina",
+        "weight":  290,
+        "height":  75,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Maiden",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5766048,
+        "homeLongitude":  -81.2139216,
+        "homeCountyFIPS":  "37035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089443",
+        "firstName":  "Noah",
+        "lastName":  "Perez",
+        "team":  "East Carolina",
+        "weight":  160,
+        "height":  67,
+        "jersey":  43,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095838",
+        "firstName":  "Kendrick",
+        "lastName":  "DuJour",
+        "team":  "East Carolina",
+        "weight":  225,
+        "height":  77,
+        "jersey":  40,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Jonesboro",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5215013,
+        "homeLongitude":  -84.3538128,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095851",
+        "firstName":  "Jackson",
+        "lastName":  "Barker",
+        "team":  "East Carolina",
+        "weight":  227,
+        "height":  74,
+        "jersey":  1,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fuquay-Varina",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5843849,
+        "homeLongitude":  -78.7998691,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095852",
+        "firstName":  "Josh",
+        "lastName":  "Benton",
+        "team":  "East Carolina",
+        "weight":  194,
+        "height":  74,
+        "jersey":  23,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095853",
+        "firstName":  "Preston",
+        "lastName":  "Carr",
+        "team":  "East Carolina",
+        "weight":  300,
+        "height":  75,
+        "jersey":  44,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Timberlake",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095857",
+        "firstName":  "Trey",
+        "lastName":  "Hardison",
+        "team":  "East Carolina",
+        "weight":  306,
+        "height":  76,
+        "jersey":  68,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7494749,
+        "homeLongitude":  -77.4208221,
+        "homeCountyFIPS":  "37133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095864",
+        "firstName":  "Emmanuel",
+        "lastName":  "Poku",
+        "team":  "East Carolina",
+        "weight":  326,
+        "height":  78,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5119661",
+        "firstName":  "Kamaurri",
+        "lastName":  "McKinley",
+        "team":  "East Carolina",
+        "weight":  186,
+        "height":  74,
+        "jersey":  20,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "113037"
+                       ]
+    },
+    {
+        "id":  "5125152",
+        "firstName":  "Marleo",
+        "lastName":  "Neolien",
+        "team":  "East Carolina",
+        "weight":  331,
+        "height":  79,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Oakdale",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4662093,
+        "homeLongitude":  -72.1573008,
+        "homeCountyFIPS":  "09011",
+        "recruitIds":  [
+                           "112945"
+                       ]
+    },
+    {
+        "id":  "5125334",
+        "firstName":  "Jimarion",
+        "lastName":  "McCrimon",
+        "team":  "East Carolina",
+        "weight":  307,
+        "height":  77,
+        "jersey":  62,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Kissimmee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2918995,
+        "homeLongitude":  -81.4075838,
+        "homeCountyFIPS":  "12097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141768",
+        "firstName":  "Dylon",
+        "lastName":  "Worthen",
+        "team":  "East Carolina",
+        "weight":  235,
+        "height":  74,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+                           "107313"
+                       ]
+    },
+    {
+        "id":  "5148773",
+        "firstName":  "Javon",
+        "lastName":  "Williams",
+        "team":  "East Carolina",
+        "weight":  308,
+        "height":  74,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Largo",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9094665,
+        "homeLongitude":  -82.7873244,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "110666"
+                       ]
+    },
+    {
+        "id":  "5148791",
+        "firstName":  "DeMarius",
+        "lastName":  "Hines",
+        "team":  "East Carolina",
+        "weight":  194,
+        "height":  71,
+        "jersey":  6,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "110793"
+                       ]
+    },
+    {
+        "id":  "5148836",
+        "firstName":  "O\u0027Marion",
+        "lastName":  "Lewis",
+        "team":  "East Carolina",
+        "weight":  190,
+        "height":  74,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Tarboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8968236,
+        "homeLongitude":  -77.5358049,
+        "homeCountyFIPS":  "37065",
+        "recruitIds":  [
+                           "110768"
+                       ]
+    },
+    {
+        "id":  "5148837",
+        "firstName":  "Dillon",
+        "lastName":  "Lorick",
+        "team":  "East Carolina",
+        "weight":  196,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Thompsons Station",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.802011,
+        "homeLongitude":  -86.9113908,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+                           "110476"
+                       ]
+    },
+    {
+        "id":  "5148887",
+        "firstName":  "Jyron",
+        "lastName":  "Waiters",
+        "team":  "East Carolina",
+        "weight":  181,
+        "height":  71,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Florence",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1984435,
+        "homeLongitude":  -79.7671658,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+                           "110482"
+                       ]
+    },
+    {
+        "id":  "5149451",
+        "firstName":  "Kevon",
+        "lastName":  "Merrell",
+        "team":  "East Carolina",
+        "weight":  188,
+        "height":  73,
+        "jersey":  4,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Cordele",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9635074,
+        "homeLongitude":  -83.7823938,
+        "homeCountyFIPS":  "13081",
+        "recruitIds":  [
+                           "109977"
+                       ]
+    },
+    {
+        "id":  "5151977",
+        "firstName":  "Rasheed",
+        "lastName":  "Reason",
+        "team":  "East Carolina",
+        "weight":  175,
+        "height":  70,
+        "jersey":  17,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Vallejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.1040864,
+        "homeLongitude":  -122.2566367,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155519",
+        "firstName":  "Yannick",
+        "lastName":  "Smith",
+        "team":  "East Carolina",
+        "weight":  207,
+        "height":  75,
+        "jersey":  1,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Summerville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0206179,
+        "homeLongitude":  -80.1747537,
+        "homeCountyFIPS":  "45035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155819",
+        "firstName":  "Rion",
+        "lastName":  "Roseborough",
+        "team":  "East Carolina",
+        "weight":  315,
+        "height":  74,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Greenville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.612661,
+        "homeLongitude":  -77.3663538,
+        "homeCountyFIPS":  "37147",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156157",
+        "firstName":  "Tavius",
+        "lastName":  "Horne Jr.",
+        "team":  "East Carolina",
+        "weight":  160,
+        "height":  71,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "107498"
+                       ]
+    },
+    {
+        "id":  "5157260",
+        "firstName":  "Sam",
+        "lastName":  "Riddy Jr.",
+        "team":  "East Carolina",
+        "weight":  288,
+        "height":  78,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "North Charleston",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9131295,
+        "homeLongitude":  -80.0629981965219,
+        "homeCountyFIPS":  "45019",
+        "recruitIds":  [
+                           "110730"
+                       ]
+    },
+    {
+        "id":  "5158914",
+        "firstName":  "Ja\u0027Marley",
+        "lastName":  "Riddle",
+        "team":  "East Carolina",
+        "weight":  182,
+        "height":  72,
+        "jersey":  2,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Kingsland",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7999563,
+        "homeLongitude":  -81.6898261,
+        "homeCountyFIPS":  "13039",
+        "recruitIds":  [
+                           "110331"
+                       ]
+    },
+    {
+        "id":  "5160075",
+        "firstName":  "Timothy",
+        "lastName":  "Patterson",
+        "team":  "East Carolina",
+        "weight":  175,
+        "height":  71,
+        "jersey":  30,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160076",
+        "firstName":  "Adam",
+        "lastName":  "Cole",
+        "team":  "East Carolina",
+        "weight":  181,
+        "height":  72,
+        "jersey":  37,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Asheboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7079146,
+        "homeLongitude":  -79.8136446,
+        "homeCountyFIPS":  "37151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160078",
+        "firstName":  "DJ",
+        "lastName":  "Johnson Jr.",
+        "team":  "East Carolina",
+        "weight":  221,
+        "height":  72,
+        "jersey":  11,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Hampton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3870578,
+        "homeLongitude":  -84.2829784,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160079",
+        "firstName":  "Tripp",
+        "lastName":  "Smith",
+        "team":  "East Carolina",
+        "weight":  229,
+        "height":  73,
+        "jersey":  41,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Simpsonville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7370639,
+        "homeLongitude":  -82.2542834,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160081",
+        "firstName":  "Mason",
+        "lastName":  "Brown",
+        "team":  "East Carolina",
+        "weight":  237,
+        "height":  77,
+        "jersey":  45,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Warsaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9993329,
+        "homeLongitude":  -78.091101,
+        "homeCountyFIPS":  "37061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160086",
+        "firstName":  "Desirrio",
+        "lastName":  "Riles",
+        "team":  "East Carolina",
+        "weight":  238,
+        "height":  75,
+        "jersey":  6,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "112609"
+                       ]
+    },
+    {
+        "id":  "5166911",
+        "firstName":  "Connor",
+        "lastName":  "Hodge",
+        "team":  "East Carolina",
+        "weight":  160,
+        "height":  73,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+                           "107939"
+                       ]
+    },
+    {
+        "id":  "5196371",
+        "firstName":  "Torin",
+        "lastName":  "Brazell",
+        "team":  "East Carolina",
+        "weight":  275,
+        "height":  74,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Starke",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9443488,
+        "homeLongitude":  -82.1101137,
+        "homeCountyFIPS":  "12007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196644",
+        "firstName":  "Stephen",
+        "lastName":  "Collier",
+        "team":  "East Carolina",
+        "weight":  220,
+        "height":  74,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Lexington",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.98390015,
+        "homeLongitude":  -81.22601082617007,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+                           "108122"
+                       ]
+    },
+    {
+        "id":  "5199858",
+        "firstName":  "Eddie",
+        "lastName":  "Love Jr.",
+        "team":  "East Carolina",
+        "weight":  175,
+        "height":  68,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fort Walton Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4057552,
+        "homeLongitude":  -86.618842,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5208135",
+        "firstName":  "Jonathan",
+        "lastName":  "Stokes",
+        "team":  "East Carolina",
+        "weight":  285,
+        "height":  76,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Randleman",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8179143,
+        "homeLongitude":  -79.8030873,
+        "homeCountyFIPS":  "37151",
+        "recruitIds":  [
+                           "108313"
+                       ]
+    },
+    {
+        "id":  "5212656",
+        "firstName":  "Kendric",
+        "lastName":  "Davis",
+        "team":  "East Carolina",
+        "weight":  200,
+        "height":  74,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "107929"
+                       ]
+    },
+    {
+        "id":  "5213304",
+        "firstName":  "Angelo",
+        "lastName":  "Ross",
+        "team":  "East Carolina",
+        "weight":  170,
+        "height":  73,
+        "jersey":  39,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "107930"
+                       ]
+    },
+    {
+        "id":  "5215173",
+        "firstName":  "Johnny",
+        "lastName":  "Williams",
+        "team":  "East Carolina",
+        "weight":  160,
+        "height":  70,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Havelock",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8785,
+        "homeLongitude":  -76.9014457,
+        "homeCountyFIPS":  "37049",
+        "recruitIds":  [
+                           "107655"
+                       ]
+    },
+    {
+        "id":  "5215177",
+        "firstName":  "Durante",
+        "lastName":  "Speer",
+        "team":  "East Carolina",
+        "weight":  180,
+        "height":  74,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Decatur",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7737582,
+        "homeLongitude":  -84.296069,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+                           "107812"
+                       ]
+    },
+    {
+        "id":  "5215310",
+        "firstName":  "Chaston",
+        "lastName":  "Ditta",
+        "team":  "East Carolina",
+        "weight":  190,
+        "height":  72,
+        "jersey":  9,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "108178"
+                       ]
+    },
+    {
+        "id":  "5215505",
+        "firstName":  "Derrion",
+        "lastName":  "Horsley",
+        "team":  "East Carolina",
+        "weight":  185,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sharpsburg",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3392842,
+        "homeLongitude":  -84.6485417,
+        "homeCountyFIPS":  "13077",
+        "recruitIds":  [
+                           "107486"
+                       ]
+    },
+    {
+        "id":  "5215550",
+        "firstName":  "Dominick",
+        "lastName":  "Moody",
+        "team":  "East Carolina",
+        "weight":  260,
+        "height":  74,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "108065"
+                       ]
+    },
+    {
+        "id":  "5216501",
+        "firstName":  "Josiah",
+        "lastName":  "Dwyer",
+        "team":  "East Carolina",
+        "weight":  255,
+        "height":  76,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Bennettsville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6173803,
+        "homeLongitude":  -79.6847814,
+        "homeCountyFIPS":  "45069",
+        "recruitIds":  [
+                           "108130"
+                       ]
+    },
+    {
+        "id":  "5216503",
+        "firstName":  "Bernard",
+        "lastName":  "Lackey Jr.",
+        "team":  "East Carolina",
+        "weight":  175,
+        "height":  74,
+        "jersey":  37,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+                           "108152"
+                       ]
+    },
+    {
+        "id":  "5216835",
+        "firstName":  "Cayman",
+        "lastName":  "Reynolds",
+        "team":  "East Carolina",
+        "weight":  225,
+        "height":  76,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Calhoun",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.502587,
+        "homeLongitude":  -84.9510542,
+        "homeCountyFIPS":  "13129",
+        "recruitIds":  [
+                           "107972"
+                       ]
+    },
+    {
+        "id":  "5219170",
+        "firstName":  "Miles",
+        "lastName":  "Gaddy",
+        "team":  "East Carolina",
+        "weight":  175,
+        "height":  73,
+        "jersey":  38,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Fuquay-Varina",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5843849,
+        "homeLongitude":  -78.7998691,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219557",
+        "firstName":  "Luke",
+        "lastName":  "Holmes",
+        "team":  "East Carolina",
+        "weight":  228,
+        "height":  76,
+        "jersey":  33,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Williamsburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2708788,
+        "homeLongitude":  -76.7074042,
+        "homeCountyFIPS":  "51830",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226082",
+        "firstName":  "DaMari",
+        "lastName":  "Gantt",
+        "team":  "East Carolina",
+        "weight":  185,
+        "height":  71,
+        "jersey":  26,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7494749,
+        "homeLongitude":  -77.4208221,
+        "homeCountyFIPS":  "37133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226083",
+        "firstName":  "Jason",
+        "lastName":  "Dickerson",
+        "team":  "East Carolina",
+        "weight":  174,
+        "height":  70,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Knightdale",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7878975,
+        "homeLongitude":  -78.4822938,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226084",
+        "firstName":  "Jurnee",
+        "lastName":  "Lattimore",
+        "team":  "East Carolina",
+        "weight":  171,
+        "height":  70,
+        "jersey":  45,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Dallas",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3160401,
+        "homeLongitude":  -81.1764865,
+        "homeCountyFIPS":  "37071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226085",
+        "firstName":  "Tomas",
+        "lastName":  "O\u0027Halloran",
+        "team":  "East Carolina",
+        "weight":  200,
+        "height":  75,
+        "jersey":  48,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Adelaide",
+        "homeState":  "SA",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226086",
+        "firstName":  "Jayden",
+        "lastName":  "Olden",
+        "team":  "East Carolina",
+        "weight":  213,
+        "height":  73,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Monroe",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9854275,
+        "homeLongitude":  -80.5495112,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226090",
+        "firstName":  "Ty",
+        "lastName":  "Johnson",
+        "team":  "East Carolina",
+        "weight":  180,
+        "height":  75,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Asheville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6009498,
+        "homeLongitude":  -82.5540161,
+        "homeCountyFIPS":  "37021",
+        "recruitIds":  [
+                           "112926"
+                       ]
+    },
+    {
+        "id":  "5226091",
+        "firstName":  "Alex",
+        "lastName":  "Moye",
+        "team":  "East Carolina",
+        "weight":  182,
+        "height":  74,
+        "jersey":  26,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Farmville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5954381,
+        "homeLongitude":  -77.5852496,
+        "homeCountyFIPS":  "37147",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226092",
+        "firstName":  "Miles",
+        "lastName":  "Parker",
+        "team":  "East Carolina",
+        "weight":  242,
+        "height":  76,
+        "jersey":  83,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7494749,
+        "homeLongitude":  -77.4208221,
+        "homeCountyFIPS":  "37133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226093",
+        "firstName":  "Everett",
+        "lastName":  "Scott",
+        "team":  "East Carolina",
+        "weight":  168,
+        "height":  70,
+        "jersey":  93,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Matthews",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1170873,
+        "homeLongitude":  -80.723718,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226096",
+        "firstName":  "Cole",
+        "lastName":  "Walker",
+        "team":  "East Carolina",
+        "weight":  244,
+        "height":  76,
+        "jersey":  97,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5245047",
+        "firstName":  "Kendall",
+        "lastName":  "Walton",
+        "team":  "East Carolina",
+        "weight":  300,
+        "height":  77,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lamar",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4950527,
+        "homeLongitude":  -94.2768736,
+        "homeCountyFIPS":  "29011",
+        "recruitIds":  [
+                           "108282"
+                       ]
+    },
+    {
+        "id":  "5258470",
+        "firstName":  "Cole",
+        "lastName":  "Hodge",
+        "team":  "East Carolina",
+        "weight":  198,
+        "height":  72,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5261753",
+        "firstName":  "Michael",
+        "lastName":  "Beatty",
+        "team":  "East Carolina",
+        "weight":  152,
+        "height":  69,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Apex",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7325352,
+        "homeLongitude":  -78.8505516,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5261755",
+        "firstName":  "Jacoby",
+        "lastName":  "Martin",
+        "team":  "East Carolina",
+        "weight":  252,
+        "height":  74,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Rockingham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9393201,
+        "homeLongitude":  -79.7739457,
+        "homeCountyFIPS":  "37153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293901",
+        "firstName":  "Key",
+        "lastName":  "Crowell",
+        "team":  "East Carolina",
+        "weight":  165,
+        "height":  71,
+        "jersey":  14,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Lebanon",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.2079779,
+        "homeLongitude":  -86.2910945,
+        "homeCountyFIPS":  "47189",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293902",
+        "firstName":  "DeJuan",
+        "lastName":  "Lacy",
+        "team":  "East Carolina",
+        "weight":  200,
+        "height":  69,
+        "jersey":  28,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293904",
+        "firstName":  "Jordan",
+        "lastName":  "Miles",
+        "team":  "East Carolina",
+        "weight":  200,
+        "height":  73,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Huntsville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.729847,
+        "homeLongitude":  -86.5859011,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+                           "108129"
+                       ]
+    },
+    {
+        "id":  "5293905",
+        "firstName":  "Reagan",
+        "lastName":  "Printy",
+        "team":  "East Carolina",
+        "weight":  199,
+        "height":  73,
+        "jersey":  46,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Wilmington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2257282,
+        "homeLongitude":  -77.9447107,
+        "homeCountyFIPS":  "37129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293906",
+        "firstName":  "Landon",
+        "lastName":  "Lewis",
+        "team":  "East Carolina",
+        "weight":  205,
+        "height":  75,
+        "jersey":  48,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Newport",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293907",
+        "firstName":  "Evan",
+        "lastName":  "Powell",
+        "team":  "East Carolina",
+        "weight":  245,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Huntingtown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6129305,
+        "homeLongitude":  -76.61752759026258,
+        "homeCountyFIPS":  "24009",
+        "recruitIds":  [
+                           "107054"
+                       ]
+    },
+    {
+        "id":  "5293908",
+        "firstName":  "Leivi",
+        "lastName":  "Semaia",
+        "team":  "East Carolina",
+        "weight":  340,
+        "height":  76,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Torrance",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8358492,
+        "homeLongitude":  -118.3406288,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293909",
+        "firstName":  "Ian",
+        "lastName":  "Hemilright",
+        "team":  "East Carolina",
+        "weight":  280,
+        "height":  76,
+        "jersey":  57,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Cary",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293910",
+        "firstName":  "Zach",
+        "lastName":  "Caulder",
+        "team":  "East Carolina",
+        "weight":  245,
+        "height":  73,
+        "jersey":  60,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Cheraw",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6976564,
+        "homeLongitude":  -79.8833971,
+        "homeCountyFIPS":  "45025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293911",
+        "firstName":  "Peyton",
+        "lastName":  "Reeder",
+        "team":  "East Carolina",
+        "weight":  290,
+        "height":  77,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Indian Trail",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0768141,
+        "homeLongitude":  -80.6692352,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293912",
+        "firstName":  "Jeremiah",
+        "lastName":  "Williams",
+        "team":  "East Carolina",
+        "weight":  315,
+        "height":  76,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Edgefield",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7895774,
+        "homeLongitude":  -81.9295582,
+        "homeCountyFIPS":  "45037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293913",
+        "firstName":  "Cooper",
+        "lastName":  "Trnavsky",
+        "team":  "East Carolina",
+        "weight":  295,
+        "height":  77,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Spartanburg",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9498007,
+        "homeLongitude":  -81.9320157,
+        "homeCountyFIPS":  "45083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293914",
+        "firstName":  "Mason",
+        "lastName":  "Scott",
+        "team":  "East Carolina",
+        "weight":  175,
+        "height":  72,
+        "jersey":  81,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Royersford",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1842688,
+        "homeLongitude":  -75.5379639,
+        "homeCountyFIPS":  "42091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293915",
+        "firstName":  "Kaleb",
+        "lastName":  "Morrow",
+        "team":  "East Carolina",
+        "weight":  240,
+        "height":  78,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Apex",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7325352,
+        "homeLongitude":  -78.8505516,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "108184"
+                       ]
+    },
+    {
+        "id":  "5305997",
+        "firstName":  "Daniel",
+        "lastName":  "Baker",
+        "team":  "East Carolina",
+        "weight":  255,
+        "height":  77,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    }
+]

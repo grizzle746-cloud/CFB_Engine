@@ -1,0 +1,2342 @@
+﻿[
+    {
+        "id":  "4432759",
+        "firstName":  "Sawyer",
+        "lastName":  "Robertson",
+        "team":  "Baylor",
+        "weight":  220,
+        "height":  76,
+        "jersey":  13,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Lubbock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5635206,
+        "homeLongitude":  -101.879336,
+        "homeCountyFIPS":  "48303",
+        "recruitIds":  [
+                           "115875"
+                       ]
+    },
+    {
+        "id":  "4565872",
+        "firstName":  "Adonis",
+        "lastName":  "Friloux",
+        "team":  "Baylor",
+        "weight":  346,
+        "height":  74,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Ama",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4594749",
+        "firstName":  "Michael",
+        "lastName":  "Trigg",
+        "team":  "Baylor",
+        "weight":  240,
+        "height":  76,
+        "jersey":  1,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "115871"
+                       ]
+    },
+    {
+        "id":  "4602009",
+        "firstName":  "Kendrick",
+        "lastName":  "Simpkins",
+        "team":  "Baylor",
+        "weight":  199,
+        "height":  72,
+        "jersey":  16,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4602196",
+        "firstName":  "Tonga",
+        "lastName":  "Lolohea",
+        "team":  "Baylor",
+        "weight":  334,
+        "height":  77,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Euless",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8457865,
+        "homeLongitude":  -97.0667142473263,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "183040"
+                       ]
+    },
+    {
+        "id":  "4682984",
+        "firstName":  "Tevin",
+        "lastName":  "Williams III",
+        "team":  "Baylor",
+        "weight":  199,
+        "height":  73,
+        "jersey":  27,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Stillwater",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1156306,
+        "homeLongitude":  -97.0585717,
+        "homeCountyFIPS":  "40119",
+        "recruitIds":  [
+                           "116167"
+                       ]
+    },
+    {
+        "id":  "4683245",
+        "firstName":  "Cooper",
+        "lastName":  "Lanz",
+        "team":  "Baylor",
+        "weight":  286,
+        "height":  76,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685626",
+        "firstName":  "Emar\u0027rion",
+        "lastName":  "Winston",
+        "team":  "Baylor",
+        "weight":  247,
+        "height":  76,
+        "jersey":  32,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+                           "114032"
+                       ]
+    },
+    {
+        "id":  "4686709",
+        "firstName":  "Placide",
+        "lastName":  "Djungu-Sungu",
+        "team":  "Baylor",
+        "weight":  200,
+        "height":  73,
+        "jersey":  20,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4687676",
+        "firstName":  "Ryan",
+        "lastName":  "Lengyel",
+        "team":  "Baylor",
+        "weight":  312,
+        "height":  78,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702826",
+        "firstName":  "Kelsey",
+        "lastName":  "Johnson",
+        "team":  "Baylor",
+        "weight":  248,
+        "height":  75,
+        "jersey":  12,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Red Oak",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5117104,
+        "homeLongitude":  -96.80836332870047,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710276",
+        "firstName":  "Caldra",
+        "lastName":  "Williford",
+        "team":  "Baylor",
+        "weight":  180,
+        "height":  69,
+        "jersey":  18,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "114846"
+                       ]
+    },
+    {
+        "id":  "4713486",
+        "firstName":  "Cody",
+        "lastName":  "Mladenka",
+        "team":  "Baylor",
+        "weight":  250,
+        "height":  77,
+        "jersey":  82,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "The Woodlands",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1734194,
+        "homeLongitude":  -95.504686,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4720942",
+        "firstName":  "Coleton",
+        "lastName":  "Price",
+        "team":  "Baylor",
+        "weight":  318,
+        "height":  75,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bowie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.558993,
+        "homeLongitude":  -97.8484719,
+        "homeCountyFIPS":  "48337",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4728801",
+        "firstName":  "Tyler",
+        "lastName":  "Kirkwood",
+        "team":  "Baylor",
+        "weight":  219,
+        "height":  73,
+        "jersey":  18,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "120014"
+                       ]
+    },
+    {
+        "id":  "4782658",
+        "firstName":  "Kyler",
+        "lastName":  "Jordan",
+        "team":  "Baylor",
+        "weight":  255,
+        "height":  74,
+        "jersey":  40,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Lubbock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5635206,
+        "homeLongitude":  -101.879336,
+        "homeCountyFIPS":  "48303",
+        "recruitIds":  [
+                           "114690"
+                       ]
+    },
+    {
+        "id":  "4832003",
+        "firstName":  "Ka\u0027Marii",
+        "lastName":  "Landers",
+        "team":  "Baylor",
+        "weight":  305,
+        "height":  76,
+        "jersey":  64,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Dearborn",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3222599,
+        "homeLongitude":  -83.1763145,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4833373",
+        "firstName":  "Devin",
+        "lastName":  "Turner",
+        "team":  "Baylor",
+        "weight":  198,
+        "height":  74,
+        "jersey":  13,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Little Elm",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1626194,
+        "homeLongitude":  -96.9375051,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4833592",
+        "firstName":  "Devyn",
+        "lastName":  "Bobby",
+        "team":  "Baylor",
+        "weight":  198,
+        "height":  71,
+        "jersey":  3,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869131",
+        "firstName":  "Kaden",
+        "lastName":  "Sieracki",
+        "team":  "Baylor",
+        "weight":  317,
+        "height":  81,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "The Woodlands",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1734194,
+        "homeLongitude":  -95.504686,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869584",
+        "firstName":  "Alessandro",
+        "lastName":  "Lorenzetti",
+        "team":  "Baylor",
+        "weight":  298,
+        "height":  77,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869965",
+        "firstName":  "Kobe",
+        "lastName":  "Prentice",
+        "team":  "Baylor",
+        "weight":  190,
+        "height":  71,
+        "jersey":  16,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Calera",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1117845,
+        "homeLongitude":  -86.71671470297731,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+                           "113621"
+                       ]
+    },
+    {
+        "id":  "4870678",
+        "firstName":  "Joe",
+        "lastName":  "Crocker",
+        "team":  "Baylor",
+        "weight":  339,
+        "height":  78,
+        "jersey":  78,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Ascot",
+        "homeState":  "",
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870838",
+        "firstName":  "Corey",
+        "lastName":  "Kelly",
+        "team":  "Baylor",
+        "weight":  249,
+        "height":  75,
+        "jersey":  52,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "111788"
+                       ]
+    },
+    {
+        "id":  "4870873",
+        "firstName":  "DK",
+        "lastName":  "Kalu",
+        "team":  "Baylor",
+        "weight":  309,
+        "height":  76,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "111977"
+                       ]
+    },
+    {
+        "id":  "4871000",
+        "firstName":  "Isaiah",
+        "lastName":  "Robinson",
+        "team":  "Baylor",
+        "weight":  330,
+        "height":  79,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "111516"
+                       ]
+    },
+    {
+        "id":  "4871027",
+        "firstName":  "Ryne",
+        "lastName":  "Shackelford",
+        "team":  "Baylor",
+        "weight":  175,
+        "height":  72,
+        "jersey":  36,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Elyria",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.368251,
+        "homeLongitude":  -82.1065757,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+                           "112184"
+                       ]
+    },
+    {
+        "id":  "4871032",
+        "firstName":  "Colton",
+        "lastName":  "Thomasson",
+        "team":  "Baylor",
+        "weight":  320,
+        "height":  80,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Spring Branch",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.885073249999998,
+        "homeLongitude":  -98.4196833729311,
+        "homeCountyFIPS":  "48091",
+        "recruitIds":  [
+                           "111651"
+                       ]
+    },
+    {
+        "id":  "4875604",
+        "firstName":  "Phoenix",
+        "lastName":  "Jackson",
+        "team":  "Baylor",
+        "weight":  223,
+        "height":  72,
+        "jersey":  31,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Modesto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6390972,
+        "homeLongitude":  -120.9968782,
+        "homeCountyFIPS":  "06099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877626",
+        "firstName":  "Reggie",
+        "lastName":  "Bush II",
+        "team":  "Baylor",
+        "weight":  195,
+        "height":  72,
+        "jersey":  22,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "114405"
+                       ]
+    },
+    {
+        "id":  "4878943",
+        "firstName":  "Sidney",
+        "lastName":  "Fugar",
+        "team":  "Baylor",
+        "weight":  343,
+        "height":  77,
+        "jersey":  69,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Waldorf",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6263882,
+        "homeLongitude":  -76.9106581,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879194",
+        "firstName":  "Josh",
+        "lastName":  "Cameron",
+        "team":  "Baylor",
+        "weight":  224,
+        "height":  73,
+        "jersey":  34,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Cedar Park",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5217116,
+        "homeLongitude":  -97.827833,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879677",
+        "firstName":  "Ashtyn",
+        "lastName":  "Hawkins",
+        "team":  "Baylor",
+        "weight":  168,
+        "height":  70,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4896389",
+        "firstName":  "Louis",
+        "lastName":  "Brown IV",
+        "team":  "Baylor",
+        "weight":  192,
+        "height":  74,
+        "jersey":  24,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4896708",
+        "firstName":  "KJ",
+        "lastName":  "Makins",
+        "team":  "Baylor",
+        "weight":  185,
+        "height":  70,
+        "jersey":  14,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Greenwood",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1954001,
+        "homeLongitude":  -82.1617883,
+        "homeCountyFIPS":  "45047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4906373",
+        "firstName":  "Calvin",
+        "lastName":  "Simpson-Hunt",
+        "team":  "Baylor",
+        "weight":  215,
+        "height":  72,
+        "jersey":  28,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Waxahachie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3944908,
+        "homeLongitude":  -96.8439365,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+                           "111309"
+                       ]
+    },
+    {
+        "id":  "4910222",
+        "firstName":  "Hawkins",
+        "lastName":  "Polley",
+        "team":  "Baylor",
+        "weight":  260,
+        "height":  76,
+        "jersey":  86,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "112095"
+                       ]
+    },
+    {
+        "id":  "4910846",
+        "firstName":  "Drake",
+        "lastName":  "Knobloch",
+        "team":  "Baylor",
+        "weight":  268,
+        "height":  74,
+        "jersey":  60,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Winterset",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3345799,
+        "homeLongitude":  -94.0143859,
+        "homeCountyFIPS":  "19121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912039",
+        "firstName":  "Devonte",
+        "lastName":  "Tezino",
+        "team":  "Baylor",
+        "weight":  294,
+        "height":  77,
+        "jersey":  59,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Killeen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1171441,
+        "homeLongitude":  -97.727796,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4914227",
+        "firstName":  "Tyler",
+        "lastName":  "Turner",
+        "team":  "Baylor",
+        "weight":  197,
+        "height":  72,
+        "jersey":  17,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+                           "111606"
+                       ]
+    },
+    {
+        "id":  "4917621",
+        "firstName":  "Micah",
+        "lastName":  "Gifford",
+        "team":  "Baylor",
+        "weight":  207,
+        "height":  75,
+        "jersey":  24,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Pflugerville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4393696,
+        "homeLongitude":  -97.6200043,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "111791"
+                       ]
+    },
+    {
+        "id":  "4918418",
+        "firstName":  "Caden",
+        "lastName":  "Jenkins",
+        "team":  "Baylor",
+        "weight":  178,
+        "height":  73,
+        "jersey":  8,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Lewisville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.046233,
+        "homeLongitude":  -96.994174,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918427",
+        "firstName":  "Matthew",
+        "lastName":  "Fobbs-White",
+        "team":  "Baylor",
+        "weight":  235,
+        "height":  75,
+        "jersey":  50,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5093109,
+        "homeLongitude":  -92.1193012,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921272",
+        "firstName":  "Wes",
+        "lastName":  "Tucker",
+        "team":  "Baylor",
+        "weight":  302,
+        "height":  77,
+        "jersey":  57,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Argyle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.110156,
+        "homeLongitude":  -97.17940980147037,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921305",
+        "firstName":  "Matthew",
+        "lastName":  "Klopfenstein",
+        "team":  "Baylor",
+        "weight":  250,
+        "height":  76,
+        "jersey":  85,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "111707"
+                       ]
+    },
+    {
+        "id":  "4921517",
+        "firstName":  "Dawson",
+        "lastName":  "Pendergrass",
+        "team":  "Baylor",
+        "weight":  234,
+        "height":  74,
+        "jersey":  35,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Alba",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923291",
+        "firstName":  "Cameren",
+        "lastName":  "Jenkins",
+        "team":  "Baylor",
+        "weight":  200,
+        "height":  73,
+        "jersey":  23,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Lewisville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.046233,
+        "homeLongitude":  -96.994174,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4950555",
+        "firstName":  "Samu",
+        "lastName":  "Taumanupepe",
+        "team":  "Baylor",
+        "weight":  376,
+        "height":  75,
+        "jersey":  88,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Humble",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9988312,
+        "homeLongitude":  -95.2621553,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "112130"
+                       ]
+    },
+    {
+        "id":  "4954455",
+        "firstName":  "Bryson",
+        "lastName":  "Washington",
+        "team":  "Baylor",
+        "weight":  216,
+        "height":  72,
+        "jersey":  30,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Franklin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.0260194,
+        "homeLongitude":  -96.4852445,
+        "homeCountyFIPS":  "48395",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5076050",
+        "firstName":  "Trent",
+        "lastName":  "Thomas",
+        "team":  "Baylor",
+        "weight":  259,
+        "height":  78,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077878",
+        "firstName":  "Carl",
+        "lastName":  "Williams IV",
+        "team":  "Baylor",
+        "weight":  192,
+        "height":  73,
+        "jersey":  15,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078054",
+        "firstName":  "Sean",
+        "lastName":  "Thompkins",
+        "team":  "Baylor",
+        "weight":  300,
+        "height":  77,
+        "jersey":  65,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078158",
+        "firstName":  "LeVar",
+        "lastName":  "Thornton Jr.",
+        "team":  "Baylor",
+        "weight":  182,
+        "height":  75,
+        "jersey":  25,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "111581"
+                       ]
+    },
+    {
+        "id":  "5078459",
+        "firstName":  "Palmer",
+        "lastName":  "Williams",
+        "team":  "Baylor",
+        "weight":  203,
+        "height":  74,
+        "jersey":  94,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Advance",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9412482,
+        "homeLongitude":  -80.4092217,
+        "homeCountyFIPS":  "37059",
+        "recruitIds":  [
+                           "113307"
+                       ]
+    },
+    {
+        "id":  "5079406",
+        "firstName":  "Mason",
+        "lastName":  "Dossett",
+        "team":  "Baylor",
+        "weight":  194,
+        "height":  73,
+        "jersey":  31,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079627",
+        "firstName":  "Jadon",
+        "lastName":  "Porter",
+        "team":  "Baylor",
+        "weight":  190,
+        "height":  73,
+        "jersey":  83,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Lorena",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3865592,
+        "homeLongitude":  -97.2155596,
+        "homeCountyFIPS":  "48309",
+        "recruitIds":  [
+                           "109355"
+                       ]
+    },
+    {
+        "id":  "5079764",
+        "firstName":  "Walker",
+        "lastName":  "White",
+        "team":  "Baylor",
+        "weight":  230,
+        "height":  76,
+        "jersey":  11,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "108805"
+                       ]
+    },
+    {
+        "id":  "5081784",
+        "firstName":  "Michael",
+        "lastName":  "Allen",
+        "team":  "Baylor",
+        "weight":  182,
+        "height":  67,
+        "jersey":  30,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Stilwell",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7691755,
+        "homeLongitude":  -94.6563454,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081785",
+        "firstName":  "Jackie",
+        "lastName":  "Marshall",
+        "team":  "Baylor",
+        "weight":  306,
+        "height":  75,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Laplace",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0665907,
+        "homeLongitude":  -90.4800848,
+        "homeCountyFIPS":  "22095",
+        "recruitIds":  [
+                           "116293"
+                       ]
+    },
+    {
+        "id":  "5081787",
+        "firstName":  "Jeremy",
+        "lastName":  "Evans",
+        "team":  "Baylor",
+        "weight":  218,
+        "height":  73,
+        "jersey":  42,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Tenaha",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9437799,
+        "homeLongitude":  -94.2440865,
+        "homeCountyFIPS":  "48419",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093390",
+        "firstName":  "Omar",
+        "lastName":  "Aigbedion",
+        "team":  "Baylor",
+        "weight":  310,
+        "height":  75,
+        "jersey":  68,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096863",
+        "firstName":  "Kole",
+        "lastName":  "Wilson",
+        "team":  "Baylor",
+        "weight":  171,
+        "height":  69,
+        "jersey":  19,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5102910",
+        "firstName":  "Keaton",
+        "lastName":  "Thomas",
+        "team":  "Baylor",
+        "weight":  229,
+        "height":  74,
+        "jersey":  11,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "183071"
+                       ]
+    },
+    {
+        "id":  "5110457",
+        "firstName":  "Kris",
+        "lastName":  "Wokomah",
+        "team":  "Baylor",
+        "weight":  189,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125717",
+        "firstName":  "Koltin",
+        "lastName":  "Sieracki",
+        "team":  "Baylor",
+        "weight":  314,
+        "height":  76,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "The Woodlands",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1734194,
+        "homeLongitude":  -95.504686,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "110069"
+                       ]
+    },
+    {
+        "id":  "5141385",
+        "firstName":  "Demetrius",
+        "lastName":  "Brisbon",
+        "team":  "Baylor",
+        "weight":  183,
+        "height":  71,
+        "jersey":  37,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Tyler",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3512601,
+        "homeLongitude":  -95.3010624,
+        "homeCountyFIPS":  "48423",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141595",
+        "firstName":  "Kamauryn",
+        "lastName":  "Morgan",
+        "team":  "Baylor",
+        "weight":  251,
+        "height":  77,
+        "jersey":  51,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "106497"
+                       ]
+    },
+    {
+        "id":  "5141746",
+        "firstName":  "Jacorey",
+        "lastName":  "Watson",
+        "team":  "Baylor",
+        "weight":  189,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5145459",
+        "firstName":  "Nate",
+        "lastName":  "Bennett",
+        "team":  "Baylor",
+        "weight":  184,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Westlake Village",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1460234,
+        "homeLongitude":  -118.8061794,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "110392"
+                       ]
+    },
+    {
+        "id":  "5146868",
+        "firstName":  "Jaylin",
+        "lastName":  "Jones",
+        "team":  "Baylor",
+        "weight":  223,
+        "height":  78,
+        "jersey":  55,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Beaumont",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0860459,
+        "homeLongitude":  -94.1018461,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146984",
+        "firstName":  "Alex",
+        "lastName":  "Foster",
+        "team":  "Baylor",
+        "weight":  292,
+        "height":  77,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Greenville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4000633,
+        "homeLongitude":  -91.0551312,
+        "homeCountyFIPS":  "28151",
+        "recruitIds":  [
+                           "109173"
+                       ]
+    },
+    {
+        "id":  "5148315",
+        "firstName":  "Joseph",
+        "lastName":  "Dodds",
+        "team":  "Baylor",
+        "weight":  222,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Markham",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149009",
+        "firstName":  "Kyland",
+        "lastName":  "Reed",
+        "team":  "Baylor",
+        "weight":  218,
+        "height":  73,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150511",
+        "firstName":  "MJ",
+        "lastName":  "Artmore Jr.",
+        "team":  "Baylor",
+        "weight":  191,
+        "height":  73,
+        "jersey":  34,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Mountain View",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3893889,
+        "homeLongitude":  -122.0832101,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150514",
+        "firstName":  "David",
+        "lastName":  "Marshall Jr.",
+        "team":  "Baylor",
+        "weight":  295,
+        "height":  72,
+        "jersey":  54,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Waxahachie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3944908,
+        "homeLongitude":  -96.8439365,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156433",
+        "firstName":  "Connor",
+        "lastName":  "Hawkins",
+        "team":  "Baylor",
+        "weight":  199,
+        "height":  74,
+        "jersey":  96,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "111182"
+                       ]
+    },
+    {
+        "id":  "5156852",
+        "firstName":  "Kyler",
+        "lastName":  "Beaty",
+        "team":  "Baylor",
+        "weight":  205,
+        "height":  74,
+        "jersey":  12,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Comanche",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.8975584,
+        "homeLongitude":  -98.6040074,
+        "homeCountyFIPS":  "48093",
+        "recruitIds":  [
+                           "109827"
+                       ]
+    },
+    {
+        "id":  "5159671",
+        "firstName":  "Cade",
+        "lastName":  "Tessier",
+        "team":  "Baylor",
+        "weight":  225,
+        "height":  76,
+        "jersey":  17,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Montgomery",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3882613,
+        "homeLongitude":  -95.6963355,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159672",
+        "firstName":  "DJ",
+        "lastName":  "Coleman",
+        "team":  "Baylor",
+        "weight":  210,
+        "height":  73,
+        "jersey":  33,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Mesquite",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7666103,
+        "homeLongitude":  -96.599472,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159674",
+        "firstName":  "Jacob",
+        "lastName":  "Redding",
+        "team":  "Baylor",
+        "weight":  196,
+        "height":  73,
+        "jersey":  38,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "New Braunfels",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7028266,
+        "homeLongitude":  -98.1257348,
+        "homeCountyFIPS":  "48091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159675",
+        "firstName":  "Dylan",
+        "lastName":  "Schaub",
+        "team":  "Baylor",
+        "weight":  236,
+        "height":  77,
+        "jersey":  93,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "New Waverly",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159676",
+        "firstName":  "Trey",
+        "lastName":  "Laurence",
+        "team":  "Baylor",
+        "weight":  223,
+        "height":  72,
+        "jersey":  49,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159678",
+        "firstName":  "Cayden",
+        "lastName":  "Tone",
+        "team":  "Baylor",
+        "weight":  289,
+        "height":  77,
+        "jersey":  61,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "San Mateo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5439684,
+        "homeLongitude":  -122.3066789,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159679",
+        "firstName":  "Hayden",
+        "lastName":  "Arnold",
+        "team":  "Baylor",
+        "weight":  189,
+        "height":  68,
+        "jersey":  97,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164359",
+        "firstName":  "Ashton",
+        "lastName":  "Jones",
+        "team":  "Baylor",
+        "weight":  205,
+        "height":  77,
+        "jersey":  87,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "107544"
+                       ]
+    },
+    {
+        "id":  "5202293",
+        "firstName":  "Colin",
+        "lastName":  "Peacock",
+        "team":  "Baylor",
+        "weight":  207,
+        "height":  73,
+        "jersey":  26,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Gunter",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4498987,
+        "homeLongitude":  -96.7446323,
+        "homeCountyFIPS":  "48181",
+        "recruitIds":  [
+                           "107295"
+                       ]
+    },
+    {
+        "id":  "5205092",
+        "firstName":  "Jackson",
+        "lastName":  "Blackwell",
+        "team":  "Baylor",
+        "weight":  322,
+        "height":  75,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lorena",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3865592,
+        "homeLongitude":  -97.2155596,
+        "homeCountyFIPS":  "48309",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207617",
+        "firstName":  "Leo",
+        "lastName":  "Almanza Jr.",
+        "team":  "Baylor",
+        "weight":  189,
+        "height":  74,
+        "jersey":  19,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Trophy Club",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.00367,
+        "homeLongitude":  -97.20303354151261,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "107153"
+                       ]
+    },
+    {
+        "id":  "5207658",
+        "firstName":  "Bo",
+        "lastName":  "Onu",
+        "team":  "Baylor",
+        "weight":  202,
+        "height":  72,
+        "jersey":  21,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Carrollton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9537349,
+        "homeLongitude":  -96.8902816,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207663",
+        "firstName":  "Ke\u0027Breion",
+        "lastName":  "Winston",
+        "team":  "Baylor",
+        "weight":  208,
+        "height":  73,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lancaster",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5920798,
+        "homeLongitude":  -96.7561083,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "107671"
+                       ]
+    },
+    {
+        "id":  "5207942",
+        "firstName":  "Kaleb",
+        "lastName":  "Burns",
+        "team":  "Baylor",
+        "weight":  223,
+        "height":  73,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "106434"
+                       ]
+    },
+    {
+        "id":  "5213685",
+        "firstName":  "Edward",
+        "lastName":  "Griffin",
+        "team":  "Baylor",
+        "weight":  218,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Coppell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9552598,
+        "homeLongitude":  -97.0155703,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215245",
+        "firstName":  "Chase",
+        "lastName":  "Collier",
+        "team":  "Baylor",
+        "weight":  178,
+        "height":  73,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219156",
+        "firstName":  "Connor",
+        "lastName":  "Cameron",
+        "team":  "Baylor",
+        "weight":  304,
+        "height":  79,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219851",
+        "firstName":  "Travion",
+        "lastName":  "Barnes",
+        "team":  "Baylor",
+        "weight":  243,
+        "height":  72,
+        "jersey":  36,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Altamonte Springs",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6619154,
+        "homeLongitude":  -81.3885899,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+                           "183148"
+                       ]
+    },
+    {
+        "id":  "5222130",
+        "firstName":  "Rhett",
+        "lastName":  "Armstrong",
+        "team":  "Baylor",
+        "weight":  215,
+        "height":  77,
+        "jersey":  98,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Monument",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.06775465,
+        "homeLongitude":  -104.86175880732664,
+        "homeCountyFIPS":  "08041",
+        "recruitIds":  [
+                           "108640"
+                       ]
+    },
+    {
+        "id":  "5222189",
+        "firstName":  "Seth",
+        "lastName":  "Weller",
+        "team":  "Baylor",
+        "weight":  207,
+        "height":  76,
+        "jersey":  81,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Olympia",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.0451022,
+        "homeLongitude":  -122.8950075,
+        "homeCountyFIPS":  "53067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222190",
+        "firstName":  "Joseph",
+        "lastName":  "Hagman",
+        "team":  "Baylor",
+        "weight":  225,
+        "height":  73,
+        "jersey":  37,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Westlake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.991226,
+        "homeLongitude":  -97.1943701,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222191",
+        "firstName":  "Jackson",
+        "lastName":  "Baird",
+        "team":  "Baylor",
+        "weight":  192,
+        "height":  76,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Waco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.549333,
+        "homeLongitude":  -97.1466695,
+        "homeCountyFIPS":  "48309",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222192",
+        "firstName":  "Daniel",
+        "lastName":  "Edeni",
+        "team":  "Baylor",
+        "weight":  199,
+        "height":  74,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222193",
+        "firstName":  "Ronnie",
+        "lastName":  "Mageo",
+        "team":  "Baylor",
+        "weight":  294,
+        "height":  77,
+        "jersey":  53,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Daphne",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6035255,
+        "homeLongitude":  -87.9036047,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222194",
+        "firstName":  "Wyatt",
+        "lastName":  "Swaner",
+        "team":  "Baylor",
+        "weight":  286,
+        "height":  73,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222195",
+        "firstName":  "Caden",
+        "lastName":  "Boenig",
+        "team":  "Baylor",
+        "weight":  247,
+        "height":  73,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5240830",
+        "firstName":  "Brody",
+        "lastName":  "Wilhelm",
+        "team":  "Baylor",
+        "weight":  234,
+        "height":  77,
+        "jersey":  43,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "107965"
+                       ]
+    },
+    {
+        "id":  "5295722",
+        "firstName":  "Michael",
+        "lastName":  "Johnson Jr.",
+        "team":  "Baylor",
+        "weight":  203,
+        "height":  75,
+        "jersey":  21,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Batesville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3114982,
+        "homeLongitude":  -89.9442567,
+        "homeCountyFIPS":  "28107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295723",
+        "firstName":  "Caden",
+        "lastName":  "Knighten",
+        "team":  "Baylor",
+        "weight":  212,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Pauls Valley",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7400809,
+        "homeLongitude":  -97.2222451,
+        "homeCountyFIPS":  "40049",
+        "recruitIds":  [
+                           "106664"
+                       ]
+    },
+    {
+        "id":  "5295724",
+        "firstName":  "Michael",
+        "lastName":  "Turner",
+        "team":  "Baylor",
+        "weight":  220,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "North Richland Hills",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8342952,
+        "homeLongitude":  -97.2289029,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "106472"
+                       ]
+    },
+    {
+        "id":  "5295726",
+        "firstName":  "Brody",
+        "lastName":  "Day",
+        "team":  "Baylor",
+        "weight":  170,
+        "height":  71,
+        "jersey":  32,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Spring Branch",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.885073249999998,
+        "homeLongitude":  -98.4196833729311,
+        "homeCountyFIPS":  "48091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295727",
+        "firstName":  "Wilson",
+        "lastName":  "Eseme III",
+        "team":  "Baylor",
+        "weight":  175,
+        "height":  74,
+        "jersey":  39,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Oklahoma City",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4729886,
+        "homeLongitude":  -97.5170536,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295728",
+        "firstName":  "Trent",
+        "lastName":  "Spence",
+        "team":  "Baylor",
+        "weight":  225,
+        "height":  74,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "107562"
+                       ]
+    },
+    {
+        "id":  "5295729",
+        "firstName":  "Jad",
+        "lastName":  "Darkazalli",
+        "team":  "Baylor",
+        "weight":  185,
+        "height":  72,
+        "jersey":  48,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295730",
+        "firstName":  "Christopher",
+        "lastName":  "Johnson",
+        "team":  "Baylor",
+        "weight":  255,
+        "height":  75,
+        "jersey":  57,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Rosharon",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.3521203,
+        "homeLongitude":  -95.460341,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295731",
+        "firstName":  "Matthew",
+        "lastName":  "Parker",
+        "team":  "Baylor",
+        "weight":  329,
+        "height":  79,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Flowood",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3095903,
+        "homeLongitude":  -90.1389757,
+        "homeCountyFIPS":  "28121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295732",
+        "firstName":  "Harrison",
+        "lastName":  "Cluff",
+        "team":  "Baylor",
+        "weight":  313,
+        "height":  76,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Columbia",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2518439,
+        "homeLongitude":  -89.83758,
+        "homeCountyFIPS":  "28091",
+        "recruitIds":  [
+                           "107420"
+                       ]
+    },
+    {
+        "id":  "5295733",
+        "firstName":  "Taz",
+        "lastName":  "Williams Jr.",
+        "team":  "Baylor",
+        "weight":  189,
+        "height":  72,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Red Oak",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5117104,
+        "homeLongitude":  -96.80836332870047,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+                           "106699"
+                       ]
+    },
+    {
+        "id":  "5306171",
+        "firstName":  "Braylen",
+        "lastName":  "Jackson",
+        "team":  "Baylor",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306172",
+        "firstName":  "Aleki",
+        "lastName":  "Manutai",
+        "team":  "Baylor",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

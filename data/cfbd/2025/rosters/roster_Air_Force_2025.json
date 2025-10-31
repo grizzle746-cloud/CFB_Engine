@@ -1,0 +1,2802 @@
+﻿[
+    {
+        "id":  "4032497",
+        "firstName":  "Jake",
+        "lastName":  "Helms",
+        "team":  "Air Force",
+        "weight":  210,
+        "height":  72,
+        "jersey":  46,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "137572"
+                       ]
+    },
+    {
+        "id":  "5085137",
+        "firstName":  "Cade",
+        "lastName":  "Harris",
+        "team":  "Air Force",
+        "weight":  185,
+        "height":  68,
+        "jersey":  21,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "South Weber",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "118386"
+                       ]
+    },
+    {
+        "id":  "5085164",
+        "firstName":  "Payton",
+        "lastName":  "Zdroik",
+        "team":  "Air Force",
+        "weight":  275,
+        "height":  72,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Brentwood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9317766,
+        "homeLongitude":  -121.6960266,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5100438",
+        "firstName":  "Kurt",
+        "lastName":  "Chesney",
+        "team":  "Air Force",
+        "weight":  205,
+        "height":  72,
+        "jersey":  49,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Aliso Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5761376,
+        "homeLongitude":  -117.7258122,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5100446",
+        "firstName":  "Reagan",
+        "lastName":  "Tubbs",
+        "team":  "Air Force",
+        "weight":  180,
+        "height":  72,
+        "jersey":  96,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Flower Mound",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0283854,
+        "homeLongitude":  -97.0867203,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5100447",
+        "firstName":  "Luke",
+        "lastName":  "Freer",
+        "team":  "Air Force",
+        "weight":  225,
+        "height":  76,
+        "jersey":  97,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Fairhope",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.507956,
+        "homeLongitude":  -87.89742922432941,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121932",
+        "firstName":  "Evan",
+        "lastName":  "Rau",
+        "team":  "Air Force",
+        "weight":  180,
+        "height":  69,
+        "jersey":  13,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Waipahu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.3866667,
+        "homeLongitude":  -158.0091667,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121933",
+        "firstName":  "Aidan",
+        "lastName":  "Swartz",
+        "team":  "Air Force",
+        "weight":  275,
+        "height":  76,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Sylvania",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7189392,
+        "homeLongitude":  -83.7129935,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151903",
+        "firstName":  "Kade",
+        "lastName":  "Frew",
+        "team":  "Air Force",
+        "weight":  190,
+        "height":  69,
+        "jersey":  8,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Green Cove Springs",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9919085,
+        "homeLongitude":  -81.6781467,
+        "homeCountyFIPS":  "12019",
+        "recruitIds":  [
+                           "115325"
+                       ]
+    },
+    {
+        "id":  "5151906",
+        "firstName":  "Dylan",
+        "lastName":  "Carson",
+        "team":  "Air Force",
+        "weight":  215,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Marysville",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.0517429,
+        "homeLongitude":  -122.1768209,
+        "homeCountyFIPS":  "53061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151907",
+        "firstName":  "Levi",
+        "lastName":  "Brown",
+        "team":  "Air Force",
+        "weight":  185,
+        "height":  73,
+        "jersey":  9,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151909",
+        "firstName":  "Kaden",
+        "lastName":  "Cloud",
+        "team":  "Air Force",
+        "weight":  185,
+        "height":  69,
+        "jersey":  27,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "115448"
+                       ]
+    },
+    {
+        "id":  "5151911",
+        "firstName":  "Kaleb",
+        "lastName":  "Killian",
+        "team":  "Air Force",
+        "weight":  195,
+        "height":  70,
+        "jersey":  17,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151913",
+        "firstName":  "Chances",
+        "lastName":  "Carter-Hill",
+        "team":  "Air Force",
+        "weight":  235,
+        "height":  74,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Cuyahoga Falls",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1348213,
+        "homeLongitude":  -81.4848086,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151915",
+        "firstName":  "Terrence",
+        "lastName":  "Gist",
+        "team":  "Air Force",
+        "weight":  225,
+        "height":  72,
+        "jersey":  12,
+        "year":  4,
+        "position":  "FB",
+        "homeCity":  "Taylors",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.90869135,
+        "homeLongitude":  -82.29585133163584,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151916",
+        "firstName":  "Ty",
+        "lastName":  "Hubert",
+        "team":  "Air Force",
+        "weight":  205,
+        "height":  71,
+        "jersey":  38,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Canton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2367621,
+        "homeLongitude":  -84.4907621,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151917",
+        "firstName":  "Jackson",
+        "lastName":  "Adams",
+        "team":  "Air Force",
+        "weight":  240,
+        "height":  76,
+        "jersey":  58,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Centennial",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5680644,
+        "homeLongitude":  -104.97783081285026,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151918",
+        "firstName":  "Zach",
+        "lastName":  "Juckel",
+        "team":  "Air Force",
+        "weight":  225,
+        "height":  74,
+        "jersey":  46,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Lakeville",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.650051,
+        "homeLongitude":  -93.2432791,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151921",
+        "firstName":  "Jack",
+        "lastName":  "Curtis",
+        "team":  "Air Force",
+        "weight":  255,
+        "height":  77,
+        "jersey":  10,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151923",
+        "firstName":  "Drew",
+        "lastName":  "Dubuclet V",
+        "team":  "Air Force",
+        "weight":  210,
+        "height":  72,
+        "jersey":  17,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151927",
+        "firstName":  "Gabriel",
+        "lastName":  "Averitt",
+        "team":  "Air Force",
+        "weight":  275,
+        "height":  75,
+        "jersey":  57,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151929",
+        "firstName":  "Jack",
+        "lastName":  "Burnett",
+        "team":  "Air Force",
+        "weight":  310,
+        "height":  75,
+        "jersey":  62,
+        "year":  4,
+        "position":  "C",
+        "homeCity":  "San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7790262,
+        "homeLongitude":  -122.4199061,
+        "homeCountyFIPS":  "06075",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151931",
+        "firstName":  "Costen",
+        "lastName":  "Cooley",
+        "team":  "Air Force",
+        "weight":  285,
+        "height":  76,
+        "jersey":  67,
+        "year":  4,
+        "position":  "G",
+        "homeCity":  "Mesa",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4151117,
+        "homeLongitude":  -111.8314773,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151932",
+        "firstName":  "Samuel",
+        "lastName":  "Floysand",
+        "team":  "Air Force",
+        "weight":  275,
+        "height":  75,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OT",
+        "homeCity":  "Cottage Grove",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8277446,
+        "homeLongitude":  -92.9438218,
+        "homeCountyFIPS":  "27163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151933",
+        "firstName":  "Jace",
+        "lastName":  "Sutulovich",
+        "team":  "Air Force",
+        "weight":  285,
+        "height":  75,
+        "jersey":  66,
+        "year":  4,
+        "position":  "G",
+        "homeCity":  "Siloam Springs",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1881365,
+        "homeLongitude":  -94.5404962,
+        "homeCountyFIPS":  "05007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151936",
+        "firstName":  "Luke",
+        "lastName":  "Vonderhaar",
+        "team":  "Air Force",
+        "weight":  285,
+        "height":  76,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OT",
+        "homeCity":  "Bettendorf",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5252761,
+        "homeLongitude":  -90.5096386,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151938",
+        "firstName":  "Trevor",
+        "lastName":  "Tate",
+        "team":  "Air Force",
+        "weight":  265,
+        "height":  74,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OT",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151939",
+        "firstName":  "Tre",
+        "lastName":  "Roberson",
+        "team":  "Air Force",
+        "weight":  205,
+        "height":  74,
+        "jersey":  10,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Helena",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2937354,
+        "homeLongitude":  -86.93437519805573,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151940",
+        "firstName":  "Parker",
+        "lastName":  "Menefee",
+        "team":  "Air Force",
+        "weight":  245,
+        "height":  78,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151941",
+        "firstName":  "Quin",
+        "lastName":  "Smith",
+        "team":  "Air Force",
+        "weight":  200,
+        "height":  73,
+        "jersey":  18,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Adairsville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3687021,
+        "homeLongitude":  -84.9341093,
+        "homeCountyFIPS":  "13015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151942",
+        "firstName":  "Bruin",
+        "lastName":  "Fleischmann",
+        "team":  "Air Force",
+        "weight":  235,
+        "height":  77,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Pocatello",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8688613,
+        "homeLongitude":  -112.4401098,
+        "homeCountyFIPS":  "16005",
+        "recruitIds":  [
+                           "115714"
+                       ]
+    },
+    {
+        "id":  "5151943",
+        "firstName":  "Brian",
+        "lastName":  "Bradley",
+        "team":  "Air Force",
+        "weight":  250,
+        "height":  74,
+        "jersey":  74,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Woodstock",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1014112,
+        "homeLongitude":  -84.5192192,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151945",
+        "firstName":  "Jackson",
+        "lastName":  "Garrett",
+        "team":  "Air Force",
+        "weight":  265,
+        "height":  75,
+        "jersey":  92,
+        "year":  4,
+        "position":  "G",
+        "homeCity":  "West Chester",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3303357,
+        "homeLongitude":  -84.408275,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151946",
+        "firstName":  "Daniel",
+        "lastName":  "Grobe",
+        "team":  "Air Force",
+        "weight":  270,
+        "height":  79,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Tomball",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0971621,
+        "homeLongitude":  -95.6160549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162879",
+        "firstName":  "Tylor",
+        "lastName":  "Latham",
+        "team":  "Air Force",
+        "weight":  180,
+        "height":  68,
+        "jersey":  25,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Madison",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4618086,
+        "homeLongitude":  -90.1153638,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165726",
+        "firstName":  "Bryce",
+        "lastName":  "Olson",
+        "team":  "Air Force",
+        "weight":  195,
+        "height":  71,
+        "jersey":  93,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165749",
+        "firstName":  "Rip",
+        "lastName":  "Perez",
+        "team":  "Air Force",
+        "weight":  200,
+        "height":  74,
+        "jersey":  91,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5172400",
+        "firstName":  "Luke",
+        "lastName":  "Meyer",
+        "team":  "Air Force",
+        "weight":  240,
+        "height":  75,
+        "jersey":  7,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Centennial",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5680644,
+        "homeLongitude":  -104.97783081285026,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+                           "115602"
+                       ]
+    },
+    {
+        "id":  "5222795",
+        "firstName":  "Max",
+        "lastName":  "Mustell",
+        "team":  "Air Force",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  2025,
+        "position":  null,
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223108",
+        "firstName":  "Josh",
+        "lastName":  "Johnson",
+        "team":  "Air Force",
+        "weight":  190,
+        "height":  74,
+        "jersey":  11,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223109",
+        "firstName":  "Houston",
+        "lastName":  "Hendrix",
+        "team":  "Air Force",
+        "weight":  205,
+        "height":  73,
+        "jersey":  19,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Boerne",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7946641,
+        "homeLongitude":  -98.7319703,
+        "homeCountyFIPS":  "48259",
+        "recruitIds":  [
+                           "113242"
+                       ]
+    },
+    {
+        "id":  "5223110",
+        "firstName":  "Maguire",
+        "lastName":  "Martin",
+        "team":  "Air Force",
+        "weight":  190,
+        "height":  73,
+        "jersey":  13,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Argyle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.110156,
+        "homeLongitude":  -97.17940980147037,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223111",
+        "firstName":  "Shawn",
+        "lastName":  "Braxton",
+        "team":  "Air Force",
+        "weight":  200,
+        "height":  71,
+        "jersey":  14,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Peachtree City",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3967829,
+        "homeLongitude":  -84.5957629,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223112",
+        "firstName":  "Kemper",
+        "lastName":  "Hodges",
+        "team":  "Air Force",
+        "weight":  245,
+        "height":  72,
+        "jersey":  4,
+        "year":  3,
+        "position":  "FB",
+        "homeCity":  "Santa Rosa Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3466423,
+        "homeLongitude":  -86.2307992,
+        "homeCountyFIPS":  "12131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223115",
+        "firstName":  "Grant",
+        "lastName":  "Simmons",
+        "team":  "Air Force",
+        "weight":  180,
+        "height":  70,
+        "jersey":  32,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Highlands Ranch",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5538771,
+        "homeLongitude":  -104.9694264,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223116",
+        "firstName":  "Grant",
+        "lastName":  "Wayne",
+        "team":  "Air Force",
+        "weight":  185,
+        "height":  73,
+        "jersey":  19,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Murrieta",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.577752399999994,
+        "homeLongitude":  -117.18845420205307,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223117",
+        "firstName":  "Owen",
+        "lastName":  "Chambers",
+        "team":  "Air Force",
+        "weight":  195,
+        "height":  70,
+        "jersey":  20,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Dana Point",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4669721,
+        "homeLongitude":  -117.6981075,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223118",
+        "firstName":  "Kyle",
+        "lastName":  "Chen",
+        "team":  "Air Force",
+        "weight":  200,
+        "height":  72,
+        "jersey":  3,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Vancouver",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.6306954,
+        "homeLongitude":  -122.6744557,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+                           "113085"
+                       ]
+    },
+    {
+        "id":  "5223119",
+        "firstName":  "Owen",
+        "lastName":  "Allen",
+        "team":  "Air Force",
+        "weight":  215,
+        "height":  71,
+        "jersey":  2,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Southlake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9412363,
+        "homeLongitude":  -97.1341783,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223120",
+        "firstName":  "Cade",
+        "lastName":  "Palmer",
+        "team":  "Air Force",
+        "weight":  220,
+        "height":  73,
+        "jersey":  23,
+        "year":  3,
+        "position":  "FB",
+        "homeCity":  "Colorado Springs",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8339578,
+        "homeLongitude":  -104.8253485,
+        "homeCountyFIPS":  "08041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223123",
+        "firstName":  "Jalen Rashad",
+        "lastName":  "Turner",
+        "team":  "Air Force",
+        "weight":  185,
+        "height":  70,
+        "jersey":  26,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223124",
+        "firstName":  "Isaac",
+        "lastName":  "Hubert",
+        "team":  "Air Force",
+        "weight":  225,
+        "height":  73,
+        "jersey":  30,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Canton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2367621,
+        "homeLongitude":  -84.4907621,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223126",
+        "firstName":  "Houston",
+        "lastName":  "Thomas",
+        "team":  "Air Force",
+        "weight":  170,
+        "height":  67,
+        "jersey":  31,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223127",
+        "firstName":  "Dallas",
+        "lastName":  "Daley",
+        "team":  "Air Force",
+        "weight":  215,
+        "height":  73,
+        "jersey":  32,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Renton",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.4799078,
+        "homeLongitude":  -122.2034496,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223128",
+        "firstName":  "Brody",
+        "lastName":  "Bujnoch",
+        "team":  "Air Force",
+        "weight":  235,
+        "height":  73,
+        "jersey":  33,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Hutto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5427638,
+        "homeLongitude":  -97.5468898,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223129",
+        "firstName":  "Michael",
+        "lastName":  "Bunyan",
+        "team":  "Air Force",
+        "weight":  235,
+        "height":  75,
+        "jersey":  40,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Port Washington",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.3872247,
+        "homeLongitude":  -87.875644,
+        "homeCountyFIPS":  "55089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223130",
+        "firstName":  "Blake",
+        "lastName":  "Fletcher",
+        "team":  "Air Force",
+        "weight":  215,
+        "height":  73,
+        "jersey":  6,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Racine",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7260523,
+        "homeLongitude":  -87.7825242,
+        "homeCountyFIPS":  "55101",
+        "recruitIds":  [
+                           "113217"
+                       ]
+    },
+    {
+        "id":  "5223131",
+        "firstName":  "Rocco",
+        "lastName":  "Conti",
+        "team":  "Air Force",
+        "weight":  190,
+        "height":  68,
+        "jersey":  44,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Olmsted Falls",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.375049,
+        "homeLongitude":  -81.9081937,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223132",
+        "firstName":  "Luke",
+        "lastName":  "Fisher",
+        "team":  "Air Force",
+        "weight":  225,
+        "height":  72,
+        "jersey":  0,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Columbus",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4956744,
+        "homeLongitude":  -88.4272627,
+        "homeCountyFIPS":  "28087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223134",
+        "firstName":  "Henry",
+        "lastName":  "Rickels",
+        "team":  "Air Force",
+        "weight":  300,
+        "height":  75,
+        "jersey":  50,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bellevue",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1366494,
+        "homeLongitude":  -95.8907373,
+        "homeCountyFIPS":  "31153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223135",
+        "firstName":  "Rudy",
+        "lastName":  "Varela",
+        "team":  "Air Force",
+        "weight":  295,
+        "height":  75,
+        "jersey":  51,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223136",
+        "firstName":  "Nathan",
+        "lastName":  "Elwood",
+        "team":  "Air Force",
+        "weight":  290,
+        "height":  75,
+        "jersey":  52,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Marysville",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.0517429,
+        "homeLongitude":  -122.1768209,
+        "homeCountyFIPS":  "53061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223137",
+        "firstName":  "Charlie",
+        "lastName":  "Gleason",
+        "team":  "Air Force",
+        "weight":  235,
+        "height":  76,
+        "jersey":  53,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Stillwater",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.0564041,
+        "homeLongitude":  -92.8134982,
+        "homeCountyFIPS":  "27163",
+        "recruitIds":  [
+                           "113432"
+                       ]
+    },
+    {
+        "id":  "5223138",
+        "firstName":  "Griffin",
+        "lastName":  "Stalfort",
+        "team":  "Air Force",
+        "weight":  290,
+        "height":  74,
+        "jersey":  53,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223139",
+        "firstName":  "Jayden",
+        "lastName":  "Oquendo",
+        "team":  "Air Force",
+        "weight":  285,
+        "height":  74,
+        "jersey":  55,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Olathe",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8838856,
+        "homeLongitude":  -94.81887,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223140",
+        "firstName":  "Ian",
+        "lastName":  "Fisher",
+        "team":  "Air Force",
+        "weight":  285,
+        "height":  75,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Peachtree City",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3967829,
+        "homeLongitude":  -84.5957629,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223142",
+        "firstName":  "TJ",
+        "lastName":  "Tarascio",
+        "team":  "Air Force",
+        "weight":  310,
+        "height":  75,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Riverside",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9533546,
+        "homeLongitude":  -117.3961623,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223143",
+        "firstName":  "Gage",
+        "lastName":  "Spencer",
+        "team":  "Air Force",
+        "weight":  275,
+        "height":  76,
+        "jersey":  60,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Seadrift",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.4152807,
+        "homeLongitude":  -96.7135933,
+        "homeCountyFIPS":  "48057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223145",
+        "firstName":  "Luca",
+        "lastName":  "Kowalik",
+        "team":  "Air Force",
+        "weight":  280,
+        "height":  76,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Brookfield",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0605671,
+        "homeLongitude":  -88.1064787,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223146",
+        "firstName":  "Alec",
+        "lastName":  "Falk",
+        "team":  "Air Force",
+        "weight":  295,
+        "height":  77,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Monument",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.06775465,
+        "homeLongitude":  -104.86175880732664,
+        "homeCountyFIPS":  "08041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223147",
+        "firstName":  "Simon",
+        "lastName":  "Kibbee",
+        "team":  "Air Force",
+        "weight":  250,
+        "height":  78,
+        "jersey":  80,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223149",
+        "firstName":  "Adam",
+        "lastName":  "Hrynciw",
+        "team":  "Air Force",
+        "weight":  180,
+        "height":  75,
+        "jersey":  82,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Fremont",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3503303,
+        "homeLongitude":  -83.1218634,
+        "homeCountyFIPS":  "39143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223151",
+        "firstName":  "Jet",
+        "lastName":  "Wiley",
+        "team":  "Air Force",
+        "weight":  185,
+        "height":  74,
+        "jersey":  27,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223152",
+        "firstName":  "Mitchell",
+        "lastName":  "Blakeslee",
+        "team":  "Air Force",
+        "weight":  260,
+        "height":  76,
+        "jersey":  85,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "The Woodlands",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1734194,
+        "homeLongitude":  -95.504686,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223153",
+        "firstName":  "Omari",
+        "lastName":  "Murdock",
+        "team":  "Air Force",
+        "weight":  225,
+        "height":  78,
+        "jersey":  86,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223156",
+        "firstName":  "Lukia",
+        "lastName":  "Rawls Jr.",
+        "team":  "Air Force",
+        "weight":  280,
+        "height":  71,
+        "jersey":  91,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223157",
+        "firstName":  "Logan",
+        "lastName":  "Lehrer",
+        "team":  "Air Force",
+        "weight":  195,
+        "height":  74,
+        "jersey":  95,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Prior Lake",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.7133271,
+        "homeLongitude":  -93.4226873,
+        "homeCountyFIPS":  "27139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223158",
+        "firstName":  "Andrew",
+        "lastName":  "Tillett",
+        "team":  "Air Force",
+        "weight":  290,
+        "height":  75,
+        "jersey":  93,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Sumner",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.22131,
+        "homeLongitude":  -122.2326539,
+        "homeCountyFIPS":  "053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5232660",
+        "firstName":  "Korey",
+        "lastName":  "Johnson",
+        "team":  "Air Force",
+        "weight":  190,
+        "height":  71,
+        "jersey":  2,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Glendale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5386858,
+        "homeLongitude":  -112.1859941,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5232669",
+        "firstName":  "Brody",
+        "lastName":  "Whitson",
+        "team":  "Air Force",
+        "weight":  245,
+        "height":  74,
+        "jersey":  42,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Seguin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5688411,
+        "homeLongitude":  -97.9647269,
+        "homeCountyFIPS":  "48187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5237173",
+        "firstName":  "Reign",
+        "lastName":  "Broadway",
+        "team":  "Air Force",
+        "weight":  180,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5237178",
+        "firstName":  "Nick",
+        "lastName":  "Beckwith",
+        "team":  "Air Force",
+        "weight":  215,
+        "height":  72,
+        "jersey":  26,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238865",
+        "firstName":  "Jaris",
+        "lastName":  "McIntosh",
+        "team":  "Air Force",
+        "weight":  190,
+        "height":  73,
+        "jersey":  29,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Battle Creek",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3192548,
+        "homeLongitude":  -85.1824269,
+        "homeCountyFIPS":  "26025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238868",
+        "firstName":  "Liam",
+        "lastName":  "Szarka",
+        "team":  "Air Force",
+        "weight":  195,
+        "height":  72,
+        "jersey":  9,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238869",
+        "firstName":  "Matt",
+        "lastName":  "Long",
+        "team":  "Air Force",
+        "weight":  205,
+        "height":  70,
+        "jersey":  6,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Folsom",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6779591,
+        "homeLongitude":  -121.1760583,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238870",
+        "firstName":  "Jacob",
+        "lastName":  "Medina",
+        "team":  "Air Force",
+        "weight":  170,
+        "height":  70,
+        "jersey":  39,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238872",
+        "firstName":  "Jaylin",
+        "lastName":  "Reese",
+        "team":  "Air Force",
+        "weight":  245,
+        "height":  72,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Woodbury",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.92317,
+        "homeLongitude":  -92.9588282,
+        "homeCountyFIPS":  "27163",
+        "recruitIds":  [
+                           "113530"
+                       ]
+    },
+    {
+        "id":  "5238874",
+        "firstName":  "Brandon",
+        "lastName":  "Nazworth",
+        "team":  "Air Force",
+        "weight":  290,
+        "height":  75,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Folsom",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6779591,
+        "homeLongitude":  -121.1760583,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238875",
+        "firstName":  "Jon",
+        "lastName":  "Ashford",
+        "team":  "Air Force",
+        "weight":  350,
+        "height":  75,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Edmond",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6571367,
+        "homeLongitude":  -97.4649038,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238876",
+        "firstName":  "Jonah",
+        "lastName":  "Dawson",
+        "team":  "Air Force",
+        "weight":  170,
+        "height":  69,
+        "jersey":  81,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Rancho Cucamonga",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1033192,
+        "homeLongitude":  -117.5751735,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238879",
+        "firstName":  "Will",
+        "lastName":  "Duncan",
+        "team":  "Air Force",
+        "weight":  220,
+        "height":  72,
+        "jersey":  94,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238880",
+        "firstName":  "Rocco",
+        "lastName":  "D\u0027Angelo",
+        "team":  "Air Force",
+        "weight":  180,
+        "height":  71,
+        "jersey":  98,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5240138",
+        "firstName":  "Jonah",
+        "lastName":  "Bowman",
+        "team":  "Air Force",
+        "weight":  235,
+        "height":  72,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Prosper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2385763,
+        "homeLongitude":  -96.7866058,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5250954",
+        "firstName":  "Vinnie",
+        "lastName":  "Canosa",
+        "team":  "Air Force",
+        "weight":  230,
+        "height":  73,
+        "jersey":  34,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Acworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0659329,
+        "homeLongitude":  -84.6768796,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295003",
+        "firstName":  "Mikhail",
+        "lastName":  "Seiken",
+        "team":  "Air Force",
+        "weight":  180,
+        "height":  70,
+        "jersey":  4,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Takoma Park",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9778882,
+        "homeLongitude":  -77.0074765,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295004",
+        "firstName":  "Roger",
+        "lastName":  "Jones Jr.",
+        "team":  "Air Force",
+        "weight":  184,
+        "height":  71,
+        "jersey":  5,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Huntingtown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6129305,
+        "homeLongitude":  -76.61752759026258,
+        "homeCountyFIPS":  "24009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295005",
+        "firstName":  "TJ",
+        "lastName":  "Barker",
+        "team":  "Air Force",
+        "weight":  175,
+        "height":  72,
+        "jersey":  11,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Opelika",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.72667,
+        "homeLongitude":  -85.39249304591837,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295006",
+        "firstName":  "Jackson",
+        "lastName":  "King",
+        "team":  "Air Force",
+        "weight":  195,
+        "height":  75,
+        "jersey":  14,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295007",
+        "firstName":  "Brody",
+        "lastName":  "Fortunati",
+        "team":  "Air Force",
+        "weight":  190,
+        "height":  75,
+        "jersey":  15,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Vacaville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3565773,
+        "homeLongitude":  -121.9877444,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295008",
+        "firstName":  "Erik",
+        "lastName":  "Lewis Jr.",
+        "team":  "Air Force",
+        "weight":  195,
+        "height":  70,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Enid",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3967623,
+        "homeLongitude":  -97.8791341,
+        "homeCountyFIPS":  "40047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295009",
+        "firstName":  "Keegan",
+        "lastName":  "Bass",
+        "team":  "Air Force",
+        "weight":  180,
+        "height":  69,
+        "jersey":  22,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Oklahoma City",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4729886,
+        "homeLongitude":  -97.5170536,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295010",
+        "firstName":  "Gage",
+        "lastName":  "LaDue",
+        "team":  "Air Force",
+        "weight":  215,
+        "height":  70,
+        "jersey":  28,
+        "year":  2,
+        "position":  "FB",
+        "homeCity":  "Maryville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7564719,
+        "homeLongitude":  -83.9704593,
+        "homeCountyFIPS":  "47009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295011",
+        "firstName":  "JT",
+        "lastName":  "Tomescko",
+        "team":  "Air Force",
+        "weight":  190,
+        "height":  73,
+        "jersey":  28,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Bentonville",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3728538,
+        "homeLongitude":  -94.2088172,
+        "homeCountyFIPS":  "05007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295012",
+        "firstName":  "Mason",
+        "lastName":  "Lowe",
+        "team":  "Air Force",
+        "weight":  185,
+        "height":  70,
+        "jersey":  33,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Littleton",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.613321,
+        "homeLongitude":  -105.0166498,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295013",
+        "firstName":  "Mason",
+        "lastName":  "Hayes",
+        "team":  "Air Force",
+        "weight":  210,
+        "height":  71,
+        "jersey":  35,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Normandy Park",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295014",
+        "firstName":  "Astin",
+        "lastName":  "Hange",
+        "team":  "Air Force",
+        "weight":  175,
+        "height":  70,
+        "jersey":  36,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Kapolei",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.3340079,
+        "homeLongitude":  -158.0778491,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295015",
+        "firstName":  "Luke",
+        "lastName":  "Rauh",
+        "team":  "Air Force",
+        "weight":  210,
+        "height":  72,
+        "jersey":  37,
+        "year":  2,
+        "position":  "FB",
+        "homeCity":  "Enid",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3967623,
+        "homeLongitude":  -97.8791341,
+        "homeCountyFIPS":  "40047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295016",
+        "firstName":  "Harry",
+        "lastName":  "Caskey",
+        "team":  "Air Force",
+        "weight":  240,
+        "height":  74,
+        "jersey":  38,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Ogallala",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1248328,
+        "homeLongitude":  -101.7189583,
+        "homeCountyFIPS":  "31101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295017",
+        "firstName":  "Brodie",
+        "lastName":  "Mitchell",
+        "team":  "Air Force",
+        "weight":  205,
+        "height":  73,
+        "jersey":  39,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Portland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.8768086,
+        "homeLongitude":  -97.3233874,
+        "homeCountyFIPS":  "48409",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295018",
+        "firstName":  "Travis",
+        "lastName":  "Wood",
+        "team":  "Air Force",
+        "weight":  225,
+        "height":  70,
+        "jersey":  43,
+        "year":  2,
+        "position":  "FB",
+        "homeCity":  "Rancho Santa Margarita",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6408845,
+        "homeLongitude":  -117.6029341,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295019",
+        "firstName":  "Omari",
+        "lastName":  "Elias",
+        "team":  "Air Force",
+        "weight":  205,
+        "height":  69,
+        "jersey":  45,
+        "year":  2,
+        "position":  "FB",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295020",
+        "firstName":  "Jake",
+        "lastName":  "Kepler",
+        "team":  "Air Force",
+        "weight":  230,
+        "height":  74,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Springfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7990175,
+        "homeLongitude":  -89.6439575,
+        "homeCountyFIPS":  "17167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295021",
+        "firstName":  "Antonio",
+        "lastName":  "Menard",
+        "team":  "Air Force",
+        "weight":  230,
+        "height":  73,
+        "jersey":  48,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Lakeville",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.650051,
+        "homeLongitude":  -93.2432791,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295022",
+        "firstName":  "Kade",
+        "lastName":  "Steadman",
+        "team":  "Air Force",
+        "weight":  265,
+        "height":  74,
+        "jersey":  49,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295023",
+        "firstName":  "Grady",
+        "lastName":  "Forsythe",
+        "team":  "Air Force",
+        "weight":  235,
+        "height":  76,
+        "jersey":  50,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Conifer",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5233424,
+        "homeLongitude":  -105.3054994,
+        "homeCountyFIPS":  "08059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295024",
+        "firstName":  "Laird",
+        "lastName":  "Hanson-Felter",
+        "team":  "Air Force",
+        "weight":  260,
+        "height":  75,
+        "jersey":  51,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Prosper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2385763,
+        "homeLongitude":  -96.7866058,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295025",
+        "firstName":  "Justus",
+        "lastName":  "Perales",
+        "team":  "Air Force",
+        "weight":  280,
+        "height":  74,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "El Paso",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7754152,
+        "homeLongitude":  -106.4646348,
+        "homeCountyFIPS":  "48141",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295026",
+        "firstName":  "Trace",
+        "lastName":  "Williams-Mitchel",
+        "team":  "Air Force",
+        "weight":  285,
+        "height":  75,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Denver",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7392364,
+        "homeLongitude":  -104.9848623,
+        "homeCountyFIPS":  "08031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295027",
+        "firstName":  "Chaz",
+        "lastName":  "Barnett",
+        "team":  "Air Force",
+        "weight":  260,
+        "height":  75,
+        "jersey":  59,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Highlands Ranch",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5538771,
+        "homeLongitude":  -104.9694264,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295028",
+        "firstName":  "Nolan",
+        "lastName":  "Byers",
+        "team":  "Air Force",
+        "weight":  320,
+        "height":  73,
+        "jersey":  59,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Madisonville",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4043607,
+        "homeLongitude":  -90.1570232,
+        "homeCountyFIPS":  "21107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295029",
+        "firstName":  "Jack",
+        "lastName":  "Franklin",
+        "team":  "Air Force",
+        "weight":  240,
+        "height":  76,
+        "jersey":  60,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295030",
+        "firstName":  "Jonny",
+        "lastName":  "Brambila",
+        "team":  "Air Force",
+        "weight":  300,
+        "height":  75,
+        "jersey":  61,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Murray",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6667841,
+        "homeLongitude":  -111.888417,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295031",
+        "firstName":  "Eli",
+        "lastName":  "Campbell",
+        "team":  "Air Force",
+        "weight":  310,
+        "height":  74,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Princeton",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.366328,
+        "homeLongitude":  -81.1026607,
+        "homeCountyFIPS":  "54055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295032",
+        "firstName":  "Caden",
+        "lastName":  "Romo",
+        "team":  "Air Force",
+        "weight":  245,
+        "height":  75,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Wimberley",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9976807,
+        "homeLongitude":  -98.0987896,
+        "homeCountyFIPS":  "48209",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295033",
+        "firstName":  "Ben",
+        "lastName":  "Rosa",
+        "team":  "Air Force",
+        "weight":  270,
+        "height":  75,
+        "jersey":  68,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295034",
+        "firstName":  "Johnique",
+        "lastName":  "Thomas",
+        "team":  "Air Force",
+        "weight":  295,
+        "height":  72,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Littig",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295035",
+        "firstName":  "Marcus",
+        "lastName":  "Roser",
+        "team":  "Air Force",
+        "weight":  280,
+        "height":  74,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295036",
+        "firstName":  "Bennett",
+        "lastName":  "Williams",
+        "team":  "Air Force",
+        "weight":  285,
+        "height":  74,
+        "jersey":  71,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Princeton",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.368092,
+        "homeLongitude":  -89.4648145,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295037",
+        "firstName":  "Brody",
+        "lastName":  "Smith",
+        "team":  "Air Force",
+        "weight":  290,
+        "height":  75,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Jefferson City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.577359,
+        "homeLongitude":  -92.1724265,
+        "homeCountyFIPS":  "29051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295038",
+        "firstName":  "Peyton",
+        "lastName":  "Knoebel",
+        "team":  "Air Force",
+        "weight":  300,
+        "height":  76,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Arvada",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8211225,
+        "homeLongitude":  -105.22074299044587,
+        "homeCountyFIPS":  "08059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295039",
+        "firstName":  "Anthony",
+        "lastName":  "Miller",
+        "team":  "Air Force",
+        "weight":  305,
+        "height":  76,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Uniontown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1306251,
+        "homeLongitude":  -80.9917631,
+        "homeCountyFIPS":  "39013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295040",
+        "firstName":  "Brody",
+        "lastName":  "Guinn",
+        "team":  "Air Force",
+        "weight":  195,
+        "height":  74,
+        "jersey":  83,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Murrieta",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.577752399999994,
+        "homeLongitude":  -117.18845420205307,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295041",
+        "firstName":  "Samuel",
+        "lastName":  "Rhoades V",
+        "team":  "Air Force",
+        "weight":  240,
+        "height":  75,
+        "jersey":  89,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295042",
+        "firstName":  "Kaden",
+        "lastName":  "Freeman",
+        "team":  "Air Force",
+        "weight":  240,
+        "height":  76,
+        "jersey":  90,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295043",
+        "firstName":  "Jalen",
+        "lastName":  "Davis",
+        "team":  "Air Force",
+        "weight":  220,
+        "height":  75,
+        "jersey":  94,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Prosper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2385763,
+        "homeLongitude":  -96.7866058,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295044",
+        "firstName":  "DeSean",
+        "lastName":  "Davis",
+        "team":  "Air Force",
+        "weight":  225,
+        "height":  75,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Prosper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2385763,
+        "homeLongitude":  -96.7866058,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306440",
+        "firstName":  "Evan",
+        "lastName":  "Medders",
+        "team":  "Air Force",
+        "weight":  200,
+        "height":  72,
+        "jersey":  6,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306441",
+        "firstName":  "RJ",
+        "lastName":  "Reedus",
+        "team":  "Air Force",
+        "weight":  175,
+        "height":  73,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306442",
+        "firstName":  "Jordan",
+        "lastName":  "Elie-Stuart",
+        "team":  "Air Force",
+        "weight":  185,
+        "height":  73,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5309671",
+        "firstName":  "Alexander",
+        "lastName":  "Perez",
+        "team":  "Air Force",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  2025,
+        "position":  null,
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,10 +1,11 @@
-﻿import re
+import re
 from pathlib import Path
 
 p = Path("engine.py")
 src = p.read_text(encoding="utf-8")
 
 changed = False
+
 
 def sub_once(pattern, repl, flags=re.DOTALL):
     global src, changed
@@ -13,6 +14,7 @@ def sub_once(pattern, repl, flags=re.DOTALL):
         src = new
         changed = True
     return n
+
 
 # 1) Empty-board safety: return a headered DF instead of raw empty
 sub_once(
@@ -23,14 +25,14 @@ sub_once(
             "Prop","Player","Pos","Team","Opp","Projection","Threshold",
             "Edge","Team Total","Spread","Source",
         ])
-    \n"""
+    \n""",
 )
 
 # 2) Menu JSON BOM-tolerant read + friendly error if object (wrong capture)
 # Replace any json.loads(p.read_text(...)) in _load_menu JSON branch
 sub_once(
     r"data\s*=\s*json\.loads\(\s*p\.read_text\(.*?\)\s*\)",
-    r"data = json.loads(p.read_text(encoding='utf-8-sig').lstrip('\\ufeff'))"
+    r"data = json.loads(p.read_text(encoding='utf-8-sig').lstrip('\\ufeff'))",
 )
 
 # Insert object guard after the data= line (only if not present)
@@ -39,7 +41,9 @@ if "Menu JSON must be a list of items; got an object" not in src:
         r"(if\s+p\.suffix\.lower\(\)\s*==\s*\"\.json\":\s*\n\s*data\s*=\s*json\.loads\(.*?\)\s*\n)",
         r"""\\1        if isinstance(data, dict):
             raise SystemExit("Menu JSON must be a list of items; got an object. You likely captured a non-offers JSON.")\n""",
-        src, count=1, flags=re.DOTALL
+        src,
+        count=1,
+        flags=re.DOTALL,
     )
     changed = True
 
@@ -54,7 +58,7 @@ sub_once(
     cols = [c for c in cols if c in board.columns]
     if cols:
         board = board[cols + [c for c in board.columns if c not in cols]]
-    board.to_csv(out_path, index=False)"""
+    board.to_csv(out_path, index=False)""",
 )
 
 # 4) Sort: push NaNs last (more deterministic)

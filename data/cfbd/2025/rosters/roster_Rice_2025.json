@@ -1,0 +1,2142 @@
+﻿[
+    {
+        "id":  "4430651",
+        "firstName":  "Omari",
+        "lastName":  "Porter",
+        "team":  "Rice",
+        "weight":  198,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Auburn",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6550905,
+        "homeLongitude":  -85.50364346309962,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+                           "118923"
+                       ]
+    },
+    {
+        "id":  "4433937",
+        "firstName":  "Plae",
+        "lastName":  "Wyatt",
+        "team":  "Rice",
+        "weight":  211,
+        "height":  72,
+        "jersey":  41,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Mckinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "119964"
+                       ]
+    },
+    {
+        "id":  "4682741",
+        "firstName":  "Blake",
+        "lastName":  "Boenisch",
+        "team":  "Rice",
+        "weight":  341,
+        "height":  75,
+        "jersey":  75,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Needville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.3974305,
+        "homeLongitude":  -95.8380978,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "117877"
+                       ]
+    },
+    {
+        "id":  "4682996",
+        "firstName":  "Sam",
+        "lastName":  "Carrell",
+        "team":  "Rice",
+        "weight":  271,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Albuquerque",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0841034,
+        "homeLongitude":  -106.6509851,
+        "homeCountyFIPS":  "35001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683122",
+        "firstName":  "Elroyal",
+        "lastName":  "Morris III",
+        "team":  "Rice",
+        "weight":  292,
+        "height":  75,
+        "jersey":  30,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "117616"
+                       ]
+    },
+    {
+        "id":  "4683531",
+        "firstName":  "Aaron",
+        "lastName":  "Turner",
+        "team":  "Rice",
+        "weight":  184,
+        "height":  68,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Ellicott",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684975",
+        "firstName":  "Max",
+        "lastName":  "Balthazar",
+        "team":  "Rice",
+        "weight":  201,
+        "height":  71,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "117202"
+                       ]
+    },
+    {
+        "id":  "4686633",
+        "firstName":  "Andrew",
+        "lastName":  "Awe",
+        "team":  "Rice",
+        "weight":  230,
+        "height":  74,
+        "jersey":  0,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4688757",
+        "firstName":  "Tyson",
+        "lastName":  "Thompson",
+        "team":  "Rice",
+        "weight":  185,
+        "height":  69,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690877",
+        "firstName":  "Tony",
+        "lastName":  "Anyanwu",
+        "team":  "Rice",
+        "weight":  249,
+        "height":  74,
+        "jersey":  26,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Rowlett",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9029017,
+        "homeLongitude":  -96.56388,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4691725",
+        "firstName":  "David",
+        "lastName":  "Stickle",
+        "team":  "Rice",
+        "weight":  292,
+        "height":  76,
+        "jersey":  64,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Pace",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.607689,
+        "homeLongitude":  -81.9307201,
+        "homeCountyFIPS":  "12107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4692042",
+        "firstName":  "Chase",
+        "lastName":  "Allen",
+        "team":  "Rice",
+        "weight":  216,
+        "height":  73,
+        "jersey":  82,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Colleyville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8809603,
+        "homeLongitude":  -97.155012,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4693395",
+        "firstName":  "Peyton",
+        "lastName":  "Stevenson",
+        "team":  "Rice",
+        "weight":  200,
+        "height":  74,
+        "jersey":  9,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Demopolis",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5178284,
+        "homeLongitude":  -87.8368201,
+        "homeCountyFIPS":  "01091",
+        "recruitIds":  [
+                           "117368"
+                       ]
+    },
+    {
+        "id":  "4697736",
+        "firstName":  "Khary",
+        "lastName":  "Crump",
+        "team":  "Rice",
+        "weight":  172,
+        "height":  72,
+        "jersey":  12,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698883",
+        "firstName":  "John",
+        "lastName":  "Long",
+        "team":  "Rice",
+        "weight":  329,
+        "height":  76,
+        "jersey":  76,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Kempner",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "117609"
+                       ]
+    },
+    {
+        "id":  "4702900",
+        "firstName":  "Demone",
+        "lastName":  "Green",
+        "team":  "Rice",
+        "weight":  247,
+        "height":  73,
+        "jersey":  45,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "115342"
+                       ]
+    },
+    {
+        "id":  "4709685",
+        "firstName":  "Marcus",
+        "lastName":  "Williams",
+        "team":  "Rice",
+        "weight":  198,
+        "height":  71,
+        "jersey":  4,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Helena",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2937354,
+        "homeLongitude":  -86.93437519805573,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4834814",
+        "firstName":  "Chibby",
+        "lastName":  "Nwajuaku",
+        "team":  "Rice",
+        "weight":  239,
+        "height":  74,
+        "jersey":  16,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "115316"
+                       ]
+    },
+    {
+        "id":  "4862220",
+        "firstName":  "Alex",
+        "lastName":  "Bacchetta",
+        "team":  "Rice",
+        "weight":  230,
+        "height":  74,
+        "jersey":  91,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "115315"
+                       ]
+    },
+    {
+        "id":  "4869321",
+        "firstName":  "AJ",
+        "lastName":  "Padgett",
+        "team":  "Rice",
+        "weight":  241,
+        "height":  75,
+        "jersey":  12,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "115267"
+                       ]
+    },
+    {
+        "id":  "4869581",
+        "firstName":  "Braylen",
+        "lastName":  "Walker",
+        "team":  "Rice",
+        "weight":  172,
+        "height":  70,
+        "jersey":  81,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Sulphur",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2365943,
+        "homeLongitude":  -93.3773783,
+        "homeCountyFIPS":  "40099",
+        "recruitIds":  [
+                           "115689"
+                       ]
+    },
+    {
+        "id":  "4875320",
+        "firstName":  "David",
+        "lastName":  "Kasemervisz",
+        "team":  "Rice",
+        "weight":  210,
+        "height":  73,
+        "jersey":  80,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Sugar Land",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6196787,
+        "homeLongitude":  -95.6349463,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878200",
+        "firstName":  "Ejike",
+        "lastName":  "Adele",
+        "team":  "Rice",
+        "weight":  280,
+        "height":  74,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879520",
+        "firstName":  "Matthew",
+        "lastName":  "Aribisala",
+        "team":  "Rice",
+        "weight":  300,
+        "height":  74,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Cedar Hill",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5888072,
+        "homeLongitude":  -96.9553675,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879565",
+        "firstName":  "Jack",
+        "lastName":  "Kane",
+        "team":  "Rice",
+        "weight":  181,
+        "height":  72,
+        "jersey":  27,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879917",
+        "firstName":  "Shepherd",
+        "lastName":  "Bowling",
+        "team":  "Rice",
+        "weight":  212,
+        "height":  72,
+        "jersey":  38,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4883131",
+        "firstName":  "Sean",
+        "lastName":  "Sullivan",
+        "team":  "Rice",
+        "weight":  309,
+        "height":  77,
+        "jersey":  60,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Westborough",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2694308,
+        "homeLongitude":  -71.6129907,
+        "homeCountyFIPS":  "25027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890603",
+        "firstName":  "Michael",
+        "lastName":  "Daley",
+        "team":  "Rice",
+        "weight":  237,
+        "height":  74,
+        "jersey":  1,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Alpine",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4532834,
+        "homeLongitude":  -111.7779865,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917087",
+        "firstName":  "Daveon",
+        "lastName":  "Hook",
+        "team":  "Rice",
+        "weight":  184,
+        "height":  71,
+        "jersey":  29,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Cibolo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5707831,
+        "homeLongitude":  -98.2330927,
+        "homeCountyFIPS":  "48187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917364",
+        "firstName":  "Brad",
+        "lastName":  "Baur",
+        "team":  "Rice",
+        "weight":  272,
+        "height":  78,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Rocklin",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7907339,
+        "homeLongitude":  -121.2357828,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4986096",
+        "firstName":  "Chase",
+        "lastName":  "Jenkins",
+        "team":  "Rice",
+        "weight":  191,
+        "height":  72,
+        "jersey":  4,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "113002"
+                       ]
+    },
+    {
+        "id":  "5041973",
+        "firstName":  "Peyton",
+        "lastName":  "Farmer",
+        "team":  "Rice",
+        "weight":  294,
+        "height":  78,
+        "jersey":  58,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Fresno",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5388465,
+        "homeLongitude":  -95.4474414,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "112965"
+                       ]
+    },
+    {
+        "id":  "5041974",
+        "firstName":  "Luke",
+        "lastName":  "Needham",
+        "team":  "Rice",
+        "weight":  305,
+        "height":  77,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Germantown",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0867577,
+        "homeLongitude":  -89.8100858,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+                           "113169"
+                       ]
+    },
+    {
+        "id":  "5054105",
+        "firstName":  "Patrick",
+        "lastName":  "Valent",
+        "team":  "Rice",
+        "weight":  325,
+        "height":  75,
+        "jersey":  50,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Warren",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.237557,
+        "homeLongitude":  -80.818417,
+        "homeCountyFIPS":  "39155",
+        "recruitIds":  [
+                           "113473"
+                       ]
+    },
+    {
+        "id":  "5070555",
+        "firstName":  "Jamarion",
+        "lastName":  "Clark",
+        "team":  "Rice",
+        "weight":  176,
+        "height":  73,
+        "jersey":  21,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Temple",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.098207,
+        "homeLongitude":  -97.3427847,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+                           "113064"
+                       ]
+    },
+    {
+        "id":  "5077637",
+        "firstName":  "James",
+        "lastName":  "Falk",
+        "team":  "Rice",
+        "weight":  252,
+        "height":  78,
+        "jersey":  86,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Springfield",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9306677,
+        "homeLongitude":  -75.3201879,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+                           "113503"
+                       ]
+    },
+    {
+        "id":  "5082171",
+        "firstName":  "Moh",
+        "lastName":  "Bility",
+        "team":  "Rice",
+        "weight":  184,
+        "height":  72,
+        "jersey":  10,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "115599"
+                       ]
+    },
+    {
+        "id":  "5082270",
+        "firstName":  "Christian",
+        "lastName":  "Edgar",
+        "team":  "Rice",
+        "weight":  182,
+        "height":  74,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082271",
+        "firstName":  "Quinton",
+        "lastName":  "Jackson",
+        "team":  "Rice",
+        "weight":  160,
+        "height":  67,
+        "jersey":  10,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "115541"
+                       ]
+    },
+    {
+        "id":  "5082273",
+        "firstName":  "Ryan",
+        "lastName":  "Guillo",
+        "team":  "Rice",
+        "weight":  201,
+        "height":  71,
+        "jersey":  22,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082274",
+        "firstName":  "Jeremiah",
+        "lastName":  "Williams",
+        "team":  "Rice",
+        "weight":  186,
+        "height":  70,
+        "jersey":  19,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "117591"
+                       ]
+    },
+    {
+        "id":  "5082275",
+        "firstName":  "Enock",
+        "lastName":  "Gota",
+        "team":  "Rice",
+        "weight":  199,
+        "height":  72,
+        "jersey":  28,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082277",
+        "firstName":  "Micah",
+        "lastName":  "Barnett",
+        "team":  "Rice",
+        "weight":  234,
+        "height":  74,
+        "jersey":  49,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Dickinson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4607876,
+        "homeLongitude":  -95.0513173,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082280",
+        "firstName":  "Trace",
+        "lastName":  "Norfleet",
+        "team":  "Rice",
+        "weight":  276,
+        "height":  74,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lewisville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.046233,
+        "homeLongitude":  -96.994174,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082282",
+        "firstName":  "Weston",
+        "lastName":  "Kropp",
+        "team":  "Rice",
+        "weight":  320,
+        "height":  76,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Biloxi",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.374673,
+        "homeLongitude":  -88.84594333482862,
+        "homeCountyFIPS":  "28047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082283",
+        "firstName":  "Alex",
+        "lastName":  "Scherle",
+        "team":  "Rice",
+        "weight":  234,
+        "height":  76,
+        "jersey":  82,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Rochester Hills",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6583661,
+        "homeLongitude":  -83.1499322,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083600",
+        "firstName":  "Blaise",
+        "lastName":  "Tita",
+        "team":  "Rice",
+        "weight":  220,
+        "height":  74,
+        "jersey":  25,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085343",
+        "firstName":  "Joseph",
+        "lastName":  "Mutombo",
+        "team":  "Rice",
+        "weight":  257,
+        "height":  77,
+        "jersey":  8,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "112499"
+                       ]
+    },
+    {
+        "id":  "5091818",
+        "firstName":  "Beau",
+        "lastName":  "Barton",
+        "team":  "Rice",
+        "weight":  195,
+        "height":  74,
+        "jersey":  54,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Van",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5249976,
+        "homeLongitude":  -95.6376281,
+        "homeCountyFIPS":  "48467",
+        "recruitIds":  [
+                           "113320"
+                       ]
+    },
+    {
+        "id":  "5091819",
+        "firstName":  "Nate",
+        "lastName":  "Bledsoe",
+        "team":  "Rice",
+        "weight":  310,
+        "height":  76,
+        "jersey":  56,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Collierville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.042036,
+        "homeLongitude":  -89.6645266,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+                           "113105"
+                       ]
+    },
+    {
+        "id":  "5095218",
+        "firstName":  "Ryan",
+        "lastName":  "Butler",
+        "team":  "Rice",
+        "weight":  225,
+        "height":  71,
+        "jersey":  9,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Plainfield",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6337136,
+        "homeLongitude":  -74.4073737,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5103798",
+        "firstName":  "Daelen",
+        "lastName":  "Alexander",
+        "team":  "Rice",
+        "weight":  215,
+        "height":  70,
+        "jersey":  20,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Pflugerville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4393696,
+        "homeLongitude":  -97.6200043,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "113112"
+                       ]
+    },
+    {
+        "id":  "5125157",
+        "firstName":  "Owen",
+        "lastName":  "Carter",
+        "team":  "Rice",
+        "weight":  204,
+        "height":  74,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "110696"
+                       ]
+    },
+    {
+        "id":  "5125902",
+        "firstName":  "Wyatt",
+        "lastName":  "Freeman",
+        "team":  "Rice",
+        "weight":  201,
+        "height":  70,
+        "jersey":  48,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Bakersfield",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3738712,
+        "homeLongitude":  -119.0194639,
+        "homeCountyFIPS":  "06029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141792",
+        "firstName":  "Kaleb",
+        "lastName":  "Blanton",
+        "team":  "Rice",
+        "weight":  218,
+        "height":  73,
+        "jersey":  34,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Manvel",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4664706,
+        "homeLongitude":  -95.355714,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147230",
+        "firstName":  "LaVonte",
+        "lastName":  "Johnson",
+        "team":  "Rice",
+        "weight":  187,
+        "height":  74,
+        "jersey":  28,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147869",
+        "firstName":  "Luke",
+        "lastName":  "Miller",
+        "team":  "Rice",
+        "weight":  294,
+        "height":  77,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Round Rock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.508235,
+        "homeLongitude":  -97.6788934,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+                           "110590"
+                       ]
+    },
+    {
+        "id":  "5148281",
+        "firstName":  "Rhys",
+        "lastName":  "Phillips",
+        "team":  "Rice",
+        "weight":  233,
+        "height":  74,
+        "jersey":  25,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "110894"
+                       ]
+    },
+    {
+        "id":  "5148360",
+        "firstName":  "Ephraim",
+        "lastName":  "Dotson",
+        "team":  "Rice",
+        "weight":  181,
+        "height":  70,
+        "jersey":  14,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "110945"
+                       ]
+    },
+    {
+        "id":  "5149494",
+        "firstName":  "Bailey",
+        "lastName":  "Fletcher",
+        "team":  "Rice",
+        "weight":  180,
+        "height":  71,
+        "jersey":  20,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+                           "110563"
+                       ]
+    },
+    {
+        "id":  "5151063",
+        "firstName":  "Carson",
+        "lastName":  "Morgan",
+        "team":  "Rice",
+        "weight":  212,
+        "height":  72,
+        "jersey":  30,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Bentonville",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3728538,
+        "homeLongitude":  -94.2088172,
+        "homeCountyFIPS":  "05007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151274",
+        "firstName":  "Drayden",
+        "lastName":  "Dickmann",
+        "team":  "Rice",
+        "weight":  181,
+        "height":  71,
+        "jersey":  6,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Georgetown",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.671598,
+        "homeLongitude":  -97.65500660120435,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+                           "112627"
+                       ]
+    },
+    {
+        "id":  "5151276",
+        "firstName":  "Landon",
+        "lastName":  "Ransom-Goelz",
+        "team":  "Rice",
+        "weight":  177,
+        "height":  72,
+        "jersey":  17,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Trophy Club",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.00367,
+        "homeLongitude":  -97.20303354151261,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "113293"
+                       ]
+    },
+    {
+        "id":  "5151278",
+        "firstName":  "JaBari",
+        "lastName":  "Ellison",
+        "team":  "Rice",
+        "weight":  179,
+        "height":  71,
+        "jersey":  24,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Dickinson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4607876,
+        "homeLongitude":  -95.0513173,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151279",
+        "firstName":  "Cooper",
+        "lastName":  "King",
+        "team":  "Rice",
+        "weight":  214,
+        "height":  70,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Stratford",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3361403,
+        "homeLongitude":  -102.0721191,
+        "homeCountyFIPS":  "48421",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151280",
+        "firstName":  "Chris",
+        "lastName":  "Bruce",
+        "team":  "Rice",
+        "weight":  195,
+        "height":  75,
+        "jersey":  43,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Buda",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.082475,
+        "homeLongitude":  -97.8417144,
+        "homeCountyFIPS":  "48209",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151282",
+        "firstName":  "Ethan",
+        "lastName":  "Brougham",
+        "team":  "Rice",
+        "weight":  238,
+        "height":  74,
+        "jersey":  51,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Dana Point",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4669721,
+        "homeLongitude":  -117.6981075,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151283",
+        "firstName":  "Netane",
+        "lastName":  "Fehoko",
+        "team":  "Rice",
+        "weight":  295,
+        "height":  72,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Inglewood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562003,
+        "homeLongitude":  -118.353132,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151284",
+        "firstName":  "Ty",
+        "lastName":  "Morris",
+        "team":  "Rice",
+        "weight":  229,
+        "height":  74,
+        "jersey":  3,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151285",
+        "firstName":  "Aquantis",
+        "lastName":  "Clemmons",
+        "team":  "Rice",
+        "weight":  281,
+        "height":  70,
+        "jersey":  57,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151288",
+        "firstName":  "Christopher",
+        "lastName":  "Clark-Jolivet",
+        "team":  "Rice",
+        "weight":  298,
+        "height":  73,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "113380"
+                       ]
+    },
+    {
+        "id":  "5151406",
+        "firstName":  "Artis",
+        "lastName":  "Cole",
+        "team":  "Rice",
+        "weight":  194,
+        "height":  72,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Benton",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.308087,
+        "homeLongitude":  -86.8175307683269,
+        "homeCountyFIPS":  "01085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156350",
+        "firstName":  "Cole",
+        "lastName":  "Morgan",
+        "team":  "Rice",
+        "weight":  288,
+        "height":  76,
+        "jersey":  52,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Chester",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7842667,
+        "homeLongitude":  -74.6968284,
+        "homeCountyFIPS":  "34027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5183245",
+        "firstName":  "Trei",
+        "lastName":  "Kibbles",
+        "team":  "Rice",
+        "weight":  175,
+        "height":  67,
+        "jersey":  34,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Silsbee",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3490978,
+        "homeLongitude":  -94.1779626,
+        "homeCountyFIPS":  "48199",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5184466",
+        "firstName":  "Semaj",
+        "lastName":  "Pierre",
+        "team":  "Rice",
+        "weight":  168,
+        "height":  68,
+        "jersey":  29,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "108410"
+                       ]
+    },
+    {
+        "id":  "5197378",
+        "firstName":  "Cade",
+        "lastName":  "McMillan",
+        "team":  "Rice",
+        "weight":  173,
+        "height":  70,
+        "jersey":  46,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207792",
+        "firstName":  "Erben",
+        "lastName":  "Birkhoff",
+        "team":  "Rice",
+        "weight":  317,
+        "height":  75,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "108411"
+                       ]
+    },
+    {
+        "id":  "5207847",
+        "firstName":  "Ahran",
+        "lastName":  "Ogbor",
+        "team":  "Rice",
+        "weight":  209,
+        "height":  70,
+        "jersey":  36,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207925",
+        "firstName":  "Tyvonn",
+        "lastName":  "Byars",
+        "team":  "Rice",
+        "weight":  214,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Montgomery",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3882613,
+        "homeLongitude":  -95.6963355,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "107291"
+                       ]
+    },
+    {
+        "id":  "5207930",
+        "firstName":  "DAndre",
+        "lastName":  "Hardeman Jr.",
+        "team":  "Rice",
+        "weight":  200,
+        "height":  68,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214459",
+        "firstName":  "Colter",
+        "lastName":  "Alberding",
+        "team":  "Rice",
+        "weight":  320,
+        "height":  76,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Allen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1031744,
+        "homeLongitude":  -96.6705503,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "107276"
+                       ]
+    },
+    {
+        "id":  "5216794",
+        "firstName":  "Ty",
+        "lastName":  "Thames",
+        "team":  "Rice",
+        "weight":  214,
+        "height":  75,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Wimberley",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9976807,
+        "homeLongitude":  -98.0987896,
+        "homeCountyFIPS":  "48209",
+        "recruitIds":  [
+                           "107694"
+                       ]
+    },
+    {
+        "id":  "5216906",
+        "firstName":  "Robert",
+        "lastName":  "Rooks",
+        "team":  "Rice",
+        "weight":  264,
+        "height":  73,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Petaluma",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.270022,
+        "homeLongitude":  -122.60612241304348,
+        "homeCountyFIPS":  "06097",
+        "recruitIds":  [
+                           "108537"
+                       ]
+    },
+    {
+        "id":  "5218377",
+        "firstName":  "Michael",
+        "lastName":  "Amey III",
+        "team":  "Rice",
+        "weight":  205,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "108363"
+                       ]
+    },
+    {
+        "id":  "5219898",
+        "firstName":  "Drew",
+        "lastName":  "Devillier",
+        "team":  "Rice",
+        "weight":  228,
+        "height":  77,
+        "jersey":  5,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "110159"
+                       ]
+    },
+    {
+        "id":  "5219899",
+        "firstName":  "Larry",
+        "lastName":  "DeBose IV",
+        "team":  "Rice",
+        "weight":  156,
+        "height":  69,
+        "jersey":  24,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219901",
+        "firstName":  "Cullen",
+        "lastName":  "Witt",
+        "team":  "Rice",
+        "weight":  268,
+        "height":  74,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219902",
+        "firstName":  "Jackson",
+        "lastName":  "Ranucci",
+        "team":  "Rice",
+        "weight":  180,
+        "height":  71,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221569",
+        "firstName":  "Lucas",
+        "lastName":  "Scheerhorn",
+        "team":  "Rice",
+        "weight":  196,
+        "height":  72,
+        "jersey":  8,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222530",
+        "firstName":  "Keenan",
+        "lastName":  "Arcega-Whiteside",
+        "team":  "Rice",
+        "weight":  175,
+        "height":  76,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Spartanburg",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9498007,
+        "homeLongitude":  -81.9320157,
+        "homeCountyFIPS":  "45083",
+        "recruitIds":  [
+                           "107692"
+                       ]
+    },
+    {
+        "id":  "5222560",
+        "firstName":  "Cole",
+        "lastName":  "Principe",
+        "team":  "Rice",
+        "weight":  315,
+        "height":  76,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Brea",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9170444,
+        "homeLongitude":  -117.8888557,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "108645"
+                       ]
+    },
+    {
+        "id":  "5229445",
+        "firstName":  "CJ",
+        "lastName":  "Witten",
+        "team":  "Rice",
+        "weight":  218,
+        "height":  73,
+        "jersey":  55,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Westlake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.991226,
+        "homeLongitude":  -97.1943701,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "107856"
+                       ]
+    },
+    {
+        "id":  "5236325",
+        "firstName":  "Payton",
+        "lastName":  "Matthews",
+        "team":  "Rice",
+        "weight":  180,
+        "height":  71,
+        "jersey":  23,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+                           "108437"
+                       ]
+    },
+    {
+        "id":  "5239144",
+        "firstName":  "Devon",
+        "lastName":  "Oliver",
+        "team":  "Rice",
+        "weight":  294,
+        "height":  75,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Bossier City",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5369356,
+        "homeLongitude":  -93.6952689,
+        "homeCountyFIPS":  "22015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258437",
+        "firstName":  "Luca",
+        "lastName":  "Akirtava",
+        "team":  "Rice",
+        "weight":  267,
+        "height":  74,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "108654"
+                       ]
+    },
+    {
+        "id":  "5258483",
+        "firstName":  "Will",
+        "lastName":  "Swartz",
+        "team":  "Rice",
+        "weight":  250,
+        "height":  77,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Huffman",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0271626,
+        "homeLongitude":  -95.0857627,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "108000"
+                       ]
+    },
+    {
+        "id":  "5265442",
+        "firstName":  "Ian",
+        "lastName":  "Bothwell",
+        "team":  "Rice",
+        "weight":  325,
+        "height":  77,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265445",
+        "firstName":  "Jordan",
+        "lastName":  "Clark",
+        "team":  "Rice",
+        "weight":  185,
+        "height":  70,
+        "jersey":  31,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Manor",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3407629,
+        "homeLongitude":  -97.5569456,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265447",
+        "firstName":  "Patrick",
+        "lastName":  "Crayton Jr.",
+        "team":  "Rice",
+        "weight":  200,
+        "height":  72,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Lewisville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.046233,
+        "homeLongitude":  -96.994174,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265453",
+        "firstName":  "Colin",
+        "lastName":  "Leahey",
+        "team":  "Rice",
+        "weight":  189,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Magnolia",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2093794,
+        "homeLongitude":  -95.7507815,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265486",
+        "firstName":  "DeReyon",
+        "lastName":  "Jenkins",
+        "team":  "Rice",
+        "weight":  217,
+        "height":  76,
+        "jersey":  42,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Slidell",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2751945,
+        "homeLongitude":  -89.7811745,
+        "homeCountyFIPS":  "22103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265493",
+        "firstName":  "Justin",
+        "lastName":  "Michaelis",
+        "team":  "Rice",
+        "weight":  315,
+        "height":  76,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Park City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6460635,
+        "homeLongitude":  -111.4979741,
+        "homeCountyFIPS":  "49043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5269153",
+        "firstName":  "Braden",
+        "lastName":  "Bays",
+        "team":  "Rice",
+        "weight":  259,
+        "height":  75,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Boerne",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7946641,
+        "homeLongitude":  -98.7319703,
+        "homeCountyFIPS":  "48259",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296000",
+        "firstName":  "Jerrick",
+        "lastName":  "Harper",
+        "team":  "Rice",
+        "weight":  191,
+        "height":  72,
+        "jersey":  5,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Silsbee",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3490978,
+        "homeLongitude":  -94.1779626,
+        "homeCountyFIPS":  "48199",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296001",
+        "firstName":  "Jo",
+        "lastName":  "Chavez",
+        "team":  "Rice",
+        "weight":  190,
+        "height":  72,
+        "jersey":  6,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Folsom",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6779591,
+        "homeLongitude":  -121.1760583,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296003",
+        "firstName":  "Dillan",
+        "lastName":  "Botts",
+        "team":  "Rice",
+        "weight":  285,
+        "height":  73,
+        "jersey":  96,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5308213",
+        "firstName":  "D\u0027Andre",
+        "lastName":  "Hardemann",
+        "team":  "Rice",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  2025,
+        "position":  null,
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

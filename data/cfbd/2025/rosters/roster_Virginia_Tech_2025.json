@@ -1,0 +1,2262 @@
+﻿[
+    {
+        "id":  "4431547",
+        "firstName":  "Kelvin",
+        "lastName":  "Gilliam Jr.",
+        "team":  "Virginia Tech",
+        "weight":  295,
+        "height":  75,
+        "jersey":  22,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "115848"
+                       ]
+    },
+    {
+        "id":  "4565318",
+        "firstName":  "Terion",
+        "lastName":  "Stewart",
+        "team":  "Virginia Tech",
+        "weight":  222,
+        "height":  69,
+        "jersey":  8,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+                           "120595"
+                       ]
+    },
+    {
+        "id":  "4565696",
+        "firstName":  "Ben",
+        "lastName":  "Bell",
+        "team":  "Virginia Tech",
+        "weight":  235,
+        "height":  73,
+        "jersey":  33,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Cedar Park",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5217116,
+        "homeLongitude":  -97.827833,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+                           "120114"
+                       ]
+    },
+    {
+        "id":  "4567033",
+        "firstName":  "Donavon",
+        "lastName":  "Greene",
+        "team":  "Virginia Tech",
+        "weight":  196,
+        "height":  74,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Mount Airy",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.4993297,
+        "homeLongitude":  -80.6071609,
+        "homeCountyFIPS":  "37171",
+        "recruitIds":  [
+                           "122534"
+                       ]
+    },
+    {
+        "id":  "4567473",
+        "firstName":  "Immanuel",
+        "lastName":  "Hickman Sr.",
+        "team":  "Virginia Tech",
+        "weight":  307,
+        "height":  75,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Chesterfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3770935,
+        "homeLongitude":  -77.5058196,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4575861",
+        "firstName":  "Jaden",
+        "lastName":  "Muskrat",
+        "team":  "Virginia Tech",
+        "weight":  298,
+        "height":  75,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Bentonville",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3728538,
+        "homeLongitude":  -94.2088172,
+        "homeCountyFIPS":  "05007",
+        "recruitIds":  [
+                           "121361"
+                       ]
+    },
+    {
+        "id":  "4597250",
+        "firstName":  "Will",
+        "lastName":  "Johnson",
+        "team":  "Virginia Tech",
+        "weight":  231,
+        "height":  74,
+        "jersey":  53,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Leonardtown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2912431,
+        "homeLongitude":  -76.6357946,
+        "homeCountyFIPS":  "24037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4608922",
+        "firstName":  "Braydon",
+        "lastName":  "Bennett",
+        "team":  "Virginia Tech",
+        "weight":  205,
+        "height":  73,
+        "jersey":  24,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "120482"
+                       ]
+    },
+    {
+        "id":  "4678010",
+        "firstName":  "Kyron",
+        "lastName":  "Drones",
+        "team":  "Virginia Tech",
+        "weight":  235,
+        "height":  74,
+        "jersey":  1,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "116004"
+                       ]
+    },
+    {
+        "id":  "4683244",
+        "firstName":  "Tomas",
+        "lastName":  "Rimac",
+        "team":  "Virginia Tech",
+        "weight":  317,
+        "height":  78,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Brunswick",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2456819,
+        "homeLongitude":  -81.8275398,
+        "homeCountyFIPS":  "39103",
+        "recruitIds":  [
+                           "116518"
+                       ]
+    },
+    {
+        "id":  "4685316",
+        "firstName":  "Sherrod",
+        "lastName":  "Covil",
+        "team":  "Virginia Tech",
+        "weight":  195,
+        "height":  71,
+        "jersey":  7,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685366",
+        "firstName":  "Benji",
+        "lastName":  "Gosnell",
+        "team":  "Virginia Tech",
+        "weight":  254,
+        "height":  77,
+        "jersey":  82,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Meadows Of Dan",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113857"
+                       ]
+    },
+    {
+        "id":  "4685451",
+        "firstName":  "Brody",
+        "lastName":  "Meadows",
+        "team":  "Virginia Tech",
+        "weight":  332,
+        "height":  79,
+        "jersey":  77,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bluefield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2526133,
+        "homeLongitude":  -81.2713436,
+        "homeCountyFIPS":  "51185",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685521",
+        "firstName":  "Garret",
+        "lastName":  "Rangel",
+        "team":  "Virginia Tech",
+        "weight":  198,
+        "height":  74,
+        "jersey":  19,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "113963"
+                       ]
+    },
+    {
+        "id":  "4688759",
+        "firstName":  "Isaiah",
+        "lastName":  "Cash",
+        "team":  "Virginia Tech",
+        "weight":  193,
+        "height":  71,
+        "jersey":  18,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694500",
+        "firstName":  "James",
+        "lastName":  "Jennette",
+        "team":  "Virginia Tech",
+        "weight":  228,
+        "height":  76,
+        "jersey":  57,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Durham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.996653,
+        "homeLongitude":  -78.9018053,
+        "homeCountyFIPS":  "37063",
+        "recruitIds":  [
+                           "183237"
+                       ]
+    },
+    {
+        "id":  "4697495",
+        "firstName":  "Kyle",
+        "lastName":  "Lowe",
+        "team":  "Virginia Tech",
+        "weight":  199,
+        "height":  75,
+        "jersey":  38,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Midlothian",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5062673,
+        "homeLongitude":  -77.649268,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4700756",
+        "firstName":  "Jaden",
+        "lastName":  "Keller",
+        "team":  "Virginia Tech",
+        "weight":  235,
+        "height":  75,
+        "jersey":  24,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Bristol",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5945034,
+        "homeLongitude":  -82.1885212,
+        "homeCountyFIPS":  "47163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710774",
+        "firstName":  "Montavious",
+        "lastName":  "Cunningham",
+        "team":  "Virginia Tech",
+        "weight":  318,
+        "height":  76,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Athens",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9597677,
+        "homeLongitude":  -83.376398,
+        "homeCountyFIPS":  "13059",
+        "recruitIds":  [
+                           "117931"
+                       ]
+    },
+    {
+        "id":  "4726129",
+        "firstName":  "Harrison",
+        "lastName":  "Saint Germain",
+        "team":  "Virginia Tech",
+        "weight":  249,
+        "height":  76,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Centreville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8403909,
+        "homeLongitude":  -77.4288769,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4775257",
+        "firstName":  "Caleb",
+        "lastName":  "Brown",
+        "team":  "Virginia Tech",
+        "weight":  171,
+        "height":  73,
+        "jersey":  17,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Anniston",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.695381,
+        "homeLongitude":  -85.83984227882328,
+        "homeCountyFIPS":  "01015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837327",
+        "firstName":  "Christian",
+        "lastName":  "Ellis",
+        "team":  "Virginia Tech",
+        "weight":  202,
+        "height":  72,
+        "jersey":  8,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "114932"
+                       ]
+    },
+    {
+        "id":  "4840118",
+        "firstName":  "Tucker",
+        "lastName":  "Holloway",
+        "team":  "Virginia Tech",
+        "weight":  185,
+        "height":  74,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Andrews",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2017549,
+        "homeLongitude":  -83.8240667,
+        "homeCountyFIPS":  "37039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869319",
+        "firstName":  "Johnny",
+        "lastName":  "Garrett",
+        "team":  "Virginia Tech",
+        "weight":  318,
+        "height":  77,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Scituate",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1939754,
+        "homeLongitude":  -70.7697128,
+        "homeCountyFIPS":  "25023",
+        "recruitIds":  [
+                           "114882"
+                       ]
+    },
+    {
+        "id":  "4870232",
+        "firstName":  "Tyson",
+        "lastName":  "Flowers",
+        "team":  "Virginia Tech",
+        "weight":  204,
+        "height":  71,
+        "jersey":  11,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "114918"
+                       ]
+    },
+    {
+        "id":  "4870941",
+        "firstName":  "Cameron",
+        "lastName":  "Seldon",
+        "team":  "Virginia Tech",
+        "weight":  211,
+        "height":  73,
+        "jersey":  9,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Browns Store",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111383"
+                       ]
+    },
+    {
+        "id":  "4873443",
+        "firstName":  "Keyshawn",
+        "lastName":  "Burgos",
+        "team":  "Virginia Tech",
+        "weight":  260,
+        "height":  77,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Chesterfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3770935,
+        "homeLongitude":  -77.5058196,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873701",
+        "firstName":  "Isaiah",
+        "lastName":  "Brown-Murray",
+        "team":  "Virginia Tech",
+        "weight":  192,
+        "height":  69,
+        "jersey":  9,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "115058"
+                       ]
+    },
+    {
+        "id":  "4879270",
+        "firstName":  "Kody",
+        "lastName":  "Huisman",
+        "team":  "Virginia Tech",
+        "weight":  297,
+        "height":  76,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Pella",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4080534,
+        "homeLongitude":  -92.9163091,
+        "homeCountyFIPS":  "19125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880279",
+        "firstName":  "P.J.",
+        "lastName":  "Prioleau",
+        "team":  "Virginia Tech",
+        "weight":  182,
+        "height":  71,
+        "jersey":  20,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Radford",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.1317924,
+        "homeLongitude":  -80.5764477,
+        "homeCountyFIPS":  "51750",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880287",
+        "firstName":  "Nick",
+        "lastName":  "Veltsistas",
+        "team":  "Virginia Tech",
+        "weight":  202,
+        "height":  74,
+        "jersey":  95,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Fairfax",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8462236,
+        "homeLongitude":  -77.3063733,
+        "homeCountyFIPS":  "51600",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880893",
+        "firstName":  "John",
+        "lastName":  "Love",
+        "team":  "Virginia Tech",
+        "weight":  180,
+        "height":  71,
+        "jersey":  17,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Spartanburg",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9498007,
+        "homeLongitude":  -81.9320157,
+        "homeCountyFIPS":  "45083",
+        "recruitIds":  [
+                           "115428"
+                       ]
+    },
+    {
+        "id":  "4917119",
+        "firstName":  "Devin",
+        "lastName":  "Alves",
+        "team":  "Virginia Tech",
+        "weight":  195,
+        "height":  75,
+        "jersey":  81,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Melbourne",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0836269,
+        "homeLongitude":  -80.6081089,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917323",
+        "firstName":  "Elhadj",
+        "lastName":  "Fall",
+        "team":  "Virginia Tech",
+        "weight":  288,
+        "height":  75,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917372",
+        "firstName":  "Antwone",
+        "lastName":  "Santiago",
+        "team":  "Virginia Tech",
+        "weight":  227,
+        "height":  75,
+        "jersey":  26,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Meriden",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5381535,
+        "homeLongitude":  -72.8070435,
+        "homeCountyFIPS":  "09009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918417",
+        "firstName":  "Ayden",
+        "lastName":  "Greene",
+        "team":  "Virginia Tech",
+        "weight":  190,
+        "height":  74,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Knoxville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9603948,
+        "homeLongitude":  -83.9210261,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4920136",
+        "firstName":  "Aycen",
+        "lastName":  "Stevens",
+        "team":  "Virginia Tech",
+        "weight":  251,
+        "height":  77,
+        "jersey":  42,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4920153",
+        "firstName":  "William",
+        "lastName":  "Watson III",
+        "team":  "Virginia Tech",
+        "weight":  201,
+        "height":  71,
+        "jersey":  5,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Springfield",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1014831,
+        "homeLongitude":  -72.589811,
+        "homeCountyFIPS":  "25013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921118",
+        "firstName":  "Thomas",
+        "lastName":  "Williams",
+        "team":  "Virginia Tech",
+        "weight":  189,
+        "height":  71,
+        "jersey":  23,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921269",
+        "firstName":  "Kaleb",
+        "lastName":  "Spencer",
+        "team":  "Virginia Tech",
+        "weight":  221,
+        "height":  74,
+        "jersey":  3,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Gloucester",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.413752,
+        "homeLongitude":  -76.5255062,
+        "homeCountyFIPS":  "51073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921504",
+        "firstName":  "Dante",
+        "lastName":  "Lovett",
+        "team":  "Virginia Tech",
+        "weight":  200,
+        "height":  72,
+        "jersey":  1,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Landover",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9340002,
+        "homeLongitude":  -76.8966397,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "112126"
+                       ]
+    },
+    {
+        "id":  "4922987",
+        "firstName":  "Takye",
+        "lastName":  "Heath",
+        "team":  "Virginia Tech",
+        "weight":  163,
+        "height":  70,
+        "jersey":  2,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "112579"
+                       ]
+    },
+    {
+        "id":  "4923044",
+        "firstName":  "Jordan",
+        "lastName":  "Bass",
+        "team":  "Virginia Tech",
+        "weight":  205,
+        "height":  75,
+        "jersey":  6,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Hampton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0520315,
+        "homeLongitude":  -76.2856365,
+        "homeCountyFIPS":  "51650",
+        "recruitIds":  [
+                           "111445"
+                       ]
+    },
+    {
+        "id":  "4923059",
+        "firstName":  "Jeremiah",
+        "lastName":  "Coney",
+        "team":  "Virginia Tech",
+        "weight":  200,
+        "height":  72,
+        "jersey":  4,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "112734"
+                       ]
+    },
+    {
+        "id":  "4923269",
+        "firstName":  "Layth",
+        "lastName":  "Ghannam",
+        "team":  "Virginia Tech",
+        "weight":  302,
+        "height":  77,
+        "jersey":  56,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Charleston",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3505995,
+        "homeLongitude":  -81.6332812,
+        "homeCountyFIPS":  "54039",
+        "recruitIds":  [
+                           "111642"
+                       ]
+    },
+    {
+        "id":  "4954509",
+        "firstName":  "Caleb",
+        "lastName":  "Woodson",
+        "team":  "Virginia Tech",
+        "weight":  230,
+        "height":  75,
+        "jersey":  20,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Haymarket",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8121398,
+        "homeLongitude":  -77.6368038,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+                           "112163"
+                       ]
+    },
+    {
+        "id":  "4954511",
+        "firstName":  "Krystian",
+        "lastName":  "Williams",
+        "team":  "Virginia Tech",
+        "weight":  175,
+        "height":  73,
+        "jersey":  4,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5042882",
+        "firstName":  "Jason",
+        "lastName":  "Abbey",
+        "team":  "Virginia Tech",
+        "weight":  248,
+        "height":  75,
+        "jersey":  31,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "111991"
+                       ]
+    },
+    {
+        "id":  "5054079",
+        "firstName":  "Hannes",
+        "lastName":  "Hammer",
+        "team":  "Virginia Tech",
+        "weight":  313,
+        "height":  79,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Cologne",
+        "homeState":  null,
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "112256"
+                       ]
+    },
+    {
+        "id":  "5077204",
+        "firstName":  "Michael",
+        "lastName":  "Short",
+        "team":  "Virginia Tech",
+        "weight":  226,
+        "height":  75,
+        "jersey":  30,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "112596"
+                       ]
+    },
+    {
+        "id":  "5079290",
+        "firstName":  "Keylen",
+        "lastName":  "Adams",
+        "team":  "Virginia Tech",
+        "weight":  180,
+        "height":  74,
+        "jersey":  6,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "108920"
+                       ]
+    },
+    {
+        "id":  "5079293",
+        "firstName":  "Kyle",
+        "lastName":  "Altuner",
+        "team":  "Virginia Tech",
+        "weight":  296,
+        "height":  75,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Olney",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1532123,
+        "homeLongitude":  -77.0668408,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "109241"
+                       ]
+    },
+    {
+        "id":  "5079740",
+        "firstName":  "Gabe",
+        "lastName":  "Williams",
+        "team":  "Virginia Tech",
+        "weight":  205,
+        "height":  76,
+        "jersey":  12,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Bowie",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9429659,
+        "homeLongitude":  -76.731234,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "112105"
+                       ]
+    },
+    {
+        "id":  "5079766",
+        "firstName":  "Chanz",
+        "lastName":  "Wiggins",
+        "team":  "Virginia Tech",
+        "weight":  201,
+        "height":  75,
+        "jersey":  7,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "King George",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2681837,
+        "homeLongitude":  -77.1844222,
+        "homeCountyFIPS":  "51099",
+        "recruitIds":  [
+                           "109109"
+                       ]
+    },
+    {
+        "id":  "5081173",
+        "firstName":  "Tyler",
+        "lastName":  "Childress",
+        "team":  "Virginia Tech",
+        "weight":  196,
+        "height":  74,
+        "jersey":  27,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081176",
+        "firstName":  "Christian",
+        "lastName":  "Epling",
+        "team":  "Virginia Tech",
+        "weight":  219,
+        "height":  74,
+        "jersey":  96,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Hoschton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.096496,
+        "homeLongitude":  -83.7612839,
+        "homeCountyFIPS":  "13157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082172",
+        "firstName":  "Kemari",
+        "lastName":  "Copeland",
+        "team":  "Virginia Tech",
+        "weight":  283,
+        "height":  75,
+        "jersey":  13,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "118391"
+                       ]
+    },
+    {
+        "id":  "5082646",
+        "firstName":  "James",
+        "lastName":  "Djonkam",
+        "team":  "Virginia Tech",
+        "weight":  258,
+        "height":  74,
+        "jersey":  66,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Springfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7890522,
+        "homeLongitude":  -77.1870368,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091845",
+        "firstName":  "Zeke",
+        "lastName":  "Wimbush",
+        "team":  "Virginia Tech",
+        "weight":  246,
+        "height":  74,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+                           "113194"
+                       ]
+    },
+    {
+        "id":  "5092825",
+        "firstName":  "Arias",
+        "lastName":  "Nash",
+        "team":  "Virginia Tech",
+        "weight":  278,
+        "height":  72,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5100751",
+        "firstName":  "Cole",
+        "lastName":  "Reemsnyder",
+        "team":  "Virginia Tech",
+        "weight":  231,
+        "height":  78,
+        "jersey":  99,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "South Riding",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.918018,
+        "homeLongitude":  -77.517342,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110464",
+        "firstName":  "Gerard",
+        "lastName":  "Johnson",
+        "team":  "Virginia Tech",
+        "weight":  282,
+        "height":  76,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "112276"
+                       ]
+    },
+    {
+        "id":  "5126573",
+        "firstName":  "Tommy",
+        "lastName":  "Ricard",
+        "team":  "Virginia Tech",
+        "weight":  298,
+        "height":  76,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hudson",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.240056,
+        "homeLongitude":  -81.440667,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5127033",
+        "firstName":  "Emmett",
+        "lastName":  "Laws",
+        "team":  "Virginia Tech",
+        "weight":  293,
+        "height":  72,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Elkton",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6065073,
+        "homeLongitude":  -75.8330934,
+        "homeCountyFIPS":  "24015",
+        "recruitIds":  [
+                           "109215"
+                       ]
+    },
+    {
+        "id":  "5127727",
+        "firstName":  "Noah",
+        "lastName":  "Jenkins",
+        "team":  "Virginia Tech",
+        "weight":  205,
+        "height":  74,
+        "jersey":  19,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5138229",
+        "firstName":  "Deric",
+        "lastName":  "Dandy",
+        "team":  "Virginia Tech",
+        "weight":  256,
+        "height":  76,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Mount Airy",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.4993297,
+        "homeLongitude":  -80.6071609,
+        "homeCountyFIPS":  "37171",
+        "recruitIds":  [
+                           "109822"
+                       ]
+    },
+    {
+        "id":  "5138342",
+        "firstName":  "Joshua",
+        "lastName":  "Clarke",
+        "team":  "Virginia Tech",
+        "weight":  185,
+        "height":  74,
+        "jersey":  5,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Alexandria",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8051095,
+        "homeLongitude":  -77.0470229,
+        "homeCountyFIPS":  "51510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141412",
+        "firstName":  "Brett",
+        "lastName":  "Clatterbaugh",
+        "team":  "Virginia Tech",
+        "weight":  243,
+        "height":  74,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Culpeper",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4733823,
+        "homeLongitude":  -77.9961275,
+        "homeCountyFIPS":  "51047",
+        "recruitIds":  [
+                           "106797"
+                       ]
+    },
+    {
+        "id":  "5141601",
+        "firstName":  "Shamarius",
+        "lastName":  "Peterkin",
+        "team":  "Virginia Tech",
+        "weight":  174,
+        "height":  75,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Winston-Salem",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0998131,
+        "homeLongitude":  -80.2440518,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+                           "106523"
+                       ]
+    },
+    {
+        "id":  "5141631",
+        "firstName":  "Kelden",
+        "lastName":  "Ryan",
+        "team":  "Virginia Tech",
+        "weight":  195,
+        "height":  74,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "107265"
+                       ]
+    },
+    {
+        "id":  "5141702",
+        "firstName":  "Cameron",
+        "lastName":  "Sparks",
+        "team":  "Virginia Tech",
+        "weight":  211,
+        "height":  74,
+        "jersey":  21,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142238",
+        "firstName":  "Tyler",
+        "lastName":  "Mason",
+        "team":  "Virginia Tech",
+        "weight":  200,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Mount Airy",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.4993297,
+        "homeLongitude":  -80.6071609,
+        "homeCountyFIPS":  "37171",
+        "recruitIds":  [
+                           "109331"
+                       ]
+    },
+    {
+        "id":  "5146425",
+        "firstName":  "Quentin",
+        "lastName":  "Reddish",
+        "team":  "Virginia Tech",
+        "weight":  205,
+        "height":  75,
+        "jersey":  0,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "109138"
+                       ]
+    },
+    {
+        "id":  "5146772",
+        "firstName":  "Aidan",
+        "lastName":  "Lynch",
+        "team":  "Virginia Tech",
+        "weight":  310,
+        "height":  79,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Flanders",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8456549,
+        "homeLongitude":  -74.6948843,
+        "homeCountyFIPS":  "34027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146971",
+        "firstName":  "Andrew",
+        "lastName":  "Hanchuk",
+        "team":  "Virginia Tech",
+        "weight":  285,
+        "height":  77,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Berea",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3661614,
+        "homeLongitude":  -81.8543026,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "109990"
+                       ]
+    },
+    {
+        "id":  "5148660",
+        "firstName":  "Micah",
+        "lastName":  "Matthews",
+        "team":  "Virginia Tech",
+        "weight":  200,
+        "height":  74,
+        "jersey":  22,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bridgewater",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3820655,
+        "homeLongitude":  -78.9766975,
+        "homeCountyFIPS":  "51165",
+        "recruitIds":  [
+                           "106657"
+                       ]
+    },
+    {
+        "id":  "5150880",
+        "firstName":  "George",
+        "lastName":  "Ballance",
+        "team":  "Virginia Tech",
+        "weight":  229,
+        "height":  72,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154413",
+        "firstName":  "Isaiah",
+        "lastName":  "Spencer",
+        "team":  "Virginia Tech",
+        "weight":  196,
+        "height":  74,
+        "jersey":  14,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Flora",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5432591,
+        "homeLongitude":  -90.3094672,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+                           "112624"
+                       ]
+    },
+    {
+        "id":  "5155427",
+        "firstName":  "Jahzari",
+        "lastName":  "Priester",
+        "team":  "Virginia Tech",
+        "weight":  312,
+        "height":  77,
+        "jersey":  72,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161644",
+        "firstName":  "Brody",
+        "lastName":  "Jones",
+        "team":  "Virginia Tech",
+        "weight":  222,
+        "height":  75,
+        "jersey":  36,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Bristol",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5959685,
+        "homeLongitude":  -82.1885009,
+        "homeCountyFIPS":  "51520",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161647",
+        "firstName":  "Darius",
+        "lastName":  "Taylor",
+        "team":  "Virginia Tech",
+        "weight":  236,
+        "height":  72,
+        "jersey":  50,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161648",
+        "firstName":  "Grant",
+        "lastName":  "Karczewski",
+        "team":  "Virginia Tech",
+        "weight":  288,
+        "height":  80,
+        "jersey":  54,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Crozet",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0695816,
+        "homeLongitude":  -78.7005751,
+        "homeCountyFIPS":  "51003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161652",
+        "firstName":  "Ja\u0027Ricous",
+        "lastName":  "Hairston",
+        "team":  "Virginia Tech",
+        "weight":  255,
+        "height":  74,
+        "jersey":  13,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Bassett",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.761832,
+        "homeLongitude":  -79.98733555650958,
+        "homeCountyFIPS":  "51089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164660",
+        "firstName":  "Carter",
+        "lastName":  "Stallard",
+        "team":  "Virginia Tech",
+        "weight":  335,
+        "height":  80,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Christiansburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.1298517,
+        "homeLongitude":  -80.4089389,
+        "homeCountyFIPS":  "51121",
+        "recruitIds":  [
+                           "107235"
+                       ]
+    },
+    {
+        "id":  "5178083",
+        "firstName":  "Noah",
+        "lastName":  "Chambers",
+        "team":  "Virginia Tech",
+        "weight":  220,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Prince George County",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5192898",
+        "firstName":  "Lucas",
+        "lastName":  "Austin",
+        "team":  "Virginia Tech",
+        "weight":  300,
+        "height":  77,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Sterling",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.788642,
+        "homeLongitude":  -89.6962194,
+        "homeCountyFIPS":  "17195",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5198115",
+        "firstName":  "Knahlij",
+        "lastName":  "Harrell",
+        "team":  "Virginia Tech",
+        "weight":  185,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5208217",
+        "firstName":  "Jahmari",
+        "lastName":  "DeLoatch",
+        "team":  "Virginia Tech",
+        "weight":  166,
+        "height":  70,
+        "jersey":  29,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5213298",
+        "firstName":  "Christian",
+        "lastName":  "Evans",
+        "team":  "Virginia Tech",
+        "weight":  290,
+        "height":  74,
+        "jersey":  88,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Leesburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1154496,
+        "homeLongitude":  -77.5645446,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+                           "106691"
+                       ]
+    },
+    {
+        "id":  "5213303",
+        "firstName":  "Sheldon",
+        "lastName":  "Robinson",
+        "team":  "Virginia Tech",
+        "weight":  203,
+        "height":  74,
+        "jersey":  14,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Woodberry Forest",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1668118,
+        "homeLongitude":  -80.7514585,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "106801"
+                       ]
+    },
+    {
+        "id":  "5214409",
+        "firstName":  "Jeffrey",
+        "lastName":  "Overton Jr.",
+        "team":  "Virginia Tech",
+        "weight":  178,
+        "height":  70,
+        "jersey":  16,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Woodbridge",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6581723,
+        "homeLongitude":  -77.2497049,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+                           "106612"
+                       ]
+    },
+    {
+        "id":  "5214476",
+        "firstName":  "Nathaniel",
+        "lastName":  "Wright",
+        "team":  "Virginia Tech",
+        "weight":  298,
+        "height":  77,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Manassas",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7509488,
+        "homeLongitude":  -77.4752667,
+        "homeCountyFIPS":  "51683",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216641",
+        "firstName":  "Zeke",
+        "lastName":  "Chinwike",
+        "team":  "Virginia Tech",
+        "weight":  246,
+        "height":  77,
+        "jersey":  58,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "107716"
+                       ]
+    },
+    {
+        "id":  "5216996",
+        "firstName":  "Sherrod",
+        "lastName":  "Henderson",
+        "team":  "Virginia Tech",
+        "weight":  226,
+        "height":  74,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Rocky Point",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219039",
+        "firstName":  "John",
+        "lastName":  "Buetow",
+        "team":  "Virginia Tech",
+        "weight":  209,
+        "height":  70,
+        "jersey":  35,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219040",
+        "firstName":  "Elijah",
+        "lastName":  "Haughawout",
+        "team":  "Virginia Tech",
+        "weight":  304,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219267",
+        "firstName":  "Drew",
+        "lastName":  "Doyle",
+        "team":  "Virginia Tech",
+        "weight":  242,
+        "height":  73,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Collinsville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6703267,
+        "homeLongitude":  -89.9845476,
+        "homeCountyFIPS":  "17119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229094",
+        "firstName":  "Luke",
+        "lastName":  "Stuewe",
+        "team":  "Virginia Tech",
+        "weight":  194,
+        "height":  74,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Avon Lake",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.510033,
+        "homeLongitude":  -82.0185895,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+                           "107676"
+                       ]
+    },
+    {
+        "id":  "5230251",
+        "firstName":  "L.J.",
+        "lastName":  "Booker",
+        "team":  "Virginia Tech",
+        "weight":  192,
+        "height":  74,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230253",
+        "firstName":  "Aiden",
+        "lastName":  "Daugherty",
+        "team":  "Virginia Tech",
+        "weight":  187,
+        "height":  71,
+        "jersey":  92,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Winston-Salem",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0998131,
+        "homeLongitude":  -80.2440518,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230255",
+        "firstName":  "Israel",
+        "lastName":  "Hairston",
+        "team":  "Virginia Tech",
+        "weight":  180,
+        "height":  69,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Vinton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2809707,
+        "homeLongitude":  -79.8969819,
+        "homeCountyFIPS":  "51161",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230256",
+        "firstName":  "Josh",
+        "lastName":  "Jones",
+        "team":  "Virginia Tech",
+        "weight":  194,
+        "height":  71,
+        "jersey":  34,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Aldie",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.97660885,
+        "homeLongitude":  -77.64532759300396,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230258",
+        "firstName":  "Charlie",
+        "lastName":  "O\u0027Connor",
+        "team":  "Virginia Tech",
+        "weight":  186,
+        "height":  73,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Manhattan Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8915985,
+        "homeLongitude":  -118.3951241,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5239158",
+        "firstName":  "Brennan",
+        "lastName":  "Johnson",
+        "team":  "Virginia Tech",
+        "weight":  202,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "107735"
+                       ]
+    },
+    {
+        "id":  "5258259",
+        "firstName":  "Jojo",
+        "lastName":  "Crim",
+        "team":  "Virginia Tech",
+        "weight":  171,
+        "height":  72,
+        "jersey":  35,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Camden",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2465393,
+        "homeLongitude":  -80.6070238,
+        "homeCountyFIPS":  "45055",
+        "recruitIds":  [
+                           "107944"
+                       ]
+    },
+    {
+        "id":  "5260847",
+        "firstName":  "Marcellous",
+        "lastName":  "Hawkins",
+        "team":  "Virginia Tech",
+        "weight":  219,
+        "height":  71,
+        "jersey":  27,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Oklahoma City",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4729886,
+        "homeLongitude":  -97.5170536,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5261482",
+        "firstName":  "Joseph",
+        "lastName":  "Reddish",
+        "team":  "Virginia Tech",
+        "weight":  185,
+        "height":  71,
+        "jersey":  21,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296264",
+        "firstName":  "A.J.",
+        "lastName":  "Brand",
+        "team":  "Virginia Tech",
+        "weight":  210,
+        "height":  74,
+        "jersey":  18,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296265",
+        "firstName":  "Gavin",
+        "lastName":  "Crawford",
+        "team":  "Virginia Tech",
+        "weight":  332,
+        "height":  75,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Silver Spring",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9959461,
+        "homeLongitude":  -77.0276231,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296266",
+        "firstName":  "Joey",
+        "lastName":  "Hobbs",
+        "team":  "Virginia Tech",
+        "weight":  180,
+        "height":  72,
+        "jersey":  86,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296267",
+        "firstName":  "Cole",
+        "lastName":  "Byrd",
+        "team":  "Virginia Tech",
+        "weight":  195,
+        "height":  74,
+        "jersey":  93,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Bassett",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.761832,
+        "homeLongitude":  -79.98733555650958,
+        "homeCountyFIPS":  "51089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306767",
+        "firstName":  "Drew",
+        "lastName":  "Hube",
+        "team":  "Virginia Tech",
+        "weight":  195,
+        "height":  73,
+        "jersey":  28,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Gainesville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.795479,
+        "homeLongitude":  -77.6125977,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5308187",
+        "firstName":  "Sherrod",
+        "lastName":  "Covil Jr.",
+        "team":  "Virginia Tech",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  2025,
+        "position":  null,
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

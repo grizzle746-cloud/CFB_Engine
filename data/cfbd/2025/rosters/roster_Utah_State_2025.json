@@ -1,0 +1,2182 @@
+﻿[
+    {
+        "id":  "4427161",
+        "firstName":  "Naki",
+        "lastName":  "Fahina",
+        "team":  "Utah State",
+        "weight":  295,
+        "height":  71,
+        "jersey":  null,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Hawthorne",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9188589,
+        "homeLongitude":  -118.3483256,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "124227"
+                       ]
+    },
+    {
+        "id":  "4432659",
+        "firstName":  "Noah",
+        "lastName":  "Avinger",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  null,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Cerritos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8644291,
+        "homeLongitude":  -118.0539323,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "116345"
+                       ]
+    },
+    {
+        "id":  "4594319",
+        "firstName":  "Brady",
+        "lastName":  "Boyd",
+        "team":  "Utah State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  null,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Southlake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9412363,
+        "homeLongitude":  -97.1341783,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4601941",
+        "firstName":  "Ike",
+        "lastName":  "Larsen",
+        "team":  "Utah State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  null,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Smithfield",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.838429,
+        "homeLongitude":  -111.8328045,
+        "homeCountyFIPS":  "49005",
+        "recruitIds":  [
+                           "117787"
+                       ]
+    },
+    {
+        "id":  "4612824",
+        "firstName":  "Broc",
+        "lastName":  "Lane",
+        "team":  "Utah State",
+        "weight":  240,
+        "height":  76,
+        "jersey":  null,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "120537"
+                       ]
+    },
+    {
+        "id":  "4613063",
+        "firstName":  "Breaker",
+        "lastName":  "Mendenhall",
+        "team":  "Utah State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  null,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Crozet",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0695816,
+        "homeLongitude":  -78.7005751,
+        "homeCountyFIPS":  "51003",
+        "recruitIds":  [
+                           "121882"
+                       ]
+    },
+    {
+        "id":  "4613105",
+        "firstName":  "Miles",
+        "lastName":  "Davis",
+        "team":  "Utah State",
+        "weight":  215,
+        "height":  71,
+        "jersey":  null,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "120896"
+                       ]
+    },
+    {
+        "id":  "4613165",
+        "firstName":  "Demick",
+        "lastName":  "Starling",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  null,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "120778"
+                       ]
+    },
+    {
+        "id":  "4613199",
+        "firstName":  "Josh",
+        "lastName":  "Sterzer",
+        "team":  "Utah State",
+        "weight":  230,
+        "height":  75,
+        "jersey":  null,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685428",
+        "firstName":  "George",
+        "lastName":  "Maile",
+        "team":  "Utah State",
+        "weight":  295,
+        "height":  76,
+        "jersey":  null,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "South Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5621704,
+        "homeLongitude":  -111.929658,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "113939"
+                       ]
+    },
+    {
+        "id":  "4693810",
+        "firstName":  "Gabriel",
+        "lastName":  "Iniguez Jr.",
+        "team":  "Utah State",
+        "weight":  290,
+        "height":  73,
+        "jersey":  null,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Pixley",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9685649,
+        "homeLongitude":  -119.2917785,
+        "homeCountyFIPS":  "06107",
+        "recruitIds":  [
+                           "125234"
+                       ]
+    },
+    {
+        "id":  "4695449",
+        "firstName":  "Dylan",
+        "lastName":  "Tucker",
+        "team":  "Utah State",
+        "weight":  200,
+        "height":  71,
+        "jersey":  null,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695600",
+        "firstName":  "Bryson",
+        "lastName":  "Barnes",
+        "team":  "Utah State",
+        "weight":  210,
+        "height":  74,
+        "jersey":  null,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Milford",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3969108,
+        "homeLongitude":  -113.0107892,
+        "homeCountyFIPS":  "49001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696036",
+        "firstName":  "John",
+        "lastName":  "Miller",
+        "team":  "Utah State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  null,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Tualatin",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3838546,
+        "homeLongitude":  -122.7663518,
+        "homeCountyFIPS":  "41067",
+        "recruitIds":  [
+                           "119238"
+                       ]
+    },
+    {
+        "id":  "4696561",
+        "firstName":  "Jacob",
+        "lastName":  "Conover",
+        "team":  "Utah State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  null,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "122594"
+                       ]
+    },
+    {
+        "id":  "4708051",
+        "firstName":  "Carter",
+        "lastName":  "Brown",
+        "team":  "Utah State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  null,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4775240",
+        "firstName":  "Nu\u0027uletau",
+        "lastName":  "Sellesin",
+        "team":  "Utah State",
+        "weight":  275,
+        "height":  73,
+        "jersey":  null,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Woods Cross",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8716964,
+        "homeLongitude":  -111.8925775,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4781743",
+        "firstName":  "Chase",
+        "lastName":  "Tuatagaloa",
+        "team":  "Utah State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  null,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Orem",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2971825,
+        "homeLongitude":  -111.694943,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "115423"
+                       ]
+    },
+    {
+        "id":  "4816099",
+        "firstName":  "Javen",
+        "lastName":  "Jacobs",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  null,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "115196"
+                       ]
+    },
+    {
+        "id":  "4869422",
+        "firstName":  "Braden",
+        "lastName":  "Pegan",
+        "team":  "Utah State",
+        "weight":  210,
+        "height":  75,
+        "jersey":  null,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "San Juan Capistrano",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5016932,
+        "homeLongitude":  -117.6625509,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873928",
+        "firstName":  "Trey",
+        "lastName":  "Andersen",
+        "team":  "Utah State",
+        "weight":  285,
+        "height":  78,
+        "jersey":  null,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Eagle Mountain",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875623",
+        "firstName":  "Bo",
+        "lastName":  "Maile",
+        "team":  "Utah State",
+        "weight":  270,
+        "height":  75,
+        "jersey":  null,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "South Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5621704,
+        "homeLongitude":  -111.929658,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "117317"
+                       ]
+    },
+    {
+        "id":  "4876384",
+        "firstName":  "Jake",
+        "lastName":  "Eichorn",
+        "team":  "Utah State",
+        "weight":  310,
+        "height":  77,
+        "jersey":  null,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Beaver",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2765305,
+        "homeLongitude":  -112.6402789,
+        "homeCountyFIPS":  "49001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4889788",
+        "firstName":  "Enoka",
+        "lastName":  "Migao",
+        "team":  "Utah State",
+        "weight":  265,
+        "height":  76,
+        "jersey":  null,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Temecula",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4946353,
+        "homeLongitude":  -117.1473661,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912271",
+        "firstName":  "Bryson",
+        "lastName":  "Taylor",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  null,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Hoschton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.096496,
+        "homeLongitude":  -83.7612839,
+        "homeCountyFIPS":  "13157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912740",
+        "firstName":  "Elia",
+        "lastName":  "Migao",
+        "team":  "Utah State",
+        "weight":  295,
+        "height":  75,
+        "jersey":  null,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Temecula",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4946353,
+        "homeLongitude":  -117.1473661,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921451",
+        "firstName":  "Jr",
+        "lastName":  "Sia",
+        "team":  "Utah State",
+        "weight":  325,
+        "height":  77,
+        "jersey":  null,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Herriman",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5140894,
+        "homeLongitude":  -112.0328198,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4993406",
+        "firstName":  "CJ",
+        "lastName":  "Tiller",
+        "team":  "Utah State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  null,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077115",
+        "firstName":  "Jackson",
+        "lastName":  "Olsen",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  76,
+        "jersey":  null,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Millville",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6815987,
+        "homeLongitude":  -111.8229982,
+        "homeCountyFIPS":  "49005",
+        "recruitIds":  [
+                           "113369"
+                       ]
+    },
+    {
+        "id":  "5082615",
+        "firstName":  "Bronson",
+        "lastName":  "Olevao Jr.",
+        "team":  "Utah State",
+        "weight":  215,
+        "height":  73,
+        "jersey":  null,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082622",
+        "firstName":  "Tavo",
+        "lastName":  "Motu\u0027apuaka",
+        "team":  "Utah State",
+        "weight":  330,
+        "height":  76,
+        "jersey":  null,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "114749"
+                       ]
+    },
+    {
+        "id":  "5082628",
+        "firstName":  "Adam",
+        "lastName":  "Pond",
+        "team":  "Utah State",
+        "weight":  290,
+        "height":  77,
+        "jersey":  null,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083868",
+        "firstName":  "Tyree",
+        "lastName":  "Morris",
+        "team":  "Utah State",
+        "weight":  285,
+        "height":  77,
+        "jersey":  null,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Mechanicsburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2101972,
+        "homeLongitude":  -77.0047276,
+        "homeCountyFIPS":  "42041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089296",
+        "firstName":  "Kamuta",
+        "lastName":  "Levasa",
+        "team":  "Utah State",
+        "weight":  305,
+        "height":  73,
+        "jersey":  null,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Santa Ana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7494951,
+        "homeLongitude":  -117.8732213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092197",
+        "firstName":  "Chika",
+        "lastName":  "Ebunoha",
+        "team":  "Utah State",
+        "weight":  185,
+        "height":  71,
+        "jersey":  null,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121792",
+        "firstName":  "Jimmy",
+        "lastName":  "Liston",
+        "team":  "Utah State",
+        "weight":  300,
+        "height":  76,
+        "jersey":  null,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Hinsdale",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.794528,
+        "homeLongitude":  -87.92761808245767,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "114909"
+                       ]
+    },
+    {
+        "id":  "5125722",
+        "firstName":  "D\u0027Andre",
+        "lastName":  "Barnes",
+        "team":  "Utah State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  null,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150622",
+        "firstName":  "Landon",
+        "lastName":  "Rehkow",
+        "team":  "Utah State",
+        "weight":  175,
+        "height":  73,
+        "jersey":  null,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Veradale",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6570725,
+        "homeLongitude":  -117.1966829,
+        "homeCountyFIPS":  "53063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151042",
+        "firstName":  "Tymere",
+        "lastName":  "Burton",
+        "team":  "Utah State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  null,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151339",
+        "firstName":  "Anthony",
+        "lastName":  "Garcia",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  null,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "115115"
+                       ]
+    },
+    {
+        "id":  "5152415",
+        "firstName":  "Brevin",
+        "lastName":  "Hamblin",
+        "team":  "Utah State",
+        "weight":  200,
+        "height":  77,
+        "jersey":  null,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Syracuse",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0895938,
+        "homeLongitude":  -112.0638903,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153652",
+        "firstName":  "Zion",
+        "lastName":  "Andreasen",
+        "team":  "Utah State",
+        "weight":  230,
+        "height":  76,
+        "jersey":  null,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153653",
+        "firstName":  "Kahanu",
+        "lastName":  "Davis",
+        "team":  "Utah State",
+        "weight":  180,
+        "height":  70,
+        "jersey":  null,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Kapaa",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  22.0833399,
+        "homeLongitude":  -159.34635231502904,
+        "homeCountyFIPS":  "15007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153664",
+        "firstName":  "K\u0027leyone",
+        "lastName":  "Iosua",
+        "team":  "Utah State",
+        "weight":  300,
+        "height":  75,
+        "jersey":  null,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155193",
+        "firstName":  "Corey",
+        "lastName":  "Thompson Jr.",
+        "team":  "Utah State",
+        "weight":  160,
+        "height":  70,
+        "jersey":  null,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156937",
+        "firstName":  "Noah",
+        "lastName":  "Flores",
+        "team":  "Utah State",
+        "weight":  175,
+        "height":  69,
+        "jersey":  null,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Sandy",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5664878,
+        "homeLongitude":  -111.838904,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156940",
+        "firstName":  "Titan",
+        "lastName":  "Saxton",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  null,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Smithfield",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.838429,
+        "homeLongitude":  -111.8328045,
+        "homeCountyFIPS":  "49005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156942",
+        "firstName":  "Tanner",
+        "lastName":  "Jolley",
+        "team":  "Utah State",
+        "weight":  240,
+        "height":  74,
+        "jersey":  null,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Fruita",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.134662000000006,
+        "homeLongitude":  -108.68962451773052,
+        "homeCountyFIPS":  "08077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156945",
+        "firstName":  "Jarvis",
+        "lastName":  "Griffiths",
+        "team":  "Utah State",
+        "weight":  270,
+        "height":  74,
+        "jersey":  null,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "American Fork",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3768954,
+        "homeLongitude":  -111.7957645,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156946",
+        "firstName":  "Cole",
+        "lastName":  "Keele",
+        "team":  "Utah State",
+        "weight":  300,
+        "height":  75,
+        "jersey":  null,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Morgan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0360566,
+        "homeLongitude":  -111.6774417,
+        "homeCountyFIPS":  "49029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156949",
+        "firstName":  "Bryan",
+        "lastName":  "Vogl",
+        "team":  "Utah State",
+        "weight":  250,
+        "height":  74,
+        "jersey":  null,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Eagle Mountain",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166203",
+        "firstName":  "Tanner",
+        "lastName":  "Rinker",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  null,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Castle Rock",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3724232,
+        "homeLongitude":  -104.8586706,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5174450",
+        "firstName":  "Tate",
+        "lastName":  "Kjar",
+        "team":  "Utah State",
+        "weight":  155,
+        "height":  70,
+        "jersey":  null,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Draper",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5246711,
+        "homeLongitude":  -111.8638226,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "111123"
+                       ]
+    },
+    {
+        "id":  "5189015",
+        "firstName":  "Kaleb",
+        "lastName":  "Mitchell",
+        "team":  "Utah State",
+        "weight":  180,
+        "height":  78,
+        "jersey":  null,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193303",
+        "firstName":  "Camden",
+        "lastName":  "Jury",
+        "team":  "Utah State",
+        "weight":  310,
+        "height":  79,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "110597"
+                       ]
+    },
+    {
+        "id":  "5209199",
+        "firstName":  "Ty",
+        "lastName":  "Olsen",
+        "team":  "Utah State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  null,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215368",
+        "firstName":  "Paxton",
+        "lastName":  "Naegle",
+        "team":  "Utah State",
+        "weight":  250,
+        "height":  76,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Draper",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5246711,
+        "homeLongitude":  -111.8638226,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216790",
+        "firstName":  "Charger",
+        "lastName":  "Doty",
+        "team":  "Utah State",
+        "weight":  200,
+        "height":  71,
+        "jersey":  null,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "South Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5621704,
+        "homeLongitude":  -111.929658,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218897",
+        "firstName":  "Carlos",
+        "lastName":  "Orr-Gillespie",
+        "team":  "Utah State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  null,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Etowah",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "109548"
+                       ]
+    },
+    {
+        "id":  "5219649",
+        "firstName":  "Carson",
+        "lastName":  "Tujague",
+        "team":  "Utah State",
+        "weight":  280,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Crozet",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0695816,
+        "homeLongitude":  -78.7005751,
+        "homeCountyFIPS":  "51003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219655",
+        "firstName":  "Jackson",
+        "lastName":  "Nelson",
+        "team":  "Utah State",
+        "weight":  270,
+        "height":  79,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Salem",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0529736,
+        "homeLongitude":  -111.6734537,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "110362"
+                       ]
+    },
+    {
+        "id":  "5220653",
+        "firstName":  "EJ",
+        "lastName":  "Fisk",
+        "team":  "Utah State",
+        "weight":  185,
+        "height":  70,
+        "jersey":  null,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Tupelo",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2576067,
+        "homeLongitude":  -88.7033859,
+        "homeCountyFIPS":  "28081",
+        "recruitIds":  [
+                           "183135"
+                       ]
+    },
+    {
+        "id":  "5220656",
+        "firstName":  "Courage",
+        "lastName":  "Ugo",
+        "team":  "Utah State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  null,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Richmond",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5821811,
+        "homeLongitude":  -95.7607832,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220659",
+        "firstName":  "Jonathan",
+        "lastName":  "Baird",
+        "team":  "Utah State",
+        "weight":  220,
+        "height":  73,
+        "jersey":  null,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Spokane",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6579425,
+        "homeLongitude":  -117.4212265,
+        "homeCountyFIPS":  "53063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220660",
+        "firstName":  "Carl",
+        "lastName":  "Nesmith",
+        "team":  "Utah State",
+        "weight":  230,
+        "height":  76,
+        "jersey":  null,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "183125"
+                       ]
+    },
+    {
+        "id":  "5220661",
+        "firstName":  "William",
+        "lastName":  "Holmes",
+        "team":  "Utah State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  null,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220666",
+        "firstName":  "Derrick",
+        "lastName":  "Jameson",
+        "team":  "Utah State",
+        "weight":  215,
+        "height":  72,
+        "jersey":  null,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Maple Grove",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.0984983,
+        "homeLongitude":  -93.4419222,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220667",
+        "firstName":  "Gio",
+        "lastName":  "Kafentzis",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  null,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Puyallup",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.1849009,
+        "homeLongitude":  -122.2921406,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220668",
+        "firstName":  "Tre",
+        "lastName":  "Kofe",
+        "team":  "Utah State",
+        "weight":  205,
+        "height":  69,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Idaho Falls",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.4935245,
+        "homeLongitude":  -112.0400919,
+        "homeCountyFIPS":  "16019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226461",
+        "firstName":  "Owen",
+        "lastName":  "Edwards",
+        "team":  "Utah State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  null,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Washougal",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5819594,
+        "homeLongitude":  -122.3479921,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228093",
+        "firstName":  "Caysen",
+        "lastName":  "Whittaker",
+        "team":  "Utah State",
+        "weight":  310,
+        "height":  74,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Highland",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4190328,
+        "homeLongitude":  -111.7921626,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228787",
+        "firstName":  "Bobby",
+        "lastName":  "Arnold",
+        "team":  "Utah State",
+        "weight":  180,
+        "height":  69,
+        "jersey":  null,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Newark",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6852191,
+        "homeLongitude":  -75.7508289,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228789",
+        "firstName":  "Hyrum",
+        "lastName":  "Hatch",
+        "team":  "Utah State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  null,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Buffalo",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.3480865,
+        "homeLongitude":  -106.6992871,
+        "homeCountyFIPS":  "56019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228807",
+        "firstName":  "D\u0027Angelo",
+        "lastName":  "Mayes",
+        "team":  "Utah State",
+        "weight":  180,
+        "height":  73,
+        "jersey":  null,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Syracuse",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0895938,
+        "homeLongitude":  -112.0638903,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229124",
+        "firstName":  "Ravian",
+        "lastName":  "Larry",
+        "team":  "Utah State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Idabel",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8956647,
+        "homeLongitude":  -94.8263281,
+        "homeCountyFIPS":  "40089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231019",
+        "firstName":  "Jared",
+        "lastName":  "Pele",
+        "team":  "Utah State",
+        "weight":  330,
+        "height":  75,
+        "jersey":  null,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Azle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8975875,
+        "homeLongitude":  -97.5437799,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5243087",
+        "firstName":  "Nikko",
+        "lastName":  "Boncore",
+        "team":  "Utah State",
+        "weight":  175,
+        "height":  71,
+        "jersey":  null,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Peoria",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5806115,
+        "homeLongitude":  -112.2372942,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5257195",
+        "firstName":  "Abe",
+        "lastName":  "Jager",
+        "team":  "Utah State",
+        "weight":  170,
+        "height":  74,
+        "jersey":  null,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258074",
+        "firstName":  "Sam",
+        "lastName":  "Brousseau",
+        "team":  "Utah State",
+        "weight":  280,
+        "height":  80,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258361",
+        "firstName":  "Chris",
+        "lastName":  "Joe",
+        "team":  "Utah State",
+        "weight":  215,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Brentwood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9317766,
+        "homeLongitude":  -121.6960266,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5264767",
+        "firstName":  "Jared",
+        "lastName":  "Smith",
+        "team":  "Utah State",
+        "weight":  275,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Alpine",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4532834,
+        "homeLongitude":  -111.7779865,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265375",
+        "firstName":  "Alex",
+        "lastName":  "Faiivae",
+        "team":  "Utah State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  null,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Pago Pago",
+        "homeState":  "",
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265403",
+        "firstName":  "Iverson",
+        "lastName":  "Report",
+        "team":  "Utah State",
+        "weight":  270,
+        "height":  71,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Layton",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0751048,
+        "homeLongitude":  -111.9741925,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265504",
+        "firstName":  "Nehemiah",
+        "lastName":  "Washington",
+        "team":  "Utah State",
+        "weight":  220,
+        "height":  72,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Federal Way",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.313494,
+        "homeLongitude":  -122.3393103,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297055",
+        "firstName":  "Sampson",
+        "lastName":  "Alofipo",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  null,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Henderson",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0301134,
+        "homeLongitude":  -114.9826194,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297056",
+        "firstName":  "Kone",
+        "lastName":  "Aumua-Uiagalelei",
+        "team":  "Utah State",
+        "weight":  310,
+        "height":  74,
+        "jersey":  null,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Auburn",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.3075369,
+        "homeLongitude":  -122.2301808,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297057",
+        "firstName":  "Cade",
+        "lastName":  "Baker",
+        "team":  "Utah State",
+        "weight":  185,
+        "height":  74,
+        "jersey":  null,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Highland",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4190328,
+        "homeLongitude":  -111.7921626,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297058",
+        "firstName":  "Blake",
+        "lastName":  "Barnes",
+        "team":  "Utah State",
+        "weight":  180,
+        "height":  73,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Milford",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3969108,
+        "homeLongitude":  -113.0107892,
+        "homeCountyFIPS":  "49001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297059",
+        "firstName":  "Mataira",
+        "lastName":  "Brown",
+        "team":  "Utah State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  null,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Pleasant Grove",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3641184,
+        "homeLongitude":  -111.73854,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297060",
+        "firstName":  "Kaden",
+        "lastName":  "Cox",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  null,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Millville",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6815987,
+        "homeLongitude":  -111.8229982,
+        "homeCountyFIPS":  "49005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297061",
+        "firstName":  "Luke",
+        "lastName":  "Durfey",
+        "team":  "Utah State",
+        "weight":  230,
+        "height":  71,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297062",
+        "firstName":  "John",
+        "lastName":  "Gayer",
+        "team":  "Utah State",
+        "weight":  240,
+        "height":  76,
+        "jersey":  null,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Sherman Oaks",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1508718,
+        "homeLongitude":  -118.4489865,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297063",
+        "firstName":  "Diego",
+        "lastName":  "Grateron",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  null,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "South Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5621704,
+        "homeLongitude":  -111.929658,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297064",
+        "firstName":  "Jack",
+        "lastName":  "Hadfield",
+        "team":  "Utah State",
+        "weight":  175,
+        "height":  70,
+        "jersey":  null,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297065",
+        "firstName":  "Kauasi",
+        "lastName":  "Hansen",
+        "team":  "Utah State",
+        "weight":  300,
+        "height":  76,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Herriman",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5140894,
+        "homeLongitude":  -112.0328198,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297066",
+        "firstName":  "Dakota",
+        "lastName":  "Howell",
+        "team":  "Utah State",
+        "weight":  220,
+        "height":  71,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Crozet",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0695816,
+        "homeLongitude":  -78.7005751,
+        "homeCountyFIPS":  "51003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297067",
+        "firstName":  "Kache",
+        "lastName":  "Kaio",
+        "team":  "Utah State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  null,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Laie",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.647244399999998,
+        "homeLongitude":  -157.93069756074482,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297068",
+        "firstName":  "Kyle",
+        "lastName":  "Lively",
+        "team":  "Utah State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Riverton",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5220027,
+        "homeLongitude":  -111.9391003,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297069",
+        "firstName":  "Ryker",
+        "lastName":  "Lotulelei",
+        "team":  "Utah State",
+        "weight":  235,
+        "height":  73,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297070",
+        "firstName":  "Beau",
+        "lastName":  "McGiven",
+        "team":  "Utah State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "St. George",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.104153,
+        "homeLongitude":  -113.5841313,
+        "homeCountyFIPS":  "49053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297071",
+        "firstName":  "Joshua",
+        "lastName":  "Papu",
+        "team":  "Utah State",
+        "weight":  290,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Pago Pago",
+        "homeState":  "",
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297072",
+        "firstName":  "Stockton",
+        "lastName":  "Pyne",
+        "team":  "Utah State",
+        "weight":  260,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Gallatin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3883031,
+        "homeLongitude":  -86.4475898,
+        "homeCountyFIPS":  "47165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297073",
+        "firstName":  "Zachary",
+        "lastName":  "Robbins",
+        "team":  "Utah State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Payson",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0443989,
+        "homeLongitude":  -111.7321518,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297074",
+        "firstName":  "John",
+        "lastName":  "Shepard",
+        "team":  "Utah State",
+        "weight":  205,
+        "height":  75,
+        "jersey":  null,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Oak Park",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8878145,
+        "homeLongitude":  -87.7887615,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297075",
+        "firstName":  "Dylan",
+        "lastName":  "Sprague",
+        "team":  "Utah State",
+        "weight":  185,
+        "height":  71,
+        "jersey":  null,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Laguna Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5426975,
+        "homeLongitude":  -117.7853665,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297076",
+        "firstName":  "Clyde",
+        "lastName":  "Taulapapa",
+        "team":  "Utah State",
+        "weight":  210,
+        "height":  72,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Kahuku",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.679124,
+        "homeLongitude":  -157.94838,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297077",
+        "firstName":  "Tevita",
+        "lastName":  "Tuha",
+        "team":  "Utah State",
+        "weight":  265,
+        "height":  73,
+        "jersey":  null,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297078",
+        "firstName":  "Lava",
+        "lastName":  "Vailahi",
+        "team":  "Utah State",
+        "weight":  165,
+        "height":  71,
+        "jersey":  null,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297079",
+        "firstName":  "Noah",
+        "lastName":  "White",
+        "team":  "Utah State",
+        "weight":  190,
+        "height":  69,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Millville",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6815987,
+        "homeLongitude":  -111.8229982,
+        "homeCountyFIPS":  "49005",
+        "recruitIds":  [
+
+                       ]
+    }
+]

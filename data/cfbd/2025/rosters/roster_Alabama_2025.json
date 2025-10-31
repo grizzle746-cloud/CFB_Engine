@@ -1,0 +1,2543 @@
+﻿[
+    {
+        "id":  "504059",
+        "firstName":  "Jay",
+        "lastName":  "Williams",
+        "team":  "Alabama",
+        "weight":  195,
+        "height":  72,
+        "jersey":  46,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Ringgold",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.91591,
+        "homeLongitude":  -85.1091173,
+        "homeCountyFIPS":  "13047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431414",
+        "firstName":  "Tim",
+        "lastName":  "Keenan III",
+        "team":  "Alabama",
+        "weight":  320,
+        "height":  74,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "116109"
+                       ]
+    },
+    {
+        "id":  "4431529",
+        "firstName":  "Jaeden",
+        "lastName":  "Roberts",
+        "team":  "Alabama",
+        "weight":  327,
+        "height":  77,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "116006"
+                       ]
+    },
+    {
+        "id":  "4432266",
+        "firstName":  "Nikhai",
+        "lastName":  "Hill-Green",
+        "team":  "Alabama",
+        "weight":  235,
+        "height":  74,
+        "jersey":  41,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432725",
+        "firstName":  "Deontae",
+        "lastName":  "Lawson",
+        "team":  "Alabama",
+        "weight":  228,
+        "height":  74,
+        "jersey":  0,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "115793"
+                       ]
+    },
+    {
+        "id":  "4683524",
+        "firstName":  "DaShawn",
+        "lastName":  "Jones",
+        "team":  "Alabama",
+        "weight":  190,
+        "height":  72,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "117246"
+                       ]
+    },
+    {
+        "id":  "4685261",
+        "firstName":  "Germie",
+        "lastName":  "Bernard",
+        "team":  "Alabama",
+        "weight":  204,
+        "height":  73,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Henderson",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0301134,
+        "homeLongitude":  -114.9826194,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "113780"
+                       ]
+    },
+    {
+        "id":  "4685332",
+        "firstName":  "Kam",
+        "lastName":  "Dewberry",
+        "team":  "Alabama",
+        "weight":  332,
+        "height":  76,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Humble",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9988312,
+        "homeLongitude":  -95.2621553,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "113607"
+                       ]
+    },
+    {
+        "id":  "4685383",
+        "firstName":  "Isaiah",
+        "lastName":  "Horton",
+        "team":  "Alabama",
+        "weight":  208,
+        "height":  76,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685402",
+        "firstName":  "Domani",
+        "lastName":  "Jackson",
+        "team":  "Alabama",
+        "weight":  196,
+        "height":  73,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Santa Ana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7494951,
+        "homeLongitude":  -117.8732213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "116116"
+                       ]
+    },
+    {
+        "id":  "4685477",
+        "firstName":  "Jam",
+        "lastName":  "Miller",
+        "team":  "Alabama",
+        "weight":  221,
+        "height":  70,
+        "jersey":  26,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Tyler",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3512601,
+        "homeLongitude":  -95.3010624,
+        "homeCountyFIPS":  "48423",
+        "recruitIds":  [
+                           "113630"
+                       ]
+    },
+    {
+        "id":  "4685507",
+        "firstName":  "Keon",
+        "lastName":  "Sabb",
+        "team":  "Alabama",
+        "weight":  204,
+        "height":  73,
+        "jersey":  3,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Glassboro",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7027677,
+        "homeLongitude":  -75.1119434,
+        "homeCountyFIPS":  "34015",
+        "recruitIds":  [
+                           "113627"
+                       ]
+    },
+    {
+        "id":  "4685522",
+        "firstName":  "Ty",
+        "lastName":  "Simpson",
+        "team":  "Alabama",
+        "weight":  208,
+        "height":  74,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Martin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3433965,
+        "homeLongitude":  -88.850338,
+        "homeCountyFIPS":  "47183",
+        "recruitIds":  [
+                           "113569"
+                       ]
+    },
+    {
+        "id":  "4685829",
+        "firstName":  "Dre",
+        "lastName":  "Washington",
+        "team":  "Alabama",
+        "weight":  216,
+        "height":  69,
+        "jersey":  20,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Hemphill",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3407403,
+        "homeLongitude":  -93.846852,
+        "homeCountyFIPS":  "48403",
+        "recruitIds":  [
+                           "117497"
+                       ]
+    },
+    {
+        "id":  "4692044",
+        "firstName":  "Jah-Marien",
+        "lastName":  "Latham",
+        "team":  "Alabama",
+        "weight":  262,
+        "height":  75,
+        "jersey":  20,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Reform",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.378451,
+        "homeLongitude":  -88.0153008,
+        "homeCountyFIPS":  "01107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709651",
+        "firstName":  "Brody",
+        "lastName":  "Dalton",
+        "team":  "Alabama",
+        "weight":  251,
+        "height":  77,
+        "jersey":  89,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Fyffe",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4470207,
+        "homeLongitude":  -85.9039621,
+        "homeCountyFIPS":  "01049",
+        "recruitIds":  [
+                           "117965"
+                       ]
+    },
+    {
+        "id":  "4775250",
+        "firstName":  "Peter",
+        "lastName":  "Knudson",
+        "team":  "Alabama",
+        "weight":  246,
+        "height":  76,
+        "jersey":  86,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "McCall",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.911006,
+        "homeLongitude":  -116.0987364,
+        "homeCountyFIPS":  "16085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4816090",
+        "firstName":  "Parker",
+        "lastName":  "Brailsford",
+        "team":  "Alabama",
+        "weight":  290,
+        "height":  74,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Mesa",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4151117,
+        "homeLongitude":  -111.8314773,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "114073"
+                       ]
+    },
+    {
+        "id":  "4870595",
+        "firstName":  "Olaus",
+        "lastName":  "Alinen",
+        "team":  "Alabama",
+        "weight":  322,
+        "height":  78,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Pori",
+        "homeState":  null,
+        "homeCountry":  "Finland",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111413"
+                       ]
+    },
+    {
+        "id":  "4870667",
+        "firstName":  "Kelby",
+        "lastName":  "Collins",
+        "team":  "Alabama",
+        "weight":  275,
+        "height":  76,
+        "jersey":  17,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Gardendale",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6601033,
+        "homeLongitude":  -86.8127702,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "111291"
+                       ]
+    },
+    {
+        "id":  "4870776",
+        "firstName":  "Jalen",
+        "lastName":  "Hale",
+        "team":  "Alabama",
+        "weight":  197,
+        "height":  73,
+        "jersey":  8,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Longview",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5007031,
+        "homeLongitude":  -94.74049,
+        "homeCountyFIPS":  "48183",
+        "recruitIds":  [
+                           "111287"
+                       ]
+    },
+    {
+        "id":  "4870778",
+        "firstName":  "Edric",
+        "lastName":  "Hill",
+        "team":  "Alabama",
+        "weight":  284,
+        "height":  75,
+        "jersey":  94,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870879",
+        "firstName":  "Keon",
+        "lastName":  "Keeley",
+        "team":  "Alabama",
+        "weight":  282,
+        "height":  77,
+        "jersey":  31,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "111248"
+                       ]
+    },
+    {
+        "id":  "4870960",
+        "firstName":  "LT",
+        "lastName":  "Overton",
+        "team":  "Alabama",
+        "weight":  278,
+        "height":  77,
+        "jersey":  22,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Milton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1321631,
+        "homeLongitude":  -84.300666,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "113557"
+                       ]
+    },
+    {
+        "id":  "4870969",
+        "firstName":  "James",
+        "lastName":  "Smith",
+        "team":  "Alabama",
+        "weight":  297,
+        "height":  75,
+        "jersey":  23,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "111274"
+                       ]
+    },
+    {
+        "id":  "4870970",
+        "firstName":  "Yhonzae",
+        "lastName":  "Pierre",
+        "team":  "Alabama",
+        "weight":  248,
+        "height":  75,
+        "jersey":  42,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Eufaula",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.905459999999998,
+        "homeLongitude":  -85.15893958513422,
+        "homeCountyFIPS":  "01005",
+        "recruitIds":  [
+                           "111271"
+                       ]
+    },
+    {
+        "id":  "4870975",
+        "firstName":  "Jordan",
+        "lastName":  "Renaud",
+        "team":  "Alabama",
+        "weight":  265,
+        "height":  76,
+        "jersey":  11,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+                           "111306"
+                       ]
+    },
+    {
+        "id":  "4870976",
+        "firstName":  "Kadyn",
+        "lastName":  "Proctor",
+        "team":  "Alabama",
+        "weight":  366,
+        "height":  79,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5910641,
+        "homeLongitude":  -93.6037149,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "111256"
+                       ]
+    },
+    {
+        "id":  "4871081",
+        "firstName":  "Richard",
+        "lastName":  "Young",
+        "team":  "Alabama",
+        "weight":  212,
+        "height":  71,
+        "jersey":  9,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Lehigh Acres",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.6091509,
+        "homeLongitude":  -81.652407,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+                           "111301"
+                       ]
+    },
+    {
+        "id":  "4875981",
+        "firstName":  "Geno",
+        "lastName":  "VanDeMark",
+        "team":  "Alabama",
+        "weight":  326,
+        "height":  77,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lodi",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8823215,
+        "homeLongitude":  -74.0831971,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+                           "116169"
+                       ]
+    },
+    {
+        "id":  "4876132",
+        "firstName":  "Josh",
+        "lastName":  "Cuevas",
+        "team":  "Alabama",
+        "weight":  256,
+        "height":  75,
+        "jersey":  80,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880045",
+        "firstName":  "Graham",
+        "lastName":  "Roten",
+        "team":  "Alabama",
+        "weight":  295,
+        "height":  75,
+        "jersey":  61,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fairview",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9820074,
+        "homeLongitude":  -87.1213953,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880051",
+        "firstName":  "Reid",
+        "lastName":  "Schuback",
+        "team":  "Alabama",
+        "weight":  215,
+        "height":  72,
+        "jersey":  97,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Poway",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9628234,
+        "homeLongitude":  -117.0358646,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4888707",
+        "firstName":  "Danny",
+        "lastName":  "Lewis Jr.",
+        "team":  "Alabama",
+        "weight":  254,
+        "height":  77,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "New Iberia",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0035365,
+        "homeLongitude":  -91.8187285,
+        "homeCountyFIPS":  "22045",
+        "recruitIds":  [
+                           "114162"
+                       ]
+    },
+    {
+        "id":  "4899475",
+        "firstName":  "Wilkin",
+        "lastName":  "Formby",
+        "team":  "Alabama",
+        "weight":  324,
+        "height":  79,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+                           "111334"
+                       ]
+    },
+    {
+        "id":  "4917371",
+        "firstName":  "Alex",
+        "lastName":  "Rozier",
+        "team":  "Alabama",
+        "weight":  205,
+        "height":  76,
+        "jersey":  52,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918121",
+        "firstName":  "Cole",
+        "lastName":  "Adams",
+        "team":  "Alabama",
+        "weight":  183,
+        "height":  70,
+        "jersey":  7,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Owasso",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.2661536,
+        "homeLongitude":  -95.8549456,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "111549"
+                       ]
+    },
+    {
+        "id":  "4923052",
+        "firstName":  "Cam",
+        "lastName":  "Calhoun",
+        "team":  "Alabama",
+        "weight":  180,
+        "height":  72,
+        "jersey":  9,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "111643"
+                       ]
+    },
+    {
+        "id":  "5077638",
+        "firstName":  "Bray",
+        "lastName":  "Hubbard",
+        "team":  "Alabama",
+        "weight":  213,
+        "height":  74,
+        "jersey":  18,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Ocean Springs",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4112904,
+        "homeLongitude":  -88.8279165,
+        "homeCountyFIPS":  "28059",
+        "recruitIds":  [
+                           "111563"
+                       ]
+    },
+    {
+        "id":  "5078360",
+        "firstName":  "Jayden",
+        "lastName":  "Hobson",
+        "team":  "Alabama",
+        "weight":  255,
+        "height":  77,
+        "jersey":  48,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+                           "112916"
+                       ]
+    },
+    {
+        "id":  "5079317",
+        "firstName":  "Jeremiah",
+        "lastName":  "Beaman",
+        "team":  "Alabama",
+        "weight":  314,
+        "height":  76,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "108779"
+                       ]
+    },
+    {
+        "id":  "5079344",
+        "firstName":  "Zabien",
+        "lastName":  "Brown",
+        "team":  "Alabama",
+        "weight":  192,
+        "height":  72,
+        "jersey":  2,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Santa Ana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7494951,
+        "homeLongitude":  -117.8732213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "108728"
+                       ]
+    },
+    {
+        "id":  "5079479",
+        "firstName":  "Cayden",
+        "lastName":  "Jones",
+        "team":  "Alabama",
+        "weight":  228,
+        "height":  76,
+        "jersey":  30,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Asheville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6009498,
+        "homeLongitude":  -82.5540161,
+        "homeCountyFIPS":  "37021",
+        "recruitIds":  [
+                           "108970"
+                       ]
+    },
+    {
+        "id":  "5079506",
+        "firstName":  "Daniel",
+        "lastName":  "Hill",
+        "team":  "Alabama",
+        "weight":  244,
+        "height":  73,
+        "jersey":  4,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Meridian",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3643098,
+        "homeLongitude":  -88.703656,
+        "homeCountyFIPS":  "28075",
+        "recruitIds":  [
+                           "108848",
+                           "111427"
+                       ]
+    },
+    {
+        "id":  "5079508",
+        "firstName":  "Austin",
+        "lastName":  "Mack",
+        "team":  "Alabama",
+        "weight":  235,
+        "height":  78,
+        "jersey":  10,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Folsom",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6779591,
+        "homeLongitude":  -121.1760583,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "111476"
+                       ]
+    },
+    {
+        "id":  "5079515",
+        "firstName":  "Jaylen",
+        "lastName":  "Mbakwe",
+        "team":  "Alabama",
+        "weight":  190,
+        "height":  71,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Clay",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.715158,
+        "homeLongitude":  -86.5866694493927,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "108710"
+                       ]
+    },
+    {
+        "id":  "5079593",
+        "firstName":  "Zavier",
+        "lastName":  "Mincey",
+        "team":  "Alabama",
+        "weight":  205,
+        "height":  75,
+        "jersey":  12,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Daytona Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.2108147,
+        "homeLongitude":  -81.0228331,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+                           "108725"
+                       ]
+    },
+    {
+        "id":  "5079672",
+        "firstName":  "Casey",
+        "lastName":  "Poe",
+        "team":  "Alabama",
+        "weight":  322,
+        "height":  76,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lindale",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5156971,
+        "homeLongitude":  -95.4093998,
+        "homeCountyFIPS":  "48423",
+        "recruitIds":  [
+                           "108774"
+                       ]
+    },
+    {
+        "id":  "5079714",
+        "firstName":  "Rico",
+        "lastName":  "Scott",
+        "team":  "Alabama",
+        "weight":  196,
+        "height":  72,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+                           "109001"
+                       ]
+    },
+    {
+        "id":  "5081854",
+        "firstName":  "Conor",
+        "lastName":  "Talty",
+        "team":  "Alabama",
+        "weight":  195,
+        "height":  73,
+        "jersey":  31,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "113240"
+                       ]
+    },
+    {
+        "id":  "5089445",
+        "firstName":  "JD",
+        "lastName":  "Baird",
+        "team":  "Alabama",
+        "weight":  210,
+        "height":  68,
+        "jersey":  56,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089447",
+        "firstName":  "Prince",
+        "lastName":  "Butler",
+        "team":  "Alabama",
+        "weight":  205,
+        "height":  73,
+        "jersey":  48,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Alexandria",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8051095,
+        "homeLongitude":  -77.0470229,
+        "homeCountyFIPS":  "51510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089450",
+        "firstName":  "Peyton",
+        "lastName":  "Fox",
+        "team":  "Alabama",
+        "weight":  250,
+        "height":  76,
+        "jersey":  46,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Pelham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3114985,
+        "homeLongitude":  -86.78242528471824,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089454",
+        "firstName":  "Jay",
+        "lastName":  "Loper Jr.",
+        "team":  "Alabama",
+        "weight":  185,
+        "height":  71,
+        "jersey":  32,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Daphne",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6035255,
+        "homeLongitude":  -87.9036047,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089455",
+        "firstName":  "Michael",
+        "lastName":  "Lorino III",
+        "team":  "Alabama",
+        "weight":  190,
+        "height":  72,
+        "jersey":  27,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089458",
+        "firstName":  "Vito",
+        "lastName":  "Perri",
+        "team":  "Alabama",
+        "weight":  220,
+        "height":  72,
+        "jersey":  53,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092234",
+        "firstName":  "David",
+        "lastName":  "Bird",
+        "team":  "Alabama",
+        "weight":  205,
+        "height":  72,
+        "jersey":  45,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093292",
+        "firstName":  "Cade",
+        "lastName":  "Carruth",
+        "team":  "Alabama",
+        "weight":  215,
+        "height":  73,
+        "jersey":  16,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Trussville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.626629,
+        "homeLongitude":  -86.5549335251678,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5100330",
+        "firstName":  "MJ",
+        "lastName":  "Chirgwin",
+        "team":  "Alabama",
+        "weight":  190,
+        "height":  72,
+        "jersey":  23,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5100334",
+        "firstName":  "Peyton",
+        "lastName":  "Yates",
+        "team":  "Alabama",
+        "weight":  190,
+        "height":  70,
+        "jersey":  28,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Eads",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2045325,
+        "homeLongitude":  -89.6492471,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5101120",
+        "firstName":  "Kameron",
+        "lastName":  "Howard",
+        "team":  "Alabama",
+        "weight":  195,
+        "height":  71,
+        "jersey":  6,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Clinton",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7651145,
+        "homeLongitude":  -76.8983059,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5109274",
+        "firstName":  "Dre",
+        "lastName":  "Kirkpatrick Jr.",
+        "team":  "Alabama",
+        "weight":  202,
+        "height":  71,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Gadsden",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.010929,
+        "homeLongitude":  -85.9989596,
+        "homeCountyFIPS":  "01055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110500",
+        "firstName":  "Kevin",
+        "lastName":  "Riley",
+        "team":  "Alabama",
+        "weight":  191,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Northport",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2449315,
+        "homeLongitude":  -87.6728397782913,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+                           "108773"
+                       ]
+    },
+    {
+        "id":  "5120733",
+        "firstName":  "Blake",
+        "lastName":  "Doud",
+        "team":  "Alabama",
+        "weight":  205,
+        "height":  77,
+        "jersey":  38,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Parker",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5184514,
+        "homeLongitude":  -104.7612638,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126569",
+        "firstName":  "Joseph",
+        "lastName":  "Ionata",
+        "team":  "Alabama",
+        "weight":  306,
+        "height":  77,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Clearwater",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9658533,
+        "homeLongitude":  -82.8001026,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5136836",
+        "firstName":  "Red",
+        "lastName":  "Morgan",
+        "team":  "Alabama",
+        "weight":  185,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+                           "108992"
+                       ]
+    },
+    {
+        "id":  "5139096",
+        "firstName":  "Noah",
+        "lastName":  "Carter",
+        "team":  "Alabama",
+        "weight":  243,
+        "height":  76,
+        "jersey":  24,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Peoria",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5806115,
+        "homeLongitude":  -112.2372942,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "108807"
+                       ]
+    },
+    {
+        "id":  "5141394",
+        "firstName":  "Lotzeir",
+        "lastName":  "Brooks",
+        "team":  "Alabama",
+        "weight":  191,
+        "height":  69,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Millville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4020593,
+        "homeLongitude":  -75.0393368,
+        "homeCountyFIPS":  "34011",
+        "recruitIds":  [
+                           "106376"
+                       ]
+    },
+    {
+        "id":  "5141424",
+        "firstName":  "Micah",
+        "lastName":  "DeBose",
+        "team":  "Alabama",
+        "weight":  319,
+        "height":  77,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141426",
+        "firstName":  "AK",
+        "lastName":  "Dear",
+        "team":  "Alabama",
+        "weight":  212,
+        "height":  73,
+        "jersey":  0,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Quitman",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0401499,
+        "homeLongitude":  -88.7281,
+        "homeCountyFIPS":  "28023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141519",
+        "firstName":  "Justin",
+        "lastName":  "Hill",
+        "team":  "Alabama",
+        "weight":  242,
+        "height":  75,
+        "jersey":  8,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "106251"
+                       ]
+    },
+    {
+        "id":  "5141562",
+        "firstName":  "Dijon",
+        "lastName":  "Lee Jr.",
+        "team":  "Alabama",
+        "weight":  202,
+        "height":  76,
+        "jersey":  5,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Carson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8322043,
+        "homeLongitude":  -118.2517547,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "106205"
+                       ]
+    },
+    {
+        "id":  "5141587",
+        "firstName":  "Chuck",
+        "lastName":  "McDonald III",
+        "team":  "Alabama",
+        "weight":  194,
+        "height":  73,
+        "jersey":  19,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Santa Ana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7494951,
+        "homeLongitude":  -117.8732213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "106242"
+                       ]
+    },
+    {
+        "id":  "5141629",
+        "firstName":  "Keelon",
+        "lastName":  "Russell",
+        "team":  "Alabama",
+        "weight":  194,
+        "height":  75,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Duncanville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6518004,
+        "homeLongitude":  -96.9083366,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "106193"
+                       ]
+    },
+    {
+        "id":  "5141675",
+        "firstName":  "Abduall",
+        "lastName":  "Sanders Jr.",
+        "team":  "Alabama",
+        "weight":  231,
+        "height":  74,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Santa Ana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7494951,
+        "homeLongitude":  -117.8732213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "106503"
+                       ]
+    },
+    {
+        "id":  "5141711",
+        "firstName":  "Ryan",
+        "lastName":  "Williams",
+        "team":  "Alabama",
+        "weight":  178,
+        "height":  72,
+        "jersey":  2,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Saraland",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.820742,
+        "homeLongitude":  -88.0705556,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "108702"
+                       ]
+    },
+    {
+        "id":  "5141728",
+        "firstName":  "Ivan",
+        "lastName":  "Taylor",
+        "team":  "Alabama",
+        "weight":  194,
+        "height":  72,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Winter Garden",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5656649,
+        "homeLongitude":  -81.5856742,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "106253"
+                       ]
+    },
+    {
+        "id":  "5141800",
+        "firstName":  "Isaia",
+        "lastName":  "Faga",
+        "team":  "Alabama",
+        "weight":  296,
+        "height":  74,
+        "jersey":  88,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+                           "109201"
+                       ]
+    },
+    {
+        "id":  "5142264",
+        "firstName":  "Jay",
+        "lastName":  "Lindsey",
+        "team":  "Alabama",
+        "weight":  255,
+        "height":  77,
+        "jersey":  88,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Butler",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0895908,
+        "homeLongitude":  -88.2219652,
+        "homeCountyFIPS":  "01023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142591",
+        "firstName":  "Kaleb",
+        "lastName":  "Edwards",
+        "team":  "Alabama",
+        "weight":  264,
+        "height":  78,
+        "jersey":  81,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "El Dorado Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6561185,
+        "homeLongitude":  -121.0743265,
+        "homeCountyFIPS":  "06017",
+        "recruitIds":  [
+                           "106354"
+                       ]
+    },
+    {
+        "id":  "5143923",
+        "firstName":  "Derek",
+        "lastName":  "Meadows",
+        "team":  "Alabama",
+        "weight":  212,
+        "height":  77,
+        "jersey":  30,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "106317"
+                       ]
+    },
+    {
+        "id":  "5145460",
+        "firstName":  "Jack",
+        "lastName":  "Sammarco",
+        "team":  "Alabama",
+        "weight":  252,
+        "height":  77,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "110152"
+                       ]
+    },
+    {
+        "id":  "5150249",
+        "firstName":  "Justin",
+        "lastName":  "Jefferson",
+        "team":  "Alabama",
+        "weight":  227,
+        "height":  73,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150250",
+        "firstName":  "Roq",
+        "lastName":  "Montgomery",
+        "team":  "Alabama",
+        "weight":  330,
+        "height":  75,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Anniston",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.695381,
+        "homeLongitude":  -85.83984227882328,
+        "homeCountyFIPS":  "01015",
+        "recruitIds":  [
+                           "111641"
+                       ]
+    },
+    {
+        "id":  "5150251",
+        "firstName":  "Qua",
+        "lastName":  "Russaw",
+        "team":  "Alabama",
+        "weight":  243,
+        "height":  74,
+        "jersey":  4,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "111279"
+                       ]
+    },
+    {
+        "id":  "5151980",
+        "firstName":  "Arkel",
+        "lastName":  "Anugwom",
+        "team":  "Alabama",
+        "weight":  328,
+        "height":  78,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Antioch",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0806394,
+        "homeLongitude":  -83.7799037,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153092",
+        "firstName":  "William",
+        "lastName":  "Sanders",
+        "team":  "Alabama",
+        "weight":  308,
+        "height":  75,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Brookwood",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2556719,
+        "homeLongitude":  -87.3208336,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+                           "109011"
+                       ]
+    },
+    {
+        "id":  "5159905",
+        "firstName":  "Walter",
+        "lastName":  "Sansing III",
+        "team":  "Alabama",
+        "weight":  180,
+        "height":  70,
+        "jersey":  27,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Homewood",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4717732,
+        "homeLongitude":  -86.8008228,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159907",
+        "firstName":  "Jake",
+        "lastName":  "Ivie",
+        "team":  "Alabama",
+        "weight":  200,
+        "height":  72,
+        "jersey":  39,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159910",
+        "firstName":  "Kolby",
+        "lastName":  "Peavy",
+        "team":  "Alabama",
+        "weight":  190,
+        "height":  73,
+        "jersey":  29,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Monroeville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5279399,
+        "homeLongitude":  -87.3247077,
+        "homeCountyFIPS":  "01099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159911",
+        "firstName":  "Conner",
+        "lastName":  "Warhurst",
+        "team":  "Alabama",
+        "weight":  210,
+        "height":  74,
+        "jersey":  49,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Russellville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5067141,
+        "homeLongitude":  -87.7294591,
+        "homeCountyFIPS":  "01059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159915",
+        "firstName":  "Davis",
+        "lastName":  "Peterson",
+        "team":  "Alabama",
+        "weight":  285,
+        "height":  73,
+        "jersey":  62,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159916",
+        "firstName":  "Mac",
+        "lastName":  "Smith",
+        "team":  "Alabama",
+        "weight":  285,
+        "height":  75,
+        "jersey":  53,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159917",
+        "firstName":  "Baker",
+        "lastName":  "Hickman",
+        "team":  "Alabama",
+        "weight":  340,
+        "height":  75,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159918",
+        "firstName":  "Billy",
+        "lastName":  "Roby",
+        "team":  "Alabama",
+        "weight":  285,
+        "height":  71,
+        "jersey":  68,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Huntsville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.729847,
+        "homeLongitude":  -86.5859011,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159919",
+        "firstName":  "Lane",
+        "lastName":  "Whisenhunt",
+        "team":  "Alabama",
+        "weight":  225,
+        "height":  74,
+        "jersey":  82,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Vestavia Hills",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4487989,
+        "homeLongitude":  -86.7879492,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164343",
+        "firstName":  "Marshall",
+        "lastName":  "Pritchett",
+        "team":  "Alabama",
+        "weight":  248,
+        "height":  77,
+        "jersey":  14,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Charleston",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7876012,
+        "homeLongitude":  -79.9402728,
+        "homeCountyFIPS":  "45019",
+        "recruitIds":  [
+                           "106476"
+                       ]
+    },
+    {
+        "id":  "5164635",
+        "firstName":  "Michael",
+        "lastName":  "Carroll",
+        "team":  "Alabama",
+        "weight":  321,
+        "height":  78,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+                           "106208"
+                       ]
+    },
+    {
+        "id":  "5164652",
+        "firstName":  "Jackson",
+        "lastName":  "Lloyd",
+        "team":  "Alabama",
+        "weight":  318,
+        "height":  79,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Carmel",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.75511285,
+        "homeLongitude":  -121.35330894827251,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+                           "106236"
+                       ]
+    },
+    {
+        "id":  "5171365",
+        "firstName":  "QB",
+        "lastName":  "Reese",
+        "team":  "Alabama",
+        "weight":  224,
+        "height":  72,
+        "jersey":  36,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5176116",
+        "firstName":  "Luke",
+        "lastName":  "Metz",
+        "team":  "Alabama",
+        "weight":  230,
+        "height":  75,
+        "jersey":  26,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Hoschton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.096496,
+        "homeLongitude":  -83.7612839,
+        "homeCountyFIPS":  "13157",
+        "recruitIds":  [
+                           "106478"
+                       ]
+    },
+    {
+        "id":  "5195618",
+        "firstName":  "Mal",
+        "lastName":  "Waldrep Jr.",
+        "team":  "Alabama",
+        "weight":  324,
+        "height":  77,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Seale",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2973697,
+        "homeLongitude":  -85.1688255,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+                           "106555"
+                       ]
+    },
+    {
+        "id":  "5207596",
+        "firstName":  "London",
+        "lastName":  "Simmons",
+        "team":  "Alabama",
+        "weight":  303,
+        "height":  75,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+                           "106707"
+                       ]
+    },
+    {
+        "id":  "5222243",
+        "firstName":  "Alex",
+        "lastName":  "Asparuhov",
+        "team":  "Alabama",
+        "weight":  200,
+        "height":  75,
+        "jersey":  32,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Fresno",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7295295,
+        "homeLongitude":  -119.70886126075588,
+        "homeCountyFIPS":  "06019",
+        "recruitIds":  [
+                           "108627"
+                       ]
+    },
+    {
+        "id":  "5225235",
+        "firstName":  "John",
+        "lastName":  "Cooper",
+        "team":  "Alabama",
+        "weight":  195,
+        "height":  74,
+        "jersey":  19,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Mountain Brook",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.481719,
+        "homeLongitude":  -86.74500120798592,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225238",
+        "firstName":  "Fredrick",
+        "lastName":  "Moore",
+        "team":  "Alabama",
+        "weight":  175,
+        "height":  69,
+        "jersey":  29,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225239",
+        "firstName":  "Griffin",
+        "lastName":  "Hanson",
+        "team":  "Alabama",
+        "weight":  175,
+        "height":  70,
+        "jersey":  32,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Florence",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.79981,
+        "homeLongitude":  -87.677251,
+        "homeCountyFIPS":  "01077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225240",
+        "firstName":  "Cole",
+        "lastName":  "Davis",
+        "team":  "Alabama",
+        "weight":  195,
+        "height":  72,
+        "jersey":  37,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Walterboro",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9021377,
+        "homeLongitude":  -80.6672631,
+        "homeCountyFIPS":  "45029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225243",
+        "firstName":  "Wade",
+        "lastName":  "Estess",
+        "team":  "Alabama",
+        "weight":  315,
+        "height":  75,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Madison",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4618086,
+        "homeLongitude":  -90.1153638,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225245",
+        "firstName":  "JD",
+        "lastName":  "Martin",
+        "team":  "Alabama",
+        "weight":  260,
+        "height":  74,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Pisgah",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225246",
+        "firstName":  "Cooper",
+        "lastName":  "Mollison",
+        "team":  "Alabama",
+        "weight":  185,
+        "height":  70,
+        "jersey":  31,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Vestavia Hills",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4487989,
+        "homeLongitude":  -86.7879492,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225247",
+        "firstName":  "Anderson",
+        "lastName":  "Green",
+        "team":  "Alabama",
+        "weight":  205,
+        "height":  72,
+        "jersey":  95,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225248",
+        "firstName":  "Tucker",
+        "lastName":  "Cornelius",
+        "team":  "Alabama",
+        "weight":  195,
+        "height":  75,
+        "jersey":  98,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5257317",
+        "firstName":  "Peter",
+        "lastName":  "Notaro",
+        "team":  "Alabama",
+        "weight":  188,
+        "height":  71,
+        "jersey":  37,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Wexford",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6264561,
+        "homeLongitude":  -80.055891,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293573",
+        "firstName":  "Aeryn",
+        "lastName":  "Hampton",
+        "team":  "Alabama",
+        "weight":  195,
+        "height":  70,
+        "jersey":  6,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Daingerfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0318031,
+        "homeLongitude":  -94.7219895,
+        "homeCountyFIPS":  "48343",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293574",
+        "firstName":  "John",
+        "lastName":  "Gazzaniga",
+        "team":  "Alabama",
+        "weight":  252,
+        "height":  79,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Rancho Santa Margarita",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6408845,
+        "homeLongitude":  -117.6029341,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "108088"
+                       ]
+    },
+    {
+        "id":  "5293575",
+        "firstName":  "Fatutoa",
+        "lastName":  "Henry",
+        "team":  "Alabama",
+        "weight":  268,
+        "height":  76,
+        "jersey":  14,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lawndale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8885217,
+        "homeLongitude":  -118.3531991,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "182922"
+                       ]
+    },
+    {
+        "id":  "5293576",
+        "firstName":  "Duke",
+        "lastName":  "Johnson II",
+        "team":  "Alabama",
+        "weight":  225,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Eastman",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1976729,
+        "homeLongitude":  -83.1776514,
+        "homeCountyFIPS":  "13091",
+        "recruitIds":  [
+                           "106321"
+                       ]
+    },
+    {
+        "id":  "5293577",
+        "firstName":  "Steve Bolo",
+        "lastName":  "Mboumoua",
+        "team":  "Alabama",
+        "weight":  302,
+        "height":  76,
+        "jersey":  25,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "St. Augustin",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "182923"
+                       ]
+    },
+    {
+        "id":  "5293578",
+        "firstName":  "Kyle",
+        "lastName":  "Clayton",
+        "team":  "Alabama",
+        "weight":  190,
+        "height":  72,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293579",
+        "firstName":  "London",
+        "lastName":  "Hill",
+        "team":  "Alabama",
+        "weight":  176,
+        "height":  71,
+        "jersey":  34,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293580",
+        "firstName":  "Jessie",
+        "lastName":  "Washington III",
+        "team":  "Alabama",
+        "weight":  205,
+        "height":  69,
+        "jersey":  34,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Milledgeville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0801429,
+        "homeLongitude":  -83.2320991,
+        "homeCountyFIPS":  "13009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293581",
+        "firstName":  "Brody",
+        "lastName":  "McCutcheon",
+        "team":  "Alabama",
+        "weight":  178,
+        "height":  73,
+        "jersey":  38,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Moody",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5909365,
+        "homeLongitude":  -86.4908168,
+        "homeCountyFIPS":  "01115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293582",
+        "firstName":  "Grant",
+        "lastName":  "Johnson",
+        "team":  "Alabama",
+        "weight":  220,
+        "height":  72,
+        "jersey":  40,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Petaluma",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.270022,
+        "homeLongitude":  -122.60612241304348,
+        "homeCountyFIPS":  "06097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293583",
+        "firstName":  "Ben",
+        "lastName":  "Jackson",
+        "team":  "Alabama",
+        "weight":  170,
+        "height":  74,
+        "jersey":  42,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293584",
+        "firstName":  "Jamison",
+        "lastName":  "Travis",
+        "team":  "Alabama",
+        "weight":  305,
+        "height":  74,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5308220",
+        "firstName":  "Steve",
+        "lastName":  "Bolo Mboumoua",
+        "team":  "Alabama",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  2025,
+        "position":  null,
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

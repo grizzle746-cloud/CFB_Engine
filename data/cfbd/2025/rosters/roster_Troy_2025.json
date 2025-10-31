@@ -1,0 +1,2142 @@
+﻿[
+    {
+        "id":  "4431364",
+        "firstName":  "Eli",
+        "lastName":  "Russ",
+        "team":  "Troy",
+        "weight":  300,
+        "height":  76,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Ardmore",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1742611,
+        "homeLongitude":  -97.1436254,
+        "homeCountyFIPS":  "40019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431609",
+        "firstName":  "Jarris",
+        "lastName":  "Williams",
+        "team":  "Troy",
+        "weight":  210,
+        "height":  70,
+        "jersey":  4,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431633",
+        "firstName":  "Goose",
+        "lastName":  "Crowder",
+        "team":  "Troy",
+        "weight":  215,
+        "height":  74,
+        "jersey":  9,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Gardendale",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6601033,
+        "homeLongitude":  -86.8127702,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4596547",
+        "firstName":  "Taleeq",
+        "lastName":  "Robbins",
+        "team":  "Troy",
+        "weight":  285,
+        "height":  73,
+        "jersey":  15,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4601283",
+        "firstName":  "Trey",
+        "lastName":  "Cooley",
+        "team":  "Troy",
+        "weight":  208,
+        "height":  70,
+        "jersey":  3,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "116114"
+                       ]
+    },
+    {
+        "id":  "4602785",
+        "firstName":  "Peyton",
+        "lastName":  "Higgins",
+        "team":  "Troy",
+        "weight":  180,
+        "height":  70,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Florence",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.79981,
+        "homeLongitude":  -87.677251,
+        "homeCountyFIPS":  "01077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4602946",
+        "firstName":  "Jabril",
+        "lastName":  "McNeill",
+        "team":  "Troy",
+        "weight":  222,
+        "height":  76,
+        "jersey":  53,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "116322"
+                       ]
+    },
+    {
+        "id":  "4607937",
+        "firstName":  "Devin",
+        "lastName":  "Lafayette",
+        "team":  "Troy",
+        "weight":  210,
+        "height":  74,
+        "jersey":  3,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Brunswick",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1499528,
+        "homeLongitude":  -81.4914894,
+        "homeCountyFIPS":  "13127",
+        "recruitIds":  [
+                           "120827"
+                       ]
+    },
+    {
+        "id":  "4682508",
+        "firstName":  "Garner",
+        "lastName":  "Langlo",
+        "team":  "Troy",
+        "weight":  300,
+        "height":  79,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hartford",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1023998,
+        "homeLongitude":  -85.6968778,
+        "homeCountyFIPS":  "01061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686149",
+        "firstName":  "Luis",
+        "lastName":  "Medina",
+        "team":  "Troy",
+        "weight":  305,
+        "height":  73,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Summerville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.480642,
+        "homeLongitude":  -85.3477343,
+        "homeCountyFIPS":  "13055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686731",
+        "firstName":  "Jordan",
+        "lastName":  "Stringer",
+        "team":  "Troy",
+        "weight":  225,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Augusta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4709714,
+        "homeLongitude":  -81.9748429,
+        "homeCountyFIPS":  "13245",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4688560",
+        "firstName":  "Jah-Mal",
+        "lastName":  "Williams",
+        "team":  "Troy",
+        "weight":  240,
+        "height":  76,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Broward County",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4697844",
+        "firstName":  "Rara",
+        "lastName":  "Thomas",
+        "team":  "Troy",
+        "weight":  208,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Eufaula",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.905459999999998,
+        "homeLongitude":  -85.15893958513422,
+        "homeCountyFIPS":  "01005",
+        "recruitIds":  [
+                           "113861"
+                       ]
+    },
+    {
+        "id":  "4701593",
+        "firstName":  "Mojo",
+        "lastName":  "Dortch",
+        "team":  "Troy",
+        "weight":  172,
+        "height":  72,
+        "jersey":  5,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lucedale",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9251869,
+        "homeLongitude":  -88.5900235,
+        "homeCountyFIPS":  "28039",
+        "recruitIds":  [
+                           "113772"
+                       ]
+    },
+    {
+        "id":  "4710012",
+        "firstName":  "Julian",
+        "lastName":  "Peterson",
+        "team":  "Troy",
+        "weight":  305,
+        "height":  75,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Pinson",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.706205,
+        "homeLongitude":  -86.67007895992774,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837259",
+        "firstName":  "DeWhitt",
+        "lastName":  "Betterson Jr.",
+        "team":  "Troy",
+        "weight":  210,
+        "height":  72,
+        "jersey":  26,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837387",
+        "firstName":  "Jordan",
+        "lastName":  "Perry",
+        "team":  "Troy",
+        "weight":  214,
+        "height":  74,
+        "jersey":  18,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Jefferson",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1170537,
+        "homeLongitude":  -83.5723876,
+        "homeCountyFIPS":  "13157",
+        "recruitIds":  [
+                           "114752"
+                       ]
+    },
+    {
+        "id":  "4870890",
+        "firstName":  "Vysen",
+        "lastName":  "Lang",
+        "team":  "Troy",
+        "weight":  350,
+        "height":  76,
+        "jersey":  52,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Pike Road",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.272931,
+        "homeLongitude":  -86.15018999518217,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "111951"
+                       ]
+    },
+    {
+        "id":  "4871018",
+        "firstName":  "Patrick",
+        "lastName":  "Screws Jr.",
+        "team":  "Troy",
+        "weight":  325,
+        "height":  77,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Eufaula",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.905459999999998,
+        "homeLongitude":  -85.15893958513422,
+        "homeCountyFIPS":  "01005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4872964",
+        "firstName":  "Scott Taylor",
+        "lastName":  "Renfroe",
+        "team":  "Troy",
+        "weight":  198,
+        "height":  73,
+        "jersey":  40,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Troy",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.8087678,
+        "homeLongitude":  -85.969951,
+        "homeCountyFIPS":  "01109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873113",
+        "firstName":  "David",
+        "lastName":  "Daniel-Sisavanh",
+        "team":  "Troy",
+        "weight":  190,
+        "height":  74,
+        "jersey":  14,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Woodstock",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1014112,
+        "homeLongitude":  -84.5192192,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+                           "115837"
+                       ]
+    },
+    {
+        "id":  "4874541",
+        "firstName":  "Kyler",
+        "lastName":  "Gibson",
+        "team":  "Troy",
+        "weight":  310,
+        "height":  77,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Munford",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.545950000000005,
+        "homeLongitude":  -85.93939159874132,
+        "homeCountyFIPS":  "01121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880395",
+        "firstName":  "Tae",
+        "lastName":  "Meadows",
+        "team":  "Troy",
+        "weight":  200,
+        "height":  70,
+        "jersey":  22,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Roanoke",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1512313,
+        "homeLongitude":  -85.3721709,
+        "homeCountyFIPS":  "01111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899096",
+        "firstName":  "Evan",
+        "lastName":  "Crenshaw",
+        "team":  "Troy",
+        "weight":  192,
+        "height":  76,
+        "jersey":  28,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Ponte Vedra Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2396865,
+        "homeLongitude":  -81.3856384,
+        "homeCountyFIPS":  "12109",
+        "recruitIds":  [
+                           "115262"
+                       ]
+    },
+    {
+        "id":  "4912119",
+        "firstName":  "Tucker",
+        "lastName":  "Kilcrease",
+        "team":  "Troy",
+        "weight":  205,
+        "height":  72,
+        "jersey":  10,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Brantley",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5823832,
+        "homeLongitude":  -86.2571786,
+        "homeCountyFIPS":  "01041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912242",
+        "firstName":  "Luke",
+        "lastName":  "Hodge",
+        "team":  "Troy",
+        "weight":  224,
+        "height":  74,
+        "jersey":  44,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Oneonta",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9481537,
+        "homeLongitude":  -86.472764,
+        "homeCountyFIPS":  "01009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917979",
+        "firstName":  "Malik",
+        "lastName":  "Ellis",
+        "team":  "Troy",
+        "weight":  295,
+        "height":  77,
+        "jersey":  51,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Laurel",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.74096,
+        "homeLongitude":  -89.13382003619111,
+        "homeCountyFIPS":  "28067",
+        "recruitIds":  [
+                           "112115"
+                       ]
+    },
+    {
+        "id":  "5021232",
+        "firstName":  "Keyshawn",
+        "lastName":  "Campbell",
+        "team":  "Troy",
+        "weight":  212,
+        "height":  72,
+        "jersey":  20,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Vero Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.6387163,
+        "homeLongitude":  -80.3975399,
+        "homeCountyFIPS":  "12061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082572",
+        "firstName":  "Justin",
+        "lastName":  "Powe",
+        "team":  "Troy",
+        "weight":  204,
+        "height":  72,
+        "jersey":  6,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082584",
+        "firstName":  "DJ",
+        "lastName":  "Epps",
+        "team":  "Troy",
+        "weight":  185,
+        "height":  73,
+        "jersey":  18,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Seale",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2973697,
+        "homeLongitude":  -85.1688255,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086470",
+        "firstName":  "Keion",
+        "lastName":  "Dunlap",
+        "team":  "Troy",
+        "weight":  230,
+        "height":  73,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Enterprise",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3151708,
+        "homeLongitude":  -85.8552161,
+        "homeCountyFIPS":  "01031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091750",
+        "firstName":  "Tyler",
+        "lastName":  "Cappi",
+        "team":  "Troy",
+        "weight":  300,
+        "height":  75,
+        "jersey":  65,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Priceville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091753",
+        "firstName":  "Fabian",
+        "lastName":  "Rogosch",
+        "team":  "Troy",
+        "weight":  252,
+        "height":  77,
+        "jersey":  85,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Hamburg",
+        "homeState":  null,
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092692",
+        "firstName":  "Billy",
+        "lastName":  "Gilmore",
+        "team":  "Troy",
+        "weight":  325,
+        "height":  75,
+        "jersey":  78,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Irvington",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5068623,
+        "homeLongitude":  -88.2338925,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096394",
+        "firstName":  "Jackson",
+        "lastName":  "Thomas",
+        "team":  "Troy",
+        "weight":  195,
+        "height":  75,
+        "jersey":  82,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5098685",
+        "firstName":  "Trent",
+        "lastName":  "Henry",
+        "team":  "Troy",
+        "weight":  194,
+        "height":  71,
+        "jersey":  12,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5119568",
+        "firstName":  "Tyler",
+        "lastName":  "Bell",
+        "team":  "Troy",
+        "weight":  305,
+        "height":  74,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120317",
+        "firstName":  "Jordan",
+        "lastName":  "Lovett",
+        "team":  "Troy",
+        "weight":  197,
+        "height":  70,
+        "jersey":  1,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Statesboro",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4490141,
+        "homeLongitude":  -81.7832912,
+        "homeCountyFIPS":  "13031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122106",
+        "firstName":  "Jackson",
+        "lastName":  "Worley",
+        "team":  "Troy",
+        "weight":  245,
+        "height":  76,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "West Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.715364,
+        "homeLongitude":  -80.0532942,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122109",
+        "firstName":  "Colton",
+        "lastName":  "Walls",
+        "team":  "Troy",
+        "weight":  238,
+        "height":  75,
+        "jersey":  87,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Millbrook",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4798575,
+        "homeLongitude":  -86.3619163,
+        "homeCountyFIPS":  "01051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125801",
+        "firstName":  "Elijah",
+        "lastName":  "Prather",
+        "team":  "Troy",
+        "weight":  305,
+        "height":  76,
+        "jersey":  58,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "LaVERGNE",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8361431,
+        "homeLongitude":  -87.782001,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147206",
+        "firstName":  "Shemar",
+        "lastName":  "Welch",
+        "team":  "Troy",
+        "weight":  164,
+        "height":  73,
+        "jersey":  31,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147346",
+        "firstName":  "Jywon",
+        "lastName":  "Boyd",
+        "team":  "Troy",
+        "weight":  185,
+        "height":  72,
+        "jersey":  12,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Troy",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.8087678,
+        "homeLongitude":  -85.969951,
+        "homeCountyFIPS":  "01109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148729",
+        "firstName":  "Rondell",
+        "lastName":  "Carter",
+        "team":  "Troy",
+        "weight":  185,
+        "height":  73,
+        "jersey":  24,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150645",
+        "firstName":  "Ui",
+        "lastName":  "Ale",
+        "team":  "Troy",
+        "weight":  210,
+        "height":  72,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Carson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8322043,
+        "homeLongitude":  -118.2517547,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151527",
+        "firstName":  "TJ",
+        "lastName":  "Thompson",
+        "team":  "Troy",
+        "weight":  222,
+        "height":  72,
+        "jersey":  4,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Bolton",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3493122,
+        "homeLongitude":  -90.4600958,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151528",
+        "firstName":  "Ethan",
+        "lastName":  "Conner",
+        "team":  "Troy",
+        "weight":  245,
+        "height":  76,
+        "jersey":  14,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Columbus",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4956744,
+        "homeLongitude":  -88.4272627,
+        "homeCountyFIPS":  "28087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151530",
+        "firstName":  "Steven",
+        "lastName":  "Cattledge",
+        "team":  "Troy",
+        "weight":  236,
+        "height":  75,
+        "jersey":  2,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Columbus",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4956744,
+        "homeLongitude":  -88.4272627,
+        "homeCountyFIPS":  "28087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151532",
+        "firstName":  "KC",
+        "lastName":  "Bradford",
+        "team":  "Troy",
+        "weight":  192,
+        "height":  71,
+        "jersey":  23,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Troy",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.8087678,
+        "homeLongitude":  -85.969951,
+        "homeCountyFIPS":  "01109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152811",
+        "firstName":  "Kinnick",
+        "lastName":  "Manley",
+        "team":  "Troy",
+        "weight":  230,
+        "height":  74,
+        "jersey":  24,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Firestone",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154279",
+        "firstName":  "Kaleno",
+        "lastName":  "Levine",
+        "team":  "Troy",
+        "weight":  177,
+        "height":  71,
+        "jersey":  5,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154336",
+        "firstName":  "Elijah",
+        "lastName":  "Davis",
+        "team":  "Troy",
+        "weight":  264,
+        "height":  75,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Wagener",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6523712,
+        "homeLongitude":  -81.3612142,
+        "homeCountyFIPS":  "45003",
+        "recruitIds":  [
+                           "113976"
+                       ]
+    },
+    {
+        "id":  "5154527",
+        "firstName":  "Kristian",
+        "lastName":  "Tate",
+        "team":  "Troy",
+        "weight":  175,
+        "height":  74,
+        "jersey":  7,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Seat Pleasant",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8962231,
+        "homeLongitude":  -76.9066399,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158225",
+        "firstName":  "Caleb",
+        "lastName":  "Ash",
+        "team":  "Troy",
+        "weight":  300,
+        "height":  78,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158248",
+        "firstName":  "Trashun",
+        "lastName":  "Griffin",
+        "team":  "Troy",
+        "weight":  275,
+        "height":  76,
+        "jersey":  16,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Centreville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9445682,
+        "homeLongitude":  -87.1386067,
+        "homeCountyFIPS":  "01007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158740",
+        "firstName":  "AZ",
+        "lastName":  "Williams",
+        "team":  "Troy",
+        "weight":  203,
+        "height":  71,
+        "jersey":  28,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Millbrook",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4798575,
+        "homeLongitude":  -86.3619163,
+        "homeCountyFIPS":  "01051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158744",
+        "firstName":  "Noah",
+        "lastName":  "Mercer",
+        "team":  "Troy",
+        "weight":  305,
+        "height":  75,
+        "jersey":  57,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Marianna",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7743596,
+        "homeLongitude":  -85.2268735,
+        "homeCountyFIPS":  "12063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158838",
+        "firstName":  "Marquis",
+        "lastName":  "Harris",
+        "team":  "Troy",
+        "weight":  265,
+        "height":  77,
+        "jersey":  84,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164341",
+        "firstName":  "AC",
+        "lastName":  "Walters",
+        "team":  "Troy",
+        "weight":  207,
+        "height":  70,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193147",
+        "firstName":  "Kam",
+        "lastName":  "Weaver",
+        "team":  "Troy",
+        "weight":  210,
+        "height":  75,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Andalusia",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3085039,
+        "homeLongitude":  -86.4832033,
+        "homeCountyFIPS":  "01039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194676",
+        "firstName":  "ShuMond",
+        "lastName":  "Johnson",
+        "team":  "Troy",
+        "weight":  285,
+        "height":  74,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Fairburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5670562,
+        "homeLongitude":  -84.5810418,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194802",
+        "firstName":  "Chad",
+        "lastName":  "Barham",
+        "team":  "Troy",
+        "weight":  255,
+        "height":  76,
+        "jersey":  42,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Henderson",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4392435,
+        "homeLongitude":  -88.6414411,
+        "homeCountyFIPS":  "47023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194809",
+        "firstName":  "Joe",
+        "lastName":  "Lott",
+        "team":  "Troy",
+        "weight":  190,
+        "height":  75,
+        "jersey":  29,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194811",
+        "firstName":  "Ky",
+        "lastName":  "McNulty",
+        "team":  "Troy",
+        "weight":  205,
+        "height":  75,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bay Minette",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8829628,
+        "homeLongitude":  -87.7730474,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5197076",
+        "firstName":  "Jermaine",
+        "lastName":  "Paramore",
+        "team":  "Troy",
+        "weight":  290,
+        "height":  74,
+        "jersey":  69,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Saraland",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.820742,
+        "homeLongitude":  -88.0705556,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5199944",
+        "firstName":  "Paul",
+        "lastName":  "Bowling",
+        "team":  "Troy",
+        "weight":  315,
+        "height":  76,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5200106",
+        "firstName":  "JT",
+        "lastName":  "Alvis",
+        "team":  "Troy",
+        "weight":  215,
+        "height":  73,
+        "jersey":  34,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Helena",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2937354,
+        "homeLongitude":  -86.93437519805573,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5204186",
+        "firstName":  "Antonious",
+        "lastName":  "Steele",
+        "team":  "Troy",
+        "weight":  198,
+        "height":  73,
+        "jersey":  38,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Centreville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9445682,
+        "homeLongitude":  -87.1386067,
+        "homeCountyFIPS":  "01007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209967",
+        "firstName":  "Jack",
+        "lastName":  "James",
+        "team":  "Troy",
+        "weight":  210,
+        "height":  72,
+        "jersey":  6,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Paducah",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0833893,
+        "homeLongitude":  -88.6000478,
+        "homeCountyFIPS":  "21145",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214498",
+        "firstName":  "Makel",
+        "lastName":  "Green",
+        "team":  "Troy",
+        "weight":  258,
+        "height":  74,
+        "jersey":  41,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215397",
+        "firstName":  "RJ",
+        "lastName":  "Shamberger",
+        "team":  "Troy",
+        "weight":  305,
+        "height":  76,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Monroeville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5279399,
+        "homeLongitude":  -87.3247077,
+        "homeCountyFIPS":  "01099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220130",
+        "firstName":  "Amare",
+        "lastName":  "Garrett",
+        "team":  "Troy",
+        "weight":  184,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220314",
+        "firstName":  "Jabari",
+        "lastName":  "Strait",
+        "team":  "Troy",
+        "weight":  184,
+        "height":  74,
+        "jersey":  10,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Mccalla",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062319,
+        "homeLongitude":  -87.0241656,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220316",
+        "firstName":  "Marlin",
+        "lastName":  "Odom",
+        "team":  "Troy",
+        "weight":  188,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Lucedale",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9251869,
+        "homeLongitude":  -88.5900235,
+        "homeCountyFIPS":  "28039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220318",
+        "firstName":  "LaMar",
+        "lastName":  "Croskey",
+        "team":  "Troy",
+        "weight":  179,
+        "height":  68,
+        "jersey":  33,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Pinson",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.706205,
+        "homeLongitude":  -86.67007895992774,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220321",
+        "firstName":  "Daivon",
+        "lastName":  "Nelson",
+        "team":  "Troy",
+        "weight":  204,
+        "height":  75,
+        "jersey":  13,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Tempe",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4255056,
+        "homeLongitude":  -111.9400125,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220325",
+        "firstName":  "JaQueraius",
+        "lastName":  "Thomas",
+        "team":  "Troy",
+        "weight":  173,
+        "height":  71,
+        "jersey":  40,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220328",
+        "firstName":  "Matt",
+        "lastName":  "Henry",
+        "team":  "Troy",
+        "weight":  360,
+        "height":  76,
+        "jersey":  67,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Queensland",
+        "homeState":  "QLD",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220329",
+        "firstName":  "Casey",
+        "lastName":  "Fua\u0027au",
+        "team":  "Troy",
+        "weight":  315,
+        "height":  77,
+        "jersey":  70,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Clarksville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5277607,
+        "homeLongitude":  -87.3588703,
+        "homeCountyFIPS":  "47125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220330",
+        "firstName":  "Zerian",
+        "lastName":  "Hudson",
+        "team":  "Troy",
+        "weight":  315,
+        "height":  75,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Brookhaven",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5790588,
+        "homeLongitude":  -90.4406506,
+        "homeCountyFIPS":  "28085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220333",
+        "firstName":  "Trae",
+        "lastName":  "Swartz",
+        "team":  "Troy",
+        "weight":  255,
+        "height":  77,
+        "jersey":  89,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Ottumwa",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0200145,
+        "homeLongitude":  -92.4112963,
+        "homeCountyFIPS":  "19179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220334",
+        "firstName":  "Kam",
+        "lastName":  "Curry",
+        "team":  "Troy",
+        "weight":  305,
+        "height":  74,
+        "jersey":  93,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Midland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9973662,
+        "homeLongitude":  -102.0779482,
+        "homeCountyFIPS":  "48329",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220335",
+        "firstName":  "Dylan",
+        "lastName":  "Mann",
+        "team":  "Troy",
+        "weight":  300,
+        "height":  73,
+        "jersey":  96,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220336",
+        "firstName":  "Jamel",
+        "lastName":  "Fils-Aime",
+        "team":  "Troy",
+        "weight":  345,
+        "height":  75,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Enterprise",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3151708,
+        "homeLongitude":  -85.8552161,
+        "homeCountyFIPS":  "01031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221074",
+        "firstName":  "Tray",
+        "lastName":  "Taylor",
+        "team":  "Troy",
+        "weight":  140,
+        "height":  68,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+                           "183050"
+                       ]
+    },
+    {
+        "id":  "5222667",
+        "firstName":  "Jon",
+        "lastName":  "Bocchino",
+        "team":  "Troy",
+        "weight":  195,
+        "height":  72,
+        "jersey":  36,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Niceville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5168639,
+        "homeLongitude":  -86.482172,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222668",
+        "firstName":  "Jatorian",
+        "lastName":  "Blackmon",
+        "team":  "Troy",
+        "weight":  340,
+        "height":  77,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "LaGrange",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.039291,
+        "homeLongitude":  -85.0313269,
+        "homeCountyFIPS":  "13285",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222672",
+        "firstName":  "Dakarai",
+        "lastName":  "Shanks",
+        "team":  "Troy",
+        "weight":  220,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227998",
+        "firstName":  "Roman",
+        "lastName":  "Mothershed",
+        "team":  "Troy",
+        "weight":  208,
+        "height":  76,
+        "jersey":  0,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228001",
+        "firstName":  "OJ",
+        "lastName":  "Vaughan Jr.",
+        "team":  "Troy",
+        "weight":  190,
+        "height":  69,
+        "jersey":  27,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Brooklyn",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6501038,
+        "homeLongitude":  -73.9495823,
+        "homeCountyFIPS":  "36047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229572",
+        "firstName":  "Dennis",
+        "lastName":  "Palmer",
+        "team":  "Troy",
+        "weight":  196,
+        "height":  70,
+        "jersey":  25,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Jensen Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.2379528,
+        "homeLongitude":  -80.23898988902575,
+        "homeCountyFIPS":  "12085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5232716",
+        "firstName":  "Paddy",
+        "lastName":  "McAteer",
+        "team":  "Troy",
+        "weight":  207,
+        "height":  75,
+        "jersey":  32,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Monasterevin",
+        "homeState":  "",
+        "homeCountry":  "Ireland",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258359",
+        "firstName":  "Gavin",
+        "lastName":  "Bowlin",
+        "team":  "Troy",
+        "weight":  320,
+        "height":  78,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Leeds",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.506102,
+        "homeLongitude":  -86.61711816402307,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258360",
+        "firstName":  "Jah\u0027Marren",
+        "lastName":  "Jackson",
+        "team":  "Troy",
+        "weight":  195,
+        "height":  77,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Mc Kenzie",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295858",
+        "firstName":  "Jaquez",
+        "lastName":  "White",
+        "team":  "Troy",
+        "weight":  190,
+        "height":  73,
+        "jersey":  8,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Blackshear",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3060513,
+        "homeLongitude":  -82.2420661,
+        "homeCountyFIPS":  "13229",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295859",
+        "firstName":  "Dariyonne",
+        "lastName":  "Bryant",
+        "team":  "Troy",
+        "weight":  185,
+        "height":  74,
+        "jersey":  17,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Portsmouth",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7316375,
+        "homeLongitude":  -82.9965441,
+        "homeCountyFIPS":  "39145",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295860",
+        "firstName":  "DJ",
+        "lastName":  "Jackson Jr.",
+        "team":  "Troy",
+        "weight":  262,
+        "height":  76,
+        "jersey":  19,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295861",
+        "firstName":  "Jaden",
+        "lastName":  "Tynes",
+        "team":  "Troy",
+        "weight":  178,
+        "height":  75,
+        "jersey":  19,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295862",
+        "firstName":  "Donnie",
+        "lastName":  "Smith",
+        "team":  "Troy",
+        "weight":  220,
+        "height":  76,
+        "jersey":  22,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Greenville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4000633,
+        "homeLongitude":  -91.0551312,
+        "homeCountyFIPS":  "28151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295863",
+        "firstName":  "Jalen",
+        "lastName":  "Peterson",
+        "team":  "Troy",
+        "weight":  188,
+        "height":  72,
+        "jersey":  37,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Pinson",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.706205,
+        "homeLongitude":  -86.67007895992774,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295865",
+        "firstName":  "Jordan",
+        "lastName":  "Ferrell",
+        "team":  "Troy",
+        "weight":  225,
+        "height":  76,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295866",
+        "firstName":  "Gavyn",
+        "lastName":  "Baker",
+        "team":  "Troy",
+        "weight":  230,
+        "height":  73,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Moody",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5909365,
+        "homeLongitude":  -86.4908168,
+        "homeCountyFIPS":  "01115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295867",
+        "firstName":  "Sharvon",
+        "lastName":  "Pierre",
+        "team":  "Troy",
+        "weight":  280,
+        "height":  75,
+        "jersey":  61,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Waycross",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2135511,
+        "homeLongitude":  -82.3540178,
+        "homeCountyFIPS":  "13299",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295868",
+        "firstName":  "Ricky",
+        "lastName":  "Timbers",
+        "team":  "Troy",
+        "weight":  304,
+        "height":  73,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Midland City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3187878,
+        "homeLongitude":  -85.4938975,
+        "homeCountyFIPS":  "01045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295869",
+        "firstName":  "Tra\u0027jon",
+        "lastName":  "Townsend",
+        "team":  "Troy",
+        "weight":  280,
+        "height":  78,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295870",
+        "firstName":  "JT",
+        "lastName":  "Tang",
+        "team":  "Troy",
+        "weight":  260,
+        "height":  77,
+        "jersey":  86,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Sydney",
+        "homeState":  "NSW",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297022",
+        "firstName":  "Austin",
+        "lastName":  "Lewis",
+        "team":  "Troy",
+        "weight":  165,
+        "height":  71,
+        "jersey":  49,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Helena",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2937354,
+        "homeLongitude":  -86.93437519805573,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,2162 @@
+﻿[
+    {
+        "id":  "4430855",
+        "firstName":  "Jahari",
+        "lastName":  "Rogers",
+        "team":  "Colorado State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "118494"
+                       ]
+    },
+    {
+        "id":  "4431782",
+        "firstName":  "JaQues",
+        "lastName":  "Evans",
+        "team":  "Colorado State",
+        "weight":  270,
+        "height":  74,
+        "jersey":  9,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Dublin",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5404447,
+        "homeLongitude":  -82.903754,
+        "homeCountyFIPS":  "13175",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684003",
+        "firstName":  "Tahj",
+        "lastName":  "Bullock",
+        "team":  "Colorado State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  12,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "East Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.767323,
+        "homeLongitude":  -74.2048677,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685256",
+        "firstName":  "Kojo",
+        "lastName":  "Antwi",
+        "team":  "Colorado State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "113694"
+                       ]
+    },
+    {
+        "id":  "4685589",
+        "firstName":  "Alton",
+        "lastName":  "Tarber IV",
+        "team":  "Colorado State",
+        "weight":  330,
+        "height":  76,
+        "jersey":  94,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Deerfield Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.318342,
+        "homeLongitude":  -80.0996306,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685601",
+        "firstName":  "Armani",
+        "lastName":  "Winfield",
+        "team":  "Colorado State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lewisville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.046233,
+        "homeLongitude":  -96.994174,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "113754"
+                       ]
+    },
+    {
+        "id":  "4686654",
+        "firstName":  "Trevyn",
+        "lastName":  "Heil",
+        "team":  "Colorado State",
+        "weight":  275,
+        "height":  74,
+        "jersey":  57,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4701523",
+        "firstName":  "Ayden",
+        "lastName":  "Hector",
+        "team":  "Colorado State",
+        "weight":  215,
+        "height":  72,
+        "jersey":  15,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Bellevue",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6144219,
+        "homeLongitude":  -122.1923372,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+                           "118605"
+                       ]
+    },
+    {
+        "id":  "4709974",
+        "firstName":  "Mukendi",
+        "lastName":  "Wa-Kalonji",
+        "team":  "Colorado State",
+        "weight":  250,
+        "height":  76,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+                           "117703"
+                       ]
+    },
+    {
+        "id":  "4833597",
+        "firstName":  "Brayden",
+        "lastName":  "Fowler-Nicolosi",
+        "team":  "Colorado State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  16,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Aledo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.69900905,
+        "homeLongitude":  -97.60396629774493,
+        "homeCountyFIPS":  "48367",
+        "recruitIds":  [
+                           "114900"
+                       ]
+    },
+    {
+        "id":  "4875369",
+        "firstName":  "Jernias",
+        "lastName":  "Tafia",
+        "team":  "Colorado State",
+        "weight":  305,
+        "height":  75,
+        "jersey":  49,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "West Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876460",
+        "firstName":  "Jordan",
+        "lastName":  "McIntyre",
+        "team":  "Colorado State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  88,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Chatsworth",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2595715,
+        "homeLongitude":  -118.6023247,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878217",
+        "firstName":  "Tristan",
+        "lastName":  "Holmbeck",
+        "team":  "Colorado State",
+        "weight":  285,
+        "height":  76,
+        "jersey":  64,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879057",
+        "firstName":  "Jake",
+        "lastName":  "Jarmolowich",
+        "team":  "Colorado State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  32,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Summit",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7182356,
+        "homeLongitude":  -74.3592296,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879204",
+        "firstName":  "Isaiah",
+        "lastName":  "Hankins",
+        "team":  "Colorado State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  98,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879425",
+        "firstName":  "Alex",
+        "lastName":  "Foster",
+        "team":  "Colorado State",
+        "weight":  305,
+        "height":  76,
+        "jersey":  69,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Vernal",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880257",
+        "firstName":  "Cody",
+        "lastName":  "Pettitt",
+        "team":  "Colorado State",
+        "weight":  210,
+        "height":  72,
+        "jersey":  46,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Fort Collins",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5508527,
+        "homeLongitude":  -105.0668085,
+        "homeCountyFIPS":  "08069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4887786",
+        "firstName":  "Lemondre",
+        "lastName":  "Joe",
+        "team":  "Colorado State",
+        "weight":  175,
+        "height":  72,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Deltona",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.9005446,
+        "homeLongitude":  -81.2636738,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4898017",
+        "firstName":  "Aaron",
+        "lastName":  "Karas",
+        "team":  "Colorado State",
+        "weight":  310,
+        "height":  77,
+        "jersey":  78,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Arvada",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8211225,
+        "homeLongitude":  -105.22074299044587,
+        "homeCountyFIPS":  "08059",
+        "recruitIds":  [
+                           "115452"
+                       ]
+    },
+    {
+        "id":  "4907786",
+        "firstName":  "Rocky",
+        "lastName":  "Beers",
+        "team":  "Colorado State",
+        "weight":  245,
+        "height":  77,
+        "jersey":  81,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Littleton",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.613321,
+        "homeLongitude":  -105.0166498,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4920896",
+        "firstName":  "Lavon",
+        "lastName":  "Brown",
+        "team":  "Colorado State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  82,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Chatsworth",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2595715,
+        "homeLongitude":  -118.6023247,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "115396"
+                       ]
+    },
+    {
+        "id":  "4924147",
+        "firstName":  "Andrew",
+        "lastName":  "Laurich",
+        "team":  "Colorado State",
+        "weight":  280,
+        "height":  75,
+        "jersey":  55,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Yorkville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6411409,
+        "homeLongitude":  -88.4472948,
+        "homeCountyFIPS":  "06045",
+        "recruitIds":  [
+                           "113245"
+                       ]
+    },
+    {
+        "id":  "5054036",
+        "firstName":  "Jackson",
+        "lastName":  "Brousseau",
+        "team":  "Colorado State",
+        "weight":  220,
+        "height":  76,
+        "jersey":  8,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "112840"
+                       ]
+    },
+    {
+        "id":  "5076099",
+        "firstName":  "Stephon",
+        "lastName":  "Daily",
+        "team":  "Colorado State",
+        "weight":  180,
+        "height":  75,
+        "jersey":  84,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "112859"
+                       ]
+    },
+    {
+        "id":  "5076126",
+        "firstName":  "Tanner",
+        "lastName":  "Morley",
+        "team":  "Colorado State",
+        "weight":  315,
+        "height":  79,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Highlands Ranch",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5538771,
+        "homeLongitude":  -104.9694264,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+                           "113456"
+                       ]
+    },
+    {
+        "id":  "5078214",
+        "firstName":  "CJ",
+        "lastName":  "Blocker",
+        "team":  "Colorado State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  17,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "111494"
+                       ]
+    },
+    {
+        "id":  "5078224",
+        "firstName":  "Dante",
+        "lastName":  "Scott",
+        "team":  "Colorado State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  28,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "114934"
+                       ]
+    },
+    {
+        "id":  "5078251",
+        "firstName":  "Justin",
+        "lastName":  "Marshall",
+        "team":  "Colorado State",
+        "weight":  180,
+        "height":  70,
+        "jersey":  29,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Merrillville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4828144,
+        "homeLongitude":  -87.3328139,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078314",
+        "firstName":  "Christian",
+        "lastName":  "Martin",
+        "team":  "Colorado State",
+        "weight":  270,
+        "height":  78,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Destrehan",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.960933,
+        "homeLongitude":  -90.3705407077716,
+        "homeCountyFIPS":  "22089",
+        "recruitIds":  [
+                           "112690"
+                       ]
+    },
+    {
+        "id":  "5078461",
+        "firstName":  "Aitor",
+        "lastName":  "Urionabarrenechea",
+        "team":  "Colorado State",
+        "weight":  320,
+        "height":  77,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Lancaster",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6981064,
+        "homeLongitude":  -118.1366153,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "113262"
+                       ]
+    },
+    {
+        "id":  "5079147",
+        "firstName":  "Drew",
+        "lastName":  "Rodriguez",
+        "team":  "Colorado State",
+        "weight":  220,
+        "height":  73,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Salem",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9391565,
+        "homeLongitude":  -123.033121,
+        "homeCountyFIPS":  "41047",
+        "recruitIds":  [
+                           "112837"
+                       ]
+    },
+    {
+        "id":  "5079298",
+        "firstName":  "Lloyd",
+        "lastName":  "Avant",
+        "team":  "Colorado State",
+        "weight":  200,
+        "height":  70,
+        "jersey":  25,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Humble",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9988312,
+        "homeLongitude":  -95.2621553,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "110131"
+                       ]
+    },
+    {
+        "id":  "5079585",
+        "firstName":  "Jordan",
+        "lastName":  "Ross",
+        "team":  "Colorado State",
+        "weight":  180,
+        "height":  70,
+        "jersey":  0,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Anaheim",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8347516,
+        "homeLongitude":  -117.911732,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "109181"
+                       ]
+    },
+    {
+        "id":  "5081864",
+        "firstName":  "Jacob",
+        "lastName":  "Ellis",
+        "team":  "Colorado State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  44,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Roseville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7521235,
+        "homeLongitude":  -121.2880059,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082253",
+        "firstName":  "Keegan",
+        "lastName":  "Holles",
+        "team":  "Colorado State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  33,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Greenwood Village",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6172101,
+        "homeLongitude":  -104.9508141,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082254",
+        "firstName":  "Tyson",
+        "lastName":  "Williams",
+        "team":  "Colorado State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  41,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Loveland",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.385549,
+        "homeLongitude":  -105.04436132094955,
+        "homeCountyFIPS":  "08069",
+        "recruitIds":  [
+                           "114891"
+                       ]
+    },
+    {
+        "id":  "5082256",
+        "firstName":  "Jace",
+        "lastName":  "Bellah",
+        "team":  "Colorado State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  12,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Pueblo",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2544472,
+        "homeLongitude":  -104.609141,
+        "homeCountyFIPS":  "08101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082258",
+        "firstName":  "Jaseim",
+        "lastName":  "Mitchell",
+        "team":  "Colorado State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  23,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Colorado Springs",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8339578,
+        "homeLongitude":  -104.8253485,
+        "homeCountyFIPS":  "08041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082263",
+        "firstName":  "Bryan",
+        "lastName":  "Hansen",
+        "team":  "Colorado State",
+        "weight":  205,
+        "height":  75,
+        "jersey":  83,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Colleyville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8809603,
+        "homeLongitude":  -97.155012,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082268",
+        "firstName":  "DeAndre",
+        "lastName":  "Gill Jr.",
+        "team":  "Colorado State",
+        "weight":  245,
+        "height":  77,
+        "jersey":  39,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085186",
+        "firstName":  "Moso\u0027oipala",
+        "lastName":  "Tuitele",
+        "team":  "Colorado State",
+        "weight":  260,
+        "height":  76,
+        "jersey":  91,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+                           "114724"
+                       ]
+    },
+    {
+        "id":  "5092244",
+        "firstName":  "Walker",
+        "lastName":  "Himebauch",
+        "team":  "Colorado State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  56,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Monument",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.06775465,
+        "homeLongitude":  -104.86175880732664,
+        "homeCountyFIPS":  "08041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092266",
+        "firstName":  "Whitefield",
+        "lastName":  "Powell",
+        "team":  "Colorado State",
+        "weight":  225,
+        "height":  76,
+        "jersey":  53,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "112695"
+                       ]
+    },
+    {
+        "id":  "5092960",
+        "firstName":  "Cole",
+        "lastName":  "Rhoden",
+        "team":  "Colorado State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  27,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Platte City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3703535,
+        "homeLongitude":  -94.781086,
+        "homeCountyFIPS":  "29165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5101622",
+        "firstName":  "Chance",
+        "lastName":  "Harrison",
+        "team":  "Colorado State",
+        "weight":  160,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Oxnard",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1976308,
+        "homeLongitude":  -119.1803818,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+                           "110135"
+                       ]
+    },
+    {
+        "id":  "5102582",
+        "firstName":  "Landon",
+        "lastName":  "Bell",
+        "team":  "Colorado State",
+        "weight":  215,
+        "height":  74,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Newbury Park",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.183671,
+        "homeLongitude":  -118.9118302,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+                           "109487"
+                       ]
+    },
+    {
+        "id":  "5119743",
+        "firstName":  "Keynan",
+        "lastName":  "Higgins",
+        "team":  "Colorado State",
+        "weight":  170,
+        "height":  76,
+        "jersey":  89,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Antioch",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0049214,
+        "homeLongitude":  -121.805789,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "113318"
+                       ]
+    },
+    {
+        "id":  "5122042",
+        "firstName":  "Dylan",
+        "lastName":  "Phelps",
+        "team":  "Colorado State",
+        "weight":  190,
+        "height":  75,
+        "jersey":  27,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122052",
+        "firstName":  "Kenyon",
+        "lastName":  "Agurs",
+        "team":  "Colorado State",
+        "weight":  240,
+        "height":  76,
+        "jersey":  56,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Inglewood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562003,
+        "homeLongitude":  -118.353132,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "112922"
+                       ]
+    },
+    {
+        "id":  "5122160",
+        "firstName":  "Gabe",
+        "lastName":  "Jones",
+        "team":  "Colorado State",
+        "weight":  290,
+        "height":  76,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "183547"
+                       ]
+    },
+    {
+        "id":  "5122401",
+        "firstName":  "Darius",
+        "lastName":  "Curry",
+        "team":  "Colorado State",
+        "weight":  165,
+        "height":  70,
+        "jersey":  3,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5143024",
+        "firstName":  "Jack",
+        "lastName":  "Moran",
+        "team":  "Colorado State",
+        "weight":  255,
+        "height":  78,
+        "jersey":  77,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Arvada",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8211225,
+        "homeLongitude":  -105.22074299044587,
+        "homeCountyFIPS":  "08059",
+        "recruitIds":  [
+                           "110522"
+                       ]
+    },
+    {
+        "id":  "5147069",
+        "firstName":  "Kory",
+        "lastName":  "Hall",
+        "team":  "Colorado State",
+        "weight":  185,
+        "height":  73,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Northridge",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2345615,
+        "homeLongitude":  -118.5369316,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "110165"
+                       ]
+    },
+    {
+        "id":  "5147341",
+        "firstName":  "Berlin",
+        "lastName":  "Lillard",
+        "team":  "Colorado State",
+        "weight":  365,
+        "height":  76,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+                           "110669"
+                       ]
+    },
+    {
+        "id":  "5147348",
+        "firstName":  "John",
+        "lastName":  "Holthaus",
+        "team":  "Colorado State",
+        "weight":  285,
+        "height":  79,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Portola Valley",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3736298,
+        "homeLongitude":  -122.219047,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147488",
+        "firstName":  "Zach",
+        "lastName":  "Smith",
+        "team":  "Colorado State",
+        "weight":  300,
+        "height":  80,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Highlands Ranch",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5538771,
+        "homeLongitude":  -104.9694264,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+                           "110648"
+                       ]
+    },
+    {
+        "id":  "5147863",
+        "firstName":  "Ed\u0027Mari",
+        "lastName":  "Binion",
+        "team":  "Colorado State",
+        "weight":  245,
+        "height":  78,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lakewood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8503463,
+        "homeLongitude":  -118.1171914,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "110868"
+                       ]
+    },
+    {
+        "id":  "5148537",
+        "firstName":  "Phillip",
+        "lastName":  "Ocon",
+        "team":  "Colorado State",
+        "weight":  300,
+        "height":  75,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "South Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1133062,
+        "homeLongitude":  -118.1478291,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "110480"
+                       ]
+    },
+    {
+        "id":  "5148996",
+        "firstName":  "Keegan",
+        "lastName":  "Shank",
+        "team":  "Colorado State",
+        "weight":  255,
+        "height":  76,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "110579"
+                       ]
+    },
+    {
+        "id":  "5150651",
+        "firstName":  "Tommy",
+        "lastName":  "Poholsky",
+        "team":  "Colorado State",
+        "weight":  210,
+        "height":  73,
+        "jersey":  13,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Evergreen",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6361637,
+        "homeLongitude":  -105.32145797867402,
+        "homeCountyFIPS":  "08059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151384",
+        "firstName":  "Trey",
+        "lastName":  "Vincent",
+        "team":  "Colorado State",
+        "weight":  185,
+        "height":  75,
+        "jersey":  24,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Grinnell",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.12723,
+        "homeLongitude":  -100.629031,
+        "homeCountyFIPS":  "20063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151385",
+        "firstName":  "Ryan",
+        "lastName":  "McConnell",
+        "team":  "Colorado State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  26,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Erie",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0146297,
+        "homeLongitude":  -105.10395109684542,
+        "homeCountyFIPS":  "08013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151386",
+        "firstName":  "Jett",
+        "lastName":  "Vincent",
+        "team":  "Colorado State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  29,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Canton",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3861194,
+        "homeLongitude":  -97.4280895,
+        "homeCountyFIPS":  "20113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151393",
+        "firstName":  "Josh",
+        "lastName":  "Ayers",
+        "team":  "Colorado State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  50,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Parker",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5184514,
+        "homeLongitude":  -104.7612638,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151401",
+        "firstName":  "Javion",
+        "lastName":  "Smith-Combs",
+        "team":  "Colorado State",
+        "weight":  250,
+        "height":  77,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Greenwood Village",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6172101,
+        "homeLongitude":  -104.9508141,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155099",
+        "firstName":  "Paul",
+        "lastName":  "Tangelo",
+        "team":  "Colorado State",
+        "weight":  235,
+        "height":  75,
+        "jersey":  52,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Gaithersburg",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1434406,
+        "homeLongitude":  -77.2013705,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158882",
+        "firstName":  "Robert",
+        "lastName":  "Edmonson",
+        "team":  "Colorado State",
+        "weight":  210,
+        "height":  75,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159858",
+        "firstName":  "Jaden",
+        "lastName":  "Landrum",
+        "team":  "Colorado State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  42,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Fontana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0922335,
+        "homeLongitude":  -117.435048,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "110197"
+                       ]
+    },
+    {
+        "id":  "5172802",
+        "firstName":  "AJ",
+        "lastName":  "Noland",
+        "team":  "Colorado State",
+        "weight":  185,
+        "height":  73,
+        "jersey":  18,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Tualatin",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3838546,
+        "homeLongitude":  -122.7663518,
+        "homeCountyFIPS":  "41067",
+        "recruitIds":  [
+                           "110900"
+                       ]
+    },
+    {
+        "id":  "5174868",
+        "firstName":  "Braden",
+        "lastName":  "Hales",
+        "team":  "Colorado State",
+        "weight":  305,
+        "height":  77,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Olathe",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8838856,
+        "homeLongitude":  -94.81887,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193094",
+        "firstName":  "Dagan",
+        "lastName":  "Myers",
+        "team":  "Colorado State",
+        "weight":  185,
+        "height":  70,
+        "jersey":  3,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Morrison",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6535988,
+        "homeLongitude":  -105.1910996,
+        "homeCountyFIPS":  "08059",
+        "recruitIds":  [
+                           "110693"
+                       ]
+    },
+    {
+        "id":  "5193108",
+        "firstName":  "Chauncey",
+        "lastName":  "Davis",
+        "team":  "Colorado State",
+        "weight":  165,
+        "height":  72,
+        "jersey":  22,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Fontana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0922335,
+        "homeLongitude":  -117.435048,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "110821"
+                       ]
+    },
+    {
+        "id":  "5193112",
+        "firstName":  "Jalen",
+        "lastName":  "Dupree",
+        "team":  "Colorado State",
+        "weight":  210,
+        "height":  72,
+        "jersey":  2,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Benton",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5645372,
+        "homeLongitude":  -92.586828,
+        "homeCountyFIPS":  "05125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5199861",
+        "firstName":  "Clarence",
+        "lastName":  "Taylor",
+        "team":  "Colorado State",
+        "weight":  150,
+        "height":  71,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pleasant Grove",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4909405,
+        "homeLongitude":  -86.9702714,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "107448"
+                       ]
+    },
+    {
+        "id":  "5215423",
+        "firstName":  "Kentez",
+        "lastName":  "Allen",
+        "team":  "Colorado State",
+        "weight":  295,
+        "height":  74,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+                           "108370"
+                       ]
+    },
+    {
+        "id":  "5216315",
+        "firstName":  "Antoine",
+        "lastName":  "Martin Jr.",
+        "team":  "Colorado State",
+        "weight":  170,
+        "height":  71,
+        "jersey":  87,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "107756"
+                       ]
+    },
+    {
+        "id":  "5216701",
+        "firstName":  "John",
+        "lastName":  "Smith",
+        "team":  "Colorado State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Baytown",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7355047,
+        "homeLongitude":  -94.9774274,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "108118"
+                       ]
+    },
+    {
+        "id":  "5219129",
+        "firstName":  "Jaxxon",
+        "lastName":  "Warren",
+        "team":  "Colorado State",
+        "weight":  240,
+        "height":  80,
+        "jersey":  19,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Flower Mound",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0283854,
+        "homeLongitude":  -97.0867203,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219130",
+        "firstName":  "Payne",
+        "lastName":  "Williams III",
+        "team":  "Colorado State",
+        "weight":  160,
+        "height":  69,
+        "jersey":  35,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Natchitoches",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7606732,
+        "homeLongitude":  -93.0860209,
+        "homeCountyFIPS":  "22069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219132",
+        "firstName":  "Kylan",
+        "lastName":  "Studebaker",
+        "team":  "Colorado State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  38,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Broomfield",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9203827,
+        "homeLongitude":  -105.0691464,
+        "homeCountyFIPS":  "08014",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219133",
+        "firstName":  "Owen",
+        "lastName":  "Long",
+        "team":  "Colorado State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  40,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Whittier",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9708782,
+        "homeLongitude":  -118.0308396,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "110473"
+                       ]
+    },
+    {
+        "id":  "5219134",
+        "firstName":  "Chandler",
+        "lastName":  "Brown",
+        "team":  "Colorado State",
+        "weight":  300,
+        "height":  75,
+        "jersey":  60,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Gainesville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.795479,
+        "homeLongitude":  -77.6125977,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219135",
+        "firstName":  "Garrett",
+        "lastName":  "Keeler",
+        "team":  "Colorado State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  85,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Broomfield",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9203827,
+        "homeLongitude":  -105.0691464,
+        "homeCountyFIPS":  "08014",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219136",
+        "firstName":  "Tommy",
+        "lastName":  "Maher",
+        "team":  "Colorado State",
+        "weight":  170,
+        "height":  70,
+        "jersey":  10,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Bellflower",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8825705,
+        "homeLongitude":  -118.1167679,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219137",
+        "firstName":  "Chris",
+        "lastName":  "Jackson",
+        "team":  "Colorado State",
+        "weight":  155,
+        "height":  72,
+        "jersey":  0,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "183413"
+                       ]
+    },
+    {
+        "id":  "5220681",
+        "firstName":  "Petey",
+        "lastName":  "Tucker",
+        "team":  "Colorado State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Hyattsville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9529442,
+        "homeLongitude":  -76.9408647,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220880",
+        "firstName":  "Sione",
+        "lastName":  "Netane",
+        "team":  "Colorado State",
+        "weight":  350,
+        "height":  75,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "San Mateo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5439684,
+        "homeLongitude":  -122.3066789,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "108428"
+                       ]
+    },
+    {
+        "id":  "5222605",
+        "firstName":  "Caden",
+        "lastName":  "Branston",
+        "team":  "Colorado State",
+        "weight":  265,
+        "height":  74,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Peoria",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5806115,
+        "homeLongitude":  -112.2372942,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "107723"
+                       ]
+    },
+    {
+        "id":  "5222611",
+        "firstName":  "Cannon",
+        "lastName":  "Valenzuela",
+        "team":  "Colorado State",
+        "weight":  200,
+        "height":  75,
+        "jersey":  54,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Jacksboro",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107063"
+                       ]
+    },
+    {
+        "id":  "5225416",
+        "firstName":  "Tay",
+        "lastName":  "Lanier",
+        "team":  "Colorado State",
+        "weight":  165,
+        "height":  73,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225641",
+        "firstName":  "Carlos",
+        "lastName":  "Anaya",
+        "team":  "Colorado State",
+        "weight":  240,
+        "height":  78,
+        "jersey":  18,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Barstow",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8957684,
+        "homeLongitude":  -117.0172077,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229436",
+        "firstName":  "Dennious",
+        "lastName":  "Jackson",
+        "team":  "Colorado State",
+        "weight":  340,
+        "height":  77,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Augusta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4709714,
+        "homeLongitude":  -81.9748429,
+        "homeCountyFIPS":  "13245",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230017",
+        "firstName":  "Peyton",
+        "lastName":  "Garrett",
+        "team":  "Colorado State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  58,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Parker",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5184514,
+        "homeLongitude":  -104.7612638,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236395",
+        "firstName":  "Jackson",
+        "lastName":  "Murray",
+        "team":  "Colorado State",
+        "weight":  260,
+        "height":  73,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "108491"
+                       ]
+    },
+    {
+        "id":  "5250657",
+        "firstName":  "D\u0027Angelo",
+        "lastName":  "Hagans Jr.",
+        "team":  "Colorado State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "108548"
+                       ]
+    },
+    {
+        "id":  "5252196",
+        "firstName":  "Brock",
+        "lastName":  "Camp",
+        "team":  "Colorado State",
+        "weight":  250,
+        "height":  77,
+        "jersey":  43,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Columbia",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.951883,
+        "homeLongitude":  -92.3337366,
+        "homeCountyFIPS":  "29019",
+        "recruitIds":  [
+                           "107491"
+                       ]
+    },
+    {
+        "id":  "5254150",
+        "firstName":  "Javion",
+        "lastName":  "Kinnard",
+        "team":  "Colorado State",
+        "weight":  165,
+        "height":  68,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "107492"
+                       ]
+    },
+    {
+        "id":  "5258469",
+        "firstName":  "Dylan",
+        "lastName":  "Freebury",
+        "team":  "Colorado State",
+        "weight":  175,
+        "height":  72,
+        "jersey":  67,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Rancho Palos Verdes",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7483311,
+        "homeLongitude":  -118.3707683,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "108582"
+                       ]
+    },
+    {
+        "id":  "5258482",
+        "firstName":  "Nathan",
+        "lastName":  "Sutcliffe",
+        "team":  "Colorado State",
+        "weight":  245,
+        "height":  78,
+        "jersey":  23,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Buninyong",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295193",
+        "firstName":  "Elijah",
+        "lastName":  "Brown",
+        "team":  "Colorado State",
+        "weight":  185,
+        "height":  74,
+        "jersey":  6,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295194",
+        "firstName":  "Jeremy",
+        "lastName":  "Naborne",
+        "team":  "Colorado State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  11,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Corona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8752945,
+        "homeLongitude":  -117.5664449,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295195",
+        "firstName":  "Tyler",
+        "lastName":  "Lewis",
+        "team":  "Colorado State",
+        "weight":  null,
+        "height":  73,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Walnut",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0202894,
+        "homeLongitude":  -117.8653386,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295196",
+        "firstName":  "Jayden",
+        "lastName":  "Cortell",
+        "team":  "Colorado State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  20,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295197",
+        "firstName":  "Konyae",
+        "lastName":  "Hunter",
+        "team":  "Colorado State",
+        "weight":  210,
+        "height":  74,
+        "jersey":  22,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295198",
+        "firstName":  "Amare",
+        "lastName":  "Gomez",
+        "team":  "Colorado State",
+        "weight":  180,
+        "height":  69,
+        "jersey":  34,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295199",
+        "firstName":  "Casey",
+        "lastName":  "Carr",
+        "team":  "Colorado State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  36,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295200",
+        "firstName":  "Liam",
+        "lastName":  "Wortmann",
+        "team":  "Colorado State",
+        "weight":  300,
+        "height":  75,
+        "jersey":  54,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Piedmont",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6419952,
+        "homeLongitude":  -97.7464345,
+        "homeCountyFIPS":  "40017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295201",
+        "firstName":  "Monjaro",
+        "lastName":  "Senegal",
+        "team":  "Colorado State",
+        "weight":  305,
+        "height":  76,
+        "jersey":  77,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Fresno",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7295295,
+        "homeLongitude":  -119.70886126075588,
+        "homeCountyFIPS":  "06019",
+        "recruitIds":  [
+
+                       ]
+    }
+]

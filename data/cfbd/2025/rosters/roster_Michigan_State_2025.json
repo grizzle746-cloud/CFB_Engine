@@ -1,0 +1,2402 @@
+﻿[
+    {
+        "id":  "4427117",
+        "firstName":  "Quindarius",
+        "lastName":  "Dunnigan",
+        "team":  "Michigan State",
+        "weight":  257,
+        "height":  76,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+                           "125361"
+                       ]
+    },
+    {
+        "id":  "4431604",
+        "firstName":  "Joshua",
+        "lastName":  "Eaton",
+        "team":  "Michigan State",
+        "weight":  189,
+        "height":  73,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432552",
+        "firstName":  "Darius",
+        "lastName":  "Snow",
+        "team":  "Michigan State",
+        "weight":  230,
+        "height":  73,
+        "jersey":  23,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "118838"
+                       ]
+    },
+    {
+        "id":  "4432742",
+        "firstName":  "Dontavius",
+        "lastName":  "Nash",
+        "team":  "Michigan State",
+        "weight":  186,
+        "height":  74,
+        "jersey":  28,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Gastonia",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2622158,
+        "homeLongitude":  -81.1838794,
+        "homeCountyFIPS":  "37071",
+        "recruitIds":  [
+                           "116027"
+                       ]
+    },
+    {
+        "id":  "4602021",
+        "firstName":  "Ru\u0027Quan",
+        "lastName":  "Buckley",
+        "team":  "Michigan State",
+        "weight":  325,
+        "height":  77,
+        "jersey":  88,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Wyoming",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9132581,
+        "homeLongitude":  -85.7057035,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4605477",
+        "firstName":  "Alante",
+        "lastName":  "Brown",
+        "team":  "Michigan State",
+        "weight":  196,
+        "height":  71,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "190087"
+                       ]
+    },
+    {
+        "id":  "4683014",
+        "firstName":  "Armorion",
+        "lastName":  "Smith",
+        "team":  "Michigan State",
+        "weight":  212,
+        "height":  73,
+        "jersey":  19,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683286",
+        "firstName":  "Isaac",
+        "lastName":  "Smith",
+        "team":  "Michigan State",
+        "weight":  253,
+        "height":  78,
+        "jersey":  13,
+        "year":  4,
+        "position":  "EDGE",
+        "homeCity":  "Wagoner",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9595442,
+        "homeLongitude":  -95.3694116,
+        "homeCountyFIPS":  "40145",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683309",
+        "firstName":  "Grady",
+        "lastName":  "Kelly",
+        "team":  "Michigan State",
+        "weight":  295,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Navarre",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4019789,
+        "homeLongitude":  -86.8700821,
+        "homeCountyFIPS":  "12113",
+        "recruitIds":  [
+                           "117558"
+                       ]
+    },
+    {
+        "id":  "4683463",
+        "firstName":  "Matt",
+        "lastName":  "Gulbin",
+        "team":  "Michigan State",
+        "weight":  312,
+        "height":  76,
+        "jersey":  51,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Wilton",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1953739,
+        "homeLongitude":  -73.4378988,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683921",
+        "firstName":  "Jalen",
+        "lastName":  "Satchell",
+        "team":  "Michigan State",
+        "weight":  293,
+        "height":  73,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Long Island",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.151860299999996,
+        "homeLongitude":  -76.06119317631908,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+                           "118070"
+                       ]
+    },
+    {
+        "id":  "4684963",
+        "firstName":  "Wayne",
+        "lastName":  "Matthews III",
+        "team":  "Michigan State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Largo",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8976121,
+        "homeLongitude":  -76.8302489,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "117971"
+                       ]
+    },
+    {
+        "id":  "4685460",
+        "firstName":  "Nikai",
+        "lastName":  "Martinez",
+        "team":  "Michigan State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Apopka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6779683,
+        "homeLongitude":  -81.5115214,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "113900"
+                       ]
+    },
+    {
+        "id":  "4685561",
+        "firstName":  "Alex",
+        "lastName":  "VanSumeren",
+        "team":  "Michigan State",
+        "weight":  295,
+        "height":  75,
+        "jersey":  91,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Bay City",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.5944677,
+        "homeLongitude":  -83.8888648,
+        "homeCountyFIPS":  "26017",
+        "recruitIds":  [
+                           "113743"
+                       ]
+    },
+    {
+        "id":  "4686150",
+        "firstName":  "Cam",
+        "lastName":  "Williams",
+        "team":  "Michigan State",
+        "weight":  253,
+        "height":  77,
+        "jersey":  44,
+        "year":  4,
+        "position":  "EDGE",
+        "homeCity":  "Loganville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8389977,
+        "homeLongitude":  -83.9007382,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+                           "183317"
+                       ]
+    },
+    {
+        "id":  "4689196",
+        "firstName":  "Tyler",
+        "lastName":  "Gillison",
+        "team":  "Michigan State",
+        "weight":  245,
+        "height":  74,
+        "jersey":  22,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+                           "114669"
+                       ]
+    },
+    {
+        "id":  "4690166",
+        "firstName":  "Sam",
+        "lastName":  "Edwards",
+        "team":  "Michigan State",
+        "weight":  227,
+        "height":  73,
+        "jersey":  35,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Williamston",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.689151,
+        "homeLongitude":  -84.2832798,
+        "homeCountyFIPS":  "26065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4692950",
+        "firstName":  "Caleb",
+        "lastName":  "Carter",
+        "team":  "Michigan State",
+        "weight":  305,
+        "height":  75,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7494749,
+        "homeLongitude":  -77.4208221,
+        "homeCountyFIPS":  "37133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695704",
+        "firstName":  "Aveon",
+        "lastName":  "Grose",
+        "team":  "Michigan State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  30,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Mansfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.75839,
+        "homeLongitude":  -82.5154471,
+        "homeCountyFIPS":  "39139",
+        "recruitIds":  [
+                           "114735"
+                       ]
+    },
+    {
+        "id":  "4701951",
+        "firstName":  "Omari",
+        "lastName":  "Kelly",
+        "team":  "Michigan State",
+        "weight":  188,
+        "height":  72,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Trussville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.626629,
+        "homeLongitude":  -86.5549335251678,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "113902"
+                       ]
+    },
+    {
+        "id":  "4702728",
+        "firstName":  "Kristian",
+        "lastName":  "Phillips",
+        "team":  "Michigan State",
+        "weight":  310,
+        "height":  76,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Conyers",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6676103,
+        "homeLongitude":  -84.0176904,
+        "homeCountyFIPS":  "13247",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4705793",
+        "firstName":  "Gavin",
+        "lastName":  "Broscious",
+        "team":  "Michigan State",
+        "weight":  308,
+        "height":  76,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Surprise",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6292271,
+        "homeLongitude":  -112.3680189,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709786",
+        "firstName":  "Malcolm",
+        "lastName":  "Bell",
+        "team":  "Michigan State",
+        "weight":  188,
+        "height":  74,
+        "jersey":  14,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "117821"
+                       ]
+    },
+    {
+        "id":  "4757958",
+        "firstName":  "Ashton",
+        "lastName":  "Lepo",
+        "team":  "Michigan State",
+        "weight":  316,
+        "height":  79,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Grand Haven",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0630734,
+        "homeLongitude":  -86.2283864,
+        "homeCountyFIPS":  "26139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4782664",
+        "firstName":  "Malik",
+        "lastName":  "Spencer",
+        "team":  "Michigan State",
+        "weight":  191,
+        "height":  73,
+        "jersey":  43,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "114178"
+                       ]
+    },
+    {
+        "id":  "4812367",
+        "firstName":  "Ade",
+        "lastName":  "Willie",
+        "team":  "Michigan State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4816104",
+        "firstName":  "Michael",
+        "lastName":  "Masunas",
+        "team":  "Michigan State",
+        "weight":  259,
+        "height":  77,
+        "jersey":  81,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832827",
+        "firstName":  "Jack",
+        "lastName":  "Velling",
+        "team":  "Michigan State",
+        "weight":  245,
+        "height":  77,
+        "jersey":  12,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832828",
+        "firstName":  "Luka",
+        "lastName":  "Vincic",
+        "team":  "Michigan State",
+        "weight":  305,
+        "height":  77,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bothell",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.7598697,
+        "homeLongitude":  -122.2068288,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869599",
+        "firstName":  "Chrishon",
+        "lastName":  "McCray",
+        "team":  "Michigan State",
+        "weight":  171,
+        "height":  70,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Avon",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7628227,
+        "homeLongitude":  -86.3997168,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+                           "115701"
+                       ]
+    },
+    {
+        "id":  "4869649",
+        "firstName":  "Ben",
+        "lastName":  "Roberts",
+        "team":  "Michigan State",
+        "weight":  335,
+        "height":  74,
+        "jersey":  55,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lakewood",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.1714085,
+        "homeLongitude":  -122.5164,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870641",
+        "firstName":  "Semaj",
+        "lastName":  "Bridgeman",
+        "team":  "Michigan State",
+        "weight":  231,
+        "height":  74,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "111550"
+                       ]
+    },
+    {
+        "id":  "4870692",
+        "firstName":  "Cole",
+        "lastName":  "Dellinger",
+        "team":  "Michigan State",
+        "weight":  293,
+        "height":  76,
+        "jersey":  56,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Clarkston",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.735863,
+        "homeLongitude":  -83.4188304,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "111699"
+                       ]
+    },
+    {
+        "id":  "4870737",
+        "firstName":  "Jordan",
+        "lastName":  "Hall",
+        "team":  "Michigan State",
+        "weight":  238,
+        "height":  75,
+        "jersey":  5,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fredericksburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3031837,
+        "homeLongitude":  -77.4605399,
+        "homeCountyFIPS":  "51630",
+        "recruitIds":  [
+                           "111403"
+                       ]
+    },
+    {
+        "id":  "4870992",
+        "firstName":  "Jalen",
+        "lastName":  "Thompson",
+        "team":  "Michigan State",
+        "weight":  260,
+        "height":  75,
+        "jersey":  9,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875976",
+        "firstName":  "Khalil",
+        "lastName":  "Majeed",
+        "team":  "Michigan State",
+        "weight":  197,
+        "height":  71,
+        "jersey":  34,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Moorestown",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9670569,
+        "homeLongitude":  -74.9426677,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876311",
+        "firstName":  "Elijah",
+        "lastName":  "Tau-Tolliver",
+        "team":  "Michigan State",
+        "weight":  211,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Sparks",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5404679,
+        "homeLongitude":  -119.7487235,
+        "homeCountyFIPS":  "32031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877825",
+        "firstName":  "Kaden",
+        "lastName":  "Schickel",
+        "team":  "Michigan State",
+        "weight":  210,
+        "height":  74,
+        "jersey":  47,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Fredericksburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3031837,
+        "homeLongitude":  -77.4605399,
+        "homeCountyFIPS":  "51630",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880444",
+        "firstName":  "Carson",
+        "lastName":  "Voss",
+        "team":  "Michigan State",
+        "weight":  172,
+        "height":  73,
+        "jersey":  48,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Dansville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4891196",
+        "firstName":  "Jeremiah",
+        "lastName":  "Hughes",
+        "team":  "Michigan State",
+        "weight":  191,
+        "height":  72,
+        "jersey":  3,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "North Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.2005843,
+        "homeLongitude":  -115.1215844,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "111780"
+                       ]
+    },
+    {
+        "id":  "4894451",
+        "firstName":  "Brennan",
+        "lastName":  "Parachek",
+        "team":  "Michigan State",
+        "weight":  251,
+        "height":  77,
+        "jersey":  82,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Dexter",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3386044,
+        "homeLongitude":  -83.8891514,
+        "homeCountyFIPS":  "27099",
+        "recruitIds":  [
+                           "111591"
+                       ]
+    },
+    {
+        "id":  "4896290",
+        "firstName":  "Aisea",
+        "lastName":  "Moa",
+        "team":  "Michigan State",
+        "weight":  235,
+        "height":  74,
+        "jersey":  8,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Ogden",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2230048,
+        "homeLongitude":  -111.9738429,
+        "homeCountyFIPS":  "49057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918441",
+        "firstName":  "Marcellius",
+        "lastName":  "Pulliam",
+        "team":  "Michigan State",
+        "weight":  239,
+        "height":  74,
+        "jersey":  4,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Tyrone",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4713249,
+        "homeLongitude":  -84.5972005,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+                           "112008"
+                       ]
+    },
+    {
+        "id":  "4918443",
+        "firstName":  "Stanton",
+        "lastName":  "Ramil",
+        "team":  "Michigan State",
+        "weight":  312,
+        "height":  79,
+        "jersey":  65,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+                           "111465"
+                       ]
+    },
+    {
+        "id":  "4950397",
+        "firstName":  "Tracy",
+        "lastName":  "Revels",
+        "team":  "Michigan State",
+        "weight":  184,
+        "height":  73,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Texarkana",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.44628645,
+        "homeLongitude":  -94.07638067493534,
+        "homeCountyFIPS":  "48037",
+        "recruitIds":  [
+                           "112560"
+                       ]
+    },
+    {
+        "id":  "4950545",
+        "firstName":  "Chance",
+        "lastName":  "Rucker",
+        "team":  "Michigan State",
+        "weight":  179,
+        "height":  73,
+        "jersey":  25,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "111709"
+                       ]
+    },
+    {
+        "id":  "5056106",
+        "firstName":  "Evan",
+        "lastName":  "Boyd",
+        "team":  "Michigan State",
+        "weight":  208,
+        "height":  75,
+        "jersey":  8,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "East Lansing",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7355416,
+        "homeLongitude":  -84.4852469,
+        "homeCountyFIPS":  "26065",
+        "recruitIds":  [
+                           "113241"
+                       ]
+    },
+    {
+        "id":  "5075805",
+        "firstName":  "Aidan",
+        "lastName":  "Chiles",
+        "team":  "Michigan State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  2,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Downey",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.942215,
+        "homeLongitude":  -118.1235646,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111414"
+                       ]
+    },
+    {
+        "id":  "5079600",
+        "firstName":  "Nick",
+        "lastName":  "Marsh",
+        "team":  "Michigan State",
+        "weight":  203,
+        "height":  75,
+        "jersey":  6,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "108874"
+                       ]
+    },
+    {
+        "id":  "5083652",
+        "firstName":  "Kai",
+        "lastName":  "Rios",
+        "team":  "Michigan State",
+        "weight":  263,
+        "height":  78,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Rock Island",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5094771,
+        "homeLongitude":  -90.5787477,
+        "homeCountyFIPS":  "17161",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083730",
+        "firstName":  "NiJhay",
+        "lastName":  "Burt",
+        "team":  "Michigan State",
+        "weight":  189,
+        "height":  71,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Homestead",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4059025,
+        "homeLongitude":  -79.9119948,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084286",
+        "firstName":  "Makhi",
+        "lastName":  "Frazier",
+        "team":  "Michigan State",
+        "weight":  218,
+        "height":  70,
+        "jersey":  5,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "110325"
+                       ]
+    },
+    {
+        "id":  "5084950",
+        "firstName":  "Jay",
+        "lastName":  "Coyne",
+        "team":  "Michigan State",
+        "weight":  230,
+        "height":  73,
+        "jersey":  44,
+        "year":  3,
+        "position":  "FB",
+        "homeCity":  "New York",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7127281,
+        "homeLongitude":  -74.0060152,
+        "homeCountyFIPS":  "36061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084952",
+        "firstName":  "Ben",
+        "lastName":  "Nelson",
+        "team":  "Michigan State",
+        "weight":  311,
+        "height":  79,
+        "jersey":  75,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Holland",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7876022,
+        "homeLongitude":  -86.1090828,
+        "homeCountyFIPS":  "26139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084956",
+        "firstName":  "Ryan",
+        "lastName":  "Eckley",
+        "team":  "Michigan State",
+        "weight":  207,
+        "height":  74,
+        "jersey":  96,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Lithia",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.8651063,
+        "homeLongitude":  -82.2268749493648,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093392",
+        "firstName":  "Conner",
+        "lastName":  "Moore",
+        "team":  "Michigan State",
+        "weight":  306,
+        "height":  77,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Millbury",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5661614,
+        "homeLongitude":  -83.424652,
+        "homeCountyFIPS":  "39173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5119873",
+        "firstName":  "Wyatt",
+        "lastName":  "Hook",
+        "team":  "Michigan State",
+        "weight":  258,
+        "height":  78,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cupertino",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3228934,
+        "homeLongitude":  -122.0322895,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "110049"
+                       ]
+    },
+    {
+        "id":  "5124585",
+        "firstName":  "Brady",
+        "lastName":  "Pretzlaff",
+        "team":  "Michigan State",
+        "weight":  237,
+        "height":  75,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Gaylord",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.027513,
+        "homeLongitude":  -84.674752,
+        "homeCountyFIPS":  "26137",
+        "recruitIds":  [
+                           "109172"
+                       ]
+    },
+    {
+        "id":  "5127029",
+        "firstName":  "Kekai",
+        "lastName":  "Burnett",
+        "team":  "Michigan State",
+        "weight":  255,
+        "height":  74,
+        "jersey":  51,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "110014"
+                       ]
+    },
+    {
+        "id":  "5141491",
+        "firstName":  "Antonio",
+        "lastName":  "Johnson",
+        "team":  "Michigan State",
+        "weight":  307,
+        "height":  76,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "107702"
+                       ]
+    },
+    {
+        "id":  "5141971",
+        "firstName":  "Justin",
+        "lastName":  "Denson Jr.",
+        "team":  "Michigan State",
+        "weight":  194,
+        "height":  74,
+        "jersey":  12,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Providence",
+        "homeState":  "RI",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8239891,
+        "homeLongitude":  -71.4128343,
+        "homeCountyFIPS":  "44007",
+        "recruitIds":  [
+                           "109471"
+                       ]
+    },
+    {
+        "id":  "5145293",
+        "firstName":  "Payton",
+        "lastName":  "Stewart",
+        "team":  "Michigan State",
+        "weight":  308,
+        "height":  78,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kelso",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.1420334,
+        "homeLongitude":  -122.9060318,
+        "homeCountyFIPS":  "53015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146670",
+        "firstName":  "Alessio",
+        "lastName":  "Milivojevic",
+        "team":  "Michigan State",
+        "weight":  218,
+        "height":  74,
+        "jersey":  11,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Naperville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7728699,
+        "homeLongitude":  -88.1479278,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146797",
+        "firstName":  "Mercer",
+        "lastName":  "Luniewski",
+        "team":  "Michigan State",
+        "weight":  320,
+        "height":  78,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146843",
+        "firstName":  "Rustin",
+        "lastName":  "Young",
+        "team":  "Michigan State",
+        "weight":  296,
+        "height":  76,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "109045"
+                       ]
+    },
+    {
+        "id":  "5146848",
+        "firstName":  "Anelu",
+        "lastName":  "Lafaele",
+        "team":  "Michigan State",
+        "weight":  239,
+        "height":  74,
+        "jersey":  11,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Kalihi",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.3361131,
+        "homeLongitude":  -157.8716339,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "109298"
+                       ]
+    },
+    {
+        "id":  "5146855",
+        "firstName":  "Charlton",
+        "lastName":  "Luniewski",
+        "team":  "Michigan State",
+        "weight":  307,
+        "height":  77,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147374",
+        "firstName":  "Andrew",
+        "lastName":  "Brinson IV",
+        "team":  "Michigan State",
+        "weight":  182,
+        "height":  73,
+        "jersey":  18,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149267",
+        "firstName":  "Ryland",
+        "lastName":  "Jessee",
+        "team":  "Michigan State",
+        "weight":  216,
+        "height":  76,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "110337"
+                       ]
+    },
+    {
+        "id":  "5150125",
+        "firstName":  "Brandon",
+        "lastName":  "Tullis",
+        "team":  "Michigan State",
+        "weight":  227,
+        "height":  73,
+        "jersey":  7,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "110240"
+                       ]
+    },
+    {
+        "id":  "5154672",
+        "firstName":  "Rakeem",
+        "lastName":  "Johnson",
+        "team":  "Michigan State",
+        "weight":  294,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Boise",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6166163,
+        "homeLongitude":  -116.200886,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+                           "112175"
+                       ]
+    },
+    {
+        "id":  "5155161",
+        "firstName":  "Jack",
+        "lastName":  "Yanachik",
+        "team":  "Michigan State",
+        "weight":  202,
+        "height":  75,
+        "jersey":  22,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Warren",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4932575,
+        "homeLongitude":  -83.0062746,
+        "homeCountyFIPS":  "26099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155164",
+        "firstName":  "Tarik",
+        "lastName":  "Ahmetbasic",
+        "team":  "Michigan State",
+        "weight":  214,
+        "height":  74,
+        "jersey":  40,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Clinton Township",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5869,
+        "homeLongitude":  -82.9196,
+        "homeCountyFIPS":  "34019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155166",
+        "firstName":  "Jaxson",
+        "lastName":  "Wilson",
+        "team":  "Michigan State",
+        "weight":  253,
+        "height":  77,
+        "jersey":  41,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Hartland",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.656697,
+        "homeLongitude":  -83.7530022,
+        "homeCountyFIPS":  "26093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155168",
+        "firstName":  "Cooper",
+        "lastName":  "Terpstra",
+        "team":  "Michigan State",
+        "weight":  313,
+        "height":  76,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Holland",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7876022,
+        "homeLongitude":  -86.1090828,
+        "homeCountyFIPS":  "26139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155169",
+        "firstName":  "Grant",
+        "lastName":  "Calcagno",
+        "team":  "Michigan State",
+        "weight":  198,
+        "height":  72,
+        "jersey":  85,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Rochester",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.680588,
+        "homeLongitude":  -83.1338214,
+        "homeCountyFIPS":  "27109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157627",
+        "firstName":  "Martin",
+        "lastName":  "Connington",
+        "team":  "Michigan State",
+        "weight":  204,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+                           "111133"
+                       ]
+    },
+    {
+        "id":  "5159980",
+        "firstName":  "Caleb",
+        "lastName":  "Gash",
+        "team":  "Michigan State",
+        "weight":  189,
+        "height":  72,
+        "jersey":  15,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "South Lyon",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.451377,
+        "homeLongitude":  -83.659179,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159981",
+        "firstName":  "David",
+        "lastName":  "Millikin",
+        "team":  "Michigan State",
+        "weight":  213,
+        "height":  71,
+        "jersey":  42,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Grayling",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.661517,
+        "homeLongitude":  -84.714637,
+        "homeCountyFIPS":  "26039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164308",
+        "firstName":  "Leo",
+        "lastName":  "Hannan",
+        "team":  "Michigan State",
+        "weight":  215,
+        "height":  75,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166833",
+        "firstName":  "George",
+        "lastName":  "Mullins",
+        "team":  "Michigan State",
+        "weight":  191,
+        "height":  74,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Webster",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6115035,
+        "homeLongitude":  -82.0562065,
+        "homeCountyFIPS":  "12119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167184",
+        "firstName":  "DiMari",
+        "lastName":  "Malone",
+        "team":  "Michigan State",
+        "weight":  235,
+        "height":  73,
+        "jersey":  33,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Macomb Township",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7008653,
+        "homeLongitude":  -82.9590938,
+        "homeCountyFIPS":  "26099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5178577",
+        "firstName":  "Keshawn",
+        "lastName":  "Williams",
+        "team":  "Michigan State",
+        "weight":  182,
+        "height":  72,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Murfreesboro",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.845999,
+        "homeLongitude":  -86.3920452,
+        "homeCountyFIPS":  "47149",
+        "recruitIds":  [
+                           "110312"
+                       ]
+    },
+    {
+        "id":  "5179197",
+        "firstName":  "Chris",
+        "lastName":  "Williams",
+        "team":  "Michigan State",
+        "weight":  218,
+        "height":  70,
+        "jersey":  26,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Sterling Heights",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5803122,
+        "homeLongitude":  -83.0302033,
+        "homeCountyFIPS":  "26099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5192316",
+        "firstName":  "Devynn",
+        "lastName":  "Cromwell",
+        "team":  "Michigan State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  27,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Toronto",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5195698",
+        "firstName":  "Jace",
+        "lastName":  "Clarizio",
+        "team":  "Michigan State",
+        "weight":  208,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "East Lansing",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7355416,
+        "homeLongitude":  -84.4852469,
+        "homeCountyFIPS":  "26065",
+        "recruitIds":  [
+                           "106678"
+                       ]
+    },
+    {
+        "id":  "5196925",
+        "firstName":  "Mikeshun",
+        "lastName":  "Beeler",
+        "team":  "Michigan State",
+        "weight":  293,
+        "height":  74,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "109685"
+                       ]
+    },
+    {
+        "id":  "5207598",
+        "firstName":  "Charles",
+        "lastName":  "Taplin",
+        "team":  "Michigan State",
+        "weight":  178,
+        "height":  72,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Red Oak",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5117104,
+        "homeLongitude":  -96.80836332870047,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+                           "107788"
+                       ]
+    },
+    {
+        "id":  "5211186",
+        "firstName":  "Justin",
+        "lastName":  "Bell",
+        "team":  "Michigan State",
+        "weight":  311,
+        "height":  78,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Macomb Township",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7008653,
+        "homeLongitude":  -82.9590938,
+        "homeCountyFIPS":  "26099",
+        "recruitIds":  [
+                           "107432"
+                       ]
+    },
+    {
+        "id":  "5211345",
+        "firstName":  "Andrew",
+        "lastName":  "Dennis",
+        "team":  "Michigan State",
+        "weight":  288,
+        "height":  76,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mount Pleasant",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.597646,
+        "homeLongitude":  -84.7668495,
+        "homeCountyFIPS":  "26073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211482",
+        "firstName":  "Bryson",
+        "lastName":  "Williams",
+        "team":  "Michigan State",
+        "weight":  219,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Canton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3076547,
+        "homeLongitude":  -83.4868961,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214448",
+        "firstName":  "Jayden",
+        "lastName":  "Savoury",
+        "team":  "Michigan State",
+        "weight":  240,
+        "height":  76,
+        "jersey":  31,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Canton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3076547,
+        "homeLongitude":  -83.4868961,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214515",
+        "firstName":  "Derrick",
+        "lastName":  "Simmons",
+        "team":  "Michigan State",
+        "weight":  297,
+        "height":  75,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Frankenmuth",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.331787,
+        "homeLongitude":  -83.738054,
+        "homeCountyFIPS":  "26145",
+        "recruitIds":  [
+                           "106567"
+                       ]
+    },
+    {
+        "id":  "5215030",
+        "firstName":  "Zion",
+        "lastName":  "Gist",
+        "team":  "Michigan State",
+        "weight":  205,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Frankfort",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4958665,
+        "homeLongitude":  -87.8486613,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "108445"
+                       ]
+    },
+    {
+        "id":  "5215135",
+        "firstName":  "Braylon",
+        "lastName":  "Collier",
+        "team":  "Michigan State",
+        "weight":  176,
+        "height":  72,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Sandusky",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4489397,
+        "homeLongitude":  -82.7079605,
+        "homeCountyFIPS":  "39043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216702",
+        "firstName":  "Aydan",
+        "lastName":  "West",
+        "team":  "Michigan State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  2,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Gaithersburg",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1434406,
+        "homeLongitude":  -77.2013705,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216795",
+        "firstName":  "Cal",
+        "lastName":  "Thrush",
+        "team":  "Michigan State",
+        "weight":  247,
+        "height":  76,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Upper Arlington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9945084,
+        "homeLongitude":  -83.0624078,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "107531"
+                       ]
+    },
+    {
+        "id":  "5221125",
+        "firstName":  "Atticus",
+        "lastName":  "Carridine",
+        "team":  "Michigan State",
+        "weight":  182,
+        "height":  73,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Ypsilanti",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.24253,
+        "homeLongitude":  -83.6171426940706,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221126",
+        "firstName":  "Stone",
+        "lastName":  "Chaney",
+        "team":  "Michigan State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  26,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Novi",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.48059,
+        "homeLongitude":  -83.4754913,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221128",
+        "firstName":  "Jaxon",
+        "lastName":  "McCaig",
+        "team":  "Michigan State",
+        "weight":  238,
+        "height":  73,
+        "jersey":  33,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Plymouth",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.0065149,
+        "homeLongitude":  -93.46651,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221129",
+        "firstName":  "Dorian",
+        "lastName":  "Davis",
+        "team":  "Michigan State",
+        "weight":  198,
+        "height":  72,
+        "jersey":  38,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221130",
+        "firstName":  "Charlie",
+        "lastName":  "Baker",
+        "team":  "Michigan State",
+        "weight":  248,
+        "height":  76,
+        "jersey":  48,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "East Lansing",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7355416,
+        "homeLongitude":  -84.4852469,
+        "homeCountyFIPS":  "26065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221132",
+        "firstName":  "Chris",
+        "lastName":  "Piwowarczyk",
+        "team":  "Michigan State",
+        "weight":  238,
+        "height":  72,
+        "jersey":  56,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fenton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7978061,
+        "homeLongitude":  -83.7049498,
+        "homeCountyFIPS":  "29189",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221135",
+        "firstName":  "Hayden",
+        "lastName":  "Lorius",
+        "team":  "Michigan State",
+        "weight":  305,
+        "height":  76,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Brighton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5316918,
+        "homeLongitude":  -83.7846458,
+        "homeCountyFIPS":  "26093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221139",
+        "firstName":  "Shawn",
+        "lastName":  "Foster",
+        "team":  "Michigan State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  20,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Grand Ledge",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7533685,
+        "homeLongitude":  -84.7463757,
+        "homeCountyFIPS":  "26045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223133",
+        "firstName":  "David",
+        "lastName":  "Santiago",
+        "team":  "Michigan State",
+        "weight":  253,
+        "height":  76,
+        "jersey":  41,
+        "year":  2,
+        "position":  "EDGE",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5257992",
+        "firstName":  "Evan",
+        "lastName":  "Young",
+        "team":  "Michigan State",
+        "weight":  192,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Lufkin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3386242,
+        "homeLongitude":  -94.7288558,
+        "homeCountyFIPS":  "48005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258267",
+        "firstName":  "Leonard",
+        "lastName":  "Ah You",
+        "team":  "Michigan State",
+        "weight":  230,
+        "height":  75,
+        "jersey":  36,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Laie",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.647244399999998,
+        "homeLongitude":  -157.93069756074482,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5260691",
+        "firstName":  "Rodney",
+        "lastName":  "Bullard Jr.",
+        "team":  "Michigan State",
+        "weight":  186,
+        "height":  72,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Albany",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5782062,
+        "homeLongitude":  -84.1556809,
+        "homeCountyFIPS":  "13095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265509",
+        "firstName":  "Nick",
+        "lastName":  "Hardy",
+        "team":  "Michigan State",
+        "weight":  192,
+        "height":  73,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Birmingham",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5467012,
+        "homeLongitude":  -83.2113192,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295652",
+        "firstName":  "Anthony",
+        "lastName":  "Pinnace III",
+        "team":  "Michigan State",
+        "weight":  160,
+        "height":  72,
+        "jersey":  24,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Ypsilanti",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.24253,
+        "homeLongitude":  -83.6171426940706,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295653",
+        "firstName":  "Darrin",
+        "lastName":  "Jones Jr.",
+        "team":  "Michigan State",
+        "weight":  202,
+        "height":  70,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Lake Orion",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7844752,
+        "homeLongitude":  -83.2396612,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295654",
+        "firstName":  "Deuce",
+        "lastName":  "Edwards",
+        "team":  "Michigan State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295655",
+        "firstName":  "DeJae",
+        "lastName":  "White",
+        "team":  "Michigan State",
+        "weight":  219,
+        "height":  74,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pontiac",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6389216,
+        "homeLongitude":  -83.2910468,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295656",
+        "firstName":  "Rashawn",
+        "lastName":  "Rogers",
+        "team":  "Michigan State",
+        "weight":  335,
+        "height":  78,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Grand Rapids",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9632405,
+        "homeLongitude":  -85.6678639,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295657",
+        "firstName":  "Drew",
+        "lastName":  "Nichols",
+        "team":  "Michigan State",
+        "weight":  281,
+        "height":  76,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Murrieta",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.577752399999994,
+        "homeLongitude":  -117.18845420205307,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295658",
+        "firstName":  "Blake",
+        "lastName":  "Sislo",
+        "team":  "Michigan State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  86,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Dexter",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3386044,
+        "homeLongitude":  -83.8891514,
+        "homeCountyFIPS":  "27099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295659",
+        "firstName":  "Luke",
+        "lastName":  "DeJager",
+        "team":  "Michigan State",
+        "weight":  246,
+        "height":  75,
+        "jersey":  87,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Grand Rapids",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9632405,
+        "homeLongitude":  -85.6678639,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295660",
+        "firstName":  "Jack",
+        "lastName":  "Wills",
+        "team":  "Michigan State",
+        "weight":  217,
+        "height":  74,
+        "jersey":  87,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Hudsonville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.870889,
+        "homeLongitude":  -85.865235,
+        "homeCountyFIPS":  "26139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306014",
+        "firstName":  "Elisha",
+        "lastName":  "West",
+        "team":  "Michigan State",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

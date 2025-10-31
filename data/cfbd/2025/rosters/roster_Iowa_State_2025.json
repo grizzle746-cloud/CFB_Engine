@@ -1,0 +1,2422 @@
+﻿[
+    {
+        "id":  "4429248",
+        "firstName":  "Dylan",
+        "lastName":  "Barrett",
+        "team":  "Iowa State",
+        "weight":  325,
+        "height":  77,
+        "jersey":  61,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Saint Charles",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7946252,
+        "homeLongitude":  -90.519829,
+        "homeCountyFIPS":  "29183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4570742",
+        "firstName":  "Zachary",
+        "lastName":  "Lovett",
+        "team":  "Iowa State",
+        "weight":  250,
+        "height":  74,
+        "jersey":  0,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Melbourne",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0836269,
+        "homeLongitude":  -80.6081089,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "116072"
+                       ]
+    },
+    {
+        "id":  "4599365",
+        "firstName":  "Tyler",
+        "lastName":  "Maro",
+        "team":  "Iowa State",
+        "weight":  305,
+        "height":  79,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Davenport",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5236436,
+        "homeLongitude":  -90.5776368,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4613269",
+        "firstName":  "Jim",
+        "lastName":  "Bonifas",
+        "team":  "Iowa State",
+        "weight":  320,
+        "height":  77,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Dubuque",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5006217,
+        "homeLongitude":  -90.6647967,
+        "homeCountyFIPS":  "19061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683109",
+        "firstName":  "Myles",
+        "lastName":  "Mendeszoon",
+        "team":  "Iowa State",
+        "weight":  250,
+        "height":  76,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Chardon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.582466,
+        "homeLongitude":  -81.20334,
+        "homeCountyFIPS":  "39055",
+        "recruitIds":  [
+                           "117069"
+                       ]
+    },
+    {
+        "id":  "4683119",
+        "firstName":  "Tyler",
+        "lastName":  "Moore",
+        "team":  "Iowa State",
+        "weight":  255,
+        "height":  77,
+        "jersey":  82,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5910641,
+        "homeLongitude":  -93.6037149,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "116294"
+                       ]
+    },
+    {
+        "id":  "4686424",
+        "firstName":  "Daniel",
+        "lastName":  "Jackson",
+        "team":  "Iowa State",
+        "weight":  215,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Cibolo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5707831,
+        "homeLongitude":  -98.2330927,
+        "homeCountyFIPS":  "48187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686442",
+        "firstName":  "Tyler",
+        "lastName":  "Miller",
+        "team":  "Iowa State",
+        "weight":  335,
+        "height":  81,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Scranton",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0224844,
+        "homeLongitude":  -94.5452524,
+        "homeCountyFIPS":  "19073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696459",
+        "firstName":  "Cannon",
+        "lastName":  "Butler",
+        "team":  "Iowa State",
+        "weight":  265,
+        "height":  78,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Waterloo",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4979693,
+        "homeLongitude":  -92.3329637,
+        "homeCountyFIPS":  "19013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698728",
+        "firstName":  "Domonique",
+        "lastName":  "Orange",
+        "team":  "Iowa State",
+        "weight":  325,
+        "height":  76,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "114028"
+                       ]
+    },
+    {
+        "id":  "4801299",
+        "firstName":  "Rocco",
+        "lastName":  "Becht",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  73,
+        "jersey":  3,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Zephyrhills",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2336196,
+        "homeLongitude":  -82.1811947,
+        "homeCountyFIPS":  "12101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4808767",
+        "firstName":  "Xavier",
+        "lastName":  "Townsend",
+        "team":  "Iowa State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  4,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4816058",
+        "firstName":  "Will",
+        "lastName":  "McLaughlin",
+        "team":  "Iowa State",
+        "weight":  240,
+        "height":  76,
+        "jersey":  23,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Defiance",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4826502",
+        "firstName":  "Ikenna",
+        "lastName":  "Ezeogu",
+        "team":  "Iowa State",
+        "weight":  285,
+        "height":  77,
+        "jersey":  88,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Blue Springs",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.017316,
+        "homeLongitude":  -94.282265,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832954",
+        "firstName":  "Deylin",
+        "lastName":  "Hasert",
+        "team":  "Iowa State",
+        "weight":  320,
+        "height":  76,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Marshall",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.4469635,
+        "homeLongitude":  -95.7886581,
+        "homeCountyFIPS":  "27083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4833357",
+        "firstName":  "Jeremiah",
+        "lastName":  "Cooper",
+        "team":  "Iowa State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "El Paso",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7754152,
+        "homeLongitude":  -106.4646348,
+        "homeCountyFIPS":  "48141",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869074",
+        "firstName":  "Tyler",
+        "lastName":  "Perkins",
+        "team":  "Iowa State",
+        "weight":  205,
+        "height":  71,
+        "jersey":  80,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Norwalk",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2425531,
+        "homeLongitude":  -82.6157331,
+        "homeCountyFIPS":  "39077",
+        "recruitIds":  [
+                           "115453"
+                       ]
+    },
+    {
+        "id":  "4869519",
+        "firstName":  "Gabe",
+        "lastName":  "Burkle",
+        "team":  "Iowa State",
+        "weight":  255,
+        "height":  78,
+        "jersey":  84,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Cedar Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9758872,
+        "homeLongitude":  -91.6704053,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870608",
+        "firstName":  "Benjamin",
+        "lastName":  "Brahmer",
+        "team":  "Iowa State",
+        "weight":  255,
+        "height":  79,
+        "jersey":  18,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Pierce",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1990988,
+        "homeLongitude":  -97.5271491,
+        "homeCountyFIPS":  "31139",
+        "recruitIds":  [
+                           "112003"
+                       ]
+    },
+    {
+        "id":  "4878843",
+        "firstName":  "Drew",
+        "lastName":  "Clausen",
+        "team":  "Iowa State",
+        "weight":  260,
+        "height":  78,
+        "jersey":  56,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Grimes",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879248",
+        "firstName":  "Eli",
+        "lastName":  "Green",
+        "team":  "Iowa State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lakeville",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.650051,
+        "homeLongitude":  -93.2432791,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4883115",
+        "firstName":  "Tamatoa",
+        "lastName":  "McDonough",
+        "team":  "Iowa State",
+        "weight":  265,
+        "height":  77,
+        "jersey":  58,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Asheville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6009498,
+        "homeLongitude":  -82.5540161,
+        "homeCountyFIPS":  "37021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912067",
+        "firstName":  "Chase",
+        "lastName":  "Sowell",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  75,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Humble",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9988312,
+        "homeLongitude":  -95.2621553,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "114817"
+                       ]
+    },
+    {
+        "id":  "4913037",
+        "firstName":  "Jontez",
+        "lastName":  "Williams",
+        "team":  "Iowa State",
+        "weight":  200,
+        "height":  71,
+        "jersey":  3,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Starke",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9443488,
+        "homeLongitude":  -82.1101137,
+        "homeCountyFIPS":  "12007",
+        "recruitIds":  [
+                           "115067"
+                       ]
+    },
+    {
+        "id":  "4917269",
+        "firstName":  "Jace T.",
+        "lastName":  "Gilbert",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  71,
+        "jersey":  20,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Marlow",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6481318,
+        "homeLongitude":  -97.9580933,
+        "homeCountyFIPS":  "40137",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917326",
+        "firstName":  "Vontroy",
+        "lastName":  "Malone",
+        "team":  "Iowa State",
+        "weight":  265,
+        "height":  76,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lake Jackson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.0338575,
+        "homeLongitude":  -95.4343859,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918109",
+        "firstName":  "Michael",
+        "lastName":  "Parkes",
+        "team":  "Iowa State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  19,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Palm Bay",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0330075,
+        "homeLongitude":  -80.6433552,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918422",
+        "firstName":  "Kai",
+        "lastName":  "Black",
+        "team":  "Iowa State",
+        "weight":  245,
+        "height":  75,
+        "jersey":  17,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Urbandale",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6274552,
+        "homeLongitude":  -93.7380624,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "111984"
+                       ]
+    },
+    {
+        "id":  "4920898",
+        "firstName":  "Beni",
+        "lastName":  "Ngoyi",
+        "team":  "Iowa State",
+        "weight":  200,
+        "height":  76,
+        "jersey":  5,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921241",
+        "firstName":  "Austin",
+        "lastName":  "Barrett",
+        "team":  "Iowa State",
+        "weight":  320,
+        "height":  78,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "St. Charles",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9139509,
+        "homeLongitude":  -88.31253,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+                           "112275"
+                       ]
+    },
+    {
+        "id":  "4921242",
+        "firstName":  "Trevor",
+        "lastName":  "Buhr",
+        "team":  "Iowa State",
+        "weight":  325,
+        "height":  76,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Washington",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5581072,
+        "homeLongitude":  -91.0120878,
+        "homeCountyFIPS":  "29071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923035",
+        "firstName":  "Brendan",
+        "lastName":  "Black",
+        "team":  "Iowa State",
+        "weight":  320,
+        "height":  76,
+        "jersey":  51,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Yulee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6319034,
+        "homeLongitude":  -81.6064866,
+        "homeCountyFIPS":  "12089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4950395",
+        "firstName":  "Jamison",
+        "lastName":  "Patton",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  74,
+        "jersey":  2,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5910641,
+        "homeLongitude":  -93.6037149,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "111980"
+                       ]
+    },
+    {
+        "id":  "4950547",
+        "firstName":  "Samuel",
+        "lastName":  "Same",
+        "team":  "Iowa State",
+        "weight":  225,
+        "height":  77,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5027555",
+        "firstName":  "Cam",
+        "lastName":  "Smith",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  71,
+        "jersey":  13,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Austintown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1017247,
+        "homeLongitude":  -80.7645239,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+                           "112561"
+                       ]
+    },
+    {
+        "id":  "5076123",
+        "firstName":  "Kooper",
+        "lastName":  "Ebel",
+        "team":  "Iowa State",
+        "weight":  235,
+        "height":  76,
+        "jersey":  47,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Hartley",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1800215,
+        "homeLongitude":  -95.4769635,
+        "homeCountyFIPS":  "19141",
+        "recruitIds":  [
+                           "112172"
+                       ]
+    },
+    {
+        "id":  "5077502",
+        "firstName":  "Carson",
+        "lastName":  "Hansen",
+        "team":  "Iowa State",
+        "weight":  220,
+        "height":  74,
+        "jersey":  26,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Lakeville",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.650051,
+        "homeLongitude":  -93.2432791,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077815",
+        "firstName":  "Ta\u0027Shawn",
+        "lastName":  "James",
+        "team":  "Iowa State",
+        "weight":  215,
+        "height":  73,
+        "jersey":  19,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Oklahoma City",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4729886,
+        "homeLongitude":  -97.5170536,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+                           "112526"
+                       ]
+    },
+    {
+        "id":  "5078005",
+        "firstName":  "Abu",
+        "lastName":  "Sama III",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  71,
+        "jersey":  24,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5910641,
+        "homeLongitude":  -93.6037149,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "111956"
+                       ]
+    },
+    {
+        "id":  "5079514",
+        "firstName":  "Derek",
+        "lastName":  "Jensen",
+        "team":  "Iowa State",
+        "weight":  290,
+        "height":  78,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hartland",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.105008,
+        "homeLongitude":  -88.3420398,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+                           "109227"
+                       ]
+    },
+    {
+        "id":  "5081857",
+        "firstName":  "Carson",
+        "lastName":  "Willich",
+        "team":  "Iowa State",
+        "weight":  225,
+        "height":  null,
+        "jersey":  14,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Blue Springs",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.017316,
+        "homeLongitude":  -94.282265,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "114765"
+                       ]
+    },
+    {
+        "id":  "5081863",
+        "firstName":  "Carson",
+        "lastName":  "Brown",
+        "team":  "Iowa State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  10,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Ankeny",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7318715,
+        "homeLongitude":  -93.6003837,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "116517"
+                       ]
+    },
+    {
+        "id":  "5081865",
+        "firstName":  "Caden",
+        "lastName":  "Kock",
+        "team":  "Iowa State",
+        "weight":  220,
+        "height":  72,
+        "jersey":  35,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Carroll",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0651587,
+        "homeLongitude":  -94.8666162,
+        "homeCountyFIPS":  "19027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081867",
+        "firstName":  "Eddie",
+        "lastName":  "Lemos",
+        "team":  "Iowa State",
+        "weight":  195,
+        "height":  70,
+        "jersey":  38,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Loveland",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.385549,
+        "homeLongitude":  -105.04436132094955,
+        "homeCountyFIPS":  "08069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081870",
+        "firstName":  "John",
+        "lastName":  "Klosterman",
+        "team":  "Iowa State",
+        "weight":  230,
+        "height":  71,
+        "jersey":  22,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Iowa City",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6612561,
+        "homeLongitude":  -91.5299106,
+        "homeCountyFIPS":  "19103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081876",
+        "firstName":  "Jack",
+        "lastName":  "Bjorn",
+        "team":  "Iowa State",
+        "weight":  270,
+        "height":  79,
+        "jersey":  48,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Parkville",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1896268,
+        "homeLongitude":  -94.6826891,
+        "homeCountyFIPS":  "29165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081877",
+        "firstName":  "Caleb",
+        "lastName":  "Bacon",
+        "team":  "Iowa State",
+        "weight":  240,
+        "height":  76,
+        "jersey":  26,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Lake Mills",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081879",
+        "firstName":  "Gabriel",
+        "lastName":  "Greenlee",
+        "team":  "Iowa State",
+        "weight":  305,
+        "height":  79,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Ames",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0267703,
+        "homeLongitude":  -93.6170554,
+        "homeCountyFIPS":  "19169",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081880",
+        "firstName":  "James",
+        "lastName":  "Neal III",
+        "team":  "Iowa State",
+        "weight":  325,
+        "height":  78,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Grayson",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8942729,
+        "homeLongitude":  -83.95574,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "183476"
+                       ]
+    },
+    {
+        "id":  "5081882",
+        "firstName":  "Ty",
+        "lastName":  "Claiborne",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  74,
+        "jersey":  89,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lenexa",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9697458,
+        "homeLongitude":  -94.7845837,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081883",
+        "firstName":  "Chet",
+        "lastName":  "Andrews",
+        "team":  "Iowa State",
+        "weight":  250,
+        "height":  75,
+        "jersey":  96,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Huntley",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1722503,
+        "homeLongitude":  -88.42692,
+        "homeCountyFIPS":  "17111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086080",
+        "firstName":  "Tre",
+        "lastName":  "Bell",
+        "team":  "Iowa State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  7,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Ballwin",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5936028,
+        "homeLongitude":  -90.5385549,
+        "homeCountyFIPS":  "29189",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093133",
+        "firstName":  "Caden",
+        "lastName":  "Matson",
+        "team":  "Iowa State",
+        "weight":  205,
+        "height":  72,
+        "jersey":  43,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Humboldt",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7208047,
+        "homeLongitude":  -94.2152402,
+        "homeCountyFIPS":  "19091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093134",
+        "firstName":  "Easton",
+        "lastName":  "Eledge",
+        "team":  "Iowa State",
+        "weight":  315,
+        "height":  75,
+        "jersey":  77,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Underwood",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3869388,
+        "homeLongitude":  -95.676674,
+        "homeCountyFIPS":  "19155",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093135",
+        "firstName":  "Braden",
+        "lastName":  "Simonsen",
+        "team":  "Iowa State",
+        "weight":  275,
+        "height":  75,
+        "jersey":  62,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Ankeny",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7318715,
+        "homeLongitude":  -93.6003837,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120867",
+        "firstName":  "Zaimir",
+        "lastName":  "Hawk",
+        "team":  "Iowa State",
+        "weight":  305,
+        "height":  75,
+        "jersey":  53,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Hillside",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.701213,
+        "homeLongitude":  -74.2301459,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+                           "112863"
+                       ]
+    },
+    {
+        "id":  "5122883",
+        "firstName":  "Dylan",
+        "lastName":  "Lee",
+        "team":  "Iowa State",
+        "weight":  215,
+        "height":  73,
+        "jersey":  2,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "109783"
+                       ]
+    },
+    {
+        "id":  "5125393",
+        "firstName":  "Jace J.",
+        "lastName":  "Gilbert",
+        "team":  "Iowa State",
+        "weight":  280,
+        "height":  77,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Waukesha",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0116784,
+        "homeLongitude":  -88.2314813,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5134169",
+        "firstName":  "Danny",
+        "lastName":  "Inglis",
+        "team":  "Iowa State",
+        "weight":  215,
+        "height":  73,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Canfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.025059,
+        "homeLongitude":  -80.760912,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+                           "110295"
+                       ]
+    },
+    {
+        "id":  "5134272",
+        "firstName":  "Keaton",
+        "lastName":  "Roskop",
+        "team":  "Iowa State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cedar Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9758872,
+        "homeLongitude":  -91.6704053,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5140620",
+        "firstName":  "Connor",
+        "lastName":  "Moberly",
+        "team":  "Iowa State",
+        "weight":  220,
+        "height":  76,
+        "jersey":  5,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Altoona",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6441557,
+        "homeLongitude":  -93.4646571,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141523",
+        "firstName":  "Jayden",
+        "lastName":  "Jackson",
+        "team":  "Iowa State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Franklin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.0260194,
+        "homeLongitude":  -96.4852445,
+        "homeCountyFIPS":  "48395",
+        "recruitIds":  [
+                           "107775"
+                       ]
+    },
+    {
+        "id":  "5141591",
+        "firstName":  "Josh",
+        "lastName":  "Patterson",
+        "team":  "Iowa State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  25,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "107169"
+                       ]
+    },
+    {
+        "id":  "5141798",
+        "firstName":  "Mason",
+        "lastName":  "Miller",
+        "team":  "Iowa State",
+        "weight":  235,
+        "height":  75,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Colorado Springs",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8339578,
+        "homeLongitude":  -104.8253485,
+        "homeCountyFIPS":  "08041",
+        "recruitIds":  [
+                           "110369"
+                       ]
+    },
+    {
+        "id":  "5144287",
+        "firstName":  "Dontrell",
+        "lastName":  "Holt",
+        "team":  "Iowa State",
+        "weight":  315,
+        "height":  77,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Joplin",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.08418,
+        "homeLongitude":  -94.51323,
+        "homeCountyFIPS":  "29097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5145123",
+        "firstName":  "Quentin",
+        "lastName":  "Taylor Jr.",
+        "team":  "Iowa State",
+        "weight":  205,
+        "height":  72,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Apopka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6779683,
+        "homeLongitude":  -81.5115214,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146686",
+        "firstName":  "Cael",
+        "lastName":  "Brezina",
+        "team":  "Iowa State",
+        "weight":  235,
+        "height":  75,
+        "jersey":  9,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Downers Grove",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7938195,
+        "homeLongitude":  -88.010376,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146740",
+        "firstName":  "Cooper",
+        "lastName":  "Alexander",
+        "team":  "Iowa State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Washington",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0589697,
+        "homeLongitude":  -97.4845861,
+        "homeCountyFIPS":  "40087",
+        "recruitIds":  [
+                           "109483"
+                       ]
+    },
+    {
+        "id":  "5146742",
+        "firstName":  "Khijohnn",
+        "lastName":  "Cummings-Coleman",
+        "team":  "Iowa State",
+        "weight":  205,
+        "height":  71,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Minneapolis",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9772995,
+        "homeLongitude":  -93.2654692,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+                           "110109"
+                       ]
+    },
+    {
+        "id":  "5146814",
+        "firstName":  "Carson",
+        "lastName":  "Van Dinter",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  75,
+        "jersey":  36,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Kaukauna",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.2780432,
+        "homeLongitude":  -88.2720503,
+        "homeCountyFIPS":  "55087",
+        "recruitIds":  [
+                           "110147"
+                       ]
+    },
+    {
+        "id":  "5148535",
+        "firstName":  "Brett",
+        "lastName":  "Eskildsen",
+        "team":  "Iowa State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  9,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148661",
+        "firstName":  "Jack",
+        "lastName":  "Limbaugh",
+        "team":  "Iowa State",
+        "weight":  230,
+        "height":  75,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Algona",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0699663,
+        "homeLongitude":  -94.233019,
+        "homeCountyFIPS":  "19109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150692",
+        "firstName":  "Wyatt",
+        "lastName":  "Bohm",
+        "team":  "Iowa State",
+        "weight":  220,
+        "height":  76,
+        "jersey":  16,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Mahomet",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.195142,
+        "homeLongitude":  -88.4052266,
+        "homeCountyFIPS":  "17019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150693",
+        "firstName":  "Vince",
+        "lastName":  "Benetti",
+        "team":  "Iowa State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  37,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Adel",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6175278,
+        "homeLongitude":  -94.0183875,
+        "homeCountyFIPS":  "19049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150694",
+        "firstName":  "Tripp",
+        "lastName":  "Walsh",
+        "team":  "Iowa State",
+        "weight":  240,
+        "height":  78,
+        "jersey":  86,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Hartland",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.105008,
+        "homeLongitude":  -88.3420398,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150695",
+        "firstName":  "Drew",
+        "lastName":  "Surges",
+        "team":  "Iowa State",
+        "weight":  205,
+        "height":  73,
+        "jersey":  29,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150697",
+        "firstName":  "AJ",
+        "lastName":  "Petersen",
+        "team":  "Iowa State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  39,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Long Grove",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6981153,
+        "homeLongitude":  -90.5833465,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150699",
+        "firstName":  "Rylan",
+        "lastName":  "Barnes",
+        "team":  "Iowa State",
+        "weight":  235,
+        "height":  75,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Britt",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0975564,
+        "homeLongitude":  -93.8015588,
+        "homeCountyFIPS":  "19081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150702",
+        "firstName":  "Jacob",
+        "lastName":  "Lyftogt",
+        "team":  "Iowa State",
+        "weight":  225,
+        "height":  71,
+        "jersey":  60,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Waunakee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1919373,
+        "homeLongitude":  -89.4556749,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150704",
+        "firstName":  "Jonathan",
+        "lastName":  "Vande Walle",
+        "team":  "Iowa State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Sun Prairie",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1834579,
+        "homeLongitude":  -89.2134359,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150706",
+        "firstName":  "Kyle",
+        "lastName":  "Konrardy",
+        "team":  "Iowa State",
+        "weight":  205,
+        "height":  73,
+        "jersey":  97,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Dubuque",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5006217,
+        "homeLongitude":  -90.6647967,
+        "homeCountyFIPS":  "19061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153035",
+        "firstName":  "David",
+        "lastName":  "Coffey",
+        "team":  "Iowa State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  18,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154698",
+        "firstName":  "Ka\u0027Mori",
+        "lastName":  "Moore",
+        "team":  "Iowa State",
+        "weight":  320,
+        "height":  73,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lee\u0027s Summit",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9107156,
+        "homeLongitude":  -94.3821295,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161734",
+        "firstName":  "Wyatt",
+        "lastName":  "Archer",
+        "team":  "Iowa State",
+        "weight":  200,
+        "height":  70,
+        "jersey":  44,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161735",
+        "firstName":  "Easton",
+        "lastName":  "Miller",
+        "team":  "Iowa State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  25,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Ankeny",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7318715,
+        "homeLongitude":  -93.6003837,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161737",
+        "firstName":  "Nick",
+        "lastName":  "Reinicke",
+        "team":  "Iowa State",
+        "weight":  235,
+        "height":  76,
+        "jersey":  51,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Dike",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4641498,
+        "homeLongitude":  -92.6282497,
+        "homeCountyFIPS":  "19075",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164316",
+        "firstName":  "Alex",
+        "lastName":  "Manske",
+        "team":  "Iowa State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Algona",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0699663,
+        "homeLongitude":  -94.233019,
+        "homeCountyFIPS":  "19109",
+        "recruitIds":  [
+                           "106495"
+                       ]
+    },
+    {
+        "id":  "5167309",
+        "firstName":  "Alijah",
+        "lastName":  "Carnell",
+        "team":  "Iowa State",
+        "weight":  290,
+        "height":  77,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Henderson",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0301134,
+        "homeLongitude":  -114.9826194,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "110692"
+                       ]
+    },
+    {
+        "id":  "5173604",
+        "firstName":  "Marcus",
+        "lastName":  "Neal Jr.",
+        "team":  "Iowa State",
+        "weight":  215,
+        "height":  73,
+        "jersey":  31,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5192958",
+        "firstName":  "Dominic",
+        "lastName":  "Overby",
+        "team":  "Iowa State",
+        "weight":  200,
+        "height":  77,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "West Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6096698,
+        "homeLongitude":  -111.9391031,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "109387"
+                       ]
+    },
+    {
+        "id":  "5193049",
+        "firstName":  "Beau",
+        "lastName":  "Goodwin",
+        "team":  "Iowa State",
+        "weight":  230,
+        "height":  75,
+        "jersey":  34,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Kingsley",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5882174,
+        "homeLongitude":  -95.9672874,
+        "homeCountyFIPS":  "19149",
+        "recruitIds":  [
+                           "110625"
+                       ]
+    },
+    {
+        "id":  "5193135",
+        "firstName":  "Garret",
+        "lastName":  "Rutledge",
+        "team":  "Iowa State",
+        "weight":  315,
+        "height":  79,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Council Bluffs",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2621283,
+        "homeLongitude":  -95.8613912,
+        "homeCountyFIPS":  "19155",
+        "recruitIds":  [
+                           "110088"
+                       ]
+    },
+    {
+        "id":  "5196985",
+        "firstName":  "Trey",
+        "lastName":  "Verdon",
+        "team":  "Iowa State",
+        "weight":  250,
+        "height":  73,
+        "jersey":  44,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Hamilton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3995067,
+        "homeLongitude":  -84.5613428,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+                           "107428"
+                       ]
+    },
+    {
+        "id":  "5198051",
+        "firstName":  "Will",
+        "lastName":  "Tompkins",
+        "team":  "Iowa State",
+        "weight":  300,
+        "height":  77,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cedar Falls",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5274123,
+        "homeLongitude":  -92.4453179,
+        "homeCountyFIPS":  "19013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5203478",
+        "firstName":  "Ryver",
+        "lastName":  "Peppers",
+        "team":  "Iowa State",
+        "weight":  205,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Independence",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0924792,
+        "homeLongitude":  -94.4137923,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "107165"
+                       ]
+    },
+    {
+        "id":  "5210163",
+        "firstName":  "Charlie",
+        "lastName":  "Woleben",
+        "team":  "Iowa State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lenexa",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9697458,
+        "homeLongitude":  -94.7845837,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "107741"
+                       ]
+    },
+    {
+        "id":  "5210427",
+        "firstName":  "Sione",
+        "lastName":  "Perkins",
+        "team":  "Iowa State",
+        "weight":  315,
+        "height":  81,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Eagle",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6954424,
+        "homeLongitude":  -116.3540138,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+                           "107783"
+                       ]
+    },
+    {
+        "id":  "5210559",
+        "firstName":  "Dyllan",
+        "lastName":  "Malone",
+        "team":  "Iowa State",
+        "weight":  185,
+        "height":  75,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Montgomery",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "108099"
+                       ]
+    },
+    {
+        "id":  "5211194",
+        "firstName":  "Kuol",
+        "lastName":  "Kuol II",
+        "team":  "Iowa State",
+        "weight":  290,
+        "height":  78,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Centerville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6283928,
+        "homeLongitude":  -84.1593818,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "107066"
+                       ]
+    },
+    {
+        "id":  "5214469",
+        "firstName":  "Vaea",
+        "lastName":  "Ikakoula",
+        "team":  "Iowa State",
+        "weight":  355,
+        "height":  75,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Laie",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.647244399999998,
+        "homeLongitude":  -157.93069756074482,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "107657"
+                       ]
+    },
+    {
+        "id":  "5214559",
+        "firstName":  "Mason",
+        "lastName":  "Ellens",
+        "team":  "Iowa State",
+        "weight":  165,
+        "height":  71,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Glen Ellyn",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8775293,
+        "homeLongitude":  -88.0670118,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215218",
+        "firstName":  "Karon",
+        "lastName":  "Brookins",
+        "team":  "Iowa State",
+        "weight":  200,
+        "height":  77,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pennsauken",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9562238,
+        "homeLongitude":  -75.0579502,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "107729"
+                       ]
+    },
+    {
+        "id":  "5215616",
+        "firstName":  "BJ",
+        "lastName":  "Carter",
+        "team":  "Iowa State",
+        "weight":  310,
+        "height":  75,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Middleburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.055702500000002,
+        "homeLongitude":  -81.90363744258859,
+        "homeCountyFIPS":  "12019",
+        "recruitIds":  [
+                           "107502"
+                       ]
+    },
+    {
+        "id":  "5219253",
+        "firstName":  "Major",
+        "lastName":  "Cantrell",
+        "team":  "Iowa State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Washington",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0589697,
+        "homeLongitude":  -97.4845861,
+        "homeCountyFIPS":  "40087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219255",
+        "firstName":  "Carson",
+        "lastName":  "Robbins",
+        "team":  "Iowa State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Altoona",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6441557,
+        "homeLongitude":  -93.4646571,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219257",
+        "firstName":  "Angelo",
+        "lastName":  "Jackson",
+        "team":  "Iowa State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Davenport",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5236436,
+        "homeLongitude":  -90.5776368,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219258",
+        "firstName":  "Aiden",
+        "lastName":  "Flora",
+        "team":  "Iowa State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Adel",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6175278,
+        "homeLongitude":  -94.0183875,
+        "homeCountyFIPS":  "19049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219261",
+        "firstName":  "Cash",
+        "lastName":  "Hayden",
+        "team":  "Iowa State",
+        "weight":  245,
+        "height":  78,
+        "jersey":  47,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219262",
+        "firstName":  "Connor",
+        "lastName":  "Welsch",
+        "team":  "Iowa State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Ankeny",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7318715,
+        "homeLongitude":  -93.6003837,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219265",
+        "firstName":  "Carson",
+        "lastName":  "Rhodes",
+        "team":  "Iowa State",
+        "weight":  310,
+        "height":  80,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Nevada",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0227653,
+        "homeLongitude":  -93.4524342,
+        "homeCountyFIPS":  "19169",
+        "recruitIds":  [
+                           "112736"
+                       ]
+    },
+    {
+        "id":  "5222569",
+        "firstName":  "Ethan",
+        "lastName":  "Stecker",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  76,
+        "jersey":  12,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Spirit Lake",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.4221843,
+        "homeLongitude":  -95.1022169,
+        "homeCountyFIPS":  "19059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223420",
+        "firstName":  "Will",
+        "lastName":  "Hawthorne",
+        "team":  "Iowa State",
+        "weight":  225,
+        "height":  74,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Ames",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0267703,
+        "homeLongitude":  -93.6170554,
+        "homeCountyFIPS":  "19169",
+        "recruitIds":  [
+                           "106825"
+                       ]
+    },
+    {
+        "id":  "5236370",
+        "firstName":  "LaMarcus",
+        "lastName":  "Hicks II",
+        "team":  "Iowa State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Clarksdale",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2006479,
+        "homeLongitude":  -90.5702071,
+        "homeCountyFIPS":  "28027",
+        "recruitIds":  [
+                           "108187"
+                       ]
+    },
+    {
+        "id":  "5236398",
+        "firstName":  "Sam",
+        "lastName":  "Zelenovich",
+        "team":  "Iowa State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Altoona",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6441557,
+        "homeLongitude":  -93.4646571,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296212",
+        "firstName":  "Zay",
+        "lastName":  "Robinson",
+        "team":  "Iowa State",
+        "weight":  185,
+        "height":  71,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5910641,
+        "homeLongitude":  -93.6037149,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "107149"
+                       ]
+    },
+    {
+        "id":  "5296214",
+        "firstName":  "Hunter",
+        "lastName":  "Sowell",
+        "team":  "Iowa State",
+        "weight":  170,
+        "height":  70,
+        "jersey":  48,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Humble",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9988312,
+        "homeLongitude":  -95.2621553,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296215",
+        "firstName":  "Gavin",
+        "lastName":  "Schieler",
+        "team":  "Iowa State",
+        "weight":  220,
+        "height":  76,
+        "jersey":  57,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Normal",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5117699,
+        "homeLongitude":  -88.9944815,
+        "homeCountyFIPS":  "17113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296216",
+        "firstName":  "Makai",
+        "lastName":  "Sat",
+        "team":  "Iowa State",
+        "weight":  345,
+        "height":  74,
+        "jersey":  68,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Santa Maria",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9531295,
+        "homeLongitude":  -120.4358577,
+        "homeCountyFIPS":  "06083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296217",
+        "firstName":  "Markell",
+        "lastName":  "Chapman",
+        "team":  "Iowa State",
+        "weight":  305,
+        "height":  75,
+        "jersey":  91,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Sumter",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9204354,
+        "homeLongitude":  -80.3414693,
+        "homeCountyFIPS":  "45085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296218",
+        "firstName":  "Jonah",
+        "lastName":  "DuPont",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  71,
+        "jersey":  93,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Cedar Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9758872,
+        "homeLongitude":  -91.6704053,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296219",
+        "firstName":  "Chase",
+        "lastName":  "Smith",
+        "team":  "Iowa State",
+        "weight":  210,
+        "height":  70,
+        "jersey":  94,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Eldridge",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6580864,
+        "homeLongitude":  -90.5845823,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    }
+]

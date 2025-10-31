@@ -1,18 +1,30 @@
 # sportsline_importer.py
 # Cleans raw SportsLine projection CSV into engine-ready format
 
-import pandas as pd
-import sys
 import os
+import sys
+
+import pandas as pd
 
 # Required engine format
-HEADERS = ["Player", "PropType", "Line", "Projection", "Odds", "MyProb", "League", "Team", "Opponent"]
+HEADERS = [
+    "Player",
+    "PropType",
+    "Line",
+    "Projection",
+    "Odds",
+    "MyProb",
+    "League",
+    "Team",
+    "Opponent",
+]
+
 
 def clean_sportsline(raw_csv: str, output_csv: str = "C:\\CFB_Engine\\sportsline_projections.csv"):
     if not os.path.exists(raw_csv):
         print(f"❌ File not found: {raw_csv}")
         return
-    
+
     # Try to read raw SportsLine CSV
     df = pd.read_csv(raw_csv)
 
@@ -26,7 +38,7 @@ def clean_sportsline(raw_csv: str, output_csv: str = "C:\\CFB_Engine\\sportsline
         "proj": "Projection",
         "projection": "Projection",
         "stat": "PropType",
-        "prop": "PropType"
+        "prop": "PropType",
     }
     df = df.rename(columns=rename_map)
 
@@ -49,6 +61,7 @@ def clean_sportsline(raw_csv: str, output_csv: str = "C:\\CFB_Engine\\sportsline
     df.to_csv(output_csv, index=False)
     print(f"✅ Cleaned file saved: {output_csv}")
     print(f"Rows processed: {len(df)}")
+
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:

@@ -1,0 +1,2282 @@
+﻿[
+    {
+        "id":  "4427630",
+        "firstName":  "Oscar",
+        "lastName":  "Adaway III",
+        "team":  "South Carolina",
+        "weight":  219,
+        "height":  71,
+        "jersey":  27,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "North Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.769536,
+        "homeLongitude":  -92.2670941,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429079",
+        "firstName":  "Luke",
+        "lastName":  "Doty",
+        "team":  "South Carolina",
+        "weight":  215,
+        "height":  74,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Myrtle Beach",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6956461,
+        "homeLongitude":  -78.8900409,
+        "homeCountyFIPS":  "45051",
+        "recruitIds":  [
+                           "118493"
+                       ]
+    },
+    {
+        "id":  "4429094",
+        "firstName":  "Demon",
+        "lastName":  "Clowney",
+        "team":  "South Carolina",
+        "weight":  255,
+        "height":  76,
+        "jersey":  30,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "118636"
+                       ]
+    },
+    {
+        "id":  "4431288",
+        "firstName":  "Monkell",
+        "lastName":  "Goodwine",
+        "team":  "South Carolina",
+        "weight":  305,
+        "height":  76,
+        "jersey":  44,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "115833"
+                       ]
+    },
+    {
+        "id":  "4596346",
+        "firstName":  "Jordan",
+        "lastName":  "Dingle",
+        "team":  "South Carolina",
+        "weight":  242,
+        "height":  76,
+        "jersey":  5,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Bowling Green",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9903199,
+        "homeLongitude":  -86.4436018,
+        "homeCountyFIPS":  "21227",
+        "recruitIds":  [
+                           "116224"
+                       ]
+    },
+    {
+        "id":  "4612838",
+        "firstName":  "Nick",
+        "lastName":  "Sharpe",
+        "team":  "South Carolina",
+        "weight":  340,
+        "height":  74,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Gastonia",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2622158,
+        "homeLongitude":  -81.1838794,
+        "homeCountyFIPS":  "37071",
+        "recruitIds":  [
+                           "117273"
+                       ]
+    },
+    {
+        "id":  "4682818",
+        "firstName":  "Nick",
+        "lastName":  "Barrett",
+        "team":  "South Carolina",
+        "weight":  322,
+        "height":  75,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Goldsboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3848841,
+        "homeLongitude":  -77.9927651,
+        "homeCountyFIPS":  "37191",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683210",
+        "firstName":  "Brady",
+        "lastName":  "Hunt",
+        "team":  "South Carolina",
+        "weight":  248,
+        "height":  77,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Muncie",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1936892,
+        "homeLongitude":  -85.3865271,
+        "homeCountyFIPS":  "18035",
+        "recruitIds":  [
+                           "118230"
+                       ]
+    },
+    {
+        "id":  "4684453",
+        "firstName":  "Jatius",
+        "lastName":  "Geer",
+        "team":  "South Carolina",
+        "weight":  250,
+        "height":  78,
+        "jersey":  12,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Anderson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5068601,
+        "homeLongitude":  -82.6506264,
+        "homeCountyFIPS":  "45007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684967",
+        "firstName":  "George",
+        "lastName":  "Wilson Jr.",
+        "team":  "South Carolina",
+        "weight":  230,
+        "height":  76,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685273",
+        "firstName":  "Gabriel",
+        "lastName":  "Brownlow-Dindy",
+        "team":  "South Carolina",
+        "weight":  315,
+        "height":  75,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "113560"
+                       ]
+    },
+    {
+        "id":  "4685500",
+        "firstName":  "Shawn",
+        "lastName":  "Murphy",
+        "team":  "South Carolina",
+        "weight":  231,
+        "height":  75,
+        "jersey":  7,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Manassas",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7509488,
+        "homeLongitude":  -77.4752667,
+        "homeCountyFIPS":  "51683",
+        "recruitIds":  [
+                           "113615"
+                       ]
+    },
+    {
+        "id":  "4685595",
+        "firstName":  "Jaron",
+        "lastName":  "Willis",
+        "team":  "South Carolina",
+        "weight":  254,
+        "height":  74,
+        "jersey":  14,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Leesburg",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7324556,
+        "homeLongitude":  -84.1711966,
+        "homeCountyFIPS":  "13177",
+        "recruitIds":  [
+                           "113732"
+                       ]
+    },
+    {
+        "id":  "4687501",
+        "firstName":  "Rodney",
+        "lastName":  "Newsom Jr.",
+        "team":  "South Carolina",
+        "weight":  310,
+        "height":  75,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+                           "183197"
+                       ]
+    },
+    {
+        "id":  "4689567",
+        "firstName":  "Buddy",
+        "lastName":  "Mack III",
+        "team":  "South Carolina",
+        "weight":  214,
+        "height":  72,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Greer",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9381361,
+        "homeLongitude":  -82.2272119,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4692830",
+        "firstName":  "Bradley",
+        "lastName":  "Dunn",
+        "team":  "South Carolina",
+        "weight":  206,
+        "height":  69,
+        "jersey":  32,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4700453",
+        "firstName":  "Jared",
+        "lastName":  "Brown",
+        "team":  "South Carolina",
+        "weight":  195,
+        "height":  72,
+        "jersey":  14,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lilburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901036,
+        "homeLongitude":  -84.1429719,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "120092"
+                       ]
+    },
+    {
+        "id":  "4711233",
+        "firstName":  "Davonte",
+        "lastName":  "Miles",
+        "team":  "South Carolina",
+        "weight":  280,
+        "height":  76,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "River Rouge",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2729262,
+        "homeLongitude":  -83.1352891,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4794106",
+        "firstName":  "Ryan",
+        "lastName":  "Brubaker",
+        "team":  "South Carolina",
+        "weight":  313,
+        "height":  77,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Stevens",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2162043,
+        "homeLongitude":  -76.1552256,
+        "homeCountyFIPS":  "42071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832066",
+        "firstName":  "Chase",
+        "lastName":  "Sweigart",
+        "team":  "South Carolina",
+        "weight":  304,
+        "height":  78,
+        "jersey":  67,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Chapin",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1659795,
+        "homeLongitude":  -81.3498212,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+                           "115369"
+                       ]
+    },
+    {
+        "id":  "4833630",
+        "firstName":  "Peyton",
+        "lastName":  "Williams",
+        "team":  "South Carolina",
+        "weight":  209,
+        "height":  72,
+        "jersey":  31,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Heath",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8445305,
+        "homeLongitude":  -96.47184564700122,
+        "homeCountyFIPS":  "48397",
+        "recruitIds":  [
+                           "114062"
+                       ]
+    },
+    {
+        "id":  "4836472",
+        "firstName":  "Bryan",
+        "lastName":  "Thomas Jr.",
+        "team":  "South Carolina",
+        "weight":  249,
+        "height":  74,
+        "jersey":  46,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Windermere",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.4944695,
+        "homeLongitude":  -81.5345547,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4838533",
+        "firstName":  "Cason",
+        "lastName":  "Henry",
+        "team":  "South Carolina",
+        "weight":  310,
+        "height":  78,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870587",
+        "firstName":  "Markee",
+        "lastName":  "Anderson",
+        "team":  "South Carolina",
+        "weight":  326,
+        "height":  76,
+        "jersey":  58,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Roebuck",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8826085,
+        "homeLongitude":  -81.96547100908059,
+        "homeCountyFIPS":  "45083",
+        "recruitIds":  [
+                           "111397"
+                       ]
+    },
+    {
+        "id":  "4870745",
+        "firstName":  "Nyck",
+        "lastName":  "Harbor",
+        "team":  "South Carolina",
+        "weight":  235,
+        "height":  77,
+        "jersey":  8,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+                           "111266"
+                       ]
+    },
+    {
+        "id":  "4870842",
+        "firstName":  "Vandrevius",
+        "lastName":  "Jacobs",
+        "team":  "South Carolina",
+        "weight":  182,
+        "height":  72,
+        "jersey":  19,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Fort Pierce",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4467056,
+        "homeLongitude":  -80.3256056,
+        "homeCountyFIPS":  "12111",
+        "recruitIds":  [
+                           "111546"
+                       ]
+    },
+    {
+        "id":  "4875080",
+        "firstName":  "Nathan",
+        "lastName":  "Harris-Waynick",
+        "team":  "South Carolina",
+        "weight":  205,
+        "height":  70,
+        "jersey":  26,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Sumter",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9204354,
+        "homeLongitude":  -80.3414693,
+        "homeCountyFIPS":  "45085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875081",
+        "firstName":  "Cole",
+        "lastName":  "Rasmussen",
+        "team":  "South Carolina",
+        "weight":  220,
+        "height":  70,
+        "jersey":  46,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Fort Mill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0073697,
+        "homeLongitude":  -80.9450759,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875127",
+        "firstName":  "LaNorris",
+        "lastName":  "Sellers",
+        "team":  "South Carolina",
+        "weight":  240,
+        "height":  75,
+        "jersey":  16,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Florence",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1984435,
+        "homeLongitude":  -79.7671658,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+                           "111502"
+                       ]
+    },
+    {
+        "id":  "4880043",
+        "firstName":  "Colin",
+        "lastName":  "Bryant",
+        "team":  "South Carolina",
+        "weight":  230,
+        "height":  74,
+        "jersey":  45,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mount Pleasant",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7940651,
+        "homeLongitude":  -79.8625851,
+        "homeCountyFIPS":  "45019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880610",
+        "firstName":  "Eriq",
+        "lastName":  "Rice",
+        "team":  "South Carolina",
+        "weight":  201,
+        "height":  74,
+        "jersey":  12,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880616",
+        "firstName":  "William",
+        "lastName":  "Joyce",
+        "team":  "South Carolina",
+        "weight":  219,
+        "height":  75,
+        "jersey":  45,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Spartanburg",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9498007,
+        "homeLongitude":  -81.9320157,
+        "homeCountyFIPS":  "45083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880619",
+        "firstName":  "Andrew",
+        "lastName":  "Colasurdo",
+        "team":  "South Carolina",
+        "weight":  235,
+        "height":  73,
+        "jersey":  28,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Inman",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0470617,
+        "homeLongitude":  -82.0901088,
+        "homeCountyFIPS":  "45083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899417",
+        "firstName":  "Desmond",
+        "lastName":  "Umeozulu",
+        "team":  "South Carolina",
+        "weight":  255,
+        "height":  78,
+        "jersey":  9,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "111402"
+                       ]
+    },
+    {
+        "id":  "4921117",
+        "firstName":  "Vicari",
+        "lastName":  "Swain",
+        "team":  "South Carolina",
+        "weight":  190,
+        "height":  73,
+        "jersey":  4,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Carrollton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5801103,
+        "homeLongitude":  -85.0766113,
+        "homeCountyFIPS":  "13045",
+        "recruitIds":  [
+                           "111430"
+                       ]
+    },
+    {
+        "id":  "4921292",
+        "firstName":  "Isaiah",
+        "lastName":  "Augustave",
+        "team":  "South Carolina",
+        "weight":  210,
+        "height":  74,
+        "jersey":  23,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+                           "111569"
+                       ]
+    },
+    {
+        "id":  "4921450",
+        "firstName":  "Zahbari",
+        "lastName":  "Sandy",
+        "team":  "South Carolina",
+        "weight":  221,
+        "height":  74,
+        "jersey":  25,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923031",
+        "firstName":  "Trovon",
+        "lastName":  "Baugh",
+        "team":  "South Carolina",
+        "weight":  335,
+        "height":  75,
+        "jersey":  78,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "111774"
+                       ]
+    },
+    {
+        "id":  "5076652",
+        "firstName":  "Brandon",
+        "lastName":  "Cisse",
+        "team":  "South Carolina",
+        "weight":  190,
+        "height":  72,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Sumter",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9204354,
+        "homeLongitude":  -80.3414693,
+        "homeCountyFIPS":  "45085",
+        "recruitIds":  [
+                           "111751"
+                       ]
+    },
+    {
+        "id":  "5076951",
+        "firstName":  "Jalon",
+        "lastName":  "Kilgore",
+        "team":  "South Carolina",
+        "weight":  211,
+        "height":  73,
+        "jersey":  24,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Eatonton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3267997,
+        "homeLongitude":  -83.3884961,
+        "homeCountyFIPS":  "13237",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077110",
+        "firstName":  "Judge",
+        "lastName":  "Collier",
+        "team":  "South Carolina",
+        "weight":  201,
+        "height":  74,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Rock Hill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9248667,
+        "homeLongitude":  -81.0250784,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077210",
+        "firstName":  "Jatavius",
+        "lastName":  "Shivers",
+        "team":  "South Carolina",
+        "weight":  325,
+        "height":  78,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Villa Rica",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.732052,
+        "homeLongitude":  -84.9191081,
+        "homeCountyFIPS":  "13045",
+        "recruitIds":  [
+                           "112106"
+                       ]
+    },
+    {
+        "id":  "5079329",
+        "firstName":  "Mazeo",
+        "lastName":  "Bennett Jr.",
+        "team":  "South Carolina",
+        "weight":  185,
+        "height":  70,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "108964"
+                       ]
+    },
+    {
+        "id":  "5079548",
+        "firstName":  "Air",
+        "lastName":  "Noland",
+        "team":  "South Carolina",
+        "weight":  225,
+        "height":  75,
+        "jersey":  11,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "College Park",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6534427,
+        "homeLongitude":  -84.4493725,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "108754"
+                       ]
+    },
+    {
+        "id":  "5079592",
+        "firstName":  "Michael",
+        "lastName":  "Smith",
+        "team":  "South Carolina",
+        "weight":  248,
+        "height":  78,
+        "jersey":  4,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "108845"
+                       ]
+    },
+    {
+        "id":  "5079703",
+        "firstName":  "Jalewis",
+        "lastName":  "Solomon",
+        "team":  "South Carolina",
+        "weight":  187,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Ellaville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2382139,
+        "homeLongitude":  -84.3090798,
+        "homeCountyFIPS":  "13249",
+        "recruitIds":  [
+                           "108911"
+                       ]
+    },
+    {
+        "id":  "5079709",
+        "firstName":  "Dylan",
+        "lastName":  "Stewart",
+        "team":  "South Carolina",
+        "weight":  245,
+        "height":  77,
+        "jersey":  6,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+                           "108713"
+                       ]
+    },
+    {
+        "id":  "5079724",
+        "firstName":  "Josiah",
+        "lastName":  "Thompson",
+        "team":  "South Carolina",
+        "weight":  300,
+        "height":  79,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Dillon",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4165391,
+        "homeLongitude":  -79.3713948,
+        "homeCountyFIPS":  "45033",
+        "recruitIds":  [
+                           "108733"
+                       ]
+    },
+    {
+        "id":  "5081211",
+        "firstName":  "DQ",
+        "lastName":  "Smith",
+        "team":  "South Carolina",
+        "weight":  219,
+        "height":  73,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081214",
+        "firstName":  "Chase",
+        "lastName":  "McCracken",
+        "team":  "South Carolina",
+        "weight":  208,
+        "height":  71,
+        "jersey":  35,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Hilton Head Island",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1618488,
+        "homeLongitude":  -80.7512616,
+        "homeCountyFIPS":  "45013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081220",
+        "firstName":  "Mac",
+        "lastName":  "Walters",
+        "team":  "South Carolina",
+        "weight":  313,
+        "height":  78,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Myrtle Beach",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6956461,
+        "homeLongitude":  -78.8900409,
+        "homeCountyFIPS":  "45051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081861",
+        "firstName":  "Myles",
+        "lastName":  "Norwood",
+        "team":  "South Carolina",
+        "weight":  183,
+        "height":  73,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084052",
+        "firstName":  "Gerald",
+        "lastName":  "Kilgore",
+        "team":  "South Carolina",
+        "weight":  210,
+        "height":  72,
+        "jersey":  23,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Eatonton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3267997,
+        "homeLongitude":  -83.3884961,
+        "homeCountyFIPS":  "13237",
+        "recruitIds":  [
+                           "111524"
+                       ]
+    },
+    {
+        "id":  "5084824",
+        "firstName":  "Nolan",
+        "lastName":  "Hay",
+        "team":  "South Carolina",
+        "weight":  309,
+        "height":  75,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093005",
+        "firstName":  "Troy",
+        "lastName":  "Pikes",
+        "team":  "South Carolina",
+        "weight":  290,
+        "height":  75,
+        "jersey":  33,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "113497"
+                       ]
+    },
+    {
+        "id":  "5110495",
+        "firstName":  "Kelvin",
+        "lastName":  "Hunter",
+        "team":  "South Carolina",
+        "weight":  200,
+        "height":  72,
+        "jersey":  21,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Florence",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1984435,
+        "homeLongitude":  -79.7671658,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+                           "109062"
+                       ]
+    },
+    {
+        "id":  "5119869",
+        "firstName":  "Justin",
+        "lastName":  "Okoronkwo",
+        "team":  "South Carolina",
+        "weight":  231,
+        "height":  75,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Munich",
+        "homeState":  "",
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "109208"
+                       ]
+    },
+    {
+        "id":  "5126567",
+        "firstName":  "Blake",
+        "lastName":  "Franks",
+        "team":  "South Carolina",
+        "weight":  336,
+        "height":  77,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142601",
+        "firstName":  "Kendall",
+        "lastName":  "Daniels Jr.",
+        "team":  "South Carolina",
+        "weight":  205,
+        "height":  76,
+        "jersey":  5,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+                           "106534"
+                       ]
+    },
+    {
+        "id":  "5142607",
+        "firstName":  "Caleb",
+        "lastName":  "Williams",
+        "team":  "South Carolina",
+        "weight":  290,
+        "height":  77,
+        "jersey":  88,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Ettrick",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.24440895,
+        "homeLongitude":  -77.42935104798752,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+                           "106792"
+                       ]
+    },
+    {
+        "id":  "5145737",
+        "firstName":  "Matt",
+        "lastName":  "Fuller",
+        "team":  "South Carolina",
+        "weight":  220,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Jesup",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.6074365,
+        "homeLongitude":  -81.8853924,
+        "homeCountyFIPS":  "13305",
+        "recruitIds":  [
+                           "109171"
+                       ]
+    },
+    {
+        "id":  "5147105",
+        "firstName":  "Mason",
+        "lastName":  "Love",
+        "team":  "South Carolina",
+        "weight":  191,
+        "height":  73,
+        "jersey":  24,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Riverside",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1775032,
+        "homeLongitude":  -94.6130121,
+        "homeCountyFIPS":  "29165",
+        "recruitIds":  [
+                           "111057"
+                       ]
+    },
+    {
+        "id":  "5147140",
+        "firstName":  "David",
+        "lastName":  "Bucey",
+        "team":  "South Carolina",
+        "weight":  202,
+        "height":  72,
+        "jersey":  13,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147146",
+        "firstName":  "Fred",
+        "lastName":  "Johnson",
+        "team":  "South Carolina",
+        "weight":  244,
+        "height":  75,
+        "jersey":  0,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+                           "108931"
+                       ]
+    },
+    {
+        "id":  "5151538",
+        "firstName":  "Boaz",
+        "lastName":  "Stanley",
+        "team":  "South Carolina",
+        "weight":  325,
+        "height":  75,
+        "jersey":  50,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bogart",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.949281,
+        "homeLongitude":  -83.534608,
+        "homeCountyFIPS":  "13219",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154340",
+        "firstName":  "Jamian",
+        "lastName":  "Risher Jr.",
+        "team":  "South Carolina",
+        "weight":  232,
+        "height":  73,
+        "jersey":  34,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Varnville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154341",
+        "firstName":  "Maurice",
+        "lastName":  "Brown II",
+        "team":  "South Carolina",
+        "weight":  240,
+        "height":  76,
+        "jersey":  44,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154342",
+        "firstName":  "Peyton",
+        "lastName":  "Argent",
+        "team":  "South Carolina",
+        "weight":  217,
+        "height":  72,
+        "jersey":  48,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154344",
+        "firstName":  "Tree",
+        "lastName":  "Babalade",
+        "team":  "South Carolina",
+        "weight":  330,
+        "height":  77,
+        "jersey":  51,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Hyattsville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9529442,
+        "homeLongitude":  -76.9408647,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "111468"
+                       ]
+    },
+    {
+        "id":  "5154345",
+        "firstName":  "Campbell",
+        "lastName":  "Vandiver",
+        "team":  "South Carolina",
+        "weight":  312,
+        "height":  80,
+        "jersey":  68,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Brentwood",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0325687,
+        "homeLongitude":  -86.7825235,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154346",
+        "firstName":  "Lukas",
+        "lastName":  "Vozeh",
+        "team":  "South Carolina",
+        "weight":  246,
+        "height":  75,
+        "jersey":  80,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Franklin Lakes",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0167639,
+        "homeLongitude":  -74.2057012,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156933",
+        "firstName":  "Rahsul",
+        "lastName":  "Faison",
+        "team":  "South Carolina",
+        "weight":  218,
+        "height":  72,
+        "jersey":  1,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Pottstown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2452976,
+        "homeLongitude":  -75.6496424,
+        "homeCountyFIPS":  "42091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159232",
+        "firstName":  "Jawarn",
+        "lastName":  "Howell",
+        "team":  "South Carolina",
+        "weight":  225,
+        "height":  73,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Mooresville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5848596,
+        "homeLongitude":  -80.8100724,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164334",
+        "firstName":  "Cutter",
+        "lastName":  "Woods",
+        "team":  "South Carolina",
+        "weight":  204,
+        "height":  75,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Anderson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5068601,
+        "homeLongitude":  -82.6506264,
+        "homeCountyFIPS":  "45007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167710",
+        "firstName":  "Kobby",
+        "lastName":  "Sakyi-Prah",
+        "team":  "South Carolina",
+        "weight":  225,
+        "height":  75,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5169550",
+        "firstName":  "Lex",
+        "lastName":  "Cyrus",
+        "team":  "South Carolina",
+        "weight":  175,
+        "height":  70,
+        "jersey":  0,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+                           "106573"
+                       ]
+    },
+    {
+        "id":  "5179622",
+        "firstName":  "Jayden",
+        "lastName":  "Sellers",
+        "team":  "South Carolina",
+        "weight":  175,
+        "height":  71,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Florence",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1984435,
+        "homeLongitude":  -79.7671658,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+                           "107064"
+                       ]
+    },
+    {
+        "id":  "5193504",
+        "firstName":  "Jaylen",
+        "lastName":  "Brown",
+        "team":  "South Carolina",
+        "weight":  265,
+        "height":  77,
+        "jersey":  91,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Madison",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6928726,
+        "homeLongitude":  -86.7511427,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+                           "108980"
+                       ]
+    },
+    {
+        "id":  "5195705",
+        "firstName":  "AJ",
+        "lastName":  "Holloway",
+        "team":  "South Carolina",
+        "weight":  243,
+        "height":  74,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "107160"
+                       ]
+    },
+    {
+        "id":  "5200374",
+        "firstName":  "Donovan",
+        "lastName":  "Murph",
+        "team":  "South Carolina",
+        "weight":  195,
+        "height":  74,
+        "jersey":  6,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+                           "106356"
+                       ]
+    },
+    {
+        "id":  "5202117",
+        "firstName":  "Malik",
+        "lastName":  "Clark",
+        "team":  "South Carolina",
+        "weight":  190,
+        "height":  74,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Rock Hill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9248667,
+        "homeLongitude":  -81.0250784,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+                           "106297"
+                       ]
+    },
+    {
+        "id":  "5208372",
+        "firstName":  "Jaquavious",
+        "lastName":  "Dodd",
+        "team":  "South Carolina",
+        "weight":  240,
+        "height":  78,
+        "jersey":  22,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Taylors",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.90869135,
+        "homeLongitude":  -82.29585133163584,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "106404"
+                       ]
+    },
+    {
+        "id":  "5208978",
+        "firstName":  "Damola",
+        "lastName":  "Ajidahun",
+        "team":  "South Carolina",
+        "weight":  325,
+        "height":  78,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Duluth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0028569,
+        "homeLongitude":  -84.1441046,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "106447"
+                       ]
+    },
+    {
+        "id":  "5209350",
+        "firstName":  "Jordon",
+        "lastName":  "Gidron",
+        "team":  "South Carolina",
+        "weight":  190,
+        "height":  74,
+        "jersey":  7,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "106416"
+                       ]
+    },
+    {
+        "id":  "5209464",
+        "firstName":  "Brian",
+        "lastName":  "Rowe Jr.",
+        "team":  "South Carolina",
+        "weight":  170,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Concord",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4093772,
+        "homeLongitude":  -80.5797416,
+        "homeCountyFIPS":  "37025",
+        "recruitIds":  [
+                           "106527"
+                       ]
+    },
+    {
+        "id":  "5209528",
+        "firstName":  "Damarcus",
+        "lastName":  "Leach",
+        "team":  "South Carolina",
+        "weight":  193,
+        "height":  75,
+        "jersey":  19,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Abbeville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1779495,
+        "homeLongitude":  -82.3792463,
+        "homeCountyFIPS":  "45001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209681",
+        "firstName":  "Anthony",
+        "lastName":  "Addison",
+        "team":  "South Carolina",
+        "weight":  230,
+        "height":  76,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Bishopville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "106688"
+                       ]
+    },
+    {
+        "id":  "5210066",
+        "firstName":  "Josh",
+        "lastName":  "Smith",
+        "team":  "South Carolina",
+        "weight":  240,
+        "height":  74,
+        "jersey":  20,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+                           "107044"
+                       ]
+    },
+    {
+        "id":  "5212636",
+        "firstName":  "Shedrick",
+        "lastName":  "Sarratt Jr.",
+        "team":  "South Carolina",
+        "weight":  336,
+        "height":  76,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gaffney",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0717945,
+        "homeLongitude":  -81.6498195,
+        "homeCountyFIPS":  "45021",
+        "recruitIds":  [
+                           "106628"
+                       ]
+    },
+    {
+        "id":  "5214451",
+        "firstName":  "Mike",
+        "lastName":  "Tyler",
+        "team":  "South Carolina",
+        "weight":  250,
+        "height":  76,
+        "jersey":  20,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "106730"
+                       ]
+    },
+    {
+        "id":  "5214491",
+        "firstName":  "Taeshawn",
+        "lastName":  "Alston",
+        "team":  "South Carolina",
+        "weight":  245,
+        "height":  75,
+        "jersey":  29,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Henderson",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3295905,
+        "homeLongitude":  -78.3991638,
+        "homeCountyFIPS":  "37181",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214499",
+        "firstName":  "Chris",
+        "lastName":  "Hatfield",
+        "team":  "South Carolina",
+        "weight":  210,
+        "height":  75,
+        "jersey":  39,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Ludowici",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7097964,
+        "homeLongitude":  -81.7430846,
+        "homeCountyFIPS":  "13183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215155",
+        "firstName":  "Jaquel",
+        "lastName":  "Holman",
+        "team":  "South Carolina",
+        "weight":  204,
+        "height":  73,
+        "jersey":  18,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Blackville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3579297,
+        "homeLongitude":  -81.2706606,
+        "homeCountyFIPS":  "45011",
+        "recruitIds":  [
+                           "106662"
+                       ]
+    },
+    {
+        "id":  "5215546",
+        "firstName":  "Max",
+        "lastName":  "Kelley",
+        "team":  "South Carolina",
+        "weight":  223,
+        "height":  74,
+        "jersey":  21,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Gallatin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3883031,
+        "homeLongitude":  -86.4475898,
+        "homeCountyFIPS":  "47165",
+        "recruitIds":  [
+                           "108503"
+                       ]
+    },
+    {
+        "id":  "5218646",
+        "firstName":  "Donovan",
+        "lastName":  "Darden",
+        "team":  "South Carolina",
+        "weight":  230,
+        "height":  76,
+        "jersey":  27,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Havelock",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8785,
+        "homeLongitude":  -76.9014457,
+        "homeCountyFIPS":  "37049",
+        "recruitIds":  [
+                           "106405"
+                       ]
+    },
+    {
+        "id":  "5218725",
+        "firstName":  "Jimmy",
+        "lastName":  "Francis",
+        "team":  "South Carolina",
+        "weight":  186,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218726",
+        "firstName":  "Isaiah",
+        "lastName":  "McClary",
+        "team":  "South Carolina",
+        "weight":  169,
+        "height":  73,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218727",
+        "firstName":  "Gunnar",
+        "lastName":  "Yocum",
+        "team":  "South Carolina",
+        "weight":  199,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Huger",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0965591,
+        "homeLongitude":  -79.803412,
+        "homeCountyFIPS":  "45015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218728",
+        "firstName":  "Neil",
+        "lastName":  "Salvage III",
+        "team":  "South Carolina",
+        "weight":  194,
+        "height":  69,
+        "jersey":  31,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218729",
+        "firstName":  "Jackson",
+        "lastName":  "Burger",
+        "team":  "South Carolina",
+        "weight":  200,
+        "height":  73,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Fort Mill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0073697,
+        "homeLongitude":  -80.9450759,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218730",
+        "firstName":  "Landon",
+        "lastName":  "Kurtz",
+        "team":  "South Carolina",
+        "weight":  196,
+        "height":  74,
+        "jersey":  36,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Fort Mill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0073697,
+        "homeLongitude":  -80.9450759,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218731",
+        "firstName":  "Larry",
+        "lastName":  "Scott",
+        "team":  "South Carolina",
+        "weight":  219,
+        "height":  71,
+        "jersey":  39,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Port Wentworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218733",
+        "firstName":  "Chase",
+        "lastName":  "Kibble",
+        "team":  "South Carolina",
+        "weight":  285,
+        "height":  77,
+        "jersey":  59,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Leesburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1154496,
+        "homeLongitude":  -77.5645446,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218734",
+        "firstName":  "Parker",
+        "lastName":  "Lawson",
+        "team":  "South Carolina",
+        "weight":  300,
+        "height":  76,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Lexington",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.98390015,
+        "homeLongitude":  -81.22601082617007,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218735",
+        "firstName":  "Jake",
+        "lastName":  "Recker",
+        "team":  "South Carolina",
+        "weight":  321,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Indian Land",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0018151,
+        "homeLongitude":  -80.8556287,
+        "homeCountyFIPS":  "45057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218736",
+        "firstName":  "Emazon",
+        "lastName":  "Littlejohn",
+        "team":  "South Carolina",
+        "weight":  188,
+        "height":  72,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Gaffney",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0717945,
+        "homeLongitude":  -81.6498195,
+        "homeCountyFIPS":  "45021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236219",
+        "firstName":  "Christian",
+        "lastName":  "Ingram",
+        "team":  "South Carolina",
+        "weight":  310,
+        "height":  78,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Conyers",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6676103,
+        "homeLongitude":  -84.0176904,
+        "homeCountyFIPS":  "13247",
+        "recruitIds":  [
+                           "106631"
+                       ]
+    },
+    {
+        "id":  "5255255",
+        "firstName":  "Kyler",
+        "lastName":  "Farrow",
+        "team":  "South Carolina",
+        "weight":  209,
+        "height":  75,
+        "jersey":  33,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Hartland",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.105008,
+        "homeLongitude":  -88.3420398,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+                           "108669"
+                       ]
+    },
+    {
+        "id":  "5294278",
+        "firstName":  "Brandon",
+        "lastName":  "Cunningham",
+        "team":  "South Carolina",
+        "weight":  180,
+        "height":  74,
+        "jersey":  34,
+        "year":  1,
+        "position":  "ATH",
+        "homeCity":  "Anderson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5068601,
+        "homeLongitude":  -82.6506264,
+        "homeCountyFIPS":  "45007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294279",
+        "firstName":  "Cedric",
+        "lastName":  "Cisse",
+        "team":  "South Carolina",
+        "weight":  180,
+        "height":  71,
+        "jersey":  42,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sumter",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9204354,
+        "homeLongitude":  -80.3414693,
+        "homeCountyFIPS":  "45085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294280",
+        "firstName":  "Tony",
+        "lastName":  "Brown",
+        "team":  "South Carolina",
+        "weight":  185,
+        "height":  71,
+        "jersey":  43,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Charleston",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7876012,
+        "homeLongitude":  -79.9402728,
+        "homeCountyFIPS":  "45019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294281",
+        "firstName":  "Reno",
+        "lastName":  "Roehm",
+        "team":  "South Carolina",
+        "weight":  255,
+        "height":  79,
+        "jersey":  81,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294282",
+        "firstName":  "Jackson",
+        "lastName":  "Repp",
+        "team":  "South Carolina",
+        "weight":  175,
+        "height":  69,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294283",
+        "firstName":  "Zavion",
+        "lastName":  "Hardy",
+        "team":  "South Carolina",
+        "weight":  290,
+        "height":  77,
+        "jersey":  94,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Macon",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8406946,
+        "homeLongitude":  -83.6324022,
+        "homeCountyFIPS":  "13021",
+        "recruitIds":  [
+                           "182921"
+                       ]
+    }
+]

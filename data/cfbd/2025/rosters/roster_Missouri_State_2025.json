@@ -1,0 +1,2102 @@
+﻿[
+    {
+        "id":  "4431501",
+        "firstName":  "James",
+        "lastName":  "BlackStrain",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  74,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Cocoa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.3553873,
+        "homeLongitude":  -80.7318827,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "116046"
+                       ]
+    },
+    {
+        "id":  "4432672",
+        "firstName":  "Erick",
+        "lastName":  "Cade",
+        "team":  "Missouri State",
+        "weight":  345,
+        "height":  79,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432798",
+        "firstName":  "Hutson",
+        "lastName":  "Lillibridge",
+        "team":  "Missouri State",
+        "weight":  315,
+        "height":  75,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "117485"
+                       ]
+    },
+    {
+        "id":  "4569535",
+        "firstName":  "Jacob",
+        "lastName":  "Clark",
+        "team":  "Missouri State",
+        "weight":  220,
+        "height":  77,
+        "jersey":  12,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Rockwall",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9312336,
+        "homeLongitude":  -96.4597089,
+        "homeCountyFIPS":  "48397",
+        "recruitIds":  [
+                           "122724"
+                       ]
+    },
+    {
+        "id":  "4576144",
+        "firstName":  "Jordan",
+        "lastName":  "Dunbar",
+        "team":  "Missouri State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  12,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Syracuse",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0481221,
+        "homeLongitude":  -76.1474244,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+                           "121127"
+                       ]
+    },
+    {
+        "id":  "4602015",
+        "firstName":  "Deamikkio",
+        "lastName":  "Nathan",
+        "team":  "Missouri State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  81,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Grand Prairie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.657368000000005,
+        "homeLongitude":  -97.02846624175038,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4602895",
+        "firstName":  "Makai",
+        "lastName":  "Cope",
+        "team":  "Missouri State",
+        "weight":  210,
+        "height":  75,
+        "jersey":  18,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683716",
+        "firstName":  "Khalil",
+        "lastName":  "Anderson",
+        "team":  "Missouri State",
+        "weight":  200,
+        "height":  71,
+        "jersey":  3,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683794",
+        "firstName":  "Davon",
+        "lastName":  "Townley Jr.",
+        "team":  "Missouri State",
+        "weight":  275,
+        "height":  78,
+        "jersey":  17,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Minneapolis",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9772995,
+        "homeLongitude":  -93.2654692,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+                           "116059"
+                       ]
+    },
+    {
+        "id":  "4685330",
+        "firstName":  "Dylan",
+        "lastName":  "Dixson",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  73,
+        "jersey":  9,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "114153"
+                       ]
+    },
+    {
+        "id":  "4686563",
+        "firstName":  "Ryan",
+        "lastName":  "Williams",
+        "team":  "Missouri State",
+        "weight":  270,
+        "height":  76,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "117693"
+                       ]
+    },
+    {
+        "id":  "4688819",
+        "firstName":  "Jalen",
+        "lastName":  "Brooks",
+        "team":  "Missouri State",
+        "weight":  230,
+        "height":  71,
+        "jersey":  19,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Knightdale",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7878975,
+        "homeLongitude":  -78.4822938,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690027",
+        "firstName":  "Hayden",
+        "lastName":  "Hagler",
+        "team":  "Missouri State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  14,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Sulphur",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2365943,
+        "homeLongitude":  -93.3773783,
+        "homeCountyFIPS":  "40099",
+        "recruitIds":  [
+                           "184042"
+                       ]
+    },
+    {
+        "id":  "4690038",
+        "firstName":  "Anthony",
+        "lastName":  "Frederique",
+        "team":  "Missouri State",
+        "weight":  205,
+        "height":  68,
+        "jersey":  45,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Ruskin",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7208575,
+        "homeLongitude":  -82.4331528,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695787",
+        "firstName":  "Shomari",
+        "lastName":  "Lawrence",
+        "team":  "Missouri State",
+        "weight":  210,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Pompano Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.2378597,
+        "homeLongitude":  -80.1247667,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4717697",
+        "firstName":  "DJ",
+        "lastName":  "Wesolak",
+        "team":  "Missouri State",
+        "weight":  255,
+        "height":  76,
+        "jersey":  7,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Boonville",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9751547,
+        "homeLongitude":  -92.7440277,
+        "homeCountyFIPS":  "29053",
+        "recruitIds":  [
+                           "113709"
+                       ]
+    },
+    {
+        "id":  "4725514",
+        "firstName":  "Reggie",
+        "lastName":  "Branch II",
+        "team":  "Missouri State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  28,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4781300",
+        "firstName":  "Mark",
+        "lastName":  "Hutchinson",
+        "team":  "Missouri State",
+        "weight":  300,
+        "height":  74,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hayward",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6688205,
+        "homeLongitude":  -122.0807964,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837193",
+        "firstName":  "Jmariyae",
+        "lastName":  "Robinson",
+        "team":  "Missouri State",
+        "weight":  165,
+        "height":  73,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Cocoa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.3553873,
+        "homeLongitude":  -80.7318827,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837344",
+        "firstName":  "Maguire",
+        "lastName":  "Neal",
+        "team":  "Missouri State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  0,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Zephyrhills",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2336196,
+        "homeLongitude":  -82.1811947,
+        "homeCountyFIPS":  "12101",
+        "recruitIds":  [
+                           "115162"
+                       ]
+    },
+    {
+        "id":  "4869700",
+        "firstName":  "Antonio",
+        "lastName":  "Robinson",
+        "team":  "Missouri State",
+        "weight":  185,
+        "height":  75,
+        "jersey":  84,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Melissa",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2860549,
+        "homeLongitude":  -96.5725952,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "190076"
+                       ]
+    },
+    {
+        "id":  "4871012",
+        "firstName":  "Antonio",
+        "lastName":  "Smith",
+        "team":  "Missouri State",
+        "weight":  197,
+        "height":  75,
+        "jersey":  2,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876412",
+        "firstName":  "Justin",
+        "lastName":  "Curtis",
+        "team":  "Missouri State",
+        "weight":  325,
+        "height":  77,
+        "jersey":  70,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Santa Clarita",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3916641,
+        "homeLongitude":  -118.542586,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4887824",
+        "firstName":  "Gary",
+        "lastName":  "Clinton",
+        "team":  "Missouri State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Webb City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.1435741,
+        "homeLongitude":  -94.4634702,
+        "homeCountyFIPS":  "29097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4887887",
+        "firstName":  "Dylan",
+        "lastName":  "Simmons",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Metairie",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.001852,
+        "homeLongitude":  -90.1767149159888,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4898828",
+        "firstName":  "Dash",
+        "lastName":  "Luke",
+        "team":  "Missouri State",
+        "weight":  175,
+        "height":  68,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4906194",
+        "firstName":  "Caleb",
+        "lastName":  "Dietlin",
+        "team":  "Missouri State",
+        "weight":  245,
+        "height":  75,
+        "jersey":  43,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Aurora",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7571701,
+        "homeLongitude":  -88.3147539,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912157",
+        "firstName":  "Makhete",
+        "lastName":  "Gueye",
+        "team":  "Missouri State",
+        "weight":  310,
+        "height":  78,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+                           "115490"
+                       ]
+    },
+    {
+        "id":  "5077225",
+        "firstName":  "Christian",
+        "lastName":  "Ford",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  29,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078006",
+        "firstName":  "Iverson",
+        "lastName":  "Young",
+        "team":  "Missouri State",
+        "weight":  190,
+        "height":  69,
+        "jersey":  3,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Waxahachie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3944908,
+        "homeLongitude":  -96.8439365,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+                           "112844"
+                       ]
+    },
+    {
+        "id":  "5083494",
+        "firstName":  "Navonn",
+        "lastName":  "Barrett",
+        "team":  "Missouri State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  5,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Trenton",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2170575,
+        "homeLongitude":  -74.7429463,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084290",
+        "firstName":  "Josh",
+        "lastName":  "Joyner",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  68,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Oxnard",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1976308,
+        "homeLongitude":  -119.1803818,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084579",
+        "firstName":  "Austin",
+        "lastName":  "Yelder",
+        "team":  "Missouri State",
+        "weight":  223,
+        "height":  72,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085720",
+        "firstName":  "Liam",
+        "lastName":  "O\u0027Reilly",
+        "team":  "Missouri State",
+        "weight":  185,
+        "height":  74,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Springfield",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2166779,
+        "homeLongitude":  -93.2920373,
+        "homeCountyFIPS":  "29077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085721",
+        "firstName":  "Jared",
+        "lastName":  "Lloyd",
+        "team":  "Missouri State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  6,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Daytona Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.2108147,
+        "homeLongitude":  -81.0228331,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085725",
+        "firstName":  "J.J.",
+        "lastName":  "O\u0027Neal",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Rogersville",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085728",
+        "firstName":  "Sage",
+        "lastName":  "White",
+        "team":  "Missouri State",
+        "weight":  170,
+        "height":  68,
+        "jersey":  39,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Hardin",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085729",
+        "firstName":  "Connor",
+        "lastName":  "Lair",
+        "team":  "Missouri State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  40,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "West Plains",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085733",
+        "firstName":  "Cash",
+        "lastName":  "Hudson",
+        "team":  "Missouri State",
+        "weight":  290,
+        "height":  75,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085738",
+        "firstName":  "Sterling",
+        "lastName":  "Smithson",
+        "team":  "Missouri State",
+        "weight":  325,
+        "height":  75,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Overland Park",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9742502,
+        "homeLongitude":  -94.6851702,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091826",
+        "firstName":  "Noah",
+        "lastName":  "Gardner",
+        "team":  "Missouri State",
+        "weight":  290,
+        "height":  77,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "113283"
+                       ]
+    },
+    {
+        "id":  "5096646",
+        "firstName":  "Keaton",
+        "lastName":  "Renfro",
+        "team":  "Missouri State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  37,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Joplin",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.08418,
+        "homeLongitude":  -94.51323,
+        "homeCountyFIPS":  "29097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097850",
+        "firstName":  "Gilles",
+        "lastName":  "Tchio",
+        "team":  "Missouri State",
+        "weight":  310,
+        "height":  75,
+        "jersey":  57,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Milton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1321631,
+        "homeLongitude":  -84.300666,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097852",
+        "firstName":  "Cristian",
+        "lastName":  "Loaiza",
+        "team":  "Missouri State",
+        "weight":  310,
+        "height":  77,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Wesley Chapel",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.1866014,
+        "homeLongitude":  -82.36612096903323,
+        "homeCountyFIPS":  "12101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5100402",
+        "firstName":  "Sean",
+        "lastName":  "Reese",
+        "team":  "Missouri State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122064",
+        "firstName":  "Matthew",
+        "lastName":  "Greene",
+        "team":  "Missouri State",
+        "weight":  285,
+        "height":  77,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Centennial",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5680644,
+        "homeLongitude":  -104.97783081285026,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5128052",
+        "firstName":  "Dillon",
+        "lastName":  "Hipp",
+        "team":  "Missouri State",
+        "weight":  245,
+        "height":  78,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141486",
+        "firstName":  "Ryan",
+        "lastName":  "Grayson",
+        "team":  "Missouri State",
+        "weight":  165,
+        "height":  72,
+        "jersey":  33,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Beggs",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7425976,
+        "homeLongitude":  -96.0702731,
+        "homeCountyFIPS":  "40111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146723",
+        "firstName":  "Isaiah",
+        "lastName":  "McMorris",
+        "team":  "Missouri State",
+        "weight":  175,
+        "height":  71,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154277",
+        "firstName":  "Cole",
+        "lastName":  "Feuerbacher",
+        "team":  "Missouri State",
+        "weight":  205,
+        "height":  75,
+        "jersey":  6,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Springfield",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2166779,
+        "homeLongitude":  -93.2920373,
+        "homeCountyFIPS":  "29077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154282",
+        "firstName":  "Floyd",
+        "lastName":  "Williams",
+        "team":  "Missouri State",
+        "weight":  175,
+        "height":  73,
+        "jersey":  20,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Blytheville",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9272953,
+        "homeLongitude":  -89.9189754,
+        "homeCountyFIPS":  "05093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154284",
+        "firstName":  "Ramone",
+        "lastName":  "Green Jr.",
+        "team":  "Missouri State",
+        "weight":  190,
+        "height":  69,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Nixa",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0439358,
+        "homeLongitude":  -93.3098534,
+        "homeCountyFIPS":  "29043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154287",
+        "firstName":  "Cooper",
+        "lastName":  "Roy",
+        "team":  "Missouri State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  31,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Springfield",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2166779,
+        "homeLongitude":  -93.2920373,
+        "homeCountyFIPS":  "29077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154288",
+        "firstName":  "Caden",
+        "lastName":  "Wiest",
+        "team":  "Missouri State",
+        "weight":  265,
+        "height":  76,
+        "jersey":  30,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Reeds Spring",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154289",
+        "firstName":  "Josh",
+        "lastName":  "Deal",
+        "team":  "Missouri State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  37,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "O\u0027 Fallon",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.368831,
+        "homeLongitude":  -92.526022,
+        "homeCountyFIPS":  "29131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154290",
+        "firstName":  "Kanye",
+        "lastName":  "Young",
+        "team":  "Missouri State",
+        "weight":  220,
+        "height":  73,
+        "jersey":  44,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Menifee",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6864432,
+        "homeLongitude":  -117.1770437,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154291",
+        "firstName":  "Mitchell",
+        "lastName":  "Toney",
+        "team":  "Missouri State",
+        "weight":  275,
+        "height":  74,
+        "jersey":  50,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154294",
+        "firstName":  "Tim",
+        "lastName":  "Brantley Jr.",
+        "team":  "Missouri State",
+        "weight":  275,
+        "height":  73,
+        "jersey":  91,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Allen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1031744,
+        "homeLongitude":  -96.6705503,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154295",
+        "firstName":  "Andrew",
+        "lastName":  "Link",
+        "team":  "Missouri State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Springfield",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2166779,
+        "homeLongitude":  -93.2920373,
+        "homeCountyFIPS":  "29077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154523",
+        "firstName":  "Ebubedike",
+        "lastName":  "Nnabugwu",
+        "team":  "Missouri State",
+        "weight":  305,
+        "height":  75,
+        "jersey":  51,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155163",
+        "firstName":  "Yousef",
+        "lastName":  "Obeid",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  36,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Dearborn",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3222599,
+        "homeLongitude":  -83.1763145,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155184",
+        "firstName":  "Thomas",
+        "lastName":  "Anderson",
+        "team":  "Missouri State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  14,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Kansas City",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1134562,
+        "homeLongitude":  -94.626497,
+        "homeCountyFIPS":  "20209",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161162",
+        "firstName":  "Ronnel",
+        "lastName":  "Johnson",
+        "team":  "Missouri State",
+        "weight":  178,
+        "height":  72,
+        "jersey":  9,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164337",
+        "firstName":  "King",
+        "lastName":  "Davis",
+        "team":  "Missouri State",
+        "weight":  185,
+        "height":  68,
+        "jersey":  10,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "107890"
+                       ]
+    },
+    {
+        "id":  "5207935",
+        "firstName":  "Haydon",
+        "lastName":  "Caston",
+        "team":  "Missouri State",
+        "weight":  193,
+        "height":  73,
+        "jersey":  13,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "108255"
+                       ]
+    },
+    {
+        "id":  "5216656",
+        "firstName":  "Brayden",
+        "lastName":  "Thompson",
+        "team":  "Missouri State",
+        "weight":  320,
+        "height":  80,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Eagle",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108624"
+                       ]
+    },
+    {
+        "id":  "5218805",
+        "firstName":  "Grayson",
+        "lastName":  "Cutchlow",
+        "team":  "Missouri State",
+        "weight":  230,
+        "height":  75,
+        "jersey":  22,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Columbia",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.951883,
+        "homeLongitude":  -92.3337366,
+        "homeCountyFIPS":  "29019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219494",
+        "firstName":  "Myles",
+        "lastName":  "Ewell",
+        "team":  "Missouri State",
+        "weight":  315,
+        "height":  78,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Overland Park",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9742502,
+        "homeLongitude":  -94.6851702,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221049",
+        "firstName":  "James",
+        "lastName":  "Rexroat",
+        "team":  "Missouri State",
+        "weight":  235,
+        "height":  76,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Republic",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.1202149,
+        "homeLongitude":  -93.4807001,
+        "homeCountyFIPS":  "29077",
+        "recruitIds":  [
+                           "111110"
+                       ]
+    },
+    {
+        "id":  "5222870",
+        "firstName":  "Ahmad",
+        "lastName":  "Poole",
+        "team":  "Missouri State",
+        "weight":  300,
+        "height":  72,
+        "jersey":  55,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Danville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5859718,
+        "homeLongitude":  -79.3950228,
+        "homeCountyFIPS":  "51590",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227766",
+        "firstName":  "Elijah",
+        "lastName":  "Leonard",
+        "team":  "Missouri State",
+        "weight":  220,
+        "height":  76,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Lee\u0027s Summit",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9107156,
+        "homeLongitude":  -94.3821295,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227767",
+        "firstName":  "Brandon",
+        "lastName":  "Vines",
+        "team":  "Missouri State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  8,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Batavia",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8500284,
+        "homeLongitude":  -88.3125738,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227768",
+        "firstName":  "Camron",
+        "lastName":  "Williams",
+        "team":  "Missouri State",
+        "weight":  175,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Blytheville",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9272953,
+        "homeLongitude":  -89.9189754,
+        "homeCountyFIPS":  "05093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227770",
+        "firstName":  "Brendon",
+        "lastName":  "McQueen",
+        "team":  "Missouri State",
+        "weight":  190,
+        "height":  75,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227772",
+        "firstName":  "Jashawn",
+        "lastName":  "Cooper",
+        "team":  "Missouri State",
+        "weight":  215,
+        "height":  72,
+        "jersey":  21,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227774",
+        "firstName":  "Stewart",
+        "lastName":  "McDonald",
+        "team":  "Missouri State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  25,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Rogersville",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227776",
+        "firstName":  "Devin",
+        "lastName":  "Rutherford",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Bartlett",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2045329,
+        "homeLongitude":  -89.8739753,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227777",
+        "firstName":  "Hieko",
+        "lastName":  "Malone",
+        "team":  "Missouri State",
+        "weight":  210,
+        "height":  73,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Newton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8491127,
+        "homeLongitude":  -93.7574139,
+        "homeCountyFIPS":  "48351",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227779",
+        "firstName":  "Ryan",
+        "lastName":  "Mitchell",
+        "team":  "Missouri State",
+        "weight":  285,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227780",
+        "firstName":  "Ben",
+        "lastName":  "Liedtke",
+        "team":  "Missouri State",
+        "weight":  320,
+        "height":  77,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Norwalk",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4755461,
+        "homeLongitude":  -93.6788304,
+        "homeCountyFIPS":  "19181",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227781",
+        "firstName":  "Logan",
+        "lastName":  "Scrivner",
+        "team":  "Missouri State",
+        "weight":  305,
+        "height":  76,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Saint Charles",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7946252,
+        "homeLongitude":  -90.519829,
+        "homeCountyFIPS":  "29183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227784",
+        "firstName":  "Jeron",
+        "lastName":  "Askren",
+        "team":  "Missouri State",
+        "weight":  230,
+        "height":  75,
+        "jersey":  88,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238341",
+        "firstName":  "Jackson",
+        "lastName":  "Kohl",
+        "team":  "Missouri State",
+        "weight":  235,
+        "height":  77,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Ellisville",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108086"
+                       ]
+    },
+    {
+        "id":  "5296436",
+        "firstName":  "Braxton",
+        "lastName":  "Starnes",
+        "team":  "Missouri State",
+        "weight":  215,
+        "height":  75,
+        "jersey":  11,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Hamshire",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.861608,
+        "homeLongitude":  -94.3124092,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296437",
+        "firstName":  "Martavis",
+        "lastName":  "Blackmon",
+        "team":  "Missouri State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  15,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Oxford",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3664127,
+        "homeLongitude":  -89.5187664,
+        "homeCountyFIPS":  "28071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296438",
+        "firstName":  "Tristian",
+        "lastName":  "Gardner",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  74,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296439",
+        "firstName":  "Deuce",
+        "lastName":  "Bailey",
+        "team":  "Missouri State",
+        "weight":  170,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Bowling Green",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9903199,
+        "homeLongitude":  -86.4436018,
+        "homeCountyFIPS":  "21227",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296440",
+        "firstName":  "Don",
+        "lastName":  "Quist",
+        "team":  "Missouri State",
+        "weight":  205,
+        "height":  75,
+        "jersey":  18,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Allen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1031744,
+        "homeLongitude":  -96.6705503,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296441",
+        "firstName":  "AJ",
+        "lastName":  "Bell Jr.",
+        "team":  "Missouri State",
+        "weight":  160,
+        "height":  71,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Boynton Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.5256179,
+        "homeLongitude":  -80.0666026,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296442",
+        "firstName":  "Gionni",
+        "lastName":  "McBride",
+        "team":  "Missouri State",
+        "weight":  175,
+        "height":  75,
+        "jersey":  23,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "North Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1432057,
+        "homeLongitude":  -94.5733988,
+        "homeCountyFIPS":  "29047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296443",
+        "firstName":  "Caleb",
+        "lastName":  "Olabode",
+        "team":  "Missouri State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  24,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296444",
+        "firstName":  "Darryon",
+        "lastName":  "Taylor",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  26,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296445",
+        "firstName":  "Joseph",
+        "lastName":  "Arnold",
+        "team":  "Missouri State",
+        "weight":  170,
+        "height":  73,
+        "jersey":  28,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Overland Park",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9742502,
+        "homeLongitude":  -94.6851702,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296446",
+        "firstName":  "Jordan",
+        "lastName":  "Manuel",
+        "team":  "Missouri State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  34,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Richmond",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5821811,
+        "homeLongitude":  -95.7607832,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296447",
+        "firstName":  "Andrew",
+        "lastName":  "Kallas",
+        "team":  "Missouri State",
+        "weight":  227,
+        "height":  75,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Riverside",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8323474,
+        "homeLongitude":  -87.8153195,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296448",
+        "firstName":  "Jayden",
+        "lastName":  "McGee",
+        "team":  "Missouri State",
+        "weight":  225,
+        "height":  76,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296449",
+        "firstName":  "Stephen",
+        "lastName":  "Meitz",
+        "team":  "Missouri State",
+        "weight":  305,
+        "height":  78,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Eureka",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5025537,
+        "homeLongitude":  -90.6279044,
+        "homeCountyFIPS":  "29189",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296450",
+        "firstName":  "Brycen",
+        "lastName":  "Dorsey",
+        "team":  "Missouri State",
+        "weight":  182,
+        "height":  72,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296451",
+        "firstName":  "Amare",
+        "lastName":  "Whetsell",
+        "team":  "Missouri State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pembroke Pines",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.02322025,
+        "homeLongitude":  -80.34123906625615,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296452",
+        "firstName":  "Mitch",
+        "lastName":  "Weisenborn",
+        "team":  "Missouri State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  91,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "St. Peters",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.791612,
+        "homeLongitude":  -90.5958468,
+        "homeCountyFIPS":  "29183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296453",
+        "firstName":  "Breylon",
+        "lastName":  "McCuller",
+        "team":  "Missouri State",
+        "weight":  235,
+        "height":  77,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296454",
+        "firstName":  "Kheaton",
+        "lastName":  "Kinney",
+        "team":  "Missouri State",
+        "weight":  330,
+        "height":  74,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1162131,
+        "homeLongitude":  -94.1663493,
+        "homeCountyFIPS":  "48067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296455",
+        "firstName":  "Dezmond",
+        "lastName":  "Barnes",
+        "team":  "Missouri State",
+        "weight":  305,
+        "height":  73,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Millbrook",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4798575,
+        "homeLongitude":  -86.3619163,
+        "homeCountyFIPS":  "01051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304179",
+        "firstName":  "Eian",
+        "lastName":  "Finkley",
+        "team":  "Missouri State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  23,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Bushnell",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6644827,
+        "homeLongitude":  -82.1117399,
+        "homeCountyFIPS":  "12119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304180",
+        "firstName":  "Armend",
+        "lastName":  "Ujkashi",
+        "team":  "Missouri State",
+        "weight":  265,
+        "height":  73,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Des Plaines",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0415823,
+        "homeLongitude":  -87.8873916,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,2523 @@
+﻿[
+    {
+        "id":  "4379471",
+        "firstName":  "Tyler",
+        "lastName":  "Brown",
+        "team":  "Clemson",
+        "weight":  185,
+        "height":  71,
+        "jersey":  6,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429007",
+        "firstName":  "DeMonte",
+        "lastName":  "Capehart",
+        "team":  "Clemson",
+        "weight":  315,
+        "height":  77,
+        "jersey":  19,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Hartsville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3740431,
+        "homeLongitude":  -80.0734005,
+        "homeCountyFIPS":  "45031",
+        "recruitIds":  [
+                           "118441"
+                       ]
+    },
+    {
+        "id":  "4429044",
+        "firstName":  "Walker",
+        "lastName":  "Parks",
+        "team":  "Clemson",
+        "weight":  310,
+        "height":  77,
+        "jersey":  64,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "118457"
+                       ]
+    },
+    {
+        "id":  "4431443",
+        "firstName":  "Tristan",
+        "lastName":  "Leigh",
+        "team":  "Clemson",
+        "weight":  310,
+        "height":  78,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fairfax",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8462236,
+        "homeLongitude":  -77.3063733,
+        "homeCountyFIPS":  "51600",
+        "recruitIds":  [
+                           "115755"
+                       ]
+    },
+    {
+        "id":  "4431454",
+        "firstName":  "Tyler",
+        "lastName":  "Venables",
+        "team":  "Clemson",
+        "weight":  205,
+        "height":  71,
+        "jersey":  24,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Clemson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6850749,
+        "homeLongitude":  -82.8364111,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431502",
+        "firstName":  "Zaire",
+        "lastName":  "Patterson",
+        "team":  "Clemson",
+        "weight":  260,
+        "height":  77,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Winston-salem",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0998131,
+        "homeLongitude":  -80.2440518,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+                           "115930"
+                       ]
+    },
+    {
+        "id":  "4432728",
+        "firstName":  "Ryan",
+        "lastName":  "Linthicum",
+        "team":  "Clemson",
+        "weight":  305,
+        "height":  75,
+        "jersey":  53,
+        "year":  4,
+        "position":  "C",
+        "homeCity":  "Damascus",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2884381,
+        "homeLongitude":  -77.2038717,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "115981"
+                       ]
+    },
+    {
+        "id":  "4567943",
+        "firstName":  "Cade",
+        "lastName":  "Denhoff",
+        "team":  "Clemson",
+        "weight":  260,
+        "height":  77,
+        "jersey":  44,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Plant City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.01806015,
+        "homeLongitude":  -82.11848198507127,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "115845"
+                       ]
+    },
+    {
+        "id":  "4569925",
+        "firstName":  "Dietrick",
+        "lastName":  "Pennington",
+        "team":  "Clemson",
+        "weight":  355,
+        "height":  77,
+        "jersey":  59,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+                           "115960"
+                       ]
+    },
+    {
+        "id":  "4683923",
+        "firstName":  "Banks",
+        "lastName":  "Pope",
+        "team":  "Clemson",
+        "weight":  250,
+        "height":  76,
+        "jersey":  44,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "117330"
+                       ]
+    },
+    {
+        "id":  "4685243",
+        "firstName":  "Jeremiah",
+        "lastName":  "Alexander",
+        "team":  "Clemson",
+        "weight":  230,
+        "height":  74,
+        "jersey":  35,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+                           "113561"
+                       ]
+    },
+    {
+        "id":  "4685413",
+        "firstName":  "Cade",
+        "lastName":  "Klubnik",
+        "team":  "Clemson",
+        "weight":  210,
+        "height":  74,
+        "jersey":  2,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "113549"
+                       ]
+    },
+    {
+        "id":  "4685444",
+        "firstName":  "Jeadyn",
+        "lastName":  "Lukus",
+        "team":  "Clemson",
+        "weight":  200,
+        "height":  74,
+        "jersey":  10,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Mauldin",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.77873,
+        "homeLongitude":  -82.310119,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "113573"
+                       ]
+    },
+    {
+        "id":  "4685526",
+        "firstName":  "Adam",
+        "lastName":  "Randall",
+        "team":  "Clemson",
+        "weight":  230,
+        "height":  74,
+        "jersey":  8,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Myrtle Beach",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6956461,
+        "homeLongitude":  -78.8900409,
+        "homeCountyFIPS":  "45051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685538",
+        "firstName":  "Collin",
+        "lastName":  "Sadler",
+        "team":  "Clemson",
+        "weight":  310,
+        "height":  78,
+        "jersey":  50,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Inman",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0470617,
+        "homeLongitude":  -82.0901088,
+        "homeCountyFIPS":  "45083",
+        "recruitIds":  [
+                           "113696"
+                       ]
+    },
+    {
+        "id":  "4685569",
+        "firstName":  "Caden",
+        "lastName":  "Story",
+        "team":  "Clemson",
+        "weight":  285,
+        "height":  75,
+        "jersey":  93,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lanett",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8687391,
+        "homeLongitude":  -85.1904971,
+        "homeCountyFIPS":  "01017",
+        "recruitIds":  [
+                           "113752"
+                       ]
+    },
+    {
+        "id":  "4686096",
+        "firstName":  "Hunter",
+        "lastName":  "Helms",
+        "team":  "Clemson",
+        "weight":  215,
+        "height":  74,
+        "jersey":  99,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "West Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9934867,
+        "homeLongitude":  -81.0739826,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+                           "120777"
+                       ]
+    },
+    {
+        "id":  "4691868",
+        "firstName":  "Quinn",
+        "lastName":  "Castner",
+        "team":  "Clemson",
+        "weight":  145,
+        "height":  65,
+        "jersey":  36,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Fort Mill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0073697,
+        "homeLongitude":  -80.9450759,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4693954",
+        "firstName":  "Ian",
+        "lastName":  "Schieffelin",
+        "team":  "Clemson",
+        "weight":  265,
+        "height":  80,
+        "jersey":  18,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4794150",
+        "firstName":  "Kylon",
+        "lastName":  "Griffin",
+        "team":  "Clemson",
+        "weight":  200,
+        "height":  71,
+        "jersey":  18,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4812339",
+        "firstName":  "Kobe",
+        "lastName":  "McCloud",
+        "team":  "Clemson",
+        "weight":  225,
+        "height":  71,
+        "jersey":  21,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "114693"
+                       ]
+    },
+    {
+        "id":  "4832060",
+        "firstName":  "Jahiem",
+        "lastName":  "Lawson",
+        "team":  "Clemson",
+        "weight":  250,
+        "height":  74,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Central",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7257424,
+        "homeLongitude":  -82.7804999,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+                           "114903"
+                       ]
+    },
+    {
+        "id":  "4837286",
+        "firstName":  "Wade",
+        "lastName":  "Woodaz",
+        "team":  "Clemson",
+        "weight":  235,
+        "height":  75,
+        "jersey":  17,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870643",
+        "firstName":  "Vic",
+        "lastName":  "Burley",
+        "team":  "Clemson",
+        "weight":  320,
+        "height":  76,
+        "jersey":  45,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+                           "111314"
+                       ]
+    },
+    {
+        "id":  "4870682",
+        "firstName":  "Dee",
+        "lastName":  "Crayton",
+        "team":  "Clemson",
+        "weight":  225,
+        "height":  74,
+        "jersey":  22,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870886",
+        "firstName":  "T.J.",
+        "lastName":  "Parker",
+        "team":  "Clemson",
+        "weight":  265,
+        "height":  75,
+        "jersey":  3,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+                           "111297"
+                       ]
+    },
+    {
+        "id":  "4870945",
+        "firstName":  "Harris",
+        "lastName":  "Sewell",
+        "team":  "Clemson",
+        "weight":  310,
+        "height":  76,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Odessa",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.8457149,
+        "homeLongitude":  -102.367687,
+        "homeCountyFIPS":  "48135",
+        "recruitIds":  [
+                           "111391"
+                       ]
+    },
+    {
+        "id":  "4870988",
+        "firstName":  "Avieon",
+        "lastName":  "Terrell",
+        "team":  "Clemson",
+        "weight":  180,
+        "height":  71,
+        "jersey":  8,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "111490"
+                       ]
+    },
+    {
+        "id":  "4871063",
+        "firstName":  "Peter",
+        "lastName":  "Woods",
+        "team":  "Clemson",
+        "weight":  315,
+        "height":  75,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+                           "111282"
+                       ]
+    },
+    {
+        "id":  "4873269",
+        "firstName":  "Holden",
+        "lastName":  "Caspersen",
+        "team":  "Clemson",
+        "weight":  215,
+        "height":  71,
+        "jersey":  58,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873276",
+        "firstName":  "Zach",
+        "lastName":  "Jackson",
+        "team":  "Clemson",
+        "weight":  215,
+        "height":  75,
+        "jersey":  89,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Acworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0659329,
+        "homeLongitude":  -84.6768796,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873277",
+        "firstName":  "Armon",
+        "lastName":  "Mason",
+        "team":  "Clemson",
+        "weight":  235,
+        "height":  75,
+        "jersey":  34,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Richmond Hill",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9382652,
+        "homeLongitude":  -81.3034433,
+        "homeCountyFIPS":  "13029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873281",
+        "firstName":  "Peter",
+        "lastName":  "Nearn",
+        "team":  "Clemson",
+        "weight":  210,
+        "height":  74,
+        "jersey":  36,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890180",
+        "firstName":  "Philip",
+        "lastName":  "Florenzo",
+        "team":  "Clemson",
+        "weight":  240,
+        "height":  74,
+        "jersey":  45,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Towson",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4018552,
+        "homeLongitude":  -76.602388,
+        "homeCountyFIPS":  "24005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4898018",
+        "firstName":  "Josh",
+        "lastName":  "Sapp",
+        "team":  "Clemson",
+        "weight":  235,
+        "height":  74,
+        "jersey":  5,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "114883"
+                       ]
+    },
+    {
+        "id":  "4899347",
+        "firstName":  "Stephiylan",
+        "lastName":  "Green",
+        "team":  "Clemson",
+        "weight":  290,
+        "height":  76,
+        "jersey":  90,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Rome",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.257038,
+        "homeLongitude":  -85.1646726,
+        "homeCountyFIPS":  "13115",
+        "recruitIds":  [
+                           "111354"
+                       ]
+    },
+    {
+        "id":  "4899369",
+        "firstName":  "Christopher",
+        "lastName":  "Vizzina",
+        "team":  "Clemson",
+        "weight":  210,
+        "height":  76,
+        "jersey":  17,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "111321"
+                       ]
+    },
+    {
+        "id":  "4914979",
+        "firstName":  "Myles",
+        "lastName":  "Oliver",
+        "team":  "Clemson",
+        "weight":  180,
+        "height":  71,
+        "jersey":  16,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Villa Rica",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.732052,
+        "homeLongitude":  -84.9191081,
+        "homeCountyFIPS":  "13045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4914980",
+        "firstName":  "Cole",
+        "lastName":  "Turner",
+        "team":  "Clemson",
+        "weight":  185,
+        "height":  73,
+        "jersey":  22,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Vestavia Hills",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4487989,
+        "homeLongitude":  -86.7879492,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "114904"
+                       ]
+    },
+    {
+        "id":  "4917980",
+        "firstName":  "Ronan",
+        "lastName":  "Hanafin",
+        "team":  "Clemson",
+        "weight":  215,
+        "height":  75,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Burlington",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5048167,
+        "homeLongitude":  -71.1956111,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+                           "111560"
+                       ]
+    },
+    {
+        "id":  "4918442",
+        "firstName":  "Markus",
+        "lastName":  "Dixon",
+        "team":  "Clemson",
+        "weight":  265,
+        "height":  76,
+        "jersey":  84,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918456",
+        "firstName":  "Ian",
+        "lastName":  "Reed",
+        "team":  "Clemson",
+        "weight":  305,
+        "height":  78,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "111532"
+                       ]
+    },
+    {
+        "id":  "4920148",
+        "firstName":  "Rob",
+        "lastName":  "Billings",
+        "team":  "Clemson",
+        "weight":  205,
+        "height":  74,
+        "jersey":  14,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "111679"
+                       ]
+    },
+    {
+        "id":  "4921499",
+        "firstName":  "Shelton",
+        "lastName":  "Lewis",
+        "team":  "Clemson",
+        "weight":  185,
+        "height":  71,
+        "jersey":  2,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Stockbridge",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5442781,
+        "homeLongitude":  -84.2338093,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923043",
+        "firstName":  "Jamal",
+        "lastName":  "Anderson",
+        "team":  "Clemson",
+        "weight":  220,
+        "height":  74,
+        "jersey":  0,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4924141",
+        "firstName":  "Misun",
+        "lastName":  "Kelley",
+        "team":  "Clemson",
+        "weight":  190,
+        "height":  69,
+        "jersey":  25,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Central",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7257424,
+        "homeLongitude":  -82.7804999,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+                           "112167"
+                       ]
+    },
+    {
+        "id":  "4950559",
+        "firstName":  "Branden",
+        "lastName":  "Strozier",
+        "team":  "Clemson",
+        "weight":  180,
+        "height":  73,
+        "jersey":  1,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Lovejoy",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4362245,
+        "homeLongitude":  -84.3143675,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+                           "111611"
+                       ]
+    },
+    {
+        "id":  "5075707",
+        "firstName":  "Kylen",
+        "lastName":  "Webb",
+        "team":  "Clemson",
+        "weight":  200,
+        "height":  72,
+        "jersey":  30,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "111644"
+                       ]
+    },
+    {
+        "id":  "5077977",
+        "firstName":  "Will",
+        "lastName":  "Heldt",
+        "team":  "Clemson",
+        "weight":  260,
+        "height":  78,
+        "jersey":  13,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+                           "111961"
+                       ]
+    },
+    {
+        "id":  "5078250",
+        "firstName":  "Khalil",
+        "lastName":  "Barnes",
+        "team":  "Clemson",
+        "weight":  200,
+        "height":  72,
+        "jersey":  7,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Athens",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9597677,
+        "homeLongitude":  -83.376398,
+        "homeCountyFIPS":  "13059",
+        "recruitIds":  [
+                           "111645"
+                       ]
+    },
+    {
+        "id":  "5079323",
+        "firstName":  "Hevin",
+        "lastName":  "Brown-Shuler",
+        "team":  "Clemson",
+        "weight":  315,
+        "height":  75,
+        "jersey":  42,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "109000"
+                       ]
+    },
+    {
+        "id":  "5079324",
+        "firstName":  "Christian",
+        "lastName":  "Bentancur",
+        "team":  "Clemson",
+        "weight":  240,
+        "height":  76,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Lakemoor",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108772"
+                       ]
+    },
+    {
+        "id":  "5079342",
+        "firstName":  "Sammy",
+        "lastName":  "Brown",
+        "team":  "Clemson",
+        "weight":  235,
+        "height":  74,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Commerce",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.203997,
+        "homeLongitude":  -83.4571058,
+        "homeCountyFIPS":  "13157",
+        "recruitIds":  [
+                           "108717",
+                           "112001"
+                       ]
+    },
+    {
+        "id":  "5079375",
+        "firstName":  "Noah",
+        "lastName":  "Dixon",
+        "team":  "Clemson",
+        "weight":  195,
+        "height":  73,
+        "jersey":  27,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "LaGrange",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.039291,
+        "homeLongitude":  -85.0313269,
+        "homeCountyFIPS":  "13285",
+        "recruitIds":  [
+                           "108988"
+                       ]
+    },
+    {
+        "id":  "5079415",
+        "firstName":  "Corian",
+        "lastName":  "Gipson",
+        "team":  "Clemson",
+        "weight":  190,
+        "height":  73,
+        "jersey":  12,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "108778"
+                       ]
+    },
+    {
+        "id":  "5079438",
+        "firstName":  "David",
+        "lastName":  "Eziomume",
+        "team":  "Clemson",
+        "weight":  215,
+        "height":  72,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Acworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0659329,
+        "homeLongitude":  -84.6768796,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "109033"
+                       ]
+    },
+    {
+        "id":  "5079544",
+        "firstName":  "Ricardo",
+        "lastName":  "Jones",
+        "team":  "Clemson",
+        "weight":  195,
+        "height":  74,
+        "jersey":  6,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+                           "108851"
+                       ]
+    },
+    {
+        "id":  "5079608",
+        "firstName":  "Champ",
+        "lastName":  "Thompson",
+        "team":  "Clemson",
+        "weight":  290,
+        "height":  75,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Gainesville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2978794,
+        "homeLongitude":  -83.8240663,
+        "homeCountyFIPS":  "13139",
+        "recruitIds":  [
+                           "109178"
+                       ]
+    },
+    {
+        "id":  "5079750",
+        "firstName":  "Mason",
+        "lastName":  "Wade",
+        "team":  "Clemson",
+        "weight":  310,
+        "height":  77,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hamilton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.135392499999995,
+        "homeLongitude":  -77.66689700362319,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+                           "109451"
+                       ]
+    },
+    {
+        "id":  "5081432",
+        "firstName":  "Antonio",
+        "lastName":  "Williams",
+        "team":  "Clemson",
+        "weight":  190,
+        "height":  71,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+                           "113604"
+                       ]
+    },
+    {
+        "id":  "5081434",
+        "firstName":  "Trent",
+        "lastName":  "Pearman",
+        "team":  "Clemson",
+        "weight":  195,
+        "height":  72,
+        "jersey":  14,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Clemson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6850749,
+        "homeLongitude":  -82.8364111,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081435",
+        "firstName":  "Keith",
+        "lastName":  "Adams Jr.",
+        "team":  "Clemson",
+        "weight":  215,
+        "height":  69,
+        "jersey":  19,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "St. George",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.104153,
+        "homeLongitude":  -113.5841313,
+        "homeCountyFIPS":  "49053",
+        "recruitIds":  [
+                           "114975"
+                       ]
+    },
+    {
+        "id":  "5081438",
+        "firstName":  "Fletcher",
+        "lastName":  "Cothran",
+        "team":  "Clemson",
+        "weight":  225,
+        "height":  75,
+        "jersey":  50,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Anderson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5068601,
+        "homeLongitude":  -82.6506264,
+        "homeCountyFIPS":  "45007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081439",
+        "firstName":  "Griffin",
+        "lastName":  "Batt",
+        "team":  "Clemson",
+        "weight":  225,
+        "height":  72,
+        "jersey":  33,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Clemson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6850749,
+        "homeLongitude":  -82.8364111,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081441",
+        "firstName":  "Robert",
+        "lastName":  "Gunn III",
+        "team":  "Clemson",
+        "weight":  180,
+        "height":  72,
+        "jersey":  38,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Seminole",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.842588,
+        "homeLongitude":  -82.7788139333887,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "115317"
+                       ]
+    },
+    {
+        "id":  "5081442",
+        "firstName":  "Brodey",
+        "lastName":  "Conn",
+        "team":  "Clemson",
+        "weight":  200,
+        "height":  73,
+        "jersey":  40,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Clemson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6850749,
+        "homeLongitude":  -82.8364111,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081447",
+        "firstName":  "Chapman",
+        "lastName":  "Pendergrass",
+        "team":  "Clemson",
+        "weight":  295,
+        "height":  75,
+        "jersey":  94,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Anderson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5068601,
+        "homeLongitude":  -82.6506264,
+        "homeCountyFIPS":  "45007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081450",
+        "firstName":  "Blake",
+        "lastName":  "Miller",
+        "team":  "Clemson",
+        "weight":  315,
+        "height":  78,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Strongsville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3144733,
+        "homeLongitude":  -81.83511,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "113751"
+                       ]
+    },
+    {
+        "id":  "5081451",
+        "firstName":  "Michael",
+        "lastName":  "Mankaka",
+        "team":  "Clemson",
+        "weight":  185,
+        "height":  72,
+        "jersey":  29,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Laurens",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4989248,
+        "homeLongitude":  -82.0156362,
+        "homeCountyFIPS":  "45059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081452",
+        "firstName":  "Clay",
+        "lastName":  "Swinney",
+        "team":  "Clemson",
+        "weight":  175,
+        "height":  70,
+        "jersey":  88,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Clemson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6850749,
+        "homeLongitude":  -82.8364111,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081453",
+        "firstName":  "Jack",
+        "lastName":  "Smith",
+        "team":  "Clemson",
+        "weight":  240,
+        "height":  77,
+        "jersey":  89,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Saraland",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.820742,
+        "homeLongitude":  -88.0705556,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081454",
+        "firstName":  "Levi",
+        "lastName":  "Matthews",
+        "team":  "Clemson",
+        "weight":  240,
+        "height":  77,
+        "jersey":  92,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086876",
+        "firstName":  "Will",
+        "lastName":  "McCune",
+        "team":  "Clemson",
+        "weight":  220,
+        "height":  73,
+        "jersey":  37,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Summerville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0206179,
+        "homeLongitude":  -80.1747537,
+        "homeCountyFIPS":  "45035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093141",
+        "firstName":  "Jarvis",
+        "lastName":  "Green",
+        "team":  "Clemson",
+        "weight":  200,
+        "height":  69,
+        "jersey":  21,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5112674",
+        "firstName":  "Bryant",
+        "lastName":  "Wesco Jr.",
+        "team":  "Clemson",
+        "weight":  185,
+        "height":  74,
+        "jersey":  12,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Midlothian",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.482361,
+        "homeLongitude":  -96.9944489,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+                           "108746"
+                       ]
+    },
+    {
+        "id":  "5119662",
+        "firstName":  "Nolan",
+        "lastName":  "Hauser",
+        "team":  "Clemson",
+        "weight":  190,
+        "height":  73,
+        "jersey":  81,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "110874"
+                       ]
+    },
+    {
+        "id":  "5121793",
+        "firstName":  "Peyton",
+        "lastName":  "Streko",
+        "team":  "Clemson",
+        "weight":  185,
+        "height":  70,
+        "jersey":  23,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Cumming",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2073196,
+        "homeLongitude":  -84.1401926,
+        "homeCountyFIPS":  "13117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126572",
+        "firstName":  "Ronan",
+        "lastName":  "O\u0027Connell",
+        "team":  "Clemson",
+        "weight":  310,
+        "height":  77,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5127019",
+        "firstName":  "Darien",
+        "lastName":  "Mayo",
+        "team":  "Clemson",
+        "weight":  270,
+        "height":  79,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "York",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.962398,
+        "homeLongitude":  -76.727392,
+        "homeCountyFIPS":  "42133",
+        "recruitIds":  [
+                           "108869"
+                       ]
+    },
+    {
+        "id":  "5127045",
+        "firstName":  "Drew",
+        "lastName":  "Woodaz",
+        "team":  "Clemson",
+        "weight":  215,
+        "height":  74,
+        "jersey":  9,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Wesley Chapel",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.1866014,
+        "homeLongitude":  -82.36612096903323,
+        "homeCountyFIPS":  "12101",
+        "recruitIds":  [
+                           "109833"
+                       ]
+    },
+    {
+        "id":  "5127738",
+        "firstName":  "Ashton",
+        "lastName":  "Hampton",
+        "team":  "Clemson",
+        "weight":  200,
+        "height":  74,
+        "jersey":  23,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Tallahassee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4380832,
+        "homeLongitude":  -84.2809332,
+        "homeCountyFIPS":  "12073",
+        "recruitIds":  [
+                           "109321"
+                       ]
+    },
+    {
+        "id":  "5141349",
+        "firstName":  "Amare",
+        "lastName":  "Adams",
+        "team":  "Clemson",
+        "weight":  310,
+        "height":  76,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Jefferson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.738666,
+        "homeLongitude":  -80.769807,
+        "homeCountyFIPS":  "39007",
+        "recruitIds":  [
+                           "106213"
+                       ]
+    },
+    {
+        "id":  "5141401",
+        "firstName":  "Rowan",
+        "lastName":  "Byrne",
+        "team":  "Clemson",
+        "weight":  295,
+        "height":  77,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bronxville",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9381544,
+        "homeLongitude":  -73.8320784,
+        "homeCountyFIPS":  "36119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141422",
+        "firstName":  "Gideon",
+        "lastName":  "Davidson",
+        "team":  "Clemson",
+        "weight":  200,
+        "height":  72,
+        "jersey":  9,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Lynchburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4137536,
+        "homeLongitude":  -79.1422464,
+        "homeCountyFIPS":  "51680",
+        "recruitIds":  [
+                           "106260"
+                       ]
+    },
+    {
+        "id":  "5141503",
+        "firstName":  "Tucker",
+        "lastName":  "Kattus",
+        "team":  "Clemson",
+        "weight":  320,
+        "height":  77,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "107424"
+                       ]
+    },
+    {
+        "id":  "5141526",
+        "firstName":  "Brayden",
+        "lastName":  "Jacobs",
+        "team":  "Clemson",
+        "weight":  350,
+        "height":  79,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Milton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1321631,
+        "homeLongitude":  -84.300666,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "106369"
+                       ]
+    },
+    {
+        "id":  "5141750",
+        "firstName":  "Ari",
+        "lastName":  "Watford",
+        "team":  "Clemson",
+        "weight":  245,
+        "height":  77,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+                           "106400"
+                       ]
+    },
+    {
+        "id":  "5146839",
+        "firstName":  "Elyjah",
+        "lastName":  "Thurmon",
+        "team":  "Clemson",
+        "weight":  325,
+        "height":  76,
+        "jersey":  52,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Rienzi",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108899"
+                       ]
+    },
+    {
+        "id":  "5148628",
+        "firstName":  "Logan",
+        "lastName":  "Brooking",
+        "team":  "Clemson",
+        "weight":  235,
+        "height":  76,
+        "jersey":  7,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Bluffton",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2371465,
+        "homeLongitude":  -80.8603868,
+        "homeCountyFIPS":  "45013",
+        "recruitIds":  [
+                           "106716"
+                       ]
+    },
+    {
+        "id":  "5150556",
+        "firstName":  "Jay",
+        "lastName":  "Haynes",
+        "team":  "Clemson",
+        "weight":  195,
+        "height":  71,
+        "jersey":  26,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Roanoke",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1512313,
+        "homeLongitude":  -85.3721709,
+        "homeCountyFIPS":  "01111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150559",
+        "firstName":  "Bryce",
+        "lastName":  "Smith",
+        "team":  "Clemson",
+        "weight":  285,
+        "height":  75,
+        "jersey":  62,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Six Mile",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8073296,
+        "homeLongitude":  -82.8206976,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150561",
+        "firstName":  "Olsen",
+        "lastName":  "Patt-Henry",
+        "team":  "Clemson",
+        "weight":  240,
+        "height":  75,
+        "jersey":  11,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+                           "111678"
+                       ]
+    },
+    {
+        "id":  "5150562",
+        "firstName":  "Charlie",
+        "lastName":  "Johnson",
+        "team":  "Clemson",
+        "weight":  230,
+        "height":  76,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150563",
+        "firstName":  "Tristan",
+        "lastName":  "Martinez",
+        "team":  "Clemson",
+        "weight":  180,
+        "height":  69,
+        "jersey":  86,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150564",
+        "firstName":  "Patrick",
+        "lastName":  "Swygert",
+        "team":  "Clemson",
+        "weight":  270,
+        "height":  77,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Batesburg-leesville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156116",
+        "firstName":  "Juju",
+        "lastName":  "Preston",
+        "team":  "Clemson",
+        "weight":  165,
+        "height":  72,
+        "jersey":  10,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Alexandria",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8051095,
+        "homeLongitude":  -77.0470229,
+        "homeCountyFIPS":  "51510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5181316",
+        "firstName":  "Easton",
+        "lastName":  "Ware",
+        "team":  "Clemson",
+        "weight":  315,
+        "height":  77,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lynchburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4137536,
+        "homeLongitude":  -79.1422464,
+        "homeCountyFIPS":  "51680",
+        "recruitIds":  [
+                           "106597"
+                       ]
+    },
+    {
+        "id":  "5189538",
+        "firstName":  "Watson",
+        "lastName":  "Young",
+        "team":  "Clemson",
+        "weight":  275,
+        "height":  75,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Clemson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6850749,
+        "homeLongitude":  -82.8364111,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+                           "110301"
+                       ]
+    },
+    {
+        "id":  "5193390",
+        "firstName":  "C.J.",
+        "lastName":  "Kubah-Taylor",
+        "team":  "Clemson",
+        "weight":  225,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Frederick",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4142186,
+        "homeLongitude":  -77.4109269,
+        "homeCountyFIPS":  "24021",
+        "recruitIds":  [
+                           "110021"
+                       ]
+    },
+    {
+        "id":  "5198246",
+        "firstName":  "Gavin",
+        "lastName":  "Blanchard",
+        "team":  "Clemson",
+        "weight":  295,
+        "height":  74,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "107145"
+                       ]
+    },
+    {
+        "id":  "5210003",
+        "firstName":  "Chris",
+        "lastName":  "Denson",
+        "team":  "Clemson",
+        "weight":  190,
+        "height":  74,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Plant City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.01806015,
+        "homeLongitude":  -82.11848198507127,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "106808"
+                       ]
+    },
+    {
+        "id":  "5212669",
+        "firstName":  "Makhi",
+        "lastName":  "Williams Lee",
+        "team":  "Clemson",
+        "weight":  295,
+        "height":  74,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214985",
+        "firstName":  "Logan",
+        "lastName":  "Anderson",
+        "team":  "Clemson",
+        "weight":  225,
+        "height":  74,
+        "jersey":  37,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fyffe",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4470207,
+        "homeLongitude":  -85.9039621,
+        "homeCountyFIPS":  "01049",
+        "recruitIds":  [
+                           "106453"
+                       ]
+    },
+    {
+        "id":  "5215547",
+        "firstName":  "Jakarrion",
+        "lastName":  "Kenan",
+        "team":  "Clemson",
+        "weight":  190,
+        "height":  73,
+        "jersey":  20,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Bennettsville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6173803,
+        "homeLongitude":  -79.6847814,
+        "homeCountyFIPS":  "45069",
+        "recruitIds":  [
+                           "106676"
+                       ]
+    },
+    {
+        "id":  "5218753",
+        "firstName":  "T.J.",
+        "lastName":  "Moore",
+        "team":  "Clemson",
+        "weight":  200,
+        "height":  75,
+        "jersey":  1,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Key West",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  24.5625566,
+        "homeLongitude":  -81.7724368,
+        "homeCountyFIPS":  "12087",
+        "recruitIds":  [
+                           "108721"
+                       ]
+    },
+    {
+        "id":  "5218754",
+        "firstName":  "Parker",
+        "lastName":  "Fulghum",
+        "team":  "Clemson",
+        "weight":  205,
+        "height":  72,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218756",
+        "firstName":  "Clark",
+        "lastName":  "Sanderson",
+        "team":  "Clemson",
+        "weight":  175,
+        "height":  69,
+        "jersey":  20,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218757",
+        "firstName":  "Chase",
+        "lastName":  "Byrd",
+        "team":  "Clemson",
+        "weight":  185,
+        "height":  70,
+        "jersey":  29,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218758",
+        "firstName":  "Joe",
+        "lastName":  "Wilkinson",
+        "team":  "Clemson",
+        "weight":  195,
+        "height":  73,
+        "jersey":  31,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Rome",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.257038,
+        "homeLongitude":  -85.1646726,
+        "homeCountyFIPS":  "13115",
+        "recruitIds":  [
+                           "110550"
+                       ]
+    },
+    {
+        "id":  "5218759",
+        "firstName":  "Billy",
+        "lastName":  "Wilkes",
+        "team":  "Clemson",
+        "weight":  215,
+        "height":  73,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218761",
+        "firstName":  "Joseph",
+        "lastName":  "Roberto II",
+        "team":  "Clemson",
+        "weight":  225,
+        "height":  74,
+        "jersey":  53,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Helena",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2937354,
+        "homeLongitude":  -86.93437519805573,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218762",
+        "firstName":  "Aidan",
+        "lastName":  "Hydrick",
+        "team":  "Clemson",
+        "weight":  250,
+        "height":  72,
+        "jersey":  58,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Eads",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2045325,
+        "homeLongitude":  -89.6492471,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218763",
+        "firstName":  "Dominic",
+        "lastName":  "Cardone",
+        "team":  "Clemson",
+        "weight":  375,
+        "height":  81,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Greer",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9381361,
+        "homeLongitude":  -82.2272119,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219177",
+        "firstName":  "Hayes",
+        "lastName":  "Galloway",
+        "team":  "Clemson",
+        "weight":  320,
+        "height":  76,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Concord",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4093772,
+        "homeLongitude":  -80.5797416,
+        "homeCountyFIPS":  "37025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225740",
+        "firstName":  "Tristan",
+        "lastName":  "Smith",
+        "team":  "Clemson",
+        "weight":  205,
+        "height":  77,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "LaGrange",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.039291,
+        "homeLongitude":  -85.0313269,
+        "homeCountyFIPS":  "13285",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228883",
+        "firstName":  "Tyler",
+        "lastName":  "Conner",
+        "team":  "Clemson",
+        "weight":  185,
+        "height":  71,
+        "jersey":  32,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294143",
+        "firstName":  "Cade",
+        "lastName":  "Trotter",
+        "team":  "Clemson",
+        "weight":  185,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294144",
+        "firstName":  "Jack",
+        "lastName":  "Purkerson",
+        "team":  "Clemson",
+        "weight":  160,
+        "height":  67,
+        "jersey":  27,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Clemson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6850749,
+        "homeLongitude":  -82.8364111,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294145",
+        "firstName":  "Max",
+        "lastName":  "Wilson",
+        "team":  "Clemson",
+        "weight":  195,
+        "height":  70,
+        "jersey":  34,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Bogart",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.949281,
+        "homeLongitude":  -83.534608,
+        "homeCountyFIPS":  "13219",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294146",
+        "firstName":  "Charlie",
+        "lastName":  "Reed",
+        "team":  "Clemson",
+        "weight":  205,
+        "height":  75,
+        "jersey":  48,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294147",
+        "firstName":  "Seth",
+        "lastName":  "Corontzes",
+        "team":  "Clemson",
+        "weight":  310,
+        "height":  74,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Central",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7257424,
+        "homeLongitude":  -82.7804999,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294148",
+        "firstName":  "Sam",
+        "lastName":  "Earle",
+        "team":  "Clemson",
+        "weight":  170,
+        "height":  70,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Clemson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6850749,
+        "homeLongitude":  -82.8364111,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304125",
+        "firstName":  "Dominic",
+        "lastName":  "Staten",
+        "team":  "Clemson",
+        "weight":  230,
+        "height":  69,
+        "jersey":  38,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Florence",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1984435,
+        "homeLongitude":  -79.7671658,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304422",
+        "firstName":  "Avery",
+        "lastName":  "Wieting",
+        "team":  "Clemson",
+        "weight":  175,
+        "height":  69,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304423",
+        "firstName":  "Ethan",
+        "lastName":  "Stokes",
+        "team":  "Clemson",
+        "weight":  170,
+        "height":  70,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pawleys Island",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4293486,
+        "homeLongitude":  -79.1215912,
+        "homeCountyFIPS":  "45043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304424",
+        "firstName":  "Luke",
+        "lastName":  "Stubbs",
+        "team":  "Clemson",
+        "weight":  205,
+        "height":  74,
+        "jersey":  80,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    }
+]

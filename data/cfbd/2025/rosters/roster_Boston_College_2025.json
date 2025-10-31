@@ -1,0 +1,2482 @@
+﻿[
+    {
+        "id":  "4430908",
+        "firstName":  "Dwayne",
+        "lastName":  "Allick",
+        "team":  "Boston College",
+        "weight":  301,
+        "height":  74,
+        "jersey":  53,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Laurel",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0992752,
+        "homeLongitude":  -76.8483061,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "119604"
+                       ]
+    },
+    {
+        "id":  "4431025",
+        "firstName":  "Kevin",
+        "lastName":  "Cline",
+        "team":  "Boston College",
+        "weight":  320,
+        "height":  79,
+        "jersey":  79,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Boca Raton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.3586885,
+        "homeLongitude":  -80.0830984,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "121814"
+                       ]
+    },
+    {
+        "id":  "4431242",
+        "firstName":  "Cameron",
+        "lastName":  "Martinez",
+        "team":  "Boston College",
+        "weight":  188,
+        "height":  70,
+        "jersey":  29,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Muskegon",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.2341813,
+        "homeLongitude":  -86.2483921,
+        "homeCountyFIPS":  "26121",
+        "recruitIds":  [
+                           "118720"
+                       ]
+    },
+    {
+        "id":  "4567707",
+        "firstName":  "Grayson",
+        "lastName":  "James",
+        "team":  "Boston College",
+        "weight":  218,
+        "height":  75,
+        "jersey":  3,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Duncanville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6518004,
+        "homeLongitude":  -96.9083366,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4570645",
+        "firstName":  "Owen",
+        "lastName":  "McGowan",
+        "team":  "Boston College",
+        "weight":  236,
+        "height":  72,
+        "jersey":  33,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Canton",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1584324,
+        "homeLongitude":  -71.1447732,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4596666",
+        "firstName":  "Bryce",
+        "lastName":  "Steele",
+        "team":  "Boston College",
+        "weight":  224,
+        "height":  73,
+        "jersey":  5,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "116118"
+                       ]
+    },
+    {
+        "id":  "4682789",
+        "firstName":  "Logan",
+        "lastName":  "Taylor",
+        "team":  "Boston College",
+        "weight":  312,
+        "height":  79,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Bridgewater",
+        "homeState":  "NS",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "116101"
+                       ]
+    },
+    {
+        "id":  "4683159",
+        "firstName":  "Lewis",
+        "lastName":  "Bond",
+        "team":  "Boston College",
+        "weight":  190,
+        "height":  71,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683459",
+        "firstName":  "Sedarius",
+        "lastName":  "McConnell",
+        "team":  "Boston College",
+        "weight":  279,
+        "height":  75,
+        "jersey":  88,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683507",
+        "firstName":  "Owen",
+        "lastName":  "Stoudmire",
+        "team":  "Boston College",
+        "weight":  292,
+        "height":  73,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Creston",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9869997,
+        "homeLongitude":  -81.8937511,
+        "homeCountyFIPS":  "39169",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685622",
+        "firstName":  "Kwan",
+        "lastName":  "Williams",
+        "team":  "Boston College",
+        "weight":  318,
+        "height":  74,
+        "jersey":  55,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "117473"
+                       ]
+    },
+    {
+        "id":  "4688561",
+        "firstName":  "Jack",
+        "lastName":  "Funke",
+        "team":  "Boston College",
+        "weight":  311,
+        "height":  78,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Needham",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.283431,
+        "homeLongitude":  -71.2328329,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698181",
+        "firstName":  "Quintayvious",
+        "lastName":  "Hutchins",
+        "team":  "Boston College",
+        "weight":  240,
+        "height":  75,
+        "jersey":  15,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Bessemer",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3823635,
+        "homeLongitude":  -86.91720475,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "117145"
+                       ]
+    },
+    {
+        "id":  "4701541",
+        "firstName":  "Ty",
+        "lastName":  "Clemons",
+        "team":  "Boston College",
+        "weight":  288,
+        "height":  75,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Decatur",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6060203,
+        "homeLongitude":  -86.9838165,
+        "homeCountyFIPS":  "01103",
+        "recruitIds":  [
+                           "117157"
+                       ]
+    },
+    {
+        "id":  "4708354",
+        "firstName":  "Jeremiah",
+        "lastName":  "Franklin",
+        "team":  "Boston College",
+        "weight":  244,
+        "height":  75,
+        "jersey":  17,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Walkersville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4862126,
+        "homeLongitude":  -77.3519285,
+        "homeCountyFIPS":  "24021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709377",
+        "firstName":  "Jaylen",
+        "lastName":  "Blackwell",
+        "team":  "Boston College",
+        "weight":  227,
+        "height":  73,
+        "jersey":  8,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+                           "120442"
+                       ]
+    },
+    {
+        "id":  "4709788",
+        "firstName":  "Vaughn",
+        "lastName":  "Pemberton",
+        "team":  "Boston College",
+        "weight":  235,
+        "height":  72,
+        "jersey":  23,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Lake Forest",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2586342,
+        "homeLongitude":  -87.840625,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+                           "118336"
+                       ]
+    },
+    {
+        "id":  "4824124",
+        "firstName":  "Alex",
+        "lastName":  "Broome",
+        "team":  "Boston College",
+        "weight":  194,
+        "height":  66,
+        "jersey":  20,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837267",
+        "firstName":  "Daveon",
+        "lastName":  "Crouch",
+        "team":  "Boston College",
+        "weight":  227,
+        "height":  73,
+        "jersey":  1,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "114676"
+                       ]
+    },
+    {
+        "id":  "4837385",
+        "firstName":  "Jordan",
+        "lastName":  "McDonald",
+        "team":  "Boston College",
+        "weight":  211,
+        "height":  73,
+        "jersey":  5,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "114166"
+                       ]
+    },
+    {
+        "id":  "4838539",
+        "firstName":  "Amari",
+        "lastName":  "Jackson",
+        "team":  "Boston College",
+        "weight":  190,
+        "height":  71,
+        "jersey":  24,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869239",
+        "firstName":  "Clive",
+        "lastName":  "Wilson Jr.",
+        "team":  "Boston College",
+        "weight":  267,
+        "height":  76,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869533",
+        "firstName":  "Jude",
+        "lastName":  "Bowry",
+        "team":  "Boston College",
+        "weight":  311,
+        "height":  77,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Germantown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1731621,
+        "homeLongitude":  -77.2716502,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "114333"
+                       ]
+    },
+    {
+        "id":  "4870820",
+        "firstName":  "Datrell",
+        "lastName":  "Jones",
+        "team":  "Boston College",
+        "weight":  188,
+        "height":  69,
+        "jersey":  26,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Hyde Park",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2556543,
+        "homeLongitude":  -71.1244963,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870870",
+        "firstName":  "Ty",
+        "lastName":  "Lockwood",
+        "team":  "Boston College",
+        "weight":  245,
+        "height":  76,
+        "jersey":  19,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Thompsons Station",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.802011,
+        "homeLongitude":  -86.9113908,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+                           "111466"
+                       ]
+    },
+    {
+        "id":  "4870900",
+        "firstName":  "Dylan",
+        "lastName":  "Lonergan",
+        "team":  "Boston College",
+        "weight":  211,
+        "height":  74,
+        "jersey":  9,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "111400"
+                       ]
+    },
+    {
+        "id":  "4870942",
+        "firstName":  "Ryan",
+        "lastName":  "Mickow",
+        "team":  "Boston College",
+        "weight":  317,
+        "height":  79,
+        "jersey":  58,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "112879"
+                       ]
+    },
+    {
+        "id":  "4871001",
+        "firstName":  "Jaedn",
+        "lastName":  "Skeete",
+        "team":  "Boston College",
+        "weight":  188,
+        "height":  74,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Hyde Park",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2556543,
+        "homeLongitude":  -71.1244963,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4871708",
+        "firstName":  "Luke",
+        "lastName":  "McLaughlin",
+        "team":  "Boston College",
+        "weight":  181,
+        "height":  70,
+        "jersey":  83,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Hudson",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.240056,
+        "homeLongitude":  -81.440667,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876485",
+        "firstName":  "Mike",
+        "lastName":  "Bumpus",
+        "team":  "Boston College",
+        "weight":  271,
+        "height":  75,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4883102",
+        "firstName":  "Shamus",
+        "lastName":  "Florio",
+        "team":  "Boston College",
+        "weight":  205,
+        "height":  75,
+        "jersey":  28,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Andover",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.65717,
+        "homeLongitude":  -71.1408776,
+        "homeCountyFIPS":  "25009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4883114",
+        "firstName":  "Ben",
+        "lastName":  "Mann",
+        "team":  "Boston College",
+        "weight":  232,
+        "height":  77,
+        "jersey":  45,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Lancaster",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.03813,
+        "homeLongitude":  -76.3056686,
+        "homeCountyFIPS":  "42071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4891194",
+        "firstName":  "Palaie",
+        "lastName":  "Faoa",
+        "team":  "Boston College",
+        "weight":  223,
+        "height":  73,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Ewa Beach",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.315603,
+        "homeLongitude":  -158.008804,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "112733"
+                       ]
+    },
+    {
+        "id":  "4893778",
+        "firstName":  "Tommy",
+        "lastName":  "Matheson",
+        "team":  "Boston College",
+        "weight":  303,
+        "height":  75,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Gurnee",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3702996,
+        "homeLongitude":  -87.9020186,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4910229",
+        "firstName":  "Michael",
+        "lastName":  "Crounse",
+        "team":  "Boston College",
+        "weight":  317,
+        "height":  76,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Schnecksville",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6763665,
+        "homeLongitude":  -75.62143246464903,
+        "homeCountyFIPS":  "42077",
+        "recruitIds":  [
+                           "112532"
+                       ]
+    },
+    {
+        "id":  "4917124",
+        "firstName":  "Isaiah",
+        "lastName":  "Farris",
+        "team":  "Boston College",
+        "weight":  174,
+        "height":  71,
+        "jersey":  16,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "115040"
+                       ]
+    },
+    {
+        "id":  "4917944",
+        "firstName":  "Chris",
+        "lastName":  "Marable Jr.",
+        "team":  "Boston College",
+        "weight":  305,
+        "height":  74,
+        "jersey":  52,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Hilton Head Island",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1618488,
+        "homeLongitude":  -80.7512616,
+        "homeCountyFIPS":  "45013",
+        "recruitIds":  [
+                           "112146"
+                       ]
+    },
+    {
+        "id":  "4921436",
+        "firstName":  "Josiah",
+        "lastName":  "Griffin",
+        "team":  "Boston College",
+        "weight":  257,
+        "height":  76,
+        "jersey":  9,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Springfield",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1014831,
+        "homeLongitude":  -72.589811,
+        "homeCountyFIPS":  "25013",
+        "recruitIds":  [
+                           "113889"
+                       ]
+    },
+    {
+        "id":  "4921446",
+        "firstName":  "KP",
+        "lastName":  "Price",
+        "team":  "Boston College",
+        "weight":  200,
+        "height":  73,
+        "jersey":  2,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "112519"
+                       ]
+    },
+    {
+        "id":  "4923220",
+        "firstName":  "Carter",
+        "lastName":  "Davis",
+        "team":  "Boston College",
+        "weight":  190,
+        "height":  73,
+        "jersey":  7,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5031157",
+        "firstName":  "Reed",
+        "lastName":  "Harris",
+        "team":  "Boston College",
+        "weight":  217,
+        "height":  77,
+        "jersey":  4,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Great Falls",
+        "homeState":  "MT",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.5048851,
+        "homeLongitude":  -111.2918908,
+        "homeCountyFIPS":  "30013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5074244",
+        "firstName":  "Eryx",
+        "lastName":  "Daugherty",
+        "team":  "Boston College",
+        "weight":  305,
+        "height":  75,
+        "jersey":  56,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Troy",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6055893,
+        "homeLongitude":  -83.1499304,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077304",
+        "firstName":  "Zeke",
+        "lastName":  "Moore",
+        "team":  "Boston College",
+        "weight":  240,
+        "height":  72,
+        "jersey":  48,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "113171"
+                       ]
+    },
+    {
+        "id":  "5079361",
+        "firstName":  "Makai",
+        "lastName":  "Byerson",
+        "team":  "Boston College",
+        "weight":  270,
+        "height":  76,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079730",
+        "firstName":  "Syair",
+        "lastName":  "Torrence",
+        "team":  "Boston College",
+        "weight":  197,
+        "height":  70,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Syracuse",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0481221,
+        "homeLongitude":  -76.1474244,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5080692",
+        "firstName":  "Edwin",
+        "lastName":  "Kolenge",
+        "team":  "Boston College",
+        "weight":  252,
+        "height":  75,
+        "jersey":  17,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085773",
+        "firstName":  "Max",
+        "lastName":  "Tucker",
+        "team":  "Boston College",
+        "weight":  191,
+        "height":  71,
+        "jersey":  3,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Hyde Park",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2556543,
+        "homeLongitude":  -71.1244963,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+                           "113231"
+                       ]
+    },
+    {
+        "id":  "5085788",
+        "firstName":  "Enzo",
+        "lastName":  "Arjona",
+        "team":  "Boston College",
+        "weight":  204,
+        "height":  70,
+        "jersey":  13,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Upper Saddle River",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0584299,
+        "homeLongitude":  -74.0984756,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086037",
+        "firstName":  "Hunter",
+        "lastName":  "Clark",
+        "team":  "Boston College",
+        "weight":  243,
+        "height":  71,
+        "jersey":  36,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Greenwich",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0264862,
+        "homeLongitude":  -73.6284598,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086051",
+        "firstName":  "VJ",
+        "lastName":  "Wilkins",
+        "team":  "Boston College",
+        "weight":  187,
+        "height":  69,
+        "jersey":  21,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Pfafftown",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1526379,
+        "homeLongitude":  -80.3622753,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086543",
+        "firstName":  "Chuck",
+        "lastName":  "Nnaeto",
+        "team":  "Boston College",
+        "weight":  312,
+        "height":  72,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Morristown",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7970384,
+        "homeLongitude":  -74.4809492,
+        "homeCountyFIPS":  "34027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091752",
+        "firstName":  "Liam",
+        "lastName":  "Connor",
+        "team":  "Boston College",
+        "weight":  207,
+        "height":  74,
+        "jersey":  95,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Leominster",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5192095,
+        "homeLongitude":  -71.7678956,
+        "homeCountyFIPS":  "25027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091757",
+        "firstName":  "Shane",
+        "lastName":  "Hanafin",
+        "team":  "Boston College",
+        "weight":  215,
+        "height":  73,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Burlington",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5048167,
+        "homeLongitude":  -71.1956111,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091758",
+        "firstName":  "Tim",
+        "lastName":  "Hays",
+        "team":  "Boston College",
+        "weight":  229,
+        "height":  73,
+        "jersey":  34,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Concord",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4605189,
+        "homeLongitude":  -71.3488963,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091762",
+        "firstName":  "Billy",
+        "lastName":  "Van Pelt",
+        "team":  "Boston College",
+        "weight":  219,
+        "height":  73,
+        "jersey":  36,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091763",
+        "firstName":  "Juan",
+        "lastName":  "Zabal",
+        "team":  "Boston College",
+        "weight":  224,
+        "height":  73,
+        "jersey":  54,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Mexico City",
+        "homeState":  null,
+        "homeCountry":  "Mexico",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091764",
+        "firstName":  "Ismael",
+        "lastName":  "Zamor",
+        "team":  "Boston College",
+        "weight":  193,
+        "height":  72,
+        "jersey":  82,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Everett",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.40843,
+        "homeLongitude":  -71.0536625,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+                           "114409"
+                       ]
+    },
+    {
+        "id":  "5091783",
+        "firstName":  "Jason",
+        "lastName":  "Hewlett Jr.",
+        "team":  "Boston College",
+        "weight":  232,
+        "height":  75,
+        "jersey":  26,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+                           "111777"
+                       ]
+    },
+    {
+        "id":  "5141450",
+        "firstName":  "Semaj",
+        "lastName":  "Fleming",
+        "team":  "Boston College",
+        "weight":  171,
+        "height":  68,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142797",
+        "firstName":  "Judah",
+        "lastName":  "Pruitt",
+        "team":  "Boston College",
+        "weight":  322,
+        "height":  76,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.77117355,
+        "homeLongitude":  -74.23102475098881,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146724",
+        "firstName":  "Turbo",
+        "lastName":  "Richard",
+        "team":  "Boston College",
+        "weight":  207,
+        "height":  68,
+        "jersey":  2,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Hickory",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7333312,
+        "homeLongitude":  -81.3442915,
+        "homeCountyFIPS":  "37035",
+        "recruitIds":  [
+                           "110084"
+                       ]
+    },
+    {
+        "id":  "5146821",
+        "firstName":  "Kemori",
+        "lastName":  "Dixon",
+        "team":  "Boston College",
+        "weight":  230,
+        "height":  73,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Danville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5859718,
+        "homeLongitude":  -79.3950228,
+        "homeCountyFIPS":  "51590",
+        "recruitIds":  [
+                           "110274"
+                       ]
+    },
+    {
+        "id":  "5146850",
+        "firstName":  "Jadon",
+        "lastName":  "Lafontant",
+        "team":  "Boston College",
+        "weight":  321,
+        "height":  75,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Stratford",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1845415,
+        "homeLongitude":  -73.1331651,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+                           "110004"
+                       ]
+    },
+    {
+        "id":  "5147185",
+        "firstName":  "Ashton",
+        "lastName":  "McShane",
+        "team":  "Boston College",
+        "weight":  194,
+        "height":  71,
+        "jersey":  35,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147375",
+        "firstName":  "Charlie",
+        "lastName":  "Comella",
+        "team":  "Boston College",
+        "weight":  189,
+        "height":  73,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Wellesley",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2964859,
+        "homeLongitude":  -71.2925571,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+                           "110120"
+                       ]
+    },
+    {
+        "id":  "5148835",
+        "firstName":  "Jayzen",
+        "lastName":  "Flint",
+        "team":  "Boston College",
+        "weight":  251,
+        "height":  75,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "110275"
+                       ]
+    },
+    {
+        "id":  "5149302",
+        "firstName":  "Cedric",
+        "lastName":  "Lott Jr.",
+        "team":  "Boston College",
+        "weight":  218,
+        "height":  77,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Mesquite",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7666103,
+        "homeLongitude":  -96.599472,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "110418"
+                       ]
+    },
+    {
+        "id":  "5154244",
+        "firstName":  "Bryce",
+        "lastName":  "Dopson",
+        "team":  "Boston College",
+        "weight":  187,
+        "height":  73,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "112485"
+                       ]
+    },
+    {
+        "id":  "5156200",
+        "firstName":  "Amir",
+        "lastName":  "Johnson",
+        "team":  "Boston College",
+        "weight":  310,
+        "height":  76,
+        "jersey":  51,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Burlington",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0712218,
+        "homeLongitude":  -74.8648859,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157436",
+        "firstName":  "Zach",
+        "lastName":  "Kelly",
+        "team":  "Boston College",
+        "weight":  193,
+        "height":  71,
+        "jersey":  39,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Petaluma",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.270022,
+        "homeLongitude":  -122.60612241304348,
+        "homeCountyFIPS":  "06097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157579",
+        "firstName":  "Onye",
+        "lastName":  "Nwosisi",
+        "team":  "Boston College",
+        "weight":  256,
+        "height":  76,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158490",
+        "firstName":  "Bryce",
+        "lastName":  "Lewis",
+        "team":  "Boston College",
+        "weight":  220,
+        "height":  77,
+        "jersey":  48,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160640",
+        "firstName":  "Anthony",
+        "lastName":  "Ferrucci",
+        "team":  "Boston College",
+        "weight":  193,
+        "height":  67,
+        "jersey":  33,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160644",
+        "firstName":  "Sam",
+        "lastName":  "Stone",
+        "team":  "Boston College",
+        "weight":  167,
+        "height":  72,
+        "jersey":  30,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164317",
+        "firstName":  "Shaker",
+        "lastName":  "Reisig",
+        "team":  "Boston College",
+        "weight":  199,
+        "height":  72,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "107240"
+                       ]
+    },
+    {
+        "id":  "5165482",
+        "firstName":  "Luca",
+        "lastName":  "Lombardo",
+        "team":  "Boston College",
+        "weight":  175,
+        "height":  71,
+        "jersey":  99,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5191404",
+        "firstName":  "Pape",
+        "lastName":  "Abdoulaye Sy",
+        "team":  "Boston College",
+        "weight":  318,
+        "height":  78,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Dakar",
+        "homeState":  null,
+        "homeCountry":  "Senegal",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110238"
+                       ]
+    },
+    {
+        "id":  "5196025",
+        "firstName":  "Omar",
+        "lastName":  "Thornton",
+        "team":  "Boston College",
+        "weight":  201,
+        "height":  71,
+        "jersey":  0,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Broward County",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110336"
+                       ]
+    },
+    {
+        "id":  "5203610",
+        "firstName":  "Nedrick",
+        "lastName":  "Boldin Jr.",
+        "team":  "Boston College",
+        "weight":  188,
+        "height":  71,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pahokee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8200607,
+        "homeLongitude":  -80.6653351,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "107503"
+                       ]
+    },
+    {
+        "id":  "5204646",
+        "firstName":  "Griffin",
+        "lastName":  "Collins",
+        "team":  "Boston College",
+        "weight":  238,
+        "height":  75,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Longmeadow",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0485378,
+        "homeLongitude":  -72.567701,
+        "homeCountyFIPS":  "25013",
+        "recruitIds":  [
+                           "107488"
+                       ]
+    },
+    {
+        "id":  "5208002",
+        "firstName":  "Marcus",
+        "lastName":  "Upton",
+        "team":  "Boston College",
+        "weight":  199,
+        "height":  71,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sicklerville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7173375,
+        "homeLongitude":  -74.9693329,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5208592",
+        "firstName":  "Bo",
+        "lastName":  "MacCormack III",
+        "team":  "Boston College",
+        "weight":  198,
+        "height":  70,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Westford",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5792583,
+        "homeLongitude":  -71.4378411,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209120",
+        "firstName":  "Stevie",
+        "lastName":  "Amar Jr.",
+        "team":  "Boston College",
+        "weight":  228,
+        "height":  74,
+        "jersey":  18,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Oxnard",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1976308,
+        "homeLongitude":  -119.1803818,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209761",
+        "firstName":  "Micah",
+        "lastName":  "Amedee",
+        "team":  "Boston College",
+        "weight":  282,
+        "height":  74,
+        "jersey":  59,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Brockton",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0834335,
+        "homeLongitude":  -71.0183787,
+        "homeCountyFIPS":  "25023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209787",
+        "firstName":  "TJ",
+        "lastName":  "Green",
+        "team":  "Boston College",
+        "weight":  176,
+        "height":  70,
+        "jersey":  30,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Granville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0681192,
+        "homeLongitude":  -82.5196037,
+        "homeCountyFIPS":  "39089",
+        "recruitIds":  [
+                           "107436"
+                       ]
+    },
+    {
+        "id":  "5211163",
+        "firstName":  "Mekhi",
+        "lastName":  "Dodd",
+        "team":  "Boston College",
+        "weight":  210,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Mattapan",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2675657,
+        "homeLongitude":  -71.0924273,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211421",
+        "firstName":  "Robert",
+        "lastName":  "Smith IV",
+        "team":  "Boston College",
+        "weight":  309,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "107261"
+                       ]
+    },
+    {
+        "id":  "5211921",
+        "firstName":  "DJ",
+        "lastName":  "Williams",
+        "team":  "Boston College",
+        "weight":  290,
+        "height":  73,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Yonkers",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9312099,
+        "homeLongitude":  -73.8987469,
+        "homeCountyFIPS":  "36119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212634",
+        "firstName":  "Sterling",
+        "lastName":  "Sanders",
+        "team":  "Boston College",
+        "weight":  291,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Blythewood",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2187005,
+        "homeLongitude":  -80.98456918011235,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "107647"
+                       ]
+    },
+    {
+        "id":  "5214511",
+        "firstName":  "Israel",
+        "lastName":  "Oladipupo",
+        "team":  "Boston College",
+        "weight":  242,
+        "height":  74,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214566",
+        "firstName":  "Dawson",
+        "lastName":  "Pough",
+        "team":  "Boston College",
+        "weight":  193,
+        "height":  72,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Leesburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1154496,
+        "homeLongitude":  -77.5645446,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214943",
+        "firstName":  "Marcelous",
+        "lastName":  "Townsend",
+        "team":  "Boston College",
+        "weight":  177,
+        "height":  70,
+        "jersey":  19,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Dallas",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9237141,
+        "homeLongitude":  -84.8407732,
+        "homeCountyFIPS":  "13223",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215279",
+        "firstName":  "Rae",
+        "lastName":  "Sykes Jr.",
+        "team":  "Boston College",
+        "weight":  194,
+        "height":  73,
+        "jersey":  11,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Rome",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.257038,
+        "homeLongitude":  -85.1646726,
+        "homeCountyFIPS":  "13115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215292",
+        "firstName":  "Omarion",
+        "lastName":  "Davis",
+        "team":  "Boston College",
+        "weight":  188,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "107231"
+                       ]
+    },
+    {
+        "id":  "5215579",
+        "firstName":  "Zacari",
+        "lastName":  "Thomas",
+        "team":  "Boston College",
+        "weight":  210,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Haddock",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215580",
+        "firstName":  "Njita",
+        "lastName":  "Sinkala",
+        "team":  "Boston College",
+        "weight":  175,
+        "height":  71,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Headingley",
+        "homeState":  "MB",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107717"
+                       ]
+    },
+    {
+        "id":  "5216309",
+        "firstName":  "Ashton",
+        "lastName":  "Cunningham",
+        "team":  "Boston College",
+        "weight":  165,
+        "height":  69,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216516",
+        "firstName":  "Charleston",
+        "lastName":  "Coldon",
+        "team":  "Boston College",
+        "weight":  188,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "East St. Louis",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6244952,
+        "homeLongitude":  -90.1509429,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216573",
+        "firstName":  "Jayden",
+        "lastName":  "Fry",
+        "team":  "Boston College",
+        "weight":  243,
+        "height":  74,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "108043"
+                       ]
+    },
+    {
+        "id":  "5222675",
+        "firstName":  "Danny",
+        "lastName":  "Edgehille",
+        "team":  "Boston College",
+        "weight":  250,
+        "height":  77,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Franklin",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0834313,
+        "homeLongitude":  -71.396725,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222676",
+        "firstName":  "Brady",
+        "lastName":  "Clough",
+        "team":  "Boston College",
+        "weight":  239,
+        "height":  75,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Scarborough",
+        "homeState":  "ME",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.5902122,
+        "homeLongitude":  -70.3392584,
+        "homeCountyFIPS":  "23005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222677",
+        "firstName":  "Souleye",
+        "lastName":  "Diawara",
+        "team":  "Boston College",
+        "weight":  338,
+        "height":  81,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lanham",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9670551,
+        "homeLongitude":  -76.8619166,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222678",
+        "firstName":  "Tanner",
+        "lastName":  "Chlupsa",
+        "team":  "Boston College",
+        "weight":  295,
+        "height":  75,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Westport",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1414855,
+        "homeLongitude":  -73.3578955,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222680",
+        "firstName":  "Sean",
+        "lastName":  "Howard",
+        "team":  "Boston College",
+        "weight":  206,
+        "height":  70,
+        "jersey":  50,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Mclean",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9342888,
+        "homeLongitude":  -77.1776327,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222681",
+        "firstName":  "Cooper",
+        "lastName":  "Crook",
+        "team":  "Boston College",
+        "weight":  219,
+        "height":  76,
+        "jersey":  49,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Knoxville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9603948,
+        "homeLongitude":  -83.9210261,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222682",
+        "firstName":  "Caden",
+        "lastName":  "Bowling",
+        "team":  "Boston College",
+        "weight":  237,
+        "height":  75,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "New Canaan",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.146763,
+        "homeLongitude":  -73.4948446,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222683",
+        "firstName":  "James",
+        "lastName":  "Magerko",
+        "team":  "Boston College",
+        "weight":  190,
+        "height":  72,
+        "jersey":  46,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Wyckoff",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0095417,
+        "homeLongitude":  -74.1729222,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222686",
+        "firstName":  "Tommy",
+        "lastName":  "Cusick III",
+        "team":  "Boston College",
+        "weight":  204,
+        "height":  73,
+        "jersey":  38,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222687",
+        "firstName":  "Zach",
+        "lastName":  "Schnorrbusch",
+        "team":  "Boston College",
+        "weight":  205,
+        "height":  73,
+        "jersey":  37,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Wyckoff",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0095417,
+        "homeLongitude":  -74.1729222,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222688",
+        "firstName":  "Michael",
+        "lastName":  "Landolfi",
+        "team":  "Boston College",
+        "weight":  188,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hanover",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1131572,
+        "homeLongitude":  -70.8119859,
+        "homeCountyFIPS":  "25023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222689",
+        "firstName":  "Johnathan",
+        "lastName":  "Montague Jr.",
+        "team":  "Boston College",
+        "weight":  212,
+        "height":  73,
+        "jersey":  8,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Zebulon",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8243208,
+        "homeLongitude":  -78.3147199,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "110029"
+                       ]
+    },
+    {
+        "id":  "5225317",
+        "firstName":  "Favor",
+        "lastName":  "Bate",
+        "team":  "Boston College",
+        "weight":  249,
+        "height":  73,
+        "jersey":  41,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Lanham",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9670551,
+        "homeLongitude":  -76.8619166,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238281",
+        "firstName":  "DJ",
+        "lastName":  "Johnson",
+        "team":  "Boston College",
+        "weight":  229,
+        "height":  74,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5250264",
+        "firstName":  "Kaelan",
+        "lastName":  "Chudzinski",
+        "team":  "Boston College",
+        "weight":  236,
+        "height":  75,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Needham",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.283431,
+        "homeLongitude":  -71.2328329,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+                           "107848"
+                       ]
+    },
+    {
+        "id":  "5250468",
+        "firstName":  "Andy",
+        "lastName":  "Quinn",
+        "team":  "Boston College",
+        "weight":  199,
+        "height":  76,
+        "jersey":  25,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Galway",
+        "homeState":  "",
+        "homeCountry":  "Ireland",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108539"
+                       ]
+    },
+    {
+        "id":  "5280992",
+        "firstName":  "E\u0027Lla",
+        "lastName":  "Boykin",
+        "team":  "Boston College",
+        "weight":  241,
+        "height":  75,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Mount Olive",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294141",
+        "firstName":  "Duke",
+        "lastName":  "Brennan",
+        "team":  "Boston College",
+        "weight":  183,
+        "height":  76,
+        "jersey":  34,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Chagrin Falls",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.436589,
+        "homeLongitude":  -81.3855058,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296812",
+        "firstName":  "Jake",
+        "lastName":  "Coniglio",
+        "team":  "Boston College",
+        "weight":  210,
+        "height":  73,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296813",
+        "firstName":  "Tim",
+        "lastName":  "Longo",
+        "team":  "Boston College",
+        "weight":  190,
+        "height":  69,
+        "jersey":  35,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Northport",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9040576,
+        "homeLongitude":  -73.34201693018868,
+        "homeCountyFIPS":  "36103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296814",
+        "firstName":  "Carson",
+        "lastName":  "Fowler",
+        "team":  "Boston College",
+        "weight":  195,
+        "height":  72,
+        "jersey":  37,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296815",
+        "firstName":  "Will",
+        "lastName":  "Graves III",
+        "team":  "Boston College",
+        "weight":  197,
+        "height":  75,
+        "jersey":  38,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Norwalk",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1175966,
+        "homeLongitude":  -73.4078968,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296816",
+        "firstName":  "Max",
+        "lastName":  "Tejpaul",
+        "team":  "Boston College",
+        "weight":  171,
+        "height":  72,
+        "jersey":  45,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Greenwich",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0264862,
+        "homeLongitude":  -73.6284598,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296817",
+        "firstName":  "Dominic",
+        "lastName":  "DeSarno",
+        "team":  "Boston College",
+        "weight":  224,
+        "height":  76,
+        "jersey":  46,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Kensington",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0256717,
+        "homeLongitude":  -77.0763375,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296818",
+        "firstName":  "Will",
+        "lastName":  "Straka",
+        "team":  "Boston College",
+        "weight":  226,
+        "height":  71,
+        "jersey":  58,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mineral Point",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8601834,
+        "homeLongitude":  -90.179547,
+        "homeCountyFIPS":  "55049",
+        "recruitIds":  [
+
+                       ]
+    }
+]

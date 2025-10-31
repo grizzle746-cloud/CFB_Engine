@@ -1,0 +1,44 @@
+﻿param(
+  [string]$RepoRoot = "C:\CFB_Engine",
+  [string]$VenvPy   = "C:\CFB_Engine\.venv\Scripts\python.exe",
+  [string]$DbRel    = "data\pick6.db",
+  [switch]$SkipSchema
+)
+
+$ErrorActionPreference = "Stop"
+
+$Target = Join-Path $RepoRoot "cfb_engine\pick6_sink.py"
+$DBPath = Join-Path $RepoRoot $DbRel
+
+# 0) Ensure folders
+$null = New-Item -ItemType Directory -Force -Path (Split-Path $Target), (Split-Path $DBPath)
+
+# 1) Backup
+if (Test-Path $Target) {
+  $bak = "$Target.bak-$(Get-Date -Format 'yyyyMMdd-HHmmss')"
+  Copy-Item $Target $bak
+  Write-Host "Backed up previous file to: $bak"
+}
+
+# 2) Read clipboard
+$clip = Get-Clipboard -Raw
+if ([string]::IsNullOrWhiteSpace($clip)) { throw "Clipboard empty. Copy the pick6_sink.py content from canvas first." }
+if ($clip -notmatch "Pick6 SQLite sink \(updated\)") {
+  Write-Host "Warning: expected marker not found; proceeding anyway..." -ForegroundColor Yellow
+}
+$clip | Set-Content -Path $Target -Encoding utf8 -NoNewline
+Write-Host "Wrote file: $Target"
+
+# 3) Validate Python syntax
+if (-not (Test-Path $VenvPy)) { throw "Python venv not found at: $VenvPy" }
+& $VenvPy -c "import py_compile; py_compile.compile(r'$Target', doraise=True)" | Out-Null
+Write-Host "Python syntax check: OK"
+
+# 4) (Optional) ensure DB schema
+if (-not $SkipSchema) {
+  $env:DB_PATH = $DBPath
+  $out = & $VenvPy -c "from cfb_engine.pick6_sink import ensure_sink_schema; print(ensure_sink_schema())"
+  Write-Host "Schema ensure result: $out"
+}
+
+Write-Host "Done." -ForegroundColor Green

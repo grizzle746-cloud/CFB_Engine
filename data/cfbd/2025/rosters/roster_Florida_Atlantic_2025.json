@@ -1,0 +1,2202 @@
+﻿[
+    {
+        "id":  "4040767",
+        "firstName":  "Chris",
+        "lastName":  "Tooley III",
+        "team":  "Florida Atlantic",
+        "weight":  160,
+        "height":  72,
+        "jersey":  8,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "113175"
+                       ]
+    },
+    {
+        "id":  "4429093",
+        "firstName":  "Quincy",
+        "lastName":  "Brown",
+        "team":  "Florida Atlantic",
+        "weight":  210,
+        "height":  76,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Saint Rose",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6820405,
+        "homeLongitude":  -89.55343803342507,
+        "homeCountyFIPS":  "17027",
+        "recruitIds":  [
+                           "118725"
+                       ]
+    },
+    {
+        "id":  "4431202",
+        "firstName":  "Chris",
+        "lastName":  "Keys Jr.",
+        "team":  "Florida Atlantic",
+        "weight":  190,
+        "height":  72,
+        "jersey":  20,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Collins",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.6446155,
+        "homeLongitude":  -89.5559859,
+        "homeCountyFIPS":  "28031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432724",
+        "firstName":  "Bryce",
+        "lastName":  "Langston",
+        "team":  "Florida Atlantic",
+        "weight":  300,
+        "height":  75,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+                           "115905"
+                       ]
+    },
+    {
+        "id":  "4565649",
+        "firstName":  "Alex",
+        "lastName":  "Atcavage",
+        "team":  "Florida Atlantic",
+        "weight":  300,
+        "height":  77,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Honesdale",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5767552,
+        "homeLongitude":  -75.2587871,
+        "homeCountyFIPS":  "42127",
+        "recruitIds":  [
+                           "120128"
+                       ]
+    },
+    {
+        "id":  "4568336",
+        "firstName":  "Zach",
+        "lastName":  "Gibson",
+        "team":  "Florida Atlantic",
+        "weight":  200,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "124454"
+                       ]
+    },
+    {
+        "id":  "4575523",
+        "firstName":  "Logan",
+        "lastName":  "Lupo",
+        "team":  "Florida Atlantic",
+        "weight":  190,
+        "height":  72,
+        "jersey":  19,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Southwest Ranches",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.0587001,
+        "homeLongitude":  -80.3372733,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4682778",
+        "firstName":  "Vincent",
+        "lastName":  "Fiacable",
+        "team":  "Florida Atlantic",
+        "weight":  315,
+        "height":  76,
+        "jersey":  53,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683409",
+        "firstName":  "Damarius",
+        "lastName":  "McGhee",
+        "team":  "Florida Atlantic",
+        "weight":  175,
+        "height":  72,
+        "jersey":  null,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Pensacola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.421309,
+        "homeLongitude":  -87.2169149,
+        "homeCountyFIPS":  "12033",
+        "recruitIds":  [
+                           "115933"
+                       ]
+    },
+    {
+        "id":  "4685543",
+        "firstName":  "Qae\u0027Shon",
+        "lastName":  "Sapp",
+        "team":  "Florida Atlantic",
+        "weight":  305,
+        "height":  76,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Leesburg",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7324556,
+        "homeLongitude":  -84.1711966,
+        "homeCountyFIPS":  "13177",
+        "recruitIds":  [
+                           "113901"
+                       ]
+    },
+    {
+        "id":  "4685733",
+        "firstName":  "CJ",
+        "lastName":  "Doggette Jr.",
+        "team":  "Florida Atlantic",
+        "weight":  277,
+        "height":  74,
+        "jersey":  1,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702579",
+        "firstName":  "Daughtry",
+        "lastName":  "Richardson",
+        "team":  "Florida Atlantic",
+        "weight":  320,
+        "height":  77,
+        "jersey":  78,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "112907"
+                       ]
+    },
+    {
+        "id":  "4713357",
+        "firstName":  "Dillion",
+        "lastName":  "Williams",
+        "team":  "Florida Atlantic",
+        "weight":  190,
+        "height":  71,
+        "jersey":  19,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Nacogdoches",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.6035129,
+        "homeLongitude":  -94.6554874,
+        "homeCountyFIPS":  "48347",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4808764",
+        "firstName":  "Leon",
+        "lastName":  "Hart Jr.",
+        "team":  "Florida Atlantic",
+        "weight":  215,
+        "height":  72,
+        "jersey":  6,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Miami Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.9423108,
+        "homeLongitude":  -80.23976495072381,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4834817",
+        "firstName":  "Jayshon",
+        "lastName":  "Platt",
+        "team":  "Florida Atlantic",
+        "weight":  195,
+        "height":  73,
+        "jersey":  3,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4838538",
+        "firstName":  "Zyere",
+        "lastName":  "Horton",
+        "team":  "Florida Atlantic",
+        "weight":  225,
+        "height":  75,
+        "jersey":  28,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Woodstock",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1014112,
+        "homeLongitude":  -84.5192192,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869604",
+        "firstName":  "Enyce",
+        "lastName":  "Sledge",
+        "team":  "Florida Atlantic",
+        "weight":  320,
+        "height":  75,
+        "jersey":  62,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5093109,
+        "homeLongitude":  -92.1193012,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+                           "114414"
+                       ]
+    },
+    {
+        "id":  "4869648",
+        "firstName":  "Ja\u0027Kavion",
+        "lastName":  "Nonar",
+        "team":  "Florida Atlantic",
+        "weight":  315,
+        "height":  80,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Belle Glade",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.6845104,
+        "homeLongitude":  -80.6675577,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "114750"
+                       ]
+    },
+    {
+        "id":  "4869991",
+        "firstName":  "Caden",
+        "lastName":  "Veltkamp",
+        "team":  "Florida Atlantic",
+        "weight":  236,
+        "height":  78,
+        "jersey":  10,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Bowling Green",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9903199,
+        "homeLongitude":  -86.4436018,
+        "homeCountyFIPS":  "21227",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870688",
+        "firstName":  "Wilky",
+        "lastName":  "Denaud",
+        "team":  "Florida Atlantic",
+        "weight":  276,
+        "height":  75,
+        "jersey":  2,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Stuart",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.197983,
+        "homeLongitude":  -80.2519175,
+        "homeCountyFIPS":  "12085",
+        "recruitIds":  [
+                           "111663"
+                       ]
+    },
+    {
+        "id":  "4870924",
+        "firstName":  "Antonio",
+        "lastName":  "Robinson",
+        "team":  "Florida Atlantic",
+        "weight":  170,
+        "height":  70,
+        "jersey":  4,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Pembroke Pines",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.02322025,
+        "homeLongitude":  -80.34123906625615,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "111772"
+                       ]
+    },
+    {
+        "id":  "4871013",
+        "firstName":  "Gemari",
+        "lastName":  "Sands",
+        "team":  "Florida Atlantic",
+        "weight":  195,
+        "height":  72,
+        "jersey":  23,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4871016",
+        "firstName":  "Madden",
+        "lastName":  "Sanker",
+        "team":  "Florida Atlantic",
+        "weight":  305,
+        "height":  77,
+        "jersey":  69,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Douglasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7514966,
+        "homeLongitude":  -84.7477136,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+                           "111506"
+                       ]
+    },
+    {
+        "id":  "4871062",
+        "firstName":  "Asaad",
+        "lastName":  "Waseem",
+        "team":  "Florida Atlantic",
+        "weight":  175,
+        "height":  71,
+        "jersey":  0,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Apopka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6779683,
+        "homeLongitude":  -81.5115214,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "112133"
+                       ]
+    },
+    {
+        "id":  "4875584",
+        "firstName":  "Garrison",
+        "lastName":  "Smith",
+        "team":  "Florida Atlantic",
+        "weight":  185,
+        "height":  70,
+        "jersey":  37,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Norwalk",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2425531,
+        "homeLongitude":  -82.6157331,
+        "homeCountyFIPS":  "39077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878871",
+        "firstName":  "Earl",
+        "lastName":  "Miller Jr.",
+        "team":  "Florida Atlantic",
+        "weight":  290,
+        "height":  76,
+        "jersey":  13,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Riviera Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.7753405,
+        "homeLongitude":  -80.0580969,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "117809"
+                       ]
+    },
+    {
+        "id":  "4879393",
+        "firstName":  "Dai\u0027Sean",
+        "lastName":  "Stevens",
+        "team":  "Florida Atlantic",
+        "weight":  180,
+        "height":  70,
+        "jersey":  48,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Hollywood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.0112014,
+        "homeLongitude":  -80.1494901,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4883835",
+        "firstName":  "Naejaun",
+        "lastName":  "Barber",
+        "team":  "Florida Atlantic",
+        "weight":  310,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Hopkins",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9043212,
+        "homeLongitude":  -80.8770342,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4896391",
+        "firstName":  "JR",
+        "lastName":  "Wilson Jr.",
+        "team":  "Florida Atlantic",
+        "weight":  212,
+        "height":  76,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Queens",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7498243,
+        "homeLongitude":  -73.7976337,
+        "homeCountyFIPS":  "36081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912248",
+        "firstName":  "Okino",
+        "lastName":  "King",
+        "team":  "Florida Atlantic",
+        "weight":  305,
+        "height":  75,
+        "jersey":  62,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "117615"
+                       ]
+    },
+    {
+        "id":  "4912300",
+        "firstName":  "Jayden",
+        "lastName":  "Sweeney",
+        "team":  "Florida Atlantic",
+        "weight":  190,
+        "height":  71,
+        "jersey":  26,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "115092"
+                       ]
+    },
+    {
+        "id":  "4914830",
+        "firstName":  "Easton",
+        "lastName":  "Messer",
+        "team":  "Florida Atlantic",
+        "weight":  190,
+        "height":  69,
+        "jersey":  8,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917048",
+        "firstName":  "Dominique",
+        "lastName":  "Henry",
+        "team":  "Florida Atlantic",
+        "weight":  185,
+        "height":  71,
+        "jersey":  9,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Saint Augustine",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8946952,
+        "homeLongitude":  -81.3145395,
+        "homeCountyFIPS":  "12109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917428",
+        "firstName":  "Jackson",
+        "lastName":  "Lee",
+        "team":  "Florida Atlantic",
+        "weight":  215,
+        "height":  75,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918107",
+        "firstName":  "Reid",
+        "lastName":  "Mikeska",
+        "team":  "Florida Atlantic",
+        "weight":  260,
+        "height":  77,
+        "jersey":  6,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4950560",
+        "firstName":  "Xavier",
+        "lastName":  "Terrell",
+        "team":  "Florida Atlantic",
+        "weight":  175,
+        "height":  68,
+        "jersey":  25,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Wilmington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2257282,
+        "homeLongitude":  -77.9447107,
+        "homeCountyFIPS":  "37129",
+        "recruitIds":  [
+                           "112521"
+                       ]
+    },
+    {
+        "id":  "4954456",
+        "firstName":  "Kasen",
+        "lastName":  "Weisman",
+        "team":  "Florida Atlantic",
+        "weight":  190,
+        "height":  74,
+        "jersey":  12,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Douglasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7514966,
+        "homeLongitude":  -84.7477136,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+                           "112732"
+                       ]
+    },
+    {
+        "id":  "5078107",
+        "firstName":  "Derrick",
+        "lastName":  "Rogers",
+        "team":  "Florida Atlantic",
+        "weight":  175,
+        "height":  73,
+        "jersey":  3,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "112505"
+                       ]
+    },
+    {
+        "id":  "5078533",
+        "firstName":  "Jabari",
+        "lastName":  "Smith",
+        "team":  "Florida Atlantic",
+        "weight":  170,
+        "height":  70,
+        "jersey":  5,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "112966"
+                       ]
+    },
+    {
+        "id":  "5079341",
+        "firstName":  "Eric",
+        "lastName":  "Brantley Jr.",
+        "team":  "Florida Atlantic",
+        "weight":  235,
+        "height":  72,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079390",
+        "firstName":  "Martavious",
+        "lastName":  "Collins",
+        "team":  "Florida Atlantic",
+        "weight":  258,
+        "height":  76,
+        "jersey":  13,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Rome",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.257038,
+        "homeLongitude":  -85.1646726,
+        "homeCountyFIPS":  "13115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081377",
+        "firstName":  "Tyler",
+        "lastName":  "Stolsky",
+        "team":  "Florida Atlantic",
+        "weight":  225,
+        "height":  75,
+        "jersey":  44,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Portage",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2011538,
+        "homeLongitude":  -85.5800022,
+        "homeCountyFIPS":  "26077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082022",
+        "firstName":  "Alexander",
+        "lastName":  "Kocher",
+        "team":  "Florida Atlantic",
+        "weight":  245,
+        "height":  77,
+        "jersey":  55,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Pembroke Pines",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.02322025,
+        "homeLongitude":  -80.34123906625615,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086201",
+        "firstName":  "Walker",
+        "lastName":  "Adkinson",
+        "team":  "Florida Atlantic",
+        "weight":  190,
+        "height":  74,
+        "jersey":  45,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Mount Dora",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.818746750000003,
+        "homeLongitude":  -81.64585723799206,
+        "homeCountyFIPS":  "12069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092502",
+        "firstName":  "Michael",
+        "lastName":  "Unis",
+        "team":  "Florida Atlantic",
+        "weight":  300,
+        "height":  78,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Moon Township",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5061,
+        "homeLongitude":  -80.2082,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097365",
+        "firstName":  "Michael",
+        "lastName":  "Kirch",
+        "team":  "Florida Atlantic",
+        "weight":  235,
+        "height":  77,
+        "jersey":  89,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5101257",
+        "firstName":  "Wendol",
+        "lastName":  "Philord",
+        "team":  "Florida Atlantic",
+        "weight":  180,
+        "height":  69,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Miramar",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.975911449999998,
+        "homeLongitude":  -80.33472128115224,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5101307",
+        "firstName":  "Scarlee",
+        "lastName":  "Jean",
+        "team":  "Florida Atlantic",
+        "weight":  320,
+        "height":  76,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "West Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.715364,
+        "homeLongitude":  -80.0532942,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122002",
+        "firstName":  "Ovie",
+        "lastName":  "Dubre",
+        "team":  "Florida Atlantic",
+        "weight":  325,
+        "height":  76,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Powder Springs",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8595492,
+        "homeLongitude":  -84.683824,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "113077"
+                       ]
+    },
+    {
+        "id":  "5122005",
+        "firstName":  "Kiemar",
+        "lastName":  "Brown-Richardson",
+        "team":  "Florida Atlantic",
+        "weight":  280,
+        "height":  77,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Arcadia",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.2158826,
+        "homeLongitude":  -81.8584164,
+        "homeCountyFIPS":  "12027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122111",
+        "firstName":  "Deshaun",
+        "lastName":  "Batiste",
+        "team":  "Florida Atlantic",
+        "weight":  262,
+        "height":  74,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125301",
+        "firstName":  "Carson",
+        "lastName":  "Cruver",
+        "team":  "Florida Atlantic",
+        "weight":  200,
+        "height":  75,
+        "jersey":  3,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126566",
+        "firstName":  "Chenellson",
+        "lastName":  "Exume",
+        "team":  "Florida Atlantic",
+        "weight":  250,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "110150"
+                       ]
+    },
+    {
+        "id":  "5127034",
+        "firstName":  "Tycoolhill",
+        "lastName":  "Luman",
+        "team":  "Florida Atlantic",
+        "weight":  259,
+        "height":  75,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5127037",
+        "firstName":  "Tyclean",
+        "lastName":  "Luman",
+        "team":  "Florida Atlantic",
+        "weight":  254,
+        "height":  75,
+        "jersey":  15,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5127038",
+        "firstName":  "Gavench",
+        "lastName":  "Marcelin",
+        "team":  "Florida Atlantic",
+        "weight":  247,
+        "height":  75,
+        "jersey":  11,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Homestead",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.4718946,
+        "homeLongitude":  -80.4759905,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "110151"
+                       ]
+    },
+    {
+        "id":  "5141793",
+        "firstName":  "Kyle",
+        "lastName":  "Boylston",
+        "team":  "Florida Atlantic",
+        "weight":  185,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Orange Park",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1654707,
+        "homeLongitude":  -81.7016346,
+        "homeCountyFIPS":  "12019",
+        "recruitIds":  [
+                           "110425"
+                       ]
+    },
+    {
+        "id":  "5146725",
+        "firstName":  "Kaden",
+        "lastName":  "Shields-Dutton",
+        "team":  "Florida Atlantic",
+        "weight":  215,
+        "height":  71,
+        "jersey":  28,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "110206"
+                       ]
+    },
+    {
+        "id":  "5146783",
+        "firstName":  "Mauricio",
+        "lastName":  "Hinds",
+        "team":  "Florida Atlantic",
+        "weight":  305,
+        "height":  77,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Porters Lake",
+        "homeState":  "NS",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110048"
+                       ]
+    },
+    {
+        "id":  "5147101",
+        "firstName":  "Braden",
+        "lastName":  "Cunningham",
+        "team":  "Florida Atlantic",
+        "weight":  315,
+        "height":  78,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Orange Park",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1654707,
+        "homeLongitude":  -81.7016346,
+        "homeCountyFIPS":  "12019",
+        "recruitIds":  [
+                           "110794"
+                       ]
+    },
+    {
+        "id":  "5147103",
+        "firstName":  "Carson",
+        "lastName":  "Osmus",
+        "team":  "Florida Atlantic",
+        "weight":  303,
+        "height":  78,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Camas",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5911103,
+        "homeLongitude":  -122.4122248,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+                           "110042"
+                       ]
+    },
+    {
+        "id":  "5147181",
+        "firstName":  "Char\u0027Quez",
+        "lastName":  "Lee",
+        "team":  "Florida Atlantic",
+        "weight":  215,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "110101"
+                       ]
+    },
+    {
+        "id":  "5149492",
+        "firstName":  "Lawrence",
+        "lastName":  "Johnson",
+        "team":  "Florida Atlantic",
+        "weight":  180,
+        "height":  73,
+        "jersey":  22,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "110423"
+                       ]
+    },
+    {
+        "id":  "5149907",
+        "firstName":  "Keon",
+        "lastName":  "Rohe",
+        "team":  "Florida Atlantic",
+        "weight":  300,
+        "height":  79,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Frankfurt",
+        "homeState":  null,
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110514"
+                       ]
+    },
+    {
+        "id":  "5151828",
+        "firstName":  "Joshua",
+        "lastName":  "Harriott",
+        "team":  "Florida Atlantic",
+        "weight":  185,
+        "height":  70,
+        "jersey":  20,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157509",
+        "firstName":  "RJ",
+        "lastName":  "Lampkin",
+        "team":  "Florida Atlantic",
+        "weight":  220,
+        "height":  72,
+        "jersey":  39,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Sunrise",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1482449,
+        "homeLongitude":  -80.32888594100868,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164633",
+        "firstName":  "Jade",
+        "lastName":  "Card",
+        "team":  "Florida Atlantic",
+        "weight":  200,
+        "height":  75,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193074",
+        "firstName":  "Mike",
+        "lastName":  "Wright III",
+        "team":  "Florida Atlantic",
+        "weight":  180,
+        "height":  70,
+        "jersey":  25,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Palm Beach Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8418256,
+        "homeLongitude":  -80.13590694666684,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "110205"
+                       ]
+    },
+    {
+        "id":  "5198285",
+        "firstName":  "Nikolas",
+        "lastName":  "Turner",
+        "team":  "Florida Atlantic",
+        "weight":  273,
+        "height":  80,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Rockledge",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.313751500000002,
+        "homeLongitude":  -80.72421890178558,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "108111"
+                       ]
+    },
+    {
+        "id":  "5203720",
+        "firstName":  "Logan",
+        "lastName":  "Husband",
+        "team":  "Florida Atlantic",
+        "weight":  250,
+        "height":  76,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "108247"
+                       ]
+    },
+    {
+        "id":  "5203725",
+        "firstName":  "Landon",
+        "lastName":  "Rapkiewicz",
+        "team":  "Florida Atlantic",
+        "weight":  300,
+        "height":  76,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "North Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8237944,
+        "homeLongitude":  -80.05592659756701,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "108045"
+                       ]
+    },
+    {
+        "id":  "5203855",
+        "firstName":  "Nimari",
+        "lastName":  "Brantley",
+        "team":  "Florida Atlantic",
+        "weight":  250,
+        "height":  74,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Pompano Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.2378597,
+        "homeLongitude":  -80.1247667,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "108195"
+                       ]
+    },
+    {
+        "id":  "5209808",
+        "firstName":  "Damon",
+        "lastName":  "Allen",
+        "team":  "Florida Atlantic",
+        "weight":  185,
+        "height":  73,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Belle Glade",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.6845104,
+        "homeLongitude":  -80.6675577,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "108511"
+                       ]
+    },
+    {
+        "id":  "5213122",
+        "firstName":  "Robert",
+        "lastName":  "Lee",
+        "team":  "Florida Atlantic",
+        "weight":  210,
+        "height":  73,
+        "jersey":  21,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Kissimmee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2918995,
+        "homeLongitude":  -81.4075838,
+        "homeCountyFIPS":  "12097",
+        "recruitIds":  [
+                           "108452"
+                       ]
+    },
+    {
+        "id":  "5215248",
+        "firstName":  "Jordan",
+        "lastName":  "Magwood",
+        "team":  "Florida Atlantic",
+        "weight":  195,
+        "height":  72,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "108165"
+                       ]
+    },
+    {
+        "id":  "5215278",
+        "firstName":  "Zion",
+        "lastName":  "Paret",
+        "team":  "Florida Atlantic",
+        "weight":  180,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "107892"
+                       ]
+    },
+    {
+        "id":  "5215467",
+        "firstName":  "Branden",
+        "lastName":  "Hoch",
+        "team":  "Florida Atlantic",
+        "weight":  193,
+        "height":  75,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "107834"
+                       ]
+    },
+    {
+        "id":  "5215500",
+        "firstName":  "Ethan",
+        "lastName":  "Ervin",
+        "team":  "Florida Atlantic",
+        "weight":  185,
+        "height":  73,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "108098"
+                       ]
+    },
+    {
+        "id":  "5216405",
+        "firstName":  "Tamez",
+        "lastName":  "Young",
+        "team":  "Florida Atlantic",
+        "weight":  218,
+        "height":  76,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "107563"
+                       ]
+    },
+    {
+        "id":  "5217206",
+        "firstName":  "Josh",
+        "lastName":  "Roberts",
+        "team":  "Florida Atlantic",
+        "weight":  220,
+        "height":  76,
+        "jersey":  96,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Melbourne",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0836269,
+        "homeLongitude":  -80.6081089,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "108091"
+                       ]
+    },
+    {
+        "id":  "5218910",
+        "firstName":  "Andrew",
+        "lastName":  "Nelms",
+        "team":  "Florida Atlantic",
+        "weight":  195,
+        "height":  73,
+        "jersey":  42,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219666",
+        "firstName":  "Cameron",
+        "lastName":  "Goggins",
+        "team":  "Florida Atlantic",
+        "weight":  185,
+        "height":  74,
+        "jersey":  12,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "183194"
+                       ]
+    },
+    {
+        "id":  "5219668",
+        "firstName":  "Michael",
+        "lastName":  "Valentino",
+        "team":  "Florida Atlantic",
+        "weight":  195,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219670",
+        "firstName":  "Jarvis",
+        "lastName":  "Johnson",
+        "team":  "Florida Atlantic",
+        "weight":  220,
+        "height":  71,
+        "jersey":  31,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "110829"
+                       ]
+    },
+    {
+        "id":  "5219672",
+        "firstName":  "Tito",
+        "lastName":  "Nunez",
+        "team":  "Florida Atlantic",
+        "weight":  220,
+        "height":  73,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Homestead",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.4718946,
+        "homeLongitude":  -80.4759905,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219674",
+        "firstName":  "Thomas",
+        "lastName":  "Sledge",
+        "team":  "Florida Atlantic",
+        "weight":  240,
+        "height":  76,
+        "jersey":  59,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "West Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.715364,
+        "homeLongitude":  -80.0532942,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219675",
+        "firstName":  "Antonio",
+        "lastName":  "Solano",
+        "team":  "Florida Atlantic",
+        "weight":  295,
+        "height":  75,
+        "jersey":  60,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Loxahatchee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8116033,
+        "homeLongitude":  -80.1567274,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219676",
+        "firstName":  "Dylan",
+        "lastName":  "Lloyd",
+        "team":  "Florida Atlantic",
+        "weight":  305,
+        "height":  76,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219677",
+        "firstName":  "Robert",
+        "lastName":  "Medici",
+        "team":  "Florida Atlantic",
+        "weight":  295,
+        "height":  77,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Seminole",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.842588,
+        "homeLongitude":  -82.7788139333887,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219678",
+        "firstName":  "Joseph",
+        "lastName":  "Young",
+        "team":  "Florida Atlantic",
+        "weight":  195,
+        "height":  73,
+        "jersey":  80,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Bryant",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5959265,
+        "homeLongitude":  -92.4890469,
+        "homeCountyFIPS":  "05125",
+        "recruitIds":  [
+                           "183085"
+                       ]
+    },
+    {
+        "id":  "5219682",
+        "firstName":  "Devarius",
+        "lastName":  "Mitchell",
+        "team":  "Florida Atlantic",
+        "weight":  180,
+        "height":  70,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Merritt Island",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5391651,
+        "homeLongitude":  -80.6719958,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219683",
+        "firstName":  "Jett",
+        "lastName":  "Coolman",
+        "team":  "Florida Atlantic",
+        "weight":  180,
+        "height":  72,
+        "jersey":  88,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "West Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.715364,
+        "homeLongitude":  -80.0532942,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219684",
+        "firstName":  "Gabriel",
+        "lastName":  "Birnbaum",
+        "team":  "Florida Atlantic",
+        "weight":  290,
+        "height":  75,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Boca Raton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.3586885,
+        "homeLongitude":  -80.0830984,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222535",
+        "firstName":  "Hector",
+        "lastName":  "Chavez",
+        "team":  "Florida Atlantic",
+        "weight":  215,
+        "height":  70,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "108070"
+                       ]
+    },
+    {
+        "id":  "5227383",
+        "firstName":  "Alex",
+        "lastName":  "Grace",
+        "team":  "Florida Atlantic",
+        "weight":  190,
+        "height":  76,
+        "jersey":  24,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229582",
+        "firstName":  "Vincent",
+        "lastName":  "Forney",
+        "team":  "Florida Atlantic",
+        "weight":  275,
+        "height":  77,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5232129",
+        "firstName":  "MJ",
+        "lastName":  "Hinson Jr.",
+        "team":  "Florida Atlantic",
+        "weight":  185,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "College Station",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5955289,
+        "homeLongitude":  -96.3071042,
+        "homeCountyFIPS":  "48041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5235859",
+        "firstName":  "Adrian",
+        "lastName":  "Hill",
+        "team":  "Florida Atlantic",
+        "weight":  270,
+        "height":  72,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236363",
+        "firstName":  "Mykel",
+        "lastName":  "Calixte",
+        "team":  "Florida Atlantic",
+        "weight":  200,
+        "height":  76,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "108038"
+                       ]
+    },
+    {
+        "id":  "5255614",
+        "firstName":  "Rain",
+        "lastName":  "Banick",
+        "team":  "Florida Atlantic",
+        "weight":  290,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lilburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901036,
+        "homeLongitude":  -84.1429719,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "107957"
+                       ]
+    },
+    {
+        "id":  "5265431",
+        "firstName":  "Brock",
+        "lastName":  "Kuhl",
+        "team":  "Florida Atlantic",
+        "weight":  230,
+        "height":  76,
+        "jersey":  81,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Lorena",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3865592,
+        "homeLongitude":  -97.2155596,
+        "homeCountyFIPS":  "48309",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295327",
+        "firstName":  "Loren",
+        "lastName":  "Hall",
+        "team":  "Florida Atlantic",
+        "weight":  180,
+        "height":  72,
+        "jersey":  24,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Waycross",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2135511,
+        "homeLongitude":  -82.3540178,
+        "homeCountyFIPS":  "13299",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295328",
+        "firstName":  "Chase",
+        "lastName":  "Hanning",
+        "team":  "Florida Atlantic",
+        "weight":  175,
+        "height":  75,
+        "jersey":  26,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lantana",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.5865308,
+        "homeLongitude":  -80.052166,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295329",
+        "firstName":  "Terez",
+        "lastName":  "Reid",
+        "team":  "Florida Atlantic",
+        "weight":  180,
+        "height":  70,
+        "jersey":  27,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295330",
+        "firstName":  "Khmari",
+        "lastName":  "Johnson",
+        "team":  "Florida Atlantic",
+        "weight":  210,
+        "height":  72,
+        "jersey":  30,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295331",
+        "firstName":  "Darius",
+        "lastName":  "Smith",
+        "team":  "Florida Atlantic",
+        "weight":  190,
+        "height":  69,
+        "jersey":  36,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Riverview",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.871197,
+        "homeLongitude":  -82.3269883,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295332",
+        "firstName":  "Dominick",
+        "lastName":  "Davis",
+        "team":  "Florida Atlantic",
+        "weight":  180,
+        "height":  74,
+        "jersey":  37,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295333",
+        "firstName":  "Josiah",
+        "lastName":  "Farmer",
+        "team":  "Florida Atlantic",
+        "weight":  195,
+        "height":  71,
+        "jersey":  40,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295335",
+        "firstName":  "Jackson",
+        "lastName":  "Forte",
+        "team":  "Florida Atlantic",
+        "weight":  250,
+        "height":  74,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "West Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2032325,
+        "homeLongitude":  -118.645476,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306778",
+        "firstName":  "Daniel",
+        "lastName":  "Johnson",
+        "team":  "Florida Atlantic",
+        "weight":  200,
+        "height":  72,
+        "jersey":  38,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Deerfield Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.318342,
+        "homeLongitude":  -80.0996306,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    }
+]

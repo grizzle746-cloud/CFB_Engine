@@ -1,0 +1,2222 @@
+﻿[
+    {
+        "id":  "2094390",
+        "firstName":  "Michael",
+        "lastName":  "Dansby",
+        "team":  "Arizona",
+        "weight":  181,
+        "height":  71,
+        "jersey":  25,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429967",
+        "firstName":  "Kris",
+        "lastName":  "Hutson",
+        "team":  "Arizona",
+        "weight":  174,
+        "height":  71,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Compton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.894927,
+        "homeLongitude":  -118.226624,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "118616"
+                       ]
+    },
+    {
+        "id":  "4431541",
+        "firstName":  "Tiaoalii",
+        "lastName":  "Savea",
+        "team":  "Arizona",
+        "weight":  310,
+        "height":  76,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "115967"
+                       ]
+    },
+    {
+        "id":  "4599197",
+        "firstName":  "Tristan",
+        "lastName":  "Bounds",
+        "team":  "Arizona",
+        "weight":  291,
+        "height":  80,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Bethesda",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9819845,
+        "homeLongitude":  -77.12423413116392,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "116159"
+                       ]
+    },
+    {
+        "id":  "4608520",
+        "firstName":  "Sam",
+        "lastName":  "Olson",
+        "team":  "Arizona",
+        "weight":  231,
+        "height":  75,
+        "jersey":  84,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Visalia",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3302284,
+        "homeLongitude":  -119.2920585,
+        "homeCountyFIPS":  "06107",
+        "recruitIds":  [
+                           "121728"
+                       ]
+    },
+    {
+        "id":  "4613029",
+        "firstName":  "Riley",
+        "lastName":  "Wilson",
+        "team":  "Arizona",
+        "weight":  233,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Prosper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2385763,
+        "homeLongitude":  -96.7866058,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4613119",
+        "firstName":  "Tre",
+        "lastName":  "Smith",
+        "team":  "Arizona",
+        "weight":  259,
+        "height":  77,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Mesa",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4151117,
+        "homeLongitude":  -111.8314773,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "111758"
+                       ]
+    },
+    {
+        "id":  "4682488",
+        "firstName":  "Dalton",
+        "lastName":  "Johnson",
+        "team":  "Arizona",
+        "weight":  198,
+        "height":  71,
+        "jersey":  43,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4682761",
+        "firstName":  "Luke",
+        "lastName":  "Wysong",
+        "team":  "Arizona",
+        "weight":  192,
+        "height":  70,
+        "jersey":  15,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Rio Rancho",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.269381,
+        "homeLongitude":  -106.632819,
+        "homeCountyFIPS":  "35043",
+        "recruitIds":  [
+                           "117980"
+                       ]
+    },
+    {
+        "id":  "4683248",
+        "firstName":  "Deshawn",
+        "lastName":  "McKnight",
+        "team":  "Arizona",
+        "weight":  299,
+        "height":  75,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Sumter",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9204354,
+        "homeLongitude":  -80.3414693,
+        "homeCountyFIPS":  "45085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685289",
+        "firstName":  "Keyan",
+        "lastName":  "Burnett",
+        "team":  "Arizona",
+        "weight":  248,
+        "height":  null,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Ladera Ranch",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5510165,
+        "homeLongitude":  -117.6385401,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "113779"
+                       ]
+    },
+    {
+        "id":  "4685371",
+        "firstName":  "Marquis",
+        "lastName":  "Groves-Killebrew",
+        "team":  "Arizona",
+        "weight":  179,
+        "height":  72,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "113657"
+                       ]
+    },
+    {
+        "id":  "4685580",
+        "firstName":  "Grayson",
+        "lastName":  "Stovall",
+        "team":  "Arizona",
+        "weight":  309,
+        "height":  75,
+        "jersey":  78,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4687673",
+        "firstName":  "Ty",
+        "lastName":  "Buchanan",
+        "team":  "Arizona",
+        "weight":  314,
+        "height":  78,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Calellen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4697757",
+        "firstName":  "Treydan",
+        "lastName":  "Stukes",
+        "team":  "Arizona",
+        "weight":  195,
+        "height":  74,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Litchfield Park",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4933796,
+        "homeLongitude":  -112.3581244,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702829",
+        "firstName":  "Braedyn",
+        "lastName":  "Locke",
+        "team":  "Arizona",
+        "weight":  211,
+        "height":  72,
+        "jersey":  8,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Rockwall",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9312336,
+        "homeLongitude":  -96.4597089,
+        "homeCountyFIPS":  "48397",
+        "recruitIds":  [
+                           "113926"
+                       ]
+    },
+    {
+        "id":  "4714410",
+        "firstName":  "Shancco",
+        "lastName":  "Matautia",
+        "team":  "Arizona",
+        "weight":  354,
+        "height":  74,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Anaheim",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8347516,
+        "homeLongitude":  -117.911732,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4747346",
+        "firstName":  "Chubba",
+        "lastName":  "Maae",
+        "team":  "Arizona",
+        "weight":  352,
+        "height":  74,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "120496"
+                       ]
+    },
+    {
+        "id":  "4801717",
+        "firstName":  "Noah",
+        "lastName":  "Fifita",
+        "team":  "Arizona",
+        "weight":  186,
+        "height":  70,
+        "jersey":  1,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4804879",
+        "firstName":  "Quincy",
+        "lastName":  "Craig",
+        "team":  "Arizona",
+        "weight":  195,
+        "height":  70,
+        "jersey":  24,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Garden Grove",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7746292,
+        "homeLongitude":  -117.9463717,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4816108",
+        "firstName":  "Tyler",
+        "lastName":  "Powell",
+        "team":  "Arizona",
+        "weight":  244,
+        "height":  79,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "114855"
+                       ]
+    },
+    {
+        "id":  "4833600",
+        "firstName":  "Chase",
+        "lastName":  "Kennedy",
+        "team":  "Arizona",
+        "weight":  228,
+        "height":  75,
+        "jersey":  7,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869992",
+        "firstName":  "Michael",
+        "lastName":  "Wooten",
+        "team":  "Arizona",
+        "weight":  325,
+        "height":  77,
+        "jersey":  77,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Simi Valley",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2694474,
+        "homeLongitude":  -118.781482,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+                           "114144"
+                       ]
+    },
+    {
+        "id":  "4870746",
+        "firstName":  "Jshawn",
+        "lastName":  "Frausto-Ramos",
+        "team":  "Arizona",
+        "weight":  183,
+        "height":  72,
+        "jersey":  17,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "East Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0239015,
+        "homeLongitude":  -118.1720157,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111667"
+                       ]
+    },
+    {
+        "id":  "4870810",
+        "firstName":  "Jack",
+        "lastName":  "Luttrell",
+        "team":  "Arizona",
+        "weight":  176,
+        "height":  72,
+        "jersey":  13,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Gainesville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2978794,
+        "homeLongitude":  -83.8240663,
+        "homeCountyFIPS":  "13139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4871067",
+        "firstName":  "Leviticus",
+        "lastName":  "Su\u0027a",
+        "team":  "Arizona",
+        "weight":  230,
+        "height":  74,
+        "jersey":  55,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Perris",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7825194,
+        "homeLongitude":  -117.2286478,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "111664"
+                       ]
+    },
+    {
+        "id":  "4875802",
+        "firstName":  "Ka\u0027ena",
+        "lastName":  "Decambra",
+        "team":  "Arizona",
+        "weight":  306,
+        "height":  75,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877021",
+        "firstName":  "Javin",
+        "lastName":  "Whatley",
+        "team":  "Arizona",
+        "weight":  167,
+        "height":  70,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Rockmart",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0026005,
+        "homeLongitude":  -85.0416133,
+        "homeCountyFIPS":  "13233",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878289",
+        "firstName":  "Ian",
+        "lastName":  "Wagner",
+        "team":  "Arizona",
+        "weight":  215,
+        "height":  null,
+        "jersey":  31,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Sierra Vista",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5455709,
+        "homeLongitude":  -110.2772249,
+        "homeCountyFIPS":  "04003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879469",
+        "firstName":  "Blake",
+        "lastName":  "Gotcher",
+        "team":  "Arizona",
+        "weight":  236,
+        "height":  73,
+        "jersey":  45,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Little Elm",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1626194,
+        "homeLongitude":  -96.9375051,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879662",
+        "firstName":  "Jordan",
+        "lastName":  "Brown",
+        "team":  "Arizona",
+        "weight":  323,
+        "height":  77,
+        "jersey":  76,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890885",
+        "firstName":  "Ayden",
+        "lastName":  "Garnes",
+        "team":  "Arizona",
+        "weight":  176,
+        "height":  72,
+        "jersey":  9,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4891198",
+        "firstName":  "Tre",
+        "lastName":  "Spivey",
+        "team":  "Arizona",
+        "weight":  213,
+        "height":  76,
+        "jersey":  12,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "111794"
+                       ]
+    },
+    {
+        "id":  "4899361",
+        "firstName":  "Kedrick",
+        "lastName":  "Reescano",
+        "team":  "Arizona",
+        "weight":  213,
+        "height":  72,
+        "jersey":  3,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "New Caney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.155216,
+        "homeLongitude":  -95.2113221,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "111389"
+                       ]
+    },
+    {
+        "id":  "4921408",
+        "firstName":  "Alexander",
+        "lastName":  "Doost",
+        "team":  "Arizona",
+        "weight":  331,
+        "height":  79,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4950551",
+        "firstName":  "Genesis",
+        "lastName":  "Smith",
+        "team":  "Arizona",
+        "weight":  202,
+        "height":  74,
+        "jersey":  12,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5075776",
+        "firstName":  "Gavin",
+        "lastName":  "Hunter",
+        "team":  "Arizona",
+        "weight":  202,
+        "height":  74,
+        "jersey":  23,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Mililani",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.4508308,
+        "homeLongitude":  -158.0095783,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5075795",
+        "firstName":  "Dominic",
+        "lastName":  "Lolesio",
+        "team":  "Arizona",
+        "weight":  247,
+        "height":  76,
+        "jersey":  42,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "112868"
+                       ]
+    },
+    {
+        "id":  "5076905",
+        "firstName":  "Julian",
+        "lastName":  "Savaiinaea",
+        "team":  "Arizona",
+        "weight":  267,
+        "height":  75,
+        "jersey":  41,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "114147"
+                       ]
+    },
+    {
+        "id":  "5083142",
+        "firstName":  "Jay\u0027Vion",
+        "lastName":  "Cole",
+        "team":  "Arizona",
+        "weight":  191,
+        "height":  70,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084798",
+        "firstName":  "Ismail",
+        "lastName":  "Mahdi",
+        "team":  "Arizona",
+        "weight":  188,
+        "height":  69,
+        "jersey":  21,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Murphy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0151208,
+        "homeLongitude":  -96.6130478,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086629",
+        "firstName":  "Rex",
+        "lastName":  "Haynes",
+        "team":  "Arizona",
+        "weight":  212,
+        "height":  76,
+        "jersey":  10,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "115106"
+                       ]
+    },
+    {
+        "id":  "5086631",
+        "firstName":  "Devin",
+        "lastName":  "Dunn",
+        "team":  "Arizona",
+        "weight":  192,
+        "height":  70,
+        "jersey":  29,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086637",
+        "firstName":  "Brandon",
+        "lastName":  "Craddock",
+        "team":  "Arizona",
+        "weight":  228,
+        "height":  70,
+        "jersey":  40,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086645",
+        "firstName":  "John",
+        "lastName":  "Hart",
+        "team":  "Arizona",
+        "weight":  252,
+        "height":  76,
+        "jersey":  86,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Peoria",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5806115,
+        "homeLongitude":  -112.2372942,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088585",
+        "firstName":  "Jarra",
+        "lastName":  "Anderson",
+        "team":  "Arizona",
+        "weight":  270,
+        "height":  74,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089387",
+        "firstName":  "Chase",
+        "lastName":  "Randall",
+        "team":  "Arizona",
+        "weight":  232,
+        "height":  74,
+        "jersey":  44,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093837",
+        "firstName":  "Chris",
+        "lastName":  "Hunter",
+        "team":  "Arizona",
+        "weight":  193,
+        "height":  73,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093889",
+        "firstName":  "Jabari",
+        "lastName":  "Mann",
+        "team":  "Arizona",
+        "weight":  214,
+        "height":  72,
+        "jersey":  11,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "San Mateo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5439684,
+        "homeLongitude":  -122.3066789,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "110234"
+                       ]
+    },
+    {
+        "id":  "5096947",
+        "firstName":  "Malachi",
+        "lastName":  "Bailey",
+        "team":  "Arizona",
+        "weight":  273,
+        "height":  74,
+        "jersey":  44,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5119569",
+        "firstName":  "Taye",
+        "lastName":  "Brown",
+        "team":  "Arizona",
+        "weight":  231,
+        "height":  74,
+        "jersey":  6,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "112645"
+                       ]
+    },
+    {
+        "id":  "5121936",
+        "firstName":  "Brandon",
+        "lastName":  "Phelps",
+        "team":  "Arizona",
+        "weight":  198,
+        "height":  75,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5127802",
+        "firstName":  "Stacy",
+        "lastName":  "Bey",
+        "team":  "Arizona",
+        "weight":  206,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fontana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0922335,
+        "homeLongitude":  -117.435048,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141748",
+        "firstName":  "Cornelius",
+        "lastName":  "Warren",
+        "team":  "Arizona",
+        "weight":  170,
+        "height":  69,
+        "jersey":  9,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147188",
+        "firstName":  "Eduwa",
+        "lastName":  "Okundaye",
+        "team":  "Arizona",
+        "weight":  237,
+        "height":  74,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "110055"
+                       ]
+    },
+    {
+        "id":  "5147689",
+        "firstName":  "Michael",
+        "lastName":  "Salgado-Medina",
+        "team":  "Arizona",
+        "weight":  210,
+        "height":  75,
+        "jersey":  19,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "110966"
+                       ]
+    },
+    {
+        "id":  "5147866",
+        "firstName":  "Matthew",
+        "lastName":  "Lado",
+        "team":  "Arizona",
+        "weight":  308,
+        "height":  78,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Glendale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5386858,
+        "homeLongitude":  -112.1859941,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "110340"
+                       ]
+    },
+    {
+        "id":  "5150538",
+        "firstName":  "Devin",
+        "lastName":  "Hyatt",
+        "team":  "Arizona",
+        "weight":  184,
+        "height":  74,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+                           "112015"
+                       ]
+    },
+    {
+        "id":  "5150539",
+        "firstName":  "Zarius",
+        "lastName":  "Wells",
+        "team":  "Arizona",
+        "weight":  311,
+        "height":  78,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150540",
+        "firstName":  "Rhino",
+        "lastName":  "Tapa\u0027atoutai",
+        "team":  "Arizona",
+        "weight":  315,
+        "height":  77,
+        "jersey":  59,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Mission Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.687584,
+        "homeLongitude":  -120.43901754304565,
+        "homeCountyFIPS":  "06083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150542",
+        "firstName":  "Christian",
+        "lastName":  "Madoski",
+        "team":  "Arizona",
+        "weight":  250,
+        "height":  75,
+        "jersey":  53,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Glendale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5386858,
+        "homeLongitude":  -112.1859941,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150543",
+        "firstName":  "Tyler",
+        "lastName":  "Mustain",
+        "team":  "Arizona",
+        "weight":  236,
+        "height":  74,
+        "jersey":  83,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150546",
+        "firstName":  "Dominic",
+        "lastName":  "Hanger",
+        "team":  "Arizona",
+        "weight":  220,
+        "height":  73,
+        "jersey":  36,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150547",
+        "firstName":  "Ammon",
+        "lastName":  "Kaufusi",
+        "team":  "Arizona",
+        "weight":  234,
+        "height":  77,
+        "jersey":  47,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152787",
+        "firstName":  "Isaac",
+        "lastName":  "Perez",
+        "team":  "Arizona",
+        "weight":  336,
+        "height":  75,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Corona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8752945,
+        "homeLongitude":  -117.5664449,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154422",
+        "firstName":  "Avery",
+        "lastName":  "Salerno",
+        "team":  "Arizona",
+        "weight":  220,
+        "height":  72,
+        "jersey":  41,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Clemmons",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0215258,
+        "homeLongitude":  -80.3819984,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156286",
+        "firstName":  "Chancellor",
+        "lastName":  "Owens",
+        "team":  "Arizona",
+        "weight":  260,
+        "height":  75,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Haslet",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.96116000000001,
+        "homeLongitude":  -97.34228157049023,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158129",
+        "firstName":  "Max",
+        "lastName":  "Harris",
+        "team":  "Arizona",
+        "weight":  231,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158407",
+        "firstName":  "Sawyer",
+        "lastName":  "Anderson",
+        "team":  "Arizona",
+        "weight":  176,
+        "height":  71,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159827",
+        "firstName":  "Keona",
+        "lastName":  "Peat",
+        "team":  "Arizona",
+        "weight":  265,
+        "height":  null,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164312",
+        "firstName":  "Luke",
+        "lastName":  "Haugo",
+        "team":  "Arizona",
+        "weight":  204,
+        "height":  77,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "107595"
+                       ]
+    },
+    {
+        "id":  "5164662",
+        "firstName":  "Soione",
+        "lastName":  "Tohi",
+        "team":  "Arizona",
+        "weight":  356,
+        "height":  75,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7790262,
+        "homeLongitude":  -122.4199061,
+        "homeCountyFIPS":  "06075",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166910",
+        "firstName":  "Dajon",
+        "lastName":  "Hinton",
+        "team":  "Arizona",
+        "weight":  183,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "107150"
+                       ]
+    },
+    {
+        "id":  "5183931",
+        "firstName":  "Swayde",
+        "lastName":  "Griffin",
+        "team":  "Arizona",
+        "weight":  185,
+        "height":  74,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Lago Vista",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4601975,
+        "homeLongitude":  -97.9883477,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5197089",
+        "firstName":  "Johno",
+        "lastName":  "Price",
+        "team":  "Arizona",
+        "weight":  182,
+        "height":  74,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "East Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4688273,
+        "homeLongitude":  -122.1410751,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5198318",
+        "firstName":  "Isaiah",
+        "lastName":  "Mizell",
+        "team":  "Arizona",
+        "weight":  161,
+        "height":  73,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "106461"
+                       ]
+    },
+    {
+        "id":  "5201875",
+        "firstName":  "Coleman",
+        "lastName":  "Patmon",
+        "team":  "Arizona",
+        "weight":  194,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Del Valle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2091,
+        "homeLongitude":  -97.647,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "107239"
+                       ]
+    },
+    {
+        "id":  "5207893",
+        "firstName":  "Wesley",
+        "lastName":  "Yarbrough",
+        "team":  "Arizona",
+        "weight":  203,
+        "height":  70,
+        "jersey":  0,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "107249"
+                       ]
+    },
+    {
+        "id":  "5209426",
+        "firstName":  "Kellan",
+        "lastName":  "Ford",
+        "team":  "Arizona",
+        "weight":  231,
+        "height":  77,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Danville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8215929,
+        "homeLongitude":  -121.9999606,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210425",
+        "firstName":  "Landon",
+        "lastName":  "Kelsey",
+        "team":  "Arizona",
+        "weight":  195,
+        "height":  76,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215577",
+        "firstName":  "Mays",
+        "lastName":  "Pese",
+        "team":  "Arizona",
+        "weight":  270,
+        "height":  75,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Santa Barbara",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4221319,
+        "homeLongitude":  -119.7026673,
+        "homeCountyFIPS":  "06083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216632",
+        "firstName":  "Javian",
+        "lastName":  "Goo",
+        "team":  "Arizona",
+        "weight":  280,
+        "height":  76,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kapolei",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.3340079,
+        "homeLongitude":  -158.0778491,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "107482"
+                       ]
+    },
+    {
+        "id":  "5217700",
+        "firstName":  "Gio",
+        "lastName":  "Richardson",
+        "team":  "Arizona",
+        "weight":  170,
+        "height":  70,
+        "jersey":  5,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219140",
+        "firstName":  "Jeremiah",
+        "lastName":  "Patterson",
+        "team":  "Arizona",
+        "weight":  173,
+        "height":  70,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7790262,
+        "homeLongitude":  -122.4199061,
+        "homeCountyFIPS":  "06075",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219141",
+        "firstName":  "Quinn",
+        "lastName":  "Olson",
+        "team":  "Arizona",
+        "weight":  200,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sioux City",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4966815,
+        "homeLongitude":  -96.4058782,
+        "homeCountyFIPS":  "19193",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219142",
+        "firstName":  "Anthony",
+        "lastName":  "Wilhite",
+        "team":  "Arizona",
+        "weight":  192,
+        "height":  71,
+        "jersey":  28,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219143",
+        "firstName":  "Kayden",
+        "lastName":  "Luke",
+        "team":  "Arizona",
+        "weight":  235,
+        "height":  71,
+        "jersey":  30,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219145",
+        "firstName":  "Jordan",
+        "lastName":  "McCord III",
+        "team":  "Arizona",
+        "weight":  171,
+        "height":  71,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Soquel",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9886992,
+        "homeLongitude":  -121.9550714,
+        "homeCountyFIPS":  "06087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219708",
+        "firstName":  "Tyler",
+        "lastName":  "Prasuhn",
+        "team":  "Arizona",
+        "weight":  null,
+        "height":  null,
+        "jersey":  33,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Carlsbad",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1580933,
+        "homeLongitude":  -117.3505966,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227539",
+        "firstName":  "Cam",
+        "lastName":  "Barmore",
+        "team":  "Arizona",
+        "weight":  230,
+        "height":  78,
+        "jersey":  80,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Panama",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229231",
+        "firstName":  "Chance",
+        "lastName":  "Roberts",
+        "team":  "Arizona",
+        "weight":  296,
+        "height":  null,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hilliard",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.033814,
+        "homeLongitude":  -83.1596108,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230240",
+        "firstName":  "Mason",
+        "lastName":  "Bray",
+        "team":  "Arizona",
+        "weight":  190,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230241",
+        "firstName":  "Nela",
+        "lastName":  "Taliauli",
+        "team":  "Arizona",
+        "weight":  197,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Puna",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  19.4771565,
+        "homeLongitude":  -154.8892444649224,
+        "homeCountyFIPS":  "15001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5244504",
+        "firstName":  "Carter",
+        "lastName":  "Jones",
+        "team":  "Arizona",
+        "weight":  220,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Coto De Caza",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6037312,
+        "homeLongitude":  -117.5869581,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "108432"
+                       ]
+    },
+    {
+        "id":  "5245314",
+        "firstName":  "Louis",
+        "lastName":  "Akpa",
+        "team":  "Arizona",
+        "weight":  259,
+        "height":  78,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "South San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6549493,
+        "homeLongitude":  -122.4081251,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5254875",
+        "firstName":  "Myron",
+        "lastName":  "Robinson",
+        "team":  "Arizona",
+        "weight":  213,
+        "height":  73,
+        "jersey":  10,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+                           "107070"
+                       ]
+    },
+    {
+        "id":  "5257995",
+        "firstName":  "Jaxon",
+        "lastName":  "Griffin",
+        "team":  "Arizona",
+        "weight":  250,
+        "height":  78,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mesa",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4151117,
+        "homeLongitude":  -111.8314773,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "107659"
+                       ]
+    },
+    {
+        "id":  "5258052",
+        "firstName":  "Kason",
+        "lastName":  "Brown",
+        "team":  "Arizona",
+        "weight":  190,
+        "height":  76,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Big Lake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1915437,
+        "homeLongitude":  -101.4603945,
+        "homeCountyFIPS":  "48383",
+        "recruitIds":  [
+                           "107449"
+                       ]
+    },
+    {
+        "id":  "5259000",
+        "firstName":  "Porter",
+        "lastName":  "Patton",
+        "team":  "Arizona",
+        "weight":  265,
+        "height":  79,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295474",
+        "firstName":  "Gianni",
+        "lastName":  "Edwards",
+        "team":  "Arizona",
+        "weight":  170,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Forney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.747893,
+        "homeLongitude":  -96.4719289,
+        "homeCountyFIPS":  "48257",
+        "recruitIds":  [
+                           "107309"
+                       ]
+    },
+    {
+        "id":  "5295475",
+        "firstName":  "Broden",
+        "lastName":  "Molen",
+        "team":  "Arizona",
+        "weight":  null,
+        "height":  null,
+        "jersey":  39,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Great Falls",
+        "homeState":  "MT",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.5048851,
+        "homeLongitude":  -111.2918908,
+        "homeCountyFIPS":  "30013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295477",
+        "firstName":  "Siale",
+        "lastName":  "Uluave",
+        "team":  "Arizona",
+        "weight":  330,
+        "height":  77,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Northridge",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2345615,
+        "homeLongitude":  -118.5369316,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295478",
+        "firstName":  "Scotty",
+        "lastName":  "Brennan",
+        "team":  "Arizona",
+        "weight":  175,
+        "height":  76,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Los Gatos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.226611,
+        "homeLongitude":  -121.9746797,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295479",
+        "firstName":  "Leroy",
+        "lastName":  "Palu",
+        "team":  "Arizona",
+        "weight":  300,
+        "height":  75,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Corona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8752945,
+        "homeLongitude":  -117.5664449,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306761",
+        "firstName":  "Jacob",
+        "lastName":  "Buggie",
+        "team":  "Arizona",
+        "weight":  196,
+        "height":  74,
+        "jersey":  39,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306762",
+        "firstName":  "Kaleb",
+        "lastName":  "Bilal-Jones",
+        "team":  "Arizona",
+        "weight":  312,
+        "height":  73,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306763",
+        "firstName":  "Ezra",
+        "lastName":  "Funa",
+        "team":  "Arizona",
+        "weight":  275,
+        "height":  74,
+        "jersey":  92,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Anaheim",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8347516,
+        "homeLongitude":  -117.911732,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306764",
+        "firstName":  "Isaac",
+        "lastName":  "Lovison",
+        "team":  "Arizona",
+        "weight":  222,
+        "height":  76,
+        "jersey":  99,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Ballarat",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306765",
+        "firstName":  "Aiden",
+        "lastName":  "Miller",
+        "team":  "Arizona",
+        "weight":  185,
+        "height":  71,
+        "jersey":  38,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306766",
+        "firstName":  "Zac",
+        "lastName":  "Siulepa",
+        "team":  "Arizona",
+        "weight":  389,
+        "height":  78,
+        "jersey":  96,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Gold Coast",
+        "homeState":  "QLD",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306781",
+        "firstName":  "Ise",
+        "lastName":  "Matautia",
+        "team":  "Arizona",
+        "weight":  355,
+        "height":  74,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Carson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8322043,
+        "homeLongitude":  -118.2517547,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,2242 @@
+﻿[
+    {
+        "id":  "4426670",
+        "firstName":  "Matthew",
+        "lastName":  "Bedford",
+        "team":  "Oregon",
+        "weight":  305,
+        "height":  78,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Cordova",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1556451,
+        "homeLongitude":  -89.7761955,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429125",
+        "firstName":  "Gary",
+        "lastName":  "Bryant Jr.",
+        "team":  "Oregon",
+        "weight":  191,
+        "height":  71,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Riverside",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9533546,
+        "homeLongitude":  -117.3961623,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "118453"
+                       ]
+    },
+    {
+        "id":  "4431115",
+        "firstName":  "Kilohana",
+        "lastName":  "Haasenritter",
+        "team":  "Oregon",
+        "weight":  210,
+        "height":  68,
+        "jersey":  25,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Hilo",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  19.707243,
+        "homeLongitude":  -155.081635,
+        "homeCountyFIPS":  "15001",
+        "recruitIds":  [
+                           "121102"
+                       ]
+    },
+    {
+        "id":  "4432631",
+        "firstName":  "Noah",
+        "lastName":  "Whittington",
+        "team":  "Oregon",
+        "weight":  203,
+        "height":  68,
+        "jersey":  6,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Fort Valley",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5537585,
+        "homeLongitude":  -83.8874084,
+        "homeCountyFIPS":  "13225",
+        "recruitIds":  [
+                           "120713"
+                       ]
+    },
+    {
+        "id":  "4569631",
+        "firstName":  "Andrew",
+        "lastName":  "Boyle",
+        "team":  "Oregon",
+        "weight":  190,
+        "height":  74,
+        "jersey":  98,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Camas",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5911103,
+        "homeLongitude":  -122.4122248,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+                           "126149"
+                       ]
+    },
+    {
+        "id":  "4608929",
+        "firstName":  "Emmanuel",
+        "lastName":  "Pregnon",
+        "team":  "Oregon",
+        "weight":  318,
+        "height":  77,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Denver",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7392364,
+        "homeLongitude":  -104.9848623,
+        "homeCountyFIPS":  "08031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683207",
+        "firstName":  "Theran",
+        "lastName":  "Johnson",
+        "team":  "Oregon",
+        "weight":  195,
+        "height":  71,
+        "jersey":  5,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685244",
+        "firstName":  "Bear",
+        "lastName":  "Alexander",
+        "team":  "Oregon",
+        "weight":  302,
+        "height":  75,
+        "jersey":  1,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Terrell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7359626,
+        "homeLongitude":  -96.2752569,
+        "homeCountyFIPS":  "48257",
+        "recruitIds":  [
+                           "113593"
+                       ]
+    },
+    {
+        "id":  "4685392",
+        "firstName":  "Dave",
+        "lastName":  "Iuli",
+        "team":  "Oregon",
+        "weight":  332,
+        "height":  75,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Puyallup",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.1849009,
+        "homeLongitude":  -122.2921406,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+                           "113734"
+                       ]
+    },
+    {
+        "id":  "4685399",
+        "firstName":  "Devon",
+        "lastName":  "Jackson",
+        "team":  "Oregon",
+        "weight":  235,
+        "height":  74,
+        "jersey":  26,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685565",
+        "firstName":  "Evan",
+        "lastName":  "Stewart",
+        "team":  "Oregon",
+        "weight":  170,
+        "height":  72,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "113554"
+                       ]
+    },
+    {
+        "id":  "4710706",
+        "firstName":  "Jadon",
+        "lastName":  "Canady",
+        "team":  "Oregon",
+        "weight":  185,
+        "height":  71,
+        "jersey":  22,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4816098",
+        "firstName":  "Makhi",
+        "lastName":  "Hughes",
+        "team":  "Oregon",
+        "weight":  210,
+        "height":  71,
+        "jersey":  20,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "114673"
+                       ]
+    },
+    {
+        "id":  "4837174",
+        "firstName":  "Darrian",
+        "lastName":  "Anderson",
+        "team":  "Oregon",
+        "weight":  187,
+        "height":  69,
+        "jersey":  86,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Waipahu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.3866667,
+        "homeLongitude":  -158.0091667,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870611",
+        "firstName":  "Daylen",
+        "lastName":  "Austin",
+        "team":  "Oregon",
+        "weight":  199,
+        "height":  73,
+        "jersey":  0,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111367"
+                       ]
+    },
+    {
+        "id":  "4870703",
+        "firstName":  "Jurrion",
+        "lastName":  "Dickey",
+        "team":  "Oregon",
+        "weight":  213,
+        "height":  74,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "East Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4688273,
+        "homeLongitude":  -122.1410751,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870845",
+        "firstName":  "Iapani",
+        "lastName":  "Laloulu",
+        "team":  "Oregon",
+        "weight":  329,
+        "height":  74,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "111593"
+                       ]
+    },
+    {
+        "id":  "4870868",
+        "firstName":  "Jayden",
+        "lastName":  "Limar",
+        "team":  "Oregon",
+        "weight":  205,
+        "height":  71,
+        "jersey":  27,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Lake Stevens",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.0197794,
+        "homeLongitude":  -122.0660914,
+        "homeCountyFIPS":  "53061",
+        "recruitIds":  [
+                           "111543"
+                       ]
+    },
+    {
+        "id":  "4870876",
+        "firstName":  "Kyler",
+        "lastName":  "Kasper",
+        "team":  "Oregon",
+        "weight":  212,
+        "height":  78,
+        "jersey":  3,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "113693"
+                       ]
+    },
+    {
+        "id":  "4870898",
+        "firstName":  "Ashton",
+        "lastName":  "Porter",
+        "team":  "Oregon",
+        "weight":  290,
+        "height":  75,
+        "jersey":  29,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "111491"
+                       ]
+    },
+    {
+        "id":  "4870921",
+        "firstName":  "Dante",
+        "lastName":  "Moore",
+        "team":  "Oregon",
+        "weight":  206,
+        "height":  75,
+        "jersey":  5,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "111966"
+                       ]
+    },
+    {
+        "id":  "4870961",
+        "firstName":  "Blake",
+        "lastName":  "Purchase",
+        "team":  "Oregon",
+        "weight":  245,
+        "height":  75,
+        "jersey":  9,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Denver",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7392364,
+        "homeLongitude":  -104.9848623,
+        "homeCountyFIPS":  "08031",
+        "recruitIds":  [
+                           "111540"
+                       ]
+    },
+    {
+        "id":  "4871005",
+        "firstName":  "Teitum",
+        "lastName":  "Tuioti",
+        "team":  "Oregon",
+        "weight":  263,
+        "height":  75,
+        "jersey":  44,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Laie",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.647244399999998,
+        "homeLongitude":  -157.93069756074482,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "111752"
+                       ]
+    },
+    {
+        "id":  "4871052",
+        "firstName":  "Matayo",
+        "lastName":  "Uiagalelei",
+        "team":  "Oregon",
+        "weight":  272,
+        "height":  77,
+        "jersey":  10,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Bellflower",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8825705,
+        "homeLongitude":  -118.1167679,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111290"
+                       ]
+    },
+    {
+        "id":  "4875296",
+        "firstName":  "Luke",
+        "lastName":  "Basso",
+        "team":  "Oregon",
+        "weight":  216,
+        "height":  75,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Lake Oswego",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.4206749,
+        "homeLongitude":  -122.6706498,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880351",
+        "firstName":  "Jahlil",
+        "lastName":  "Florence",
+        "team":  "Oregon",
+        "weight":  195,
+        "height":  73,
+        "jersey":  6,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "113700"
+                       ]
+    },
+    {
+        "id":  "4880865",
+        "firstName":  "Charlie",
+        "lastName":  "Pickard",
+        "team":  "Oregon",
+        "weight":  295,
+        "height":  76,
+        "jersey":  70,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4892332",
+        "firstName":  "Atticus",
+        "lastName":  "Sappington",
+        "team":  "Oregon",
+        "weight":  190,
+        "height":  70,
+        "jersey":  36,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899488",
+        "firstName":  "A\u0027Mauri",
+        "lastName":  "Washington",
+        "team":  "Oregon",
+        "weight":  330,
+        "height":  75,
+        "jersey":  52,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "111498"
+                       ]
+    },
+    {
+        "id":  "4912135",
+        "firstName":  "Justius",
+        "lastName":  "Lowe",
+        "team":  "Oregon",
+        "weight":  197,
+        "height":  73,
+        "jersey":  14,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+                           "114033"
+                       ]
+    },
+    {
+        "id":  "4912647",
+        "firstName":  "Austin",
+        "lastName":  "Novosad",
+        "team":  "Oregon",
+        "weight":  200,
+        "height":  75,
+        "jersey":  16,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Dripping Springs",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1902067,
+        "homeLongitude":  -98.0866781,
+        "homeCountyFIPS":  "48209",
+        "recruitIds":  [
+                           "111372"
+                       ]
+    },
+    {
+        "id":  "4915050",
+        "firstName":  "Kawika",
+        "lastName":  "Rogers",
+        "team":  "Oregon",
+        "weight":  320,
+        "height":  77,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Kapaa",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  22.0833399,
+        "homeLongitude":  -159.34635231502904,
+        "homeCountyFIPS":  "15007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4922988",
+        "firstName":  "Jamari",
+        "lastName":  "Johnson",
+        "team":  "Oregon",
+        "weight":  257,
+        "height":  77,
+        "jersey":  9,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Inglewood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562003,
+        "homeLongitude":  -118.353132,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923219",
+        "firstName":  "Solomon",
+        "lastName":  "Davis",
+        "team":  "Oregon",
+        "weight":  197,
+        "height":  72,
+        "jersey":  15,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Fontana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0922335,
+        "homeLongitude":  -117.435048,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "111954"
+                       ]
+    },
+    {
+        "id":  "4954445",
+        "firstName":  "Dillon",
+        "lastName":  "Thieneman",
+        "team":  "Oregon",
+        "weight":  205,
+        "height":  72,
+        "jersey":  31,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Westfield",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0428151,
+        "homeLongitude":  -86.1274888,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5041962",
+        "firstName":  "Jerry",
+        "lastName":  "Mixon",
+        "team":  "Oregon",
+        "weight":  240,
+        "height":  74,
+        "jersey":  54,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7790262,
+        "homeLongitude":  -122.4199061,
+        "homeCountyFIPS":  "06075",
+        "recruitIds":  [
+                           "111959"
+                       ]
+    },
+    {
+        "id":  "5079310",
+        "firstName":  "Aydin",
+        "lastName":  "Breland",
+        "team":  "Oregon",
+        "weight":  304,
+        "height":  77,
+        "jersey":  42,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Santa Ana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7494951,
+        "homeLongitude":  -117.8732213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "108756"
+                       ]
+    },
+    {
+        "id":  "5079428",
+        "firstName":  "Aaron",
+        "lastName":  "Flowers",
+        "team":  "Oregon",
+        "weight":  208,
+        "height":  72,
+        "jersey":  21,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Forney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.747893,
+        "homeLongitude":  -96.4719289,
+        "homeCountyFIPS":  "48257",
+        "recruitIds":  [
+                           "108758"
+                       ]
+    },
+    {
+        "id":  "5079447",
+        "firstName":  "Dakoda",
+        "lastName":  "Fields",
+        "team":  "Oregon",
+        "weight":  200,
+        "height":  74,
+        "jersey":  11,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Gardena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8963593,
+        "homeLongitude":  -118.3053037,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "108788"
+                       ]
+    },
+    {
+        "id":  "5079484",
+        "firstName":  "Dillon",
+        "lastName":  "Gresham",
+        "team":  "Oregon",
+        "weight":  190,
+        "height":  72,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hemet",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7475203,
+        "homeLongitude":  -116.9719684,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "108894"
+                       ]
+    },
+    {
+        "id":  "5079519",
+        "firstName":  "Jeremiah",
+        "lastName":  "McClellan",
+        "team":  "Oregon",
+        "weight":  195,
+        "height":  72,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "108763"
+                       ]
+    },
+    {
+        "id":  "5079551",
+        "firstName":  "Ify",
+        "lastName":  "Obidegwu",
+        "team":  "Oregon",
+        "weight":  203,
+        "height":  73,
+        "jersey":  7,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "108750"
+                       ]
+    },
+    {
+        "id":  "5079634",
+        "firstName":  "A.J.",
+        "lastName":  "Pugliano",
+        "team":  "Oregon",
+        "weight":  250,
+        "height":  75,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Medford",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3264181,
+        "homeLongitude":  -122.8718605,
+        "homeCountyFIPS":  "41029",
+        "recruitIds":  [
+                           "109237"
+                       ]
+    },
+    {
+        "id":  "5079642",
+        "firstName":  "Dylan",
+        "lastName":  "Williams",
+        "team":  "Oregon",
+        "weight":  230,
+        "height":  74,
+        "jersey":  20,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Carson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8322043,
+        "homeLongitude":  -118.2517547,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "108897"
+                       ]
+    },
+    {
+        "id":  "5079670",
+        "firstName":  "Brayden",
+        "lastName":  "Platt",
+        "team":  "Oregon",
+        "weight":  235,
+        "height":  74,
+        "jersey":  23,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Yelm",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.9413877,
+        "homeLongitude":  -122.6063902,
+        "homeCountyFIPS":  "53067",
+        "recruitIds":  [
+                           "108888"
+                       ]
+    },
+    {
+        "id":  "5079710",
+        "firstName":  "Elijah",
+        "lastName":  "Rushing",
+        "team":  "Oregon",
+        "weight":  275,
+        "height":  78,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+                           "108743"
+                       ]
+    },
+    {
+        "id":  "5079718",
+        "firstName":  "Xadavien",
+        "lastName":  "Sims",
+        "team":  "Oregon",
+        "weight":  305,
+        "height":  75,
+        "jersey":  88,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Durant",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9958945,
+        "homeLongitude":  -96.3814259,
+        "homeCountyFIPS":  "40013",
+        "recruitIds":  [
+                           "108942"
+                       ]
+    },
+    {
+        "id":  "5079753",
+        "firstName":  "Peyton",
+        "lastName":  "Woodyard",
+        "team":  "Oregon",
+        "weight":  208,
+        "height":  74,
+        "jersey":  12,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Fullerton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8708215,
+        "homeLongitude":  -117.9294165,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "108814"
+                       ]
+    },
+    {
+        "id":  "5081633",
+        "firstName":  "Cruz",
+        "lastName":  "Rushing",
+        "team":  "Oregon",
+        "weight":  225,
+        "height":  73,
+        "jersey":  34,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082219",
+        "firstName":  "James",
+        "lastName":  "Ferguson-Reynolds",
+        "team":  "Oregon",
+        "weight":  196,
+        "height":  74,
+        "jersey":  46,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Geelong",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115605"
+                       ]
+    },
+    {
+        "id":  "5082660",
+        "firstName":  "Alex",
+        "lastName":  "Harkey",
+        "team":  "Oregon",
+        "weight":  327,
+        "height":  78,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "183492"
+                       ]
+    },
+    {
+        "id":  "5083315",
+        "firstName":  "Kenyon",
+        "lastName":  "Sadiq",
+        "team":  "Oregon",
+        "weight":  245,
+        "height":  75,
+        "jersey":  18,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Idaho Falls",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.4935245,
+        "homeLongitude":  -112.0400919,
+        "homeCountyFIPS":  "16019",
+        "recruitIds":  [
+                           "111368"
+                       ]
+    },
+    {
+        "id":  "5084965",
+        "firstName":  "Isaiah",
+        "lastName":  "World",
+        "team":  "Oregon",
+        "weight":  318,
+        "height":  80,
+        "jersey":  76,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "117372"
+                       ]
+    },
+    {
+        "id":  "5087950",
+        "firstName":  "Kingston",
+        "lastName":  "Lopa",
+        "team":  "Oregon",
+        "weight":  210,
+        "height":  77,
+        "jersey":  2,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "108906"
+                       ]
+    },
+    {
+        "id":  "5088569",
+        "firstName":  "Zach",
+        "lastName":  "Grisham",
+        "team":  "Oregon",
+        "weight":  204,
+        "height":  71,
+        "jersey":  24,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088571",
+        "firstName":  "Bryce",
+        "lastName":  "Boettcher",
+        "team":  "Oregon",
+        "weight":  232,
+        "height":  74,
+        "jersey":  28,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Eugene",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0505054,
+        "homeLongitude":  -123.0950506,
+        "homeCountyFIPS":  "41039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088579",
+        "firstName":  "Ross",
+        "lastName":  "James",
+        "team":  "Oregon",
+        "weight":  192,
+        "height":  74,
+        "jersey":  92,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Brandon",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2731475,
+        "homeLongitude":  -89.9868058,
+        "homeCountyFIPS":  "28121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5104741",
+        "firstName":  "Bryce",
+        "lastName":  "Boulton",
+        "team":  "Oregon",
+        "weight":  300,
+        "height":  74,
+        "jersey":  66,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Palm Desert",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7288179,
+        "homeLongitude":  -116.3825711,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "112242"
+                       ]
+    },
+    {
+        "id":  "5110496",
+        "firstName":  "Kamar",
+        "lastName":  "Mothudi",
+        "team":  "Oregon",
+        "weight":  244,
+        "height":  75,
+        "jersey":  33,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "108913"
+                       ]
+    },
+    {
+        "id":  "5122887",
+        "firstName":  "Luke",
+        "lastName":  "Moga",
+        "team":  "Oregon",
+        "weight":  204,
+        "height":  74,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "109217"
+                       ]
+    },
+    {
+        "id":  "5126533",
+        "firstName":  "Jack",
+        "lastName":  "Ressler",
+        "team":  "Oregon",
+        "weight":  195,
+        "height":  71,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Irvine",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6856969,
+        "homeLongitude":  -117.8259819,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "110039"
+                       ]
+    },
+    {
+        "id":  "5126541",
+        "firstName":  "Devin",
+        "lastName":  "Brooks",
+        "team":  "Oregon",
+        "weight":  290,
+        "height":  76,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Clackamas",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.4103887,
+        "homeLongitude":  -122.5660663,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+                           "109141"
+                       ]
+    },
+    {
+        "id":  "5126998",
+        "firstName":  "Jericho",
+        "lastName":  "Johnson",
+        "team":  "Oregon",
+        "weight":  342,
+        "height":  76,
+        "jersey":  77,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Suisun City",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2382474,
+        "homeLongitude":  -122.040244,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+                           "108859"
+                       ]
+    },
+    {
+        "id":  "5127031",
+        "firstName":  "Tionne",
+        "lastName":  "Gray",
+        "team":  "Oregon",
+        "weight":  336,
+        "height":  78,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "109118"
+                       ]
+    },
+    {
+        "id":  "5130407",
+        "firstName":  "Roger",
+        "lastName":  "Saleapaga",
+        "team":  "Oregon",
+        "weight":  245,
+        "height":  76,
+        "jersey":  83,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Orem",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2971825,
+        "homeLongitude":  -111.694943,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "109158"
+                       ]
+    },
+    {
+        "id":  "5141350",
+        "firstName":  "Ziyare",
+        "lastName":  "Addison",
+        "team":  "Oregon",
+        "weight":  315,
+        "height":  77,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "106301"
+                       ]
+    },
+    {
+        "id":  "5141376",
+        "firstName":  "Dorian",
+        "lastName":  "Brew",
+        "team":  "Oregon",
+        "weight":  200,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "106255"
+                       ]
+    },
+    {
+        "id":  "5141423",
+        "firstName":  "Jordon",
+        "lastName":  "Davison",
+        "team":  "Oregon",
+        "weight":  236,
+        "height":  72,
+        "jersey":  0,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Santa Ana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7494951,
+        "homeLongitude":  -117.8732213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "106363"
+                       ]
+    },
+    {
+        "id":  "5141499",
+        "firstName":  "Dierre",
+        "lastName":  "Hill Jr.",
+        "team":  "Oregon",
+        "weight":  205,
+        "height":  71,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Centralia",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5250491,
+        "homeLongitude":  -89.1334037,
+        "homeCountyFIPS":  "17121",
+        "recruitIds":  [
+                           "106341"
+                       ]
+    },
+    {
+        "id":  "5141533",
+        "firstName":  "Matthew",
+        "lastName":  "Johnson",
+        "team":  "Oregon",
+        "weight":  295,
+        "height":  77,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Concord",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9768525,
+        "homeLongitude":  -122.0335624,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "106488"
+                       ]
+    },
+    {
+        "id":  "5141578",
+        "firstName":  "Trey",
+        "lastName":  "Mcnutt",
+        "team":  "Oregon",
+        "weight":  195,
+        "height":  72,
+        "jersey":  8,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141586",
+        "firstName":  "Dakorien",
+        "lastName":  "Moore",
+        "team":  "Oregon",
+        "weight":  195,
+        "height":  71,
+        "jersey":  1,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Duncanville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6518004,
+        "homeLongitude":  -96.9083366,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "106195"
+                       ]
+    },
+    {
+        "id":  "5141597",
+        "firstName":  "Cooper",
+        "lastName":  "Perry",
+        "team":  "Oregon",
+        "weight":  194,
+        "height":  73,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "106350"
+                       ]
+    },
+    {
+        "id":  "5141608",
+        "firstName":  "Gavin",
+        "lastName":  "Nix",
+        "team":  "Oregon",
+        "weight":  230,
+        "height":  72,
+        "jersey":  13,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+                           "106379"
+                       ]
+    },
+    {
+        "id":  "5141617",
+        "firstName":  "Na\u0027Eem",
+        "lastName":  "Offord",
+        "team":  "Oregon",
+        "weight":  195,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141659",
+        "firstName":  "Akili",
+        "lastName":  "Smith Jr.",
+        "team":  "Oregon",
+        "weight":  231,
+        "height":  77,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "106381"
+                       ]
+    },
+    {
+        "id":  "5141730",
+        "firstName":  "Nasir",
+        "lastName":  "Wyatt",
+        "team":  "Oregon",
+        "weight":  228,
+        "height":  74,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Santa Ana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7494951,
+        "homeLongitude":  -117.8732213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "106383"
+                       ]
+    },
+    {
+        "id":  "5141733",
+        "firstName":  "Douglas",
+        "lastName":  "Utu",
+        "team":  "Oregon",
+        "weight":  335,
+        "height":  76,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "106278"
+                       ]
+    },
+    {
+        "id":  "5141801",
+        "firstName":  "Trent",
+        "lastName":  "Ferguson",
+        "team":  "Oregon",
+        "weight":  320,
+        "height":  77,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Salem",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9391565,
+        "homeLongitude":  -123.033121,
+        "homeCountyFIPS":  "41047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146711",
+        "firstName":  "Da\u0027Jaun",
+        "lastName":  "Riggs",
+        "team":  "Oregon",
+        "weight":  205,
+        "height":  72,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+                           "109399"
+                       ]
+    },
+    {
+        "id":  "5150247",
+        "firstName":  "Malik",
+        "lastName":  "Benson",
+        "team":  "Oregon",
+        "weight":  195,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lansing",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.248739,
+        "homeLongitude":  -94.900246,
+        "homeCountyFIPS":  "20103",
+        "recruitIds":  [
+                           "183218"
+                       ]
+    },
+    {
+        "id":  "5156110",
+        "firstName":  "Kade",
+        "lastName":  "Caton",
+        "team":  "Oregon",
+        "weight":  250,
+        "height":  77,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Manvel",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4664706,
+        "homeLongitude":  -95.355714,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "110061"
+                       ]
+    },
+    {
+        "id":  "5158446",
+        "firstName":  "Brock",
+        "lastName":  "Thomas",
+        "team":  "Oregon",
+        "weight":  191,
+        "height":  71,
+        "jersey":  12,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Eugene",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0505054,
+        "homeLongitude":  -123.0950506,
+        "homeCountyFIPS":  "41039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158447",
+        "firstName":  "Xavier",
+        "lastName":  "Barksdale",
+        "team":  "Oregon",
+        "weight":  182,
+        "height":  74,
+        "jersey":  30,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158449",
+        "firstName":  "Will",
+        "lastName":  "Straton",
+        "team":  "Oregon",
+        "weight":  215,
+        "height":  72,
+        "jersey":  38,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158450",
+        "firstName":  "Zach",
+        "lastName":  "Grace",
+        "team":  "Oregon",
+        "weight":  238,
+        "height":  75,
+        "jersey":  44,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Kearney",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.699478,
+        "homeLongitude":  -99.081858,
+        "homeCountyFIPS":  "31019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158455",
+        "firstName":  "Beau",
+        "lastName":  "CressAllen",
+        "team":  "Oregon",
+        "weight":  317,
+        "height":  76,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158456",
+        "firstName":  "Auston",
+        "lastName":  "Mims",
+        "team":  "Oregon",
+        "weight":  316,
+        "height":  74,
+        "jersey":  68,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158458",
+        "firstName":  "Gernorris",
+        "lastName":  "Wilson",
+        "team":  "Oregon",
+        "weight":  318,
+        "height":  77,
+        "jersey":  78,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "111634"
+                       ]
+    },
+    {
+        "id":  "5158459",
+        "firstName":  "Lipe",
+        "lastName":  "Moala",
+        "team":  "Oregon",
+        "weight":  336,
+        "height":  77,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Riverside",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9533546,
+        "homeLongitude":  -117.3961623,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158469",
+        "firstName":  "Nick",
+        "lastName":  "Duzansky",
+        "team":  "Oregon",
+        "weight":  207,
+        "height":  76,
+        "jersey":  96,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Wheaton",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8646959,
+        "homeLongitude":  -88.1101709,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158471",
+        "firstName":  "Terrance",
+        "lastName":  "Green",
+        "team":  "Oregon",
+        "weight":  330,
+        "height":  77,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "111499"
+                       ]
+    },
+    {
+        "id":  "5164654",
+        "firstName":  "Demetri",
+        "lastName":  "Manning",
+        "team":  "Oregon",
+        "weight":  330,
+        "height":  78,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bellevue",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6144219,
+        "homeLongitude":  -122.1923372,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+                           "106693"
+                       ]
+    },
+    {
+        "id":  "5177434",
+        "firstName":  "JaJuan",
+        "lastName":  "Dickey",
+        "team":  "Oregon",
+        "weight":  300,
+        "height":  74,
+        "jersey":  61,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "East Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4688273,
+        "homeLongitude":  -122.1410751,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "111268"
+                       ]
+    },
+    {
+        "id":  "5179153",
+        "firstName":  "Brandon",
+        "lastName":  "Finney Jr.",
+        "team":  "Oregon",
+        "weight":  203,
+        "height":  74,
+        "jersey":  4,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Owings Mills",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4010753,
+        "homeLongitude":  -76.796299,
+        "homeCountyFIPS":  "24005",
+        "recruitIds":  [
+                           "106231"
+                       ]
+    },
+    {
+        "id":  "5192414",
+        "firstName":  "Gage",
+        "lastName":  "Hurych",
+        "team":  "Oregon",
+        "weight":  189,
+        "height":  73,
+        "jersey":  97,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "West Linn",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3656761,
+        "homeLongitude":  -122.6123141,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+                           "111059"
+                       ]
+    },
+    {
+        "id":  "5193496",
+        "firstName":  "Jay",
+        "lastName":  "Harris",
+        "team":  "Oregon",
+        "weight":  224,
+        "height":  74,
+        "jersey":  22,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5201877",
+        "firstName":  "Vander",
+        "lastName":  "Ploog",
+        "team":  "Oregon",
+        "weight":  242,
+        "height":  78,
+        "jersey":  81,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Fullerton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8708215,
+        "homeLongitude":  -117.9294165,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "106399"
+                       ]
+    },
+    {
+        "id":  "5214475",
+        "firstName":  "Zac",
+        "lastName":  "Stascausky",
+        "team":  "Oregon",
+        "weight":  285,
+        "height":  78,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+                           "106358"
+                       ]
+    },
+    {
+        "id":  "5221314",
+        "firstName":  "Sione",
+        "lastName":  "Laulea",
+        "team":  "Oregon",
+        "weight":  196,
+        "height":  76,
+        "jersey":  3,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Mountain View",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3893889,
+        "homeLongitude":  -122.0832101,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "183022"
+                       ]
+    },
+    {
+        "id":  "5221315",
+        "firstName":  "Ryder",
+        "lastName":  "Hayes",
+        "team":  "Oregon",
+        "weight":  193,
+        "height":  74,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Grandview",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2666506,
+        "homeLongitude":  -97.1785429,
+        "homeCountyFIPS":  "48251",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221318",
+        "firstName":  "Fox",
+        "lastName":  "Crader",
+        "team":  "Oregon",
+        "weight":  315,
+        "height":  78,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Vancouver",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.6306954,
+        "homeLongitude":  -122.6744557,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+                           "109047"
+                       ]
+    },
+    {
+        "id":  "5221319",
+        "firstName":  "Brady",
+        "lastName":  "Bidwell",
+        "team":  "Oregon",
+        "weight":  205,
+        "height":  75,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Eugene",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0505054,
+        "homeLongitude":  -123.0950506,
+        "homeCountyFIPS":  "41039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228661",
+        "firstName":  "Rocco",
+        "lastName":  "Graziano",
+        "team":  "Oregon",
+        "weight":  205,
+        "height":  74,
+        "jersey":  25,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Eugene",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0505054,
+        "homeLongitude":  -123.0950506,
+        "homeCountyFIPS":  "41039",
+        "recruitIds":  [
+                           "108593"
+                       ]
+    },
+    {
+        "id":  "5234984",
+        "firstName":  "Tobi",
+        "lastName":  "Haastrup",
+        "team":  "Oregon",
+        "weight":  241,
+        "height":  76,
+        "jersey":  19,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "London",
+        "homeState":  "",
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "106455"
+                       ]
+    },
+    {
+        "id":  "5296013",
+        "firstName":  "Mark",
+        "lastName":  "Wiepert",
+        "team":  "Oregon",
+        "weight":  211,
+        "height":  73,
+        "jersey":  19,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Wilsonville",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3099218,
+        "homeLongitude":  -122.7681602,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296014",
+        "firstName":  "Cormac",
+        "lastName":  "O\u0027Flaherty",
+        "team":  "Oregon",
+        "weight":  190,
+        "height":  72,
+        "jersey":  39,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296015",
+        "firstName":  "Zander",
+        "lastName":  "Quinn",
+        "team":  "Oregon",
+        "weight":  170,
+        "height":  67,
+        "jersey":  40,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Hilo",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  19.707243,
+        "homeLongitude":  -155.081635,
+        "homeCountyFIPS":  "15001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296016",
+        "firstName":  "Torrence",
+        "lastName":  "Williams",
+        "team":  "Oregon",
+        "weight":  210,
+        "height":  78,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Cape Girardeau",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3034933,
+        "homeLongitude":  -89.5230357,
+        "homeCountyFIPS":  "29031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296017",
+        "firstName":  "Jay",
+        "lastName":  "Harden",
+        "team":  "Oregon",
+        "weight":  219,
+        "height":  74,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Stevenson Ranch",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3864721,
+        "homeLongitude":  -118.5826635,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296018",
+        "firstName":  "Nathan",
+        "lastName":  "McCoy II",
+        "team":  "Oregon",
+        "weight":  185,
+        "height":  70,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296019",
+        "firstName":  "Jovon",
+        "lastName":  "McRae II",
+        "team":  "Oregon",
+        "weight":  218,
+        "height":  73,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    }
+]

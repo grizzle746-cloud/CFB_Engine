@@ -1,0 +1,2242 @@
+﻿[
+    {
+        "id":  "4427328",
+        "firstName":  "Xavior",
+        "lastName":  "Gray",
+        "team":  "Northwestern",
+        "weight":  335,
+        "height":  80,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "126187"
+                       ]
+    },
+    {
+        "id":  "4427360",
+        "firstName":  "Richie",
+        "lastName":  "Hagarty",
+        "team":  "Northwestern",
+        "weight":  250,
+        "height":  75,
+        "jersey":  52,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "New Palestine",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7219882,
+        "homeLongitude":  -85.8891471,
+        "homeCountyFIPS":  "18059",
+        "recruitIds":  [
+                           "124253"
+                       ]
+    },
+    {
+        "id":  "4431009",
+        "firstName":  "Hunter",
+        "lastName":  "Welcing",
+        "team":  "Northwestern",
+        "weight":  250,
+        "height":  75,
+        "jersey":  84,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Deer Park",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2053367,
+        "homeLongitude":  -84.3946627,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431412",
+        "firstName":  "Yanni",
+        "lastName":  "Karlaftis",
+        "team":  "Northwestern",
+        "weight":  235,
+        "height":  75,
+        "jersey":  14,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "West Lafayette",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4258686,
+        "homeLongitude":  -86.9080655,
+        "homeCountyFIPS":  "18157",
+        "recruitIds":  [
+                           "116014"
+                       ]
+    },
+    {
+        "id":  "4431572",
+        "firstName":  "Najee",
+        "lastName":  "Story",
+        "team":  "Northwestern",
+        "weight":  270,
+        "height":  76,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Solon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3897764,
+        "homeLongitude":  -81.4412259,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "116171"
+                       ]
+    },
+    {
+        "id":  "4432767",
+        "firstName":  "Preston",
+        "lastName":  "Stone",
+        "team":  "Northwestern",
+        "weight":  215,
+        "height":  73,
+        "jersey":  8,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "115852"
+                       ]
+    },
+    {
+        "id":  "4433839",
+        "firstName":  "Martes",
+        "lastName":  "Lewis",
+        "team":  "Northwestern",
+        "weight":  350,
+        "height":  79,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Merrillville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4828144,
+        "homeLongitude":  -87.3328139,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4433844",
+        "firstName":  "Alex",
+        "lastName":  "Lines",
+        "team":  "Northwestern",
+        "weight":  250,
+        "height":  78,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4566164",
+        "firstName":  "Jack",
+        "lastName":  "Olsen",
+        "team":  "Northwestern",
+        "weight":  195,
+        "height":  70,
+        "jersey":  82,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Wheaton",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8646959,
+        "homeLongitude":  -88.1101709,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "120078"
+                       ]
+    },
+    {
+        "id":  "4567942",
+        "firstName":  "Luke",
+        "lastName":  "Akers",
+        "team":  "Northwestern",
+        "weight":  200,
+        "height":  74,
+        "jersey":  11,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "120056"
+                       ]
+    },
+    {
+        "id":  "4569233",
+        "firstName":  "Jack",
+        "lastName":  "Bailey",
+        "team":  "Northwestern",
+        "weight":  325,
+        "height":  75,
+        "jersey":  69,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Willoughby",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6397696,
+        "homeLongitude":  -81.4065011,
+        "homeCountyFIPS":  "39085",
+        "recruitIds":  [
+                           "124986"
+                       ]
+    },
+    {
+        "id":  "4570043",
+        "firstName":  "Mac",
+        "lastName":  "Uihlein",
+        "team":  "Northwestern",
+        "weight":  230,
+        "height":  73,
+        "jersey":  37,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Lake Forest",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2586342,
+        "homeLongitude":  -87.840625,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+                           "116063"
+                       ]
+    },
+    {
+        "id":  "4572675",
+        "firstName":  "Evan",
+        "lastName":  "Beerntsen",
+        "team":  "Northwestern",
+        "weight":  310,
+        "height":  76,
+        "jersey":  60,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "De Pere",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.4487476,
+        "homeLongitude":  -88.0601086,
+        "homeCountyFIPS":  "55009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4592836",
+        "firstName":  "Caleb",
+        "lastName":  "Tiernan",
+        "team":  "Northwestern",
+        "weight":  325,
+        "height":  79,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Franklin",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5222567,
+        "homeLongitude":  -83.3060432,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "116095"
+                       ]
+    },
+    {
+        "id":  "4603089",
+        "firstName":  "Aidan",
+        "lastName":  "Hubbard",
+        "team":  "Northwestern",
+        "weight":  255,
+        "height":  76,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683582",
+        "firstName":  "Lawson",
+        "lastName":  "Albright",
+        "team":  "Northwestern",
+        "weight":  250,
+        "height":  77,
+        "jersey":  86,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684011",
+        "firstName":  "Garner",
+        "lastName":  "Wallace",
+        "team":  "Northwestern",
+        "weight":  220,
+        "height":  76,
+        "jersey":  18,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684277",
+        "firstName":  "Jackson",
+        "lastName":  "Carsello",
+        "team":  "Northwestern",
+        "weight":  300,
+        "height":  76,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Northbrook",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.128704,
+        "homeLongitude":  -87.8265089,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685233",
+        "firstName":  "Miguel",
+        "lastName":  "Jackson",
+        "team":  "Northwestern",
+        "weight":  295,
+        "height":  72,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Gibsonia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6300671,
+        "homeLongitude":  -79.9695004,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "118086"
+                       ]
+    },
+    {
+        "id":  "4685592",
+        "firstName":  "Dillon",
+        "lastName":  "Tatum",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  71,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Farmington Hills",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4853125,
+        "homeLongitude":  -83.3771553,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "113822"
+                       ]
+    },
+    {
+        "id":  "4685712",
+        "firstName":  "Deuce",
+        "lastName":  "McGuire",
+        "team":  "Northwestern",
+        "weight":  310,
+        "height":  77,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686092",
+        "firstName":  "Fred",
+        "lastName":  "Davis II",
+        "team":  "Northwestern",
+        "weight":  200,
+        "height":  73,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "122414"
+                       ]
+    },
+    {
+        "id":  "4686908",
+        "firstName":  "Liam",
+        "lastName":  "Reardon",
+        "team":  "Northwestern",
+        "weight":  230,
+        "height":  73,
+        "jersey":  49,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4687475",
+        "firstName":  "Cam",
+        "lastName":  "Porter",
+        "team":  "Northwestern",
+        "weight":  215,
+        "height":  70,
+        "jersey":  4,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4699437",
+        "firstName":  "Ore",
+        "lastName":  "Adeyi",
+        "team":  "Northwestern",
+        "weight":  195,
+        "height":  71,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "117122"
+                       ]
+    },
+    {
+        "id":  "4812341",
+        "firstName":  "Chris",
+        "lastName":  "Petrucci",
+        "team":  "Northwestern",
+        "weight":  250,
+        "height":  76,
+        "jersey":  81,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Park Ridge",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0112329,
+        "homeLongitude":  -87.8406031,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4816307",
+        "firstName":  "Joseph",
+        "lastName":  "Himon II",
+        "team":  "Northwestern",
+        "weight":  190,
+        "height":  69,
+        "jersey":  6,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4833594",
+        "firstName":  "Robert",
+        "lastName":  "Fitzgerald",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  72,
+        "jersey":  6,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4836465",
+        "firstName":  "Brendan",
+        "lastName":  "Flakes",
+        "team":  "Northwestern",
+        "weight":  291,
+        "height":  76,
+        "jersey":  15,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Winter Garden",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5656649,
+        "homeLongitude":  -81.5856742,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "114905"
+                       ]
+    },
+    {
+        "id":  "4838692",
+        "firstName":  "Jason",
+        "lastName":  "Reynolds II",
+        "team":  "Northwestern",
+        "weight":  230,
+        "height":  74,
+        "jersey":  40,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+                           "114738"
+                       ]
+    },
+    {
+        "id":  "4858848",
+        "firstName":  "Anto",
+        "lastName":  "Saka",
+        "team":  "Northwestern",
+        "weight":  255,
+        "height":  76,
+        "jersey":  4,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Phoenix",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5163872,
+        "homeLongitude":  -76.6177815,
+        "homeCountyFIPS":  "24005",
+        "recruitIds":  [
+                           "113800"
+                       ]
+    },
+    {
+        "id":  "4868482",
+        "firstName":  "Nick",
+        "lastName":  "Herzog",
+        "team":  "Northwestern",
+        "weight":  300,
+        "height":  76,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Stilwell",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7691755,
+        "homeLongitude":  -94.6563454,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4868925",
+        "firstName":  "Braydon",
+        "lastName":  "Brus",
+        "team":  "Northwestern",
+        "weight":  230,
+        "height":  73,
+        "jersey":  33,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Glendora",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1361187,
+        "homeLongitude":  -117.865339,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "114172"
+                       ]
+    },
+    {
+        "id":  "4870242",
+        "firstName":  "Evan",
+        "lastName":  "Smith",
+        "team":  "Northwestern",
+        "weight":  185,
+        "height":  70,
+        "jersey":  12,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4874625",
+        "firstName":  "Matt",
+        "lastName":  "Keeler",
+        "team":  "Northwestern",
+        "weight":  300,
+        "height":  78,
+        "jersey":  61,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "183624"
+                       ]
+    },
+    {
+        "id":  "4875355",
+        "firstName":  "Carmine",
+        "lastName":  "Bastone",
+        "team":  "Northwestern",
+        "weight":  290,
+        "height":  74,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Saint Charles",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7946252,
+        "homeLongitude":  -90.519829,
+        "homeCountyFIPS":  "29183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4883098",
+        "firstName":  "Nathaniel",
+        "lastName":  "Campbell",
+        "team":  "Northwestern",
+        "weight":  225,
+        "height":  75,
+        "jersey":  58,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Oswego",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6789932,
+        "homeLongitude":  -88.3550216,
+        "homeCountyFIPS":  "17093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899672",
+        "firstName":  "Damon",
+        "lastName":  "Walters",
+        "team":  "Northwestern",
+        "weight":  195,
+        "height":  73,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Bolingbrook",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7003302,
+        "homeLongitude":  -88.0717708,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "111785"
+                       ]
+    },
+    {
+        "id":  "4912163",
+        "firstName":  "Braden",
+        "lastName":  "Turner",
+        "team":  "Northwestern",
+        "weight":  195,
+        "height":  71,
+        "jersey":  9,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "114791"
+                       ]
+    },
+    {
+        "id":  "4914368",
+        "firstName":  "Gavin",
+        "lastName":  "Frakes",
+        "team":  "Northwestern",
+        "weight":  235,
+        "height":  76,
+        "jersey":  13,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Norman",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2225717,
+        "homeLongitude":  -97.4394816,
+        "homeCountyFIPS":  "40027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917942",
+        "firstName":  "Frank",
+        "lastName":  "Covey IV",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  73,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Mount Prospect",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0664167,
+        "homeLongitude":  -87.9372908,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "112139"
+                       ]
+    },
+    {
+        "id":  "4918416",
+        "firstName":  "Tyler",
+        "lastName":  "Gant",
+        "team":  "Northwestern",
+        "weight":  290,
+        "height":  75,
+        "jersey":  54,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921291",
+        "firstName":  "Ricky",
+        "lastName":  "Ahumaraeze",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  76,
+        "jersey":  10,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Liberty",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.246479,
+        "homeLongitude":  -94.419079,
+        "homeCountyFIPS":  "29047",
+        "recruitIds":  [
+                           "112104"
+                       ]
+    },
+    {
+        "id":  "4921317",
+        "firstName":  "Jack",
+        "lastName":  "Sadowsky V",
+        "team":  "Northwestern",
+        "weight":  230,
+        "height":  74,
+        "jersey":  45,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Batavia",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8500284,
+        "homeLongitude":  -88.3125738,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921425",
+        "firstName":  "Anthony",
+        "lastName":  "Birsa",
+        "team":  "Northwestern",
+        "weight":  310,
+        "height":  77,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Plainfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6086711,
+        "homeLongitude":  -88.2054345,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921437",
+        "firstName":  "Jalen",
+        "lastName":  "Lewis",
+        "team":  "Northwestern",
+        "weight":  200,
+        "height":  69,
+        "jersey":  26,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Westlake Village",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1460234,
+        "homeLongitude":  -118.8061794,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "113026"
+                       ]
+    },
+    {
+        "id":  "4921449",
+        "firstName":  "Dylan",
+        "lastName":  "Roberts",
+        "team":  "Northwestern",
+        "weight":  280,
+        "height":  75,
+        "jersey":  55,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921508",
+        "firstName":  "Nigel",
+        "lastName":  "Glover",
+        "team":  "Northwestern",
+        "weight":  230,
+        "height":  75,
+        "jersey":  42,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Clayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8631101,
+        "homeLongitude":  -84.3605022,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "111583"
+                       ]
+    },
+    {
+        "id":  "4921514",
+        "firstName":  "Cole",
+        "lastName":  "Shivers",
+        "team":  "Northwestern",
+        "weight":  180,
+        "height":  70,
+        "jersey":  23,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "112730"
+                       ]
+    },
+    {
+        "id":  "4923270",
+        "firstName":  "Josh",
+        "lastName":  "Fussell",
+        "team":  "Northwestern",
+        "weight":  195,
+        "height":  72,
+        "jersey":  13,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "West Chester",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3303357,
+        "homeLongitude":  -84.408275,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4924145",
+        "firstName":  "Michael",
+        "lastName":  "Kilbane",
+        "team":  "Northwestern",
+        "weight":  275,
+        "height":  77,
+        "jersey":  47,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lakewood",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4819932,
+        "homeLongitude":  -81.7981908,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4940231",
+        "firstName":  "Camp",
+        "lastName":  "Magee",
+        "team":  "Northwestern",
+        "weight":  220,
+        "height":  77,
+        "jersey":  18,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "112006"
+                       ]
+    },
+    {
+        "id":  "5078244",
+        "firstName":  "Caleb",
+        "lastName":  "Komolafe",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  71,
+        "jersey":  5,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "112838"
+                       ]
+    },
+    {
+        "id":  "5079389",
+        "firstName":  "Chase",
+        "lastName":  "Farrell",
+        "team":  "Northwestern",
+        "weight":  180,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Thousand Oaks",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.17142715,
+        "homeLongitude":  -118.91058772974445,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081563",
+        "firstName":  "Jack",
+        "lastName":  "Oyola",
+        "team":  "Northwestern",
+        "weight":  200,
+        "height":  71,
+        "jersey":  27,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081564",
+        "firstName":  "Albert",
+        "lastName":  "Kunickis III",
+        "team":  "Northwestern",
+        "weight":  225,
+        "height":  75,
+        "jersey":  26,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Lemont",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6737149,
+        "homeLongitude":  -88.0016263,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081565",
+        "firstName":  "Miles",
+        "lastName":  "Crutchley",
+        "team":  "Northwestern",
+        "weight":  220,
+        "height":  72,
+        "jersey":  51,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081567",
+        "firstName":  "Blake",
+        "lastName":  "Van Buren",
+        "team":  "Northwestern",
+        "weight":  248,
+        "height":  76,
+        "jersey":  83,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Middleton",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0962919,
+        "homeLongitude":  -89.5119565,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084772",
+        "firstName":  "Hayden",
+        "lastName":  "Eligon II",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  76,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Lakewood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8503463,
+        "homeLongitude":  -118.1171914,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5116110",
+        "firstName":  "Patrick",
+        "lastName":  "Schaller",
+        "team":  "Northwestern",
+        "weight":  260,
+        "height":  78,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Northbrook",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.128704,
+        "homeLongitude":  -87.8265089,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126019",
+        "firstName":  "Talan",
+        "lastName":  "Chandler",
+        "team":  "Northwestern",
+        "weight":  300,
+        "height":  74,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Nevada",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5138636",
+        "firstName":  "Sean",
+        "lastName":  "Martin",
+        "team":  "Northwestern",
+        "weight":  185,
+        "height":  73,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "110726"
+                       ]
+    },
+    {
+        "id":  "5145121",
+        "firstName":  "Callen",
+        "lastName":  "Campbell",
+        "team":  "Northwestern",
+        "weight":  260,
+        "height":  76,
+        "jersey":  44,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Sault Sainte Marie",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.490586,
+        "homeLongitude":  -84.359269,
+        "homeCountyFIPS":  "26033",
+        "recruitIds":  [
+                           "109995"
+                       ]
+    },
+    {
+        "id":  "5145594",
+        "firstName":  "Idrys",
+        "lastName":  "Cotton",
+        "team":  "Northwestern",
+        "weight":  315,
+        "height":  76,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Canton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3076547,
+        "homeLongitude":  -83.4868961,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+                           "109802"
+                       ]
+    },
+    {
+        "id":  "5146274",
+        "firstName":  "Dashun",
+        "lastName":  "Reeder",
+        "team":  "Northwestern",
+        "weight":  190,
+        "height":  72,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Greer",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9381361,
+        "homeLongitude":  -82.2272119,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147071",
+        "firstName":  "Matthew",
+        "lastName":  "Smith",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  74,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Durham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.996653,
+        "homeLongitude":  -78.9018053,
+        "homeCountyFIPS":  "37063",
+        "recruitIds":  [
+                           "110849"
+                       ]
+    },
+    {
+        "id":  "5147242",
+        "firstName":  "Tito",
+        "lastName":  "Williams Jr.",
+        "team":  "Northwestern",
+        "weight":  185,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149001",
+        "firstName":  "Daniel",
+        "lastName":  "Anderson",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Alexander",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "106835"
+                       ]
+    },
+    {
+        "id":  "5154734",
+        "firstName":  "Griffin",
+        "lastName":  "Wilde",
+        "team":  "Northwestern",
+        "weight":  200,
+        "height":  74,
+        "jersey":  17,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Sioux Falls",
+        "homeState":  "SD",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.5499749,
+        "homeLongitude":  -96.700327,
+        "homeCountyFIPS":  "46099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155867",
+        "firstName":  "Carson",
+        "lastName":  "Grove",
+        "team":  "Northwestern",
+        "weight":  185,
+        "height":  71,
+        "jersey":  87,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Arlington Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0811563,
+        "homeLongitude":  -87.9802164,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "110447"
+                       ]
+    },
+    {
+        "id":  "5156387",
+        "firstName":  "Troy",
+        "lastName":  "Regovich",
+        "team":  "Northwestern",
+        "weight":  280,
+        "height":  77,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Chesterland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.522183,
+        "homeLongitude":  -81.337919,
+        "homeCountyFIPS":  "39055",
+        "recruitIds":  [
+                           "110045"
+                       ]
+    },
+    {
+        "id":  "5158275",
+        "firstName":  "J.J.",
+        "lastName":  "Lewis",
+        "team":  "Northwestern",
+        "weight":  200,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Lawndale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8885217,
+        "homeLongitude":  -118.3531991,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "112740"
+                       ]
+    },
+    {
+        "id":  "5158276",
+        "firstName":  "Payton",
+        "lastName":  "Roth",
+        "team":  "Northwestern",
+        "weight":  225,
+        "height":  76,
+        "jersey":  34,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158278",
+        "firstName":  "Mason",
+        "lastName":  "Green",
+        "team":  "Northwestern",
+        "weight":  250,
+        "height":  74,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Brentwood",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0325687,
+        "homeLongitude":  -86.7825235,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158281",
+        "firstName":  "Henry",
+        "lastName":  "Helms",
+        "team":  "Northwestern",
+        "weight":  180,
+        "height":  73,
+        "jersey":  94,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166800",
+        "firstName":  "Marquet",
+        "lastName":  "Dorsey Jr.",
+        "team":  "Northwestern",
+        "weight":  195,
+        "height":  74,
+        "jersey":  25,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Wayne",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9491723,
+        "homeLongitude":  -74.2376802,
+        "homeCountyFIPS":  "34031",
+        "recruitIds":  [
+                           "107303"
+                       ]
+    },
+    {
+        "id":  "5188305",
+        "firstName":  "Timi",
+        "lastName":  "Oke",
+        "team":  "Northwestern",
+        "weight":  185,
+        "height":  73,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "London",
+        "homeState":  null,
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110223"
+                       ]
+    },
+    {
+        "id":  "5193492",
+        "firstName":  "Ryan",
+        "lastName":  "Boe",
+        "team":  "Northwestern",
+        "weight":  215,
+        "height":  75,
+        "jersey":  2,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Batavia",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8500284,
+        "homeLongitude":  -88.3125738,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+                           "110307"
+                       ]
+    },
+    {
+        "id":  "5193499",
+        "firstName":  "Braxton",
+        "lastName":  "Strong",
+        "team":  "Northwestern",
+        "weight":  250,
+        "height":  76,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Peru",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110592"
+                       ]
+    },
+    {
+        "id":  "5195388",
+        "firstName":  "Ezomo",
+        "lastName":  "Oratokhai",
+        "team":  "Northwestern",
+        "weight":  310,
+        "height":  76,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196355",
+        "firstName":  "Jon Jon",
+        "lastName":  "Stevens Jr.",
+        "team":  "Northwestern",
+        "weight":  190,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196380",
+        "firstName":  "Caden",
+        "lastName":  "O\u0027Rourke",
+        "team":  "Northwestern",
+        "weight":  230,
+        "height":  77,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Mokena",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5261437,
+        "homeLongitude":  -87.8892189,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196646",
+        "firstName":  "Dennis",
+        "lastName":  "Rahouski",
+        "team":  "Northwestern",
+        "weight":  290,
+        "height":  77,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Eden Prairie",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8546856,
+        "homeLongitude":  -93.470786,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+                           "111070"
+                       ]
+    },
+    {
+        "id":  "5199860",
+        "firstName":  "Marcus",
+        "lastName":  "Romain",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  72,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "107445"
+                       ]
+    },
+    {
+        "id":  "5211755",
+        "firstName":  "Ronny",
+        "lastName":  "Johnson",
+        "team":  "Northwestern",
+        "weight":  175,
+        "height":  70,
+        "jersey":  36,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Dexter",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3386044,
+        "homeLongitude":  -83.8891514,
+        "homeCountyFIPS":  "27099",
+        "recruitIds":  [
+                           "107762"
+                       ]
+    },
+    {
+        "id":  "5211986",
+        "firstName":  "Mason",
+        "lastName":  "Mayne",
+        "team":  "Northwestern",
+        "weight":  265,
+        "height":  75,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lawton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212591",
+        "firstName":  "Trey",
+        "lastName":  "Boyd",
+        "team":  "Northwestern",
+        "weight":  305,
+        "height":  77,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Shakopee",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.7980186,
+        "homeLongitude":  -93.5268986,
+        "homeCountyFIPS":  "27139",
+        "recruitIds":  [
+                           "107481"
+                       ]
+    },
+    {
+        "id":  "5212609",
+        "firstName":  "Braden",
+        "lastName":  "Blueitt",
+        "team":  "Northwestern",
+        "weight":  200,
+        "height":  72,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Colleyville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8809603,
+        "homeLongitude":  -97.155012,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "107419"
+                       ]
+    },
+    {
+        "id":  "5212979",
+        "firstName":  "Dube",
+        "lastName":  "Enongene",
+        "team":  "Northwestern",
+        "weight":  200,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "107570"
+                       ]
+    },
+    {
+        "id":  "5214444",
+        "firstName":  "Tyler",
+        "lastName":  "Kielmeyer",
+        "team":  "Northwestern",
+        "weight":  240,
+        "height":  78,
+        "jersey":  48,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Westerville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.126139,
+        "homeLongitude":  -82.9295287,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214457",
+        "firstName":  "Michael",
+        "lastName":  "O\u0027Connell",
+        "team":  "Northwestern",
+        "weight":  305,
+        "height":  79,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Glen Ellyn",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8775293,
+        "homeLongitude":  -88.0670118,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214596",
+        "firstName":  "Nikola",
+        "lastName":  "Dugandzic",
+        "team":  "Northwestern",
+        "weight":  215,
+        "height":  77,
+        "jersey":  92,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Winnetka",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1080703,
+        "homeLongitude":  -87.7365286,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "108351"
+                       ]
+    },
+    {
+        "id":  "5216333",
+        "firstName":  "Noah",
+        "lastName":  "Laporte",
+        "team":  "Northwestern",
+        "weight":  220,
+        "height":  78,
+        "jersey":  43,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Princeton",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.368092,
+        "homeLongitude":  -89.4648145,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216511",
+        "firstName":  "Jonah",
+        "lastName":  "Hayes",
+        "team":  "Northwestern",
+        "weight":  245,
+        "height":  78,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Loveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2689562,
+        "homeLongitude":  -84.2638406,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "107977"
+                       ]
+    },
+    {
+        "id":  "5216569",
+        "firstName":  "Robby",
+        "lastName":  "Preckel",
+        "team":  "Northwestern",
+        "weight":  230,
+        "height":  75,
+        "jersey":  41,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Wildwood",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5806948,
+        "homeLongitude":  -90.6314374,
+        "homeCountyFIPS":  "29189",
+        "recruitIds":  [
+                           "107803"
+                       ]
+    },
+    {
+        "id":  "5222253",
+        "firstName":  "Alijah",
+        "lastName":  "Jones",
+        "team":  "Northwestern",
+        "weight":  185,
+        "height":  72,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "107761"
+                       ]
+    },
+    {
+        "id":  "5222254",
+        "firstName":  "Tanner",
+        "lastName":  "Jumpp",
+        "team":  "Northwestern",
+        "weight":  270,
+        "height":  75,
+        "jersey":  53,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lake Mary",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.756618000000003,
+        "homeLongitude":  -81.33888382214167,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+                           "107693"
+                       ]
+    },
+    {
+        "id":  "5222258",
+        "firstName":  "Josh",
+        "lastName":  "Veldman",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  77,
+        "jersey":  38,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "New Lenox",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5119761,
+        "homeLongitude":  -87.9656098,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "107556"
+                       ]
+    },
+    {
+        "id":  "5222748",
+        "firstName":  "Tate",
+        "lastName":  "Crane",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  75,
+        "jersey":  35,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Iowa City",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6612561,
+        "homeLongitude":  -91.5299106,
+        "homeCountyFIPS":  "19103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222749",
+        "firstName":  "Sean",
+        "lastName":  "Winton",
+        "team":  "Northwestern",
+        "weight":  195,
+        "height":  74,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Elmhurst",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8994745,
+        "homeLongitude":  -87.9403418,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222750",
+        "firstName":  "Terrion",
+        "lastName":  "Curry-Hicks",
+        "team":  "Northwestern",
+        "weight":  185,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "110290"
+                       ]
+    },
+    {
+        "id":  "5222751",
+        "firstName":  "Jack",
+        "lastName":  "Florentine",
+        "team":  "Northwestern",
+        "weight":  215,
+        "height":  72,
+        "jersey":  39,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Frankfort",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4958665,
+        "homeLongitude":  -87.8486613,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222752",
+        "firstName":  "Drew",
+        "lastName":  "Wagner",
+        "team":  "Northwestern",
+        "weight":  185,
+        "height":  70,
+        "jersey":  19,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Delafield",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0610275,
+        "homeLongitude":  -88.4040692,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222753",
+        "firstName":  "Jack",
+        "lastName":  "Trautmann",
+        "team":  "Northwestern",
+        "weight":  255,
+        "height":  75,
+        "jersey":  59,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Elmhurst",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8994745,
+        "homeLongitude":  -87.9403418,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222756",
+        "firstName":  "Landon",
+        "lastName":  "Lauter",
+        "team":  "Northwestern",
+        "weight":  285,
+        "height":  77,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Northbrook",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.128704,
+        "homeLongitude":  -87.8265089,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222757",
+        "firstName":  "Jace",
+        "lastName":  "Borcherding",
+        "team":  "Northwestern",
+        "weight":  300,
+        "height":  76,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cedar Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9758872,
+        "homeLongitude":  -91.6704053,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222758",
+        "firstName":  "Cam",
+        "lastName":  "Russell",
+        "team":  "Northwestern",
+        "weight":  210,
+        "height":  75,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Milwaukee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0349931,
+        "homeLongitude":  -87.922497,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258272",
+        "firstName":  "Hayden",
+        "lastName":  "Wright",
+        "team":  "Northwestern",
+        "weight":  255,
+        "height":  77,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kingwood",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0497077,
+        "homeLongitude":  -95.1846301,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "107663"
+                       ]
+    },
+    {
+        "id":  "5295997",
+        "firstName":  "Seth",
+        "lastName":  "Valeri",
+        "team":  "Northwestern",
+        "weight":  190,
+        "height":  72,
+        "jersey":  11,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Wheaton",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8646959,
+        "homeLongitude":  -88.1101709,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295998",
+        "firstName":  "Brennan",
+        "lastName":  "Saxe",
+        "team":  "Northwestern",
+        "weight":  190,
+        "height":  75,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Palatine",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1105779,
+        "homeLongitude":  -88.0336888,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295999",
+        "firstName":  "Lincoln",
+        "lastName":  "Creager",
+        "team":  "Northwestern",
+        "weight":  215,
+        "height":  75,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Hamler",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2292165,
+        "homeLongitude":  -84.0341106,
+        "homeCountyFIPS":  "39069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306200",
+        "firstName":  "Fred",
+        "lastName":  "Davis Ii",
+        "team":  "Northwestern",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "DB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

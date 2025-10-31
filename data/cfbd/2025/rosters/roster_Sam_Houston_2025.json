@@ -1,0 +1,2102 @@
+﻿[
+    {
+        "id":  "4428267",
+        "firstName":  "Cecil",
+        "lastName":  "Powell",
+        "team":  "Sam Houston",
+        "weight":  205,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Deerfield Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.318342,
+        "homeLongitude":  -80.0996306,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432726",
+        "firstName":  "Zeiqui",
+        "lastName":  "Lawton",
+        "team":  "Sam Houston",
+        "weight":  260,
+        "height":  73,
+        "jersey":  33,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Charleston",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3505995,
+        "homeLongitude":  -81.6332812,
+        "homeCountyFIPS":  "54039",
+        "recruitIds":  [
+                           "116299"
+                       ]
+    },
+    {
+        "id":  "4680018",
+        "firstName":  "Alton",
+        "lastName":  "McCaskill",
+        "team":  "Sam Houston",
+        "weight":  210,
+        "height":  74,
+        "jersey":  22,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "116151"
+                       ]
+    },
+    {
+        "id":  "4682613",
+        "firstName":  "Fernando",
+        "lastName":  "Garza III",
+        "team":  "Sam Houston",
+        "weight":  250,
+        "height":  78,
+        "jersey":  89,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4682769",
+        "firstName":  "Luke",
+        "lastName":  "Eckardt",
+        "team":  "Sam Houston",
+        "weight":  315,
+        "height":  78,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Spring Grove",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8745437,
+        "homeLongitude":  -76.8658078,
+        "homeCountyFIPS":  "42133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685343",
+        "firstName":  "Dylan",
+        "lastName":  "Frazier",
+        "team":  "Sam Houston",
+        "weight":  265,
+        "height":  76,
+        "jersey":  97,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Mckinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "114181"
+                       ]
+    },
+    {
+        "id":  "4685548",
+        "firstName":  "Jaidan",
+        "lastName":  "Scott",
+        "team":  "Sam Houston",
+        "weight":  185,
+        "height":  70,
+        "jersey":  4,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "115376"
+                       ]
+    },
+    {
+        "id":  "4686804",
+        "firstName":  "CJ",
+        "lastName":  "Brown",
+        "team":  "Sam Houston",
+        "weight":  190,
+        "height":  70,
+        "jersey":  24,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Canton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3076547,
+        "homeLongitude":  -83.4868961,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4688817",
+        "firstName":  "Elijah",
+        "lastName":  "Green",
+        "team":  "Sam Houston",
+        "weight":  210,
+        "height":  71,
+        "jersey":  21,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "119228"
+                       ]
+    },
+    {
+        "id":  "4694048",
+        "firstName":  "Christopher",
+        "lastName":  "Eaton Jr.",
+        "team":  "Sam Houston",
+        "weight":  250,
+        "height":  75,
+        "jersey":  17,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Brooklyn",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6501038,
+        "homeLongitude":  -73.9495823,
+        "homeCountyFIPS":  "36047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696727",
+        "firstName":  "RJ",
+        "lastName":  "Lopez",
+        "team":  "Sam Houston",
+        "weight":  175,
+        "height":  71,
+        "jersey":  37,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "121637"
+                       ]
+    },
+    {
+        "id":  "4702895",
+        "firstName":  "Tyler",
+        "lastName":  "Bailey",
+        "team":  "Sam Houston",
+        "weight":  195,
+        "height":  72,
+        "jersey":  12,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Prosper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2385763,
+        "homeLongitude":  -96.7866058,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "114984"
+                       ]
+    },
+    {
+        "id":  "4804887",
+        "firstName":  "Joe",
+        "lastName":  "Swen",
+        "team":  "Sam Houston",
+        "weight":  195,
+        "height":  74,
+        "jersey":  16,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4833587",
+        "firstName":  "James",
+        "lastName":  "Dawn II",
+        "team":  "Sam Houston",
+        "weight":  320,
+        "height":  75,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "New Braunfels",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7028266,
+        "homeLongitude":  -98.1257348,
+        "homeCountyFIPS":  "48091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870605",
+        "firstName":  "Jace",
+        "lastName":  "Arnold",
+        "team":  "Sam Houston",
+        "weight":  185,
+        "height":  71,
+        "jersey":  9,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Douglasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7514966,
+        "homeLongitude":  -84.7477136,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+                           "111994"
+                       ]
+    },
+    {
+        "id":  "4874506",
+        "firstName":  "Shane",
+        "lastName":  "Porter",
+        "team":  "Sam Houston",
+        "weight":  200,
+        "height":  70,
+        "jersey":  28,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Friendswood",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5293998,
+        "homeLongitude":  -95.2010447,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875284",
+        "firstName":  "Austin",
+        "lastName":  "Smith",
+        "team":  "Sam Houston",
+        "weight":  240,
+        "height":  77,
+        "jersey":  12,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Elmaton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114820"
+                       ]
+    },
+    {
+        "id":  "4878179",
+        "firstName":  "Trey",
+        "lastName":  "Harris",
+        "team":  "Sam Houston",
+        "weight":  210,
+        "height":  76,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879504",
+        "firstName":  "Emon",
+        "lastName":  "Allen",
+        "team":  "Sam Houston",
+        "weight":  185,
+        "height":  69,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879509",
+        "firstName":  "Adrian",
+        "lastName":  "Murdaugh",
+        "team":  "Sam Houston",
+        "weight":  175,
+        "height":  69,
+        "jersey":  38,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879521",
+        "firstName":  "Christian",
+        "lastName":  "Pavon",
+        "team":  "Sam Houston",
+        "weight":  185,
+        "height":  69,
+        "jersey":  49,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Willis",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4241219,
+        "homeLongitude":  -95.4796587,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880050",
+        "firstName":  "Keelan",
+        "lastName":  "Cox",
+        "team":  "Sam Houston",
+        "weight":  250,
+        "height":  77,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4895711",
+        "firstName":  "Chris",
+        "lastName":  "Reed",
+        "team":  "Sam Houston",
+        "weight":  190,
+        "height":  72,
+        "jersey":  87,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4900024",
+        "firstName":  "Rhett",
+        "lastName":  "Larson",
+        "team":  "Sam Houston",
+        "weight":  305,
+        "height":  77,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "College Station",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5955289,
+        "homeLongitude":  -96.3071042,
+        "homeCountyFIPS":  "48041",
+        "recruitIds":  [
+                           "115069"
+                       ]
+    },
+    {
+        "id":  "4910845",
+        "firstName":  "Thomas",
+        "lastName":  "Jewett",
+        "team":  "Sam Houston",
+        "weight":  235,
+        "height":  76,
+        "jersey":  86,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "115517"
+                       ]
+    },
+    {
+        "id":  "4922982",
+        "firstName":  "Kaleb",
+        "lastName":  "Black",
+        "team":  "Sam Houston",
+        "weight":  175,
+        "height":  70,
+        "jersey":  2,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "112822"
+                       ]
+    },
+    {
+        "id":  "5075389",
+        "firstName":  "Kolt",
+        "lastName":  "Dieterich",
+        "team":  "Sam Houston",
+        "weight":  310,
+        "height":  78,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Riesel",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113141"
+                       ]
+    },
+    {
+        "id":  "5078008",
+        "firstName":  "Isaac",
+        "lastName":  "Sohn",
+        "team":  "Sam Houston",
+        "weight":  275,
+        "height":  77,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Aledo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.69900905,
+        "homeLongitude":  -97.60396629774493,
+        "homeCountyFIPS":  "48367",
+        "recruitIds":  [
+                           "113104"
+                       ]
+    },
+    {
+        "id":  "5078919",
+        "firstName":  "Jalyn",
+        "lastName":  "Stanford",
+        "team":  "Sam Houston",
+        "weight":  200,
+        "height":  71,
+        "jersey":  5,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "112578"
+                       ]
+    },
+    {
+        "id":  "5079533",
+        "firstName":  "Mabrey",
+        "lastName":  "Mettauer",
+        "team":  "Sam Houston",
+        "weight":  225,
+        "height":  77,
+        "jersey":  3,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "The Woodlands",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1734194,
+        "homeLongitude":  -95.504686,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "109160"
+                       ]
+    },
+    {
+        "id":  "5082466",
+        "firstName":  "Quinton",
+        "lastName":  "Williams",
+        "team":  "Sam Houston",
+        "weight":  300,
+        "height":  76,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082562",
+        "firstName":  "Alonzo",
+        "lastName":  "Edwards Jr.",
+        "team":  "Sam Houston",
+        "weight":  185,
+        "height":  71,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Madison",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4618086,
+        "homeLongitude":  -90.1153638,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+                           "183511"
+                       ]
+    },
+    {
+        "id":  "5083710",
+        "firstName":  "Quan",
+        "lastName":  "Williams",
+        "team":  "Sam Houston",
+        "weight":  170,
+        "height":  68,
+        "jersey":  32,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "College Station",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5955289,
+        "homeLongitude":  -96.3071042,
+        "homeCountyFIPS":  "48041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083715",
+        "firstName":  "Ca\u0027lub",
+        "lastName":  "Holloway",
+        "team":  "Sam Houston",
+        "weight":  240,
+        "height":  74,
+        "jersey":  42,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083794",
+        "firstName":  "Octavius",
+        "lastName":  "Henderson",
+        "team":  "Sam Houston",
+        "weight":  185,
+        "height":  74,
+        "jersey":  36,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086464",
+        "firstName":  "Lonnie",
+        "lastName":  "Adkism",
+        "team":  "Sam Houston",
+        "weight":  195,
+        "height":  73,
+        "jersey":  5,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088803",
+        "firstName":  "Eli",
+        "lastName":  "Wallace",
+        "team":  "Sam Houston",
+        "weight":  195,
+        "height":  71,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089439",
+        "firstName":  "Antavious",
+        "lastName":  "Fish",
+        "team":  "Sam Houston",
+        "weight":  230,
+        "height":  72,
+        "jersey":  6,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096902",
+        "firstName":  "Jake",
+        "lastName":  "Fitzgerald",
+        "team":  "Sam Houston",
+        "weight":  215,
+        "height":  72,
+        "jersey":  47,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "La Canada",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.730448,
+        "homeLongitude":  -117.7635725,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5099612",
+        "firstName":  "Dax",
+        "lastName":  "Horany",
+        "team":  "Sam Houston",
+        "weight":  220,
+        "height":  74,
+        "jersey":  31,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Argyle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.110156,
+        "homeLongitude":  -97.17940980147037,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "113376"
+                       ]
+    },
+    {
+        "id":  "5104888",
+        "firstName":  "Grady",
+        "lastName":  "O\u0027Neill",
+        "team":  "Sam Houston",
+        "weight":  170,
+        "height":  70,
+        "jersey":  6,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Prior Lake",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.7133271,
+        "homeLongitude":  -93.4226873,
+        "homeCountyFIPS":  "27139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148427",
+        "firstName":  "Landyn",
+        "lastName":  "Locke",
+        "team":  "Sam Houston",
+        "weight":  205,
+        "height":  76,
+        "jersey":  8,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Rockwall",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9312336,
+        "homeLongitude":  -96.4597089,
+        "homeCountyFIPS":  "48397",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148938",
+        "firstName":  "Dean",
+        "lastName":  "Ford",
+        "team":  "Sam Houston",
+        "weight":  225,
+        "height":  72,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "111042"
+                       ]
+    },
+    {
+        "id":  "5149269",
+        "firstName":  "Cooper",
+        "lastName":  "Stevens",
+        "team":  "Sam Houston",
+        "weight":  230,
+        "height":  74,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "110989"
+                       ]
+    },
+    {
+        "id":  "5150678",
+        "firstName":  "Kevin",
+        "lastName":  "Kalonji",
+        "team":  "Sam Houston",
+        "weight":  340,
+        "height":  77,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Kinshasa",
+        "homeState":  "",
+        "homeCountry":  "Congo",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183293"
+                       ]
+    },
+    {
+        "id":  "5151199",
+        "firstName":  "Malik",
+        "lastName":  "Phillips",
+        "team":  "Sam Houston",
+        "weight":  170,
+        "height":  69,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Clovis",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.405472,
+        "homeLongitude":  -103.2050709,
+        "homeCountyFIPS":  "35009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151200",
+        "firstName":  "Qua\u0027Vez",
+        "lastName":  "Humphreys",
+        "team":  "Sam Houston",
+        "weight":  225,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Junction City",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0286093,
+        "homeLongitude":  -96.8313978,
+        "homeCountyFIPS":  "20061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151205",
+        "firstName":  "Graceson",
+        "lastName":  "Jackson-Smith",
+        "team":  "Sam Houston",
+        "weight":  300,
+        "height":  76,
+        "jersey":  59,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5093109,
+        "homeLongitude":  -92.1193012,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151206",
+        "firstName":  "William",
+        "lastName":  "McCollum",
+        "team":  "Sam Houston",
+        "weight":  340,
+        "height":  77,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151806",
+        "firstName":  "Cam",
+        "lastName":  "Todd",
+        "team":  "Sam Houston",
+        "weight":  305,
+        "height":  74,
+        "jersey":  63,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152161",
+        "firstName":  "CJ",
+        "lastName":  "Johnson",
+        "team":  "Sam Houston",
+        "weight":  230,
+        "height":  72,
+        "jersey":  8,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Little Elm",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1626194,
+        "homeLongitude":  -96.9375051,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152214",
+        "firstName":  "Rayfield",
+        "lastName":  "Lotten",
+        "team":  "Sam Houston",
+        "weight":  240,
+        "height":  78,
+        "jersey":  19,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155699",
+        "firstName":  "Fatu",
+        "lastName":  "Mukuba",
+        "team":  "Sam Houston",
+        "weight":  155,
+        "height":  68,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "110583"
+                       ]
+    },
+    {
+        "id":  "5157851",
+        "firstName":  "Dravon",
+        "lastName":  "Wilson",
+        "team":  "Sam Houston",
+        "weight":  190,
+        "height":  71,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "New Caney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.155216,
+        "homeLongitude":  -95.2113221,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "110376"
+                       ]
+    },
+    {
+        "id":  "5158849",
+        "firstName":  "Zo\u0027Maryon",
+        "lastName":  "Bryan",
+        "team":  "Sam Houston",
+        "weight":  315,
+        "height":  76,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bay City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.9827565,
+        "homeLongitude":  -95.969402,
+        "homeCountyFIPS":  "48321",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159290",
+        "firstName":  "Aviyon",
+        "lastName":  "Smith-Mack",
+        "team":  "Sam Houston",
+        "weight":  180,
+        "height":  68,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160209",
+        "firstName":  "Landan",
+        "lastName":  "Brown",
+        "team":  "Sam Houston",
+        "weight":  215,
+        "height":  71,
+        "jersey":  34,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "113103"
+                       ]
+    },
+    {
+        "id":  "5160213",
+        "firstName":  "Carson",
+        "lastName":  "Whitington",
+        "team":  "Sam Houston",
+        "weight":  210,
+        "height":  73,
+        "jersey":  46,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "El Campo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1966405,
+        "homeLongitude":  -96.2696867,
+        "homeCountyFIPS":  "48481",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163591",
+        "firstName":  "AJ",
+        "lastName":  "Sargent",
+        "team":  "Sam Houston",
+        "weight":  280,
+        "height":  72,
+        "jersey":  23,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Peoria",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6938609,
+        "homeLongitude":  -89.5891008,
+        "homeCountyFIPS":  "17143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163715",
+        "firstName":  "Darien",
+        "lastName":  "Jackson",
+        "team":  "Sam Houston",
+        "weight":  290,
+        "height":  74,
+        "jersey":  90,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165989",
+        "firstName":  "Josiah",
+        "lastName":  "Stephens",
+        "team":  "Sam Houston",
+        "weight":  240,
+        "height":  74,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "111036"
+                       ]
+    },
+    {
+        "id":  "5193393",
+        "firstName":  "Railyn",
+        "lastName":  "Adams",
+        "team":  "Sam Houston",
+        "weight":  170,
+        "height":  72,
+        "jersey":  40,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Newton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8491127,
+        "homeLongitude":  -93.7574139,
+        "homeCountyFIPS":  "48351",
+        "recruitIds":  [
+                           "110659"
+                       ]
+    },
+    {
+        "id":  "5205093",
+        "firstName":  "Logan",
+        "lastName":  "Cahill",
+        "team":  "Sam Houston",
+        "weight":  320,
+        "height":  76,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Long Island",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.151860299999996,
+        "homeLongitude":  -76.06119317631908,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207795",
+        "firstName":  "London",
+        "lastName":  "Deyon",
+        "team":  "Sam Houston",
+        "weight":  215,
+        "height":  77,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Galveston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.299328,
+        "homeLongitude":  -94.7945882,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215209",
+        "firstName":  "Braylen",
+        "lastName":  "Wortham",
+        "team":  "Sam Houston",
+        "weight":  200,
+        "height":  74,
+        "jersey":  41,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Calvert",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9779651,
+        "homeLongitude":  -96.6738627,
+        "homeCountyFIPS":  "48395",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219070",
+        "firstName":  "Nico",
+        "lastName":  "Ottomanelli",
+        "team":  "Sam Houston",
+        "weight":  195,
+        "height":  75,
+        "jersey":  81,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Harrington Park",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9837089,
+        "homeLongitude":  -73.9798601,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220423",
+        "firstName":  "Michael",
+        "lastName":  "Phoenix II",
+        "team":  "Sam Houston",
+        "weight":  215,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "183121"
+                       ]
+    },
+    {
+        "id":  "5220424",
+        "firstName":  "Hunter",
+        "lastName":  "Watson",
+        "team":  "Sam Houston",
+        "weight":  210,
+        "height":  75,
+        "jersey":  10,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Celina",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3238976,
+        "homeLongitude":  -96.785342,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220425",
+        "firstName":  "DJ",
+        "lastName":  "Bailey",
+        "team":  "Sam Houston",
+        "weight":  210,
+        "height":  71,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "111087"
+                       ]
+    },
+    {
+        "id":  "5220427",
+        "firstName":  "Matthew",
+        "lastName":  "Tatum",
+        "team":  "Sam Houston",
+        "weight":  170,
+        "height":  69,
+        "jersey":  83,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Huntsville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7235263,
+        "homeLongitude":  -95.5507771,
+        "homeCountyFIPS":  "48471",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220428",
+        "firstName":  "Trey",
+        "lastName":  "Taylor",
+        "team":  "Sam Houston",
+        "weight":  170,
+        "height":  69,
+        "jersey":  41,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "College Station",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5955289,
+        "homeLongitude":  -96.3071042,
+        "homeCountyFIPS":  "48041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220429",
+        "firstName":  "Lyric",
+        "lastName":  "Smith",
+        "team":  "Sam Houston",
+        "weight":  185,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Clarendon",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9359346,
+        "homeLongitude":  -100.8905829,
+        "homeCountyFIPS":  "48129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220435",
+        "firstName":  "Jacquis",
+        "lastName":  "Ishmeal Jr.",
+        "team":  "Sam Houston",
+        "weight":  230,
+        "height":  72,
+        "jersey":  37,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Kennedale",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.646801,
+        "homeLongitude":  -97.2258465,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220436",
+        "firstName":  "Jaredh",
+        "lastName":  "Frayre",
+        "team":  "Sam Houston",
+        "weight":  280,
+        "height":  72,
+        "jersey":  51,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Corpus Christi",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7477253,
+        "homeLongitude":  -97.4014129,
+        "homeCountyFIPS":  "48355",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220437",
+        "firstName":  "Mich\u0027le",
+        "lastName":  "Joseph",
+        "team":  "Sam Houston",
+        "weight":  310,
+        "height":  75,
+        "jersey":  54,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Galveston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.299328,
+        "homeLongitude":  -94.7945882,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220439",
+        "firstName":  "Joshua",
+        "lastName":  "Frayre",
+        "team":  "Sam Houston",
+        "weight":  280,
+        "height":  72,
+        "jersey":  58,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Corpus Christi",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7477253,
+        "homeLongitude":  -97.4014129,
+        "homeCountyFIPS":  "48355",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220442",
+        "firstName":  "Carter",
+        "lastName":  "Buchheit",
+        "team":  "Sam Houston",
+        "weight":  300,
+        "height":  75,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220443",
+        "firstName":  "Darrick",
+        "lastName":  "Bledsoe III",
+        "team":  "Sam Houston",
+        "weight":  185,
+        "height":  69,
+        "jersey":  0,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220444",
+        "firstName":  "Terrence",
+        "lastName":  "Guillory II",
+        "team":  "Sam Houston",
+        "weight":  160,
+        "height":  68,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220445",
+        "firstName":  "Quardale",
+        "lastName":  "Patt",
+        "team":  "Sam Houston",
+        "weight":  270,
+        "height":  76,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Stafford",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6160671,
+        "homeLongitude":  -95.5577221,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "183088"
+                       ]
+    },
+    {
+        "id":  "5222548",
+        "firstName":  "Jayveon",
+        "lastName":  "Johnson",
+        "team":  "Sam Houston",
+        "weight":  210,
+        "height":  74,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Port Arthur",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8988618,
+        "homeLongitude":  -93.9288723,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222565",
+        "firstName":  "Anthony",
+        "lastName":  "Shorter",
+        "team":  "Sam Houston",
+        "weight":  215,
+        "height":  76,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Columbus",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7066181,
+        "homeLongitude":  -96.539699,
+        "homeCountyFIPS":  "48089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222567",
+        "firstName":  "Graceson",
+        "lastName":  "Spann",
+        "team":  "Sam Houston",
+        "weight":  275,
+        "height":  78,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Melissa",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2860549,
+        "homeLongitude":  -96.5725952,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227793",
+        "firstName":  "Jerrian",
+        "lastName":  "Parker Jr.",
+        "team":  "Sam Houston",
+        "weight":  195,
+        "height":  70,
+        "jersey":  9,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5235648",
+        "firstName":  "Jeremiah",
+        "lastName":  "Edmond",
+        "team":  "Sam Houston",
+        "weight":  290,
+        "height":  73,
+        "jersey":  68,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258014",
+        "firstName":  "Caius",
+        "lastName":  "Coy",
+        "team":  "Sam Houston",
+        "weight":  235,
+        "height":  76,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Jarrell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8249094,
+        "homeLongitude":  -97.604454,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265513",
+        "firstName":  "Brody",
+        "lastName":  "Henderson",
+        "team":  "Sam Houston",
+        "weight":  220,
+        "height":  77,
+        "jersey":  44,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Jenks",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0228734,
+        "homeLongitude":  -95.9683278,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296819",
+        "firstName":  "JaMair",
+        "lastName":  "Diaz",
+        "team":  "Sam Houston",
+        "weight":  245,
+        "height":  73,
+        "jersey":  1,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Passaic",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8567663,
+        "homeLongitude":  -74.1284764,
+        "homeCountyFIPS":  "34031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296820",
+        "firstName":  "Jacob",
+        "lastName":  "Robinson",
+        "team":  "Sam Houston",
+        "weight":  220,
+        "height":  73,
+        "jersey":  10,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Argyle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.110156,
+        "homeLongitude":  -97.17940980147037,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296821",
+        "firstName":  "Bryen",
+        "lastName":  "Spaulding",
+        "team":  "Sam Houston",
+        "weight":  255,
+        "height":  76,
+        "jersey":  14,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296822",
+        "firstName":  "Noah",
+        "lastName":  "Normand",
+        "team":  "Sam Houston",
+        "weight":  175,
+        "height":  75,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "North Richland Hills",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8342952,
+        "homeLongitude":  -97.2289029,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296823",
+        "firstName":  "Ah\u0027Marion",
+        "lastName":  "Gaines-Smith",
+        "team":  "Sam Houston",
+        "weight":  220,
+        "height":  70,
+        "jersey":  25,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Fresno",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7295295,
+        "homeLongitude":  -119.70886126075588,
+        "homeCountyFIPS":  "06019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296824",
+        "firstName":  "Tokyo",
+        "lastName":  "Gordon",
+        "team":  "Sam Houston",
+        "weight":  210,
+        "height":  74,
+        "jersey":  26,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Eatonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6186732,
+        "homeLongitude":  -81.3860947,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296825",
+        "firstName":  "Maurice",
+        "lastName":  "Mathis",
+        "team":  "Sam Houston",
+        "weight":  180,
+        "height":  71,
+        "jersey":  27,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296826",
+        "firstName":  "Curtis",
+        "lastName":  "Gerrand",
+        "team":  "Sam Houston",
+        "weight":  190,
+        "height":  73,
+        "jersey":  35,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296827",
+        "firstName":  "Davion",
+        "lastName":  "Green",
+        "team":  "Sam Houston",
+        "weight":  160,
+        "height":  69,
+        "jersey":  39,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "El Cajon",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7947731,
+        "homeLongitude":  -116.9625269,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296828",
+        "firstName":  "Cartier",
+        "lastName":  "Okopie",
+        "team":  "Sam Houston",
+        "weight":  200,
+        "height":  71,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296829",
+        "firstName":  "Chauncey",
+        "lastName":  "Chidi",
+        "team":  "Sam Houston",
+        "weight":  250,
+        "height":  75,
+        "jersey":  48,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Kumasi",
+        "homeState":  "",
+        "homeCountry":  "Ghana",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296830",
+        "firstName":  "Cole",
+        "lastName":  "Worthington",
+        "team":  "Sam Houston",
+        "weight":  200,
+        "height":  71,
+        "jersey":  50,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "League City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5074538,
+        "homeLongitude":  -95.0949303,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296832",
+        "firstName":  "Tim",
+        "lastName":  "Burns Jr.",
+        "team":  "Sam Houston",
+        "weight":  155,
+        "height":  69,
+        "jersey":  80,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296833",
+        "firstName":  "Xander",
+        "lastName":  "Cheek",
+        "team":  "Sam Houston",
+        "weight":  195,
+        "height":  67,
+        "jersey":  81,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Buffalo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4642141,
+        "homeLongitude":  -96.0591968,
+        "homeCountyFIPS":  "48289",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296834",
+        "firstName":  "Tate",
+        "lastName":  "Ryan",
+        "team":  "Sam Houston",
+        "weight":  165,
+        "height":  72,
+        "jersey":  83,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "The Woodlands",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1734194,
+        "homeLongitude":  -95.504686,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296835",
+        "firstName":  "Dylan",
+        "lastName":  "Burk",
+        "team":  "Sam Houston",
+        "weight":  255,
+        "height":  79,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Melbourne",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0836269,
+        "homeLongitude":  -80.6081089,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296836",
+        "firstName":  "She\u0027Fon",
+        "lastName":  "Boyd",
+        "team":  "Sam Houston",
+        "weight":  290,
+        "height":  73,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Andrews",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8625448,
+        "homeLongitude":  -85.6016458,
+        "homeCountyFIPS":  "18069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5303944",
+        "firstName":  "Cade",
+        "lastName":  "Adams",
+        "team":  "Sam Houston",
+        "weight":  285,
+        "height":  72,
+        "jersey":  55,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Dawsonville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4212053,
+        "homeLongitude":  -84.1190804,
+        "homeCountyFIPS":  "13085",
+        "recruitIds":  [
+
+                       ]
+    }
+]

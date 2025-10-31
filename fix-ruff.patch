@@ -1,0 +1,393 @@
+diff --git a/tools/local_receiver.py b/tools/local_receiver.py
+index 1111111..2222222 100644
+--- a/tools/local_receiver.py
++++ b/tools/local_receiver.py
+@@ -1,12 +1,11 @@
+ from __future__ import annotations
+
+-import json
+ from datetime import datetime
+ from pathlib import Path
+
+-from fastapi import FastAPI, Request, Response, HTTPException, Query
+-from fastapi.middleware.cors import CORSMiddleware
+ import uvicorn
++from fastapi import HTTPException, FastAPI, Query, Request, Response
++from fastapi.middleware.cors import CORSMiddleware
+
+ # Where saved Pick6 JSON files go
+ SAVE_ROOT = Path("./inbox").resolve()
+diff --git a/tools/patch_cli_evaluate.py b/tools/patch_cli_evaluate.py
+index 1111111..2222222 100644
+--- a/tools/patch_cli_evaluate.py
++++ b/tools/patch_cli_evaluate.py
+@@ -4,7 +4,10 @@ from pathlib import Path
+ p = Path("engine.py")
+ src = p.read_text(encoding="utf-8")
+
+-pat_start = re.compile(r"\ndef\s+cli_evaluate\(\s*args:\s*argparse\.Namespace\s*\)\s*->\s*None:\s*\n", re.DOTALL)
++pat_start = re.compile(
++    r"\ndef\s+cli_evaluate\(\s*args:\s*argparse\.Namespace\s*\)\s*->\s*None:\s*\n",
++    re.DOTALL,
++)
+ m = pat_start.search(src)
+ if not m:
+     raise SystemExit("Could not find cli_evaluate(args: argparse.Namespace) in engine.py")
+diff --git a/tools/patch_engine.py b/tools/patch_engine.py
+index 1111111..2222222 100644
+--- a/tools/patch_engine.py
++++ b/tools/patch_engine.py
+@@ -41,7 +41,11 @@ src = re.sub(
+         r"(if\s+p\.suffix\.lower\(\)\s*==\s*\"\.json\":\s*\n\s*data\s*=\s*json\.loads\(.*?\)\s*\n)",
+         r"""\\1        if isinstance(data, dict):
+-            raise SystemExit("Menu JSON must be a list of items; got an object. You likely captured a non-offers JSON.")\n""",
++            msg = (
++                "Menu JSON must be a list of items; got an object. "
++                "You likely captured a non-offers JSON."
++            )
++            raise SystemExit(msg)\n""",
+         src,
+         count=1,
+ )
+diff --git a/tools/patch_load_menu.py b/tools/patch_load_menu.py
+index 1111111..2222222 100644
+--- a/tools/patch_load_menu.py
++++ b/tools/patch_load_menu.py
+@@ -61,7 +61,11 @@ def load_menu(pth: Path) -> list[dict]:
+         else:
+             keys = list(data.keys())[:10]
+-            raise SystemExit(f"Menu JSON must be a list (or object with a list field); got object with keys={keys}")
++            raise SystemExit(
++                "Menu JSON must be a list (or object with a list field); "
++                f"got object with keys={keys}"
++            )
+@@ -89,7 +93,9 @@ def load_menu(pth: Path) -> list[dict]:
+         print(f"[menu] skipped {bad} invalid item(s) while reading {pth.name}")
+     if not out:
+-        print(f"[menu] loaded 0 items from {pth.name}; engine will likely produce an empty board.")
++        print(
++            "[menu] loaded 0 items from "
++            f"{pth.name}; engine will likely produce an empty board."
++        )
+
+     return out
+diff --git a/tools/patch_load_menu_v2.py b/tools/patch_load_menu_v2.py
+index 1111111..2222222 100644
+--- a/tools/patch_load_menu_v2.py
++++ b/tools/patch_load_menu_v2.py
+@@ -1,5 +1,5 @@
+-from pathlib import Path
+-import re
++import re
++from pathlib import Path
+
+ def find_block(src: str, start_token: str, prefer_end_token: str = None):
+     ...
+@@ -78,7 +78,11 @@ def load_menu(pth: Path) -> list[dict]:
+         else:
+             keys = list(data.keys())[:10]
+-            raise SystemExit(f"Menu JSON must be a list (or object with a list field); got object with keys={keys}")
++            raise SystemExit(
++                "Menu JSON must be a list (or object with a list field); "
++                f"got object with keys={keys}"
++            )
+@@ -106,7 +110,9 @@ def load_menu(pth: Path) -> list[dict]:
+         print(f"[menu] skipped {bad} invalid item(s) while reading {pth.name}")
+     if not out:
+-        print(f"[menu] loaded 0 items from {pth.name}; engine will likely produce an empty board.")
++        print(
++            "[menu] loaded 0 items from "
++            f"{pth.name}; engine will likely produce an empty board."
++        )
+
+     return out
+diff --git a/tools/patch_ticket_ev_shim.py b/tools/patch_ticket_ev_shim.py
+index 1111111..2222222 100644
+--- a/tools/patch_ticket_ev_shim.py
++++ b/tools/patch_ticket_ev_shim.py
+@@ -1,5 +1,5 @@
+-from pathlib import Path
+-import re
++import re
++from pathlib import Path
+
+ p = Path("engine.py")
+ src = p.read_text(encoding="utf-8")
+@@ -15,9 +15,18 @@ src = re.sub(
+         r"if hasattr\(tev, \"main\"\):\s*\n\s*argv = \[\"tools/ticket_ev\.py\"\]\s*\n\s*"
+-        r"if getattr\(args, \"provider_config\", None\): argv \+= \[\"--provider-config\", args\.provider_config\]\s*\n\s*"
+-        r"if getattr\(args, \"ticket\", None\):\s*argv \+= \[\"--ticket\", args\.ticket\]\s*\n\s*"
+-        r"if getattr\(args, \"export\", None\):\s*argv \+= \[\"--export\", args\.export\]\s*\n\s*"
+-        r"if getattr\(args, \"dist_export\", None\):\s*argv \+= \[\"--dist-export\", args\.dist_export\]\s*\n",
++        r"if getattr\(args, \"provider_config\", None\):\s*\n\s*"
++        r"    argv \+= \[\"--provider-config\", args\.provider_config\]\s*\n\s*"
++        r"if getattr\(args, \"ticket\", None\):\s*\n\s*"
++        r"    argv \+= \[\"--ticket\", args\.ticket\]\s*\n\s*"
++        r"if getattr\(args, \"export\", None\):\s*\n\s*"
++        r"    argv \+= \[\"--export\", args\.export\]\s*\n\s*"
++        r"if getattr\(args, \"dist_export\", None\):\s*\n\s*"
++        r"    argv \+= \[\"--dist-export\", args\.dist_export\]\s*\n",
+         src,
+         flags=re.DOTALL,
+ )
+diff --git a/tools/preflight.py b/tools/preflight.py
+index 1111111..2222222 100644
+--- a/tools/preflight.py
++++ b/tools/preflight.py
+@@ -649,7 +649,12 @@ if args.only_flips:
+         support = pair_counts.get(p, Counter()).get((guess_team, t), 0)
+-        print(f" - {disp}: team={t}, opp={o}, guess={guess_team}, share={share:.2f}, support={support}, proj_rows={total}")
++        print(
++            " - "
++            f"{disp}: team={t}, opp={o}, guess={guess_team}, "
++            f"share={share:.2f}, support={support}, proj_rows={total}"
++        )
+@@ -694,7 +699,11 @@ def main():
+-    print(f"Join keys (player|team|opp|stat) — PROJ: {len(pk_proj):,}  MENU: {len(pk_menu):,}  INTERSECT: {len(inter):,}")
++    print(
++        "Join keys (player|team|opp|stat) — "
++        f"PROJ: {len(pk_proj):,}  MENU: {len(pk_menu):,}  INTERSECT: {len(inter):,}"
++    )
+@@ -739,7 +748,10 @@ if args.auto_fix_flips:
+-        print(f"Auto-fix: swapped team/opponent on {n_fixed} menu rows → {args.auto_fix_flips}")
++        print(
++            "Auto-fix: swapped team/opponent on "
++            f"{n_fixed} menu rows → {args.auto_fix_flips}"
++        )
+diff --git a/tools/run_pick6_from_clipboard.py b/tools/run_pick6_from_clipboard.py
+index 1111111..2222222 100644
+--- a/tools/run_pick6_from_clipboard.py
++++ b/tools/run_pick6_from_clipboard.py
+@@ -1,18 +1,39 @@
+ """
+ Copy Pick6 offers JSON from your browser (Network → Response → Copy response),
+ then run this: it reads your clipboard, converts to a menu, evaluates, builds a ticket, and computes EV.
+ """
+-from __future__ import annotations
+-import argparse, json, subprocess, sys, tempfile
+-from pathlib import Path
++from __future__ import annotations
+
+-def sh(cmd: list[str]) -> None:
+-    proc = subprocess.run(cmd, capture_output=True, text=True, shell=False)
+-    if proc.stdout: print(proc.stdout, end="")
+-    if proc.stderr: print(proc.stderr, end="")
+-    if proc.returncode != 0: raise SystemExit(f"Command failed: {' '.join(cmd)}")
++import argparse
++import json
++import subprocess
++import sys
++import tempfile
++from pathlib import Path
++
++
++def sh(cmd: list[str]) -> None:
++    proc = subprocess.run(cmd, capture_output=True, text=True, shell=False)
++    if proc.stdout:
++        print(proc.stdout, end="")
++    if proc.stderr:
++        print(proc.stderr, end="")
++    if proc.returncode != 0:
++        raise SystemExit(f"Command failed: {' '.join(cmd)}")
+
+
+ def main():
+     ap = argparse.ArgumentParser(description="Run Pick6 from clipboard JSON.")
++    ap.add_argument("--league", required=True, choices=["nfl", "cfb"])
++    ap.add_argument("--menu-out", help="Where to write auto menu JSON")
++    ap.add_argument("--aliases", help="Team alias CSV")
++    ap.add_argument("--thresholds", help="Optional thresholds JSON")
++    ap.add_argument("--composites", help="Optional composites JSON")
++    ap.add_argument("--top", type=int, default=20)
++    ap.add_argument("--void-prob", type=float, default=0.0)
+     args = ap.parse_args()
+
+     root = Path(__file__).resolve().parents[1]
+     py = sys.executable
+     conv = root / "tools" / "convert_pick6.py"
+-    if not conv.exists(): raise SystemExit(f"Missing converter: {conv}")
++    if not conv.exists():
++        raise SystemExit(f"Missing converter: {conv}")
+
+     # read clipboard
+     try:
+@@ -23,35 +44,58 @@ def main():
+     except Exception:
+         clip = ""
+     try:
+         json.loads(clip)
+-    except Exception as e:
+-        raise SystemExit(f"Clipboard does not contain valid JSON. Copy the offers Response again. ({e})")
++    except Exception as e:
++        raise SystemExit(
++            "Clipboard does not contain valid JSON. "
++            "Copy the offers Response again. "
++            f"({e})"
++        )
+
+-    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as tmp:
+-        tmp.write(clip); tmp_path = tmp.name
++    with tempfile.NamedTemporaryFile(
++        "w", suffix=".json", delete=False, encoding="utf-8"
++    ) as tmp:
++        tmp.write(clip)
++        tmp_path = tmp.name
+
+-    menu_out = Path(args.menu_out) if args.menu_out else (root/"menus"/f"pick6_{args.league}.auto.json")
++    menu_out = (
++        Path(args.menu_out)
++        if args.menu_out
++        else (root / "menus" / f"pick6_{args.league}.auto.json")
++    )
+     menu_out.parent.mkdir(parents=True, exist_ok=True)
+
+     # 1) Convert → menu
+     cmd = [py, str(conv), "--in", tmp_path, "--out", str(menu_out), "--league", args.league]
+-    if args.aliases:    cmd += ["--aliases", args.aliases]
+-    if args.thresholds: cmd += ["--thresholds", args.thresholds]
++    if args.aliases:
++        cmd += ["--aliases", args.aliases]
++    if args.thresholds:
++        cmd += ["--thresholds", args.thresholds]
+     print(f"[1/4] Converting clipboard → {menu_out}")
+     sh(cmd)
+
+     # 2) Evaluate
+-    out_dir = root/"out"; out_dir.mkdir(exist_ok=True, parents=True)
+-    board_csv   = out_dir/f"board_{args.league}.csv"
+-    summary_csv = out_dir/f"board_{args.league}_summary.csv"
++    out_dir = root / "out"
++    out_dir.mkdir(exist_ok=True, parents=True)
++    board_csv = out_dir / f"board_{args.league}.csv"
++    summary_csv = out_dir / f"board_{args.league}_summary.csv"
+     print(f"[2/4] Evaluating → {board_csv}")
+     cmd = [
+         py, str(root/"engine.py"), "evaluate",
+         "--menu", str(menu_out),
+         "--export", str(board_csv),
+         "--summary-out", str(summary_csv), "--summary-top", str(args.top),
+     ]
+-    if args.composites: cmd += ["--composites", str(Path(args.composites))]
++    if args.composites:
++        cmd += ["--composites", str(Path(args.composites))]
+     sh(cmd)
+
+     # 3) Build ticket (optional helper)
+-    # (keep your existing ticket/gen or reuse tools/generate_ticket.py if present)
++    # (keep your existing ticket/gen or reuse tools/generate_ticket.py if present)
+     print("[3/4] Done")
+
+
+ if __name__ == "__main__":
+     main()
+diff --git a/tools/run_pick6_from_har.py b/tools/run_pick6_from_har.py
+index 1111111..2222222 100644
+--- a/tools/run_pick6_from_har.py
++++ b/tools/run_pick6_from_har.py
+@@ -1,14 +1,23 @@
+ #!/usr/bin/env python3
+-from __future__ import annotations
+-import argparse, json, subprocess, sys, tempfile
+-from pathlib import Path
+-from tools.har_utils import extract_offers_blob_from_har
++from __future__ import annotations
++
++import argparse
++import json
++import subprocess
++import sys
++import tempfile
++from pathlib import Path
++
++from tools.har_utils import extract_offers_blob_from_har
+
+
+ def sh(cmd: list[str]) -> None:
+-    p = subprocess.run(cmd, capture_output=True, text=True)
+-    if p.stdout: print(p.stdout, end="")
+-    if p.stderr: print(p.stderr, end="")
+-    if p.returncode: raise SystemExit(f"Command failed: {' '.join(cmd)}")
++    p = subprocess.run(cmd, capture_output=True, text=True)
++    if p.stdout:
++        print(p.stdout, end="")
++    if p.stderr:
++        print(p.stderr, end="")
++    if p.returncode:
++        raise SystemExit(f"Command failed: {' '.join(cmd)}")
+
+
+ def _har_json(path: Path) -> dict:
+@@ -16,7 +25,9 @@ def _har_json(path: Path) -> dict:
+
+
+ def main():
+-    ap = argparse.ArgumentParser(description="Run Pick6 from a HAR export (no DevTools copy/paste).")
++    ap = argparse.ArgumentParser(
++        description="Run Pick6 from a HAR export (no DevTools copy/paste)."
++    )
+     ap.add_argument("--har", required=True, help="Path to HAR file (Save all as HAR… with content)")
+     ap.add_argument("--league", required=True, choices=["nfl","cfb"])
+     ap.add_argument("--menu-out")
+@@ -43,7 +54,10 @@ def main():
+         tmp_path = tmp.name
+
+-    menu_out = Path(args.menu_out) if args.menu_out else (root/"menus"/f"pick6_{args.league}.auto.json")
++    menu_out = (
++        Path(args.menu_out)
++        if args.menu_out
++        else (root / "menus" / f"pick6_{args.league}.auto.json")
++    )
+     menu_out.parent.mkdir(parents=True, exist_ok=True)
+
+     # 1) Convert HAR → menu
+@@ -51,19 +65,27 @@ def main():
+     cmd = [py, str(conv), "--in", tmp_path, "--out", str(menu_out), "--league", args.league]
+-    if args.aliases:    cmd += ["--aliases", args.aliases]
+-    if args.thresholds: cmd += ["--thresholds", args.thresholds]
++    if args.aliases:
++        cmd += ["--aliases", args.aliases]
++    if args.thresholds:
++        cmd += ["--thresholds", args.thresholds]
+     sh(cmd)
+
+     # 2) Evaluate
+-    out_dir = root/"out"; out_dir.mkdir(parents=True, exist_ok=True)
+-    board_csv, summary_csv = out_dir/f"board_{args.league}.csv", out_dir/f"board_{args.league}_summary.csv"
++    out_dir = root / "out"
++    out_dir.mkdir(parents=True, exist_ok=True)
++    board_csv = out_dir / f"board_{args.league}.csv"
++    summary_csv = out_dir / f"board_{args.league}_summary.csv"
+     print(f"[2/4] Evaluate → {board_csv}")
+     cmd = [py, str(root/"engine.py"), "evaluate",
+            "--menu", str(menu_out),
+            "--export", str(board_csv),
+            "--summary-out", str(summary_csv), "--summary-top", str(args.top)]
+-    if args.composites: cmd += ["--composites", str(Path(args.composites))]
++    if args.composites:
++        cmd += ["--composites", str(Path(args.composites))]
+     sh(cmd)
+
+     # 3) Ticket generator (optional)
+-    ticket_csv = root/"data"/"ticket.from_board.csv"; ticket_csv.parent.mkdir(parents=True, exist_ok=True)
++    ticket_csv = root / "data" / "ticket.from_board.csv"
++    ticket_csv.parent.mkdir(parents=True, exist_ok=True)
+     print(f"[3/4] Ticket → {ticket_csv}")
+-    sh([py, str(root/"tools"/"generate_ticket.py"),
+-        "--board", str(board_csv), "--top", str(args.top), "--void-prob", str(args.void_prob), "--out", str(ticket_csv)])
++    sh([
++        py, str(root / "tools" / "generate_ticket.py"),
++        "--board", str(board_csv),
++        "--top", str(args.top),
++        "--void-prob", str(args.void_prob),
++        "--out", str(ticket_csv),
++    ])
+diff --git a/tools/ticket_ev.py b/tools/ticket_ev.py
+index 1111111..2222222 100644
+--- a/tools/ticket_ev.py
++++ b/tools/ticket_ev.py
+@@ -37,7 +37,7 @@ def some_polynomial_builder(layers, p_cond, v):
+-    new_layers = [np.zeros_like(l) for l in layers]
++    new_layers = [np.zeros_like(layer) for layer in layers]
+
+     def grow(poly, size):
+         ...

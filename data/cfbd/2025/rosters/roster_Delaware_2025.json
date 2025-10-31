@@ -1,0 +1,2222 @@
+﻿[
+    {
+        "id":  "4429146",
+        "firstName":  "Keontae",
+        "lastName":  "Jenkins",
+        "team":  "Delaware",
+        "weight":  180,
+        "height":  70,
+        "jersey":  12,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+                           "118675"
+                       ]
+    },
+    {
+        "id":  "4431151",
+        "firstName":  "Keyshawn",
+        "lastName":  "Hunter",
+        "team":  "Delaware",
+        "weight":  280,
+        "height":  72,
+        "jersey":  9,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+                           "120058"
+                       ]
+    },
+    {
+        "id":  "4431371",
+        "firstName":  "Jason",
+        "lastName":  "Scott",
+        "team":  "Delaware",
+        "weight":  190,
+        "height":  72,
+        "jersey":  17,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Laurel",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0992752,
+        "homeLongitude":  -76.8483061,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "119781"
+                       ]
+    },
+    {
+        "id":  "4571936",
+        "firstName":  "Ethan",
+        "lastName":  "Saunders",
+        "team":  "Delaware",
+        "weight":  250,
+        "height":  72,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Waynesboro",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7557827,
+        "homeLongitude":  -77.5776512,
+        "homeCountyFIPS":  "42055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4600389",
+        "firstName":  "Nate",
+        "lastName":  "Evans",
+        "team":  "Delaware",
+        "weight":  190,
+        "height":  72,
+        "jersey":  1,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4613214",
+        "firstName":  "Connor",
+        "lastName":  "Witthoft",
+        "team":  "Delaware",
+        "weight":  235,
+        "height":  75,
+        "jersey":  41,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+                           "121610"
+                       ]
+    },
+    {
+        "id":  "4682748",
+        "firstName":  "Max",
+        "lastName":  "Patterson",
+        "team":  "Delaware",
+        "weight":  185,
+        "height":  72,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Arlington",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8903961,
+        "homeLongitude":  -77.0841585,
+        "homeCountyFIPS":  "51013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686771",
+        "firstName":  "Caleb",
+        "lastName":  "Fauria",
+        "team":  "Delaware",
+        "weight":  240,
+        "height":  76,
+        "jersey":  12,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Attleboro",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9438129,
+        "homeLongitude":  -71.2806515,
+        "homeCountyFIPS":  "25005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690298",
+        "firstName":  "Jake",
+        "lastName":  "Thaw",
+        "team":  "Delaware",
+        "weight":  195,
+        "height":  73,
+        "jersey":  15,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Westport",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1414855,
+        "homeLongitude":  -73.3578955,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694312",
+        "firstName":  "Dillon",
+        "lastName":  "Trainer",
+        "team":  "Delaware",
+        "weight":  230,
+        "height":  73,
+        "jersey":  19,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694321",
+        "firstName":  "Patrick",
+        "lastName":  "Shupp",
+        "team":  "Delaware",
+        "weight":  350,
+        "height":  76,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Easton",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6916081,
+        "homeLongitude":  -75.2099866,
+        "homeCountyFIPS":  "42095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694325",
+        "firstName":  "Jack",
+        "lastName":  "Hall",
+        "team":  "Delaware",
+        "weight":  285,
+        "height":  74,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694326",
+        "firstName":  "Fintan",
+        "lastName":  "Brose",
+        "team":  "Delaware",
+        "weight":  312,
+        "height":  74,
+        "jersey":  54,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Irwin",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3301738,
+        "homeLongitude":  -79.7093339,
+        "homeCountyFIPS":  "42129",
+        "recruitIds":  [
+                           "121385"
+                       ]
+    },
+    {
+        "id":  "4694404",
+        "firstName":  "Nick",
+        "lastName":  "Laboy",
+        "team":  "Delaware",
+        "weight":  195,
+        "height":  74,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Gaithersburg",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1434406,
+        "homeLongitude":  -77.2013705,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694952",
+        "firstName":  "Josh",
+        "lastName":  "Cupitt",
+        "team":  "Delaware",
+        "weight":  185,
+        "height":  71,
+        "jersey":  39,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Reading",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.335345,
+        "homeLongitude":  -75.9279495,
+        "homeCountyFIPS":  "42011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4708621",
+        "firstName":  "Kyre",
+        "lastName":  "Duplessis",
+        "team":  "Delaware",
+        "weight":  190,
+        "height":  71,
+        "jersey":  19,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Woodbridge",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6581723,
+        "homeLongitude":  -77.2497049,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832038",
+        "firstName":  "A\u0027Khoury",
+        "lastName":  "Lyde",
+        "team":  "Delaware",
+        "weight":  185,
+        "height":  69,
+        "jersey":  4,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Paterson",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9167654,
+        "homeLongitude":  -74.171811,
+        "homeCountyFIPS":  "34031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832041",
+        "firstName":  "Q\u0027yaeir",
+        "lastName":  "Price",
+        "team":  "Delaware",
+        "weight":  245,
+        "height":  74,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Paterson",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9167654,
+        "homeLongitude":  -74.171811,
+        "homeCountyFIPS":  "34031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4838688",
+        "firstName":  "Blake",
+        "lastName":  "Matthews",
+        "team":  "Delaware",
+        "weight":  215,
+        "height":  74,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Bremen",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7208676,
+        "homeLongitude":  -85.1456929,
+        "homeCountyFIPS":  "13143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870585",
+        "firstName":  "Kahlil",
+        "lastName":  "Ali",
+        "team":  "Delaware",
+        "weight":  200,
+        "height":  73,
+        "jersey":  14,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Pennsauken",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9562238,
+        "homeLongitude":  -75.0579502,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "111970"
+                       ]
+    },
+    {
+        "id":  "4876231",
+        "firstName":  "Cole",
+        "lastName":  "Snyder",
+        "team":  "Delaware",
+        "weight":  315,
+        "height":  78,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Calgary",
+        "homeState":  "AB",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876438",
+        "firstName":  "Nick",
+        "lastName":  "Karika",
+        "team":  "Delaware",
+        "weight":  305,
+        "height":  75,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Saint James",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8832717,
+        "homeLongitude":  -73.1581406,
+        "homeCountyFIPS":  "36103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4885573",
+        "firstName":  "Brenden",
+        "lastName":  "Lach",
+        "team":  "Delaware",
+        "weight":  203,
+        "height":  73,
+        "jersey":  99,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "South Lyon",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.451377,
+        "homeLongitude":  -83.659179,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4893007",
+        "firstName":  "Thomas",
+        "lastName":  "Amankwaa",
+        "team":  "Delaware",
+        "weight":  205,
+        "height":  72,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Hillsborough",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.498516,
+        "homeLongitude":  -74.69516247480118,
+        "homeCountyFIPS":  "34035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917133",
+        "firstName":  "Noah",
+        "lastName":  "Matthews",
+        "team":  "Delaware",
+        "weight":  255,
+        "height":  77,
+        "jersey":  13,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Bridgeville",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7427231,
+        "homeLongitude":  -75.6032026,
+        "homeCountyFIPS":  "10005",
+        "recruitIds":  [
+                           "114799"
+                       ]
+    },
+    {
+        "id":  "4921265",
+        "firstName":  "Anwar",
+        "lastName":  "O\u0027Neal",
+        "team":  "Delaware",
+        "weight":  309,
+        "height":  77,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921274",
+        "firstName":  "Kion",
+        "lastName":  "Wright",
+        "team":  "Delaware",
+        "weight":  250,
+        "height":  75,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "West Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9568763,
+        "homeLongitude":  -75.1846425,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079363",
+        "firstName":  "Tyler",
+        "lastName":  "Burnham",
+        "team":  "Delaware",
+        "weight":  340,
+        "height":  78,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Long Branch",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3042778,
+        "homeLongitude":  -73.9923596,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079614",
+        "firstName":  "Riley",
+        "lastName":  "Trujillo",
+        "team":  "Delaware",
+        "weight":  215,
+        "height":  76,
+        "jersey":  2,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "St. Johns",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3027501,
+        "homeLongitude":  -80.4026589,
+        "homeCountyFIPS":  "12111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086450",
+        "firstName":  "Brandon",
+        "lastName":  "Rehmann",
+        "team":  "Delaware",
+        "weight":  190,
+        "height":  72,
+        "jersey":  1,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Blackwood",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8023363,
+        "homeLongitude":  -75.0640602,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "109347"
+                       ]
+    },
+    {
+        "id":  "5086952",
+        "firstName":  "Jo",
+        "lastName":  "Silver",
+        "team":  "Delaware",
+        "weight":  200,
+        "height":  70,
+        "jersey":  27,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Washington Township",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6625625,
+        "homeLongitude":  -74.59161235369362,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086956",
+        "firstName":  "Elijah",
+        "lastName":  "Sessoms",
+        "team":  "Delaware",
+        "weight":  250,
+        "height":  75,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Dover",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.158168,
+        "homeLongitude":  -75.5243682,
+        "homeCountyFIPS":  "10001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086958",
+        "firstName":  "Sean",
+        "lastName":  "Quick",
+        "team":  "Delaware",
+        "weight":  210,
+        "height":  73,
+        "jersey":  45,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Darien",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0787079,
+        "homeLongitude":  -73.4692873,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086960",
+        "firstName":  "Dominick",
+        "lastName":  "Brogna",
+        "team":  "Delaware",
+        "weight":  300,
+        "height":  74,
+        "jersey":  52,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Bayville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9092852,
+        "homeLongitude":  -74.1548614,
+        "homeCountyFIPS":  "34029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086961",
+        "firstName":  "Steven",
+        "lastName":  "Demboski",
+        "team":  "Delaware",
+        "weight":  305,
+        "height":  76,
+        "jersey":  61,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hillsdale",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0025975,
+        "homeLongitude":  -74.0404175,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086962",
+        "firstName":  "Jaime",
+        "lastName":  "Rosario",
+        "team":  "Delaware",
+        "weight":  285,
+        "height":  77,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Chantilly",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8941543,
+        "homeLongitude":  -77.4311513,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086965",
+        "firstName":  "Thomas",
+        "lastName":  "Chernasky",
+        "team":  "Delaware",
+        "weight":  290,
+        "height":  77,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Moscow",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3367497,
+        "homeLongitude":  -75.5185191,
+        "homeCountyFIPS":  "42069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088175",
+        "firstName":  "Marje",
+        "lastName":  "Mulumba",
+        "team":  "Delaware",
+        "weight":  215,
+        "height":  73,
+        "jersey":  32,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Beverly",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5584284,
+        "homeLongitude":  -70.8800491,
+        "homeCountyFIPS":  "25009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091831",
+        "firstName":  "Hasson",
+        "lastName":  "Manning Jr.",
+        "team":  "Delaware",
+        "weight":  186,
+        "height":  71,
+        "jersey":  3,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5140722",
+        "firstName":  "Noah",
+        "lastName":  "Rosahac",
+        "team":  "Delaware",
+        "weight":  300,
+        "height":  77,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Jim Thorpe",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8759235,
+        "homeLongitude":  -75.7324127,
+        "homeCountyFIPS":  "42025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153845",
+        "firstName":  "Zach",
+        "lastName":  "Marker",
+        "team":  "Delaware",
+        "weight":  205,
+        "height":  74,
+        "jersey":  3,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Norwalk",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4755461,
+        "homeLongitude":  -93.6788304,
+        "homeCountyFIPS":  "19181",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153846",
+        "firstName":  "Nick",
+        "lastName":  "Minicucci",
+        "team":  "Delaware",
+        "weight":  215,
+        "height":  74,
+        "jersey":  4,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Midland Park",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9893112,
+        "homeLongitude":  -74.1401008,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153850",
+        "firstName":  "James",
+        "lastName":  "Yelbert Jr.",
+        "team":  "Delaware",
+        "weight":  265,
+        "height":  77,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Wilmington",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7459468,
+        "homeLongitude":  -75.546589,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153851",
+        "firstName":  "KT",
+        "lastName":  "Seay",
+        "team":  "Delaware",
+        "weight":  190,
+        "height":  74,
+        "jersey":  7,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153852",
+        "firstName":  "Ja\u0027Carree",
+        "lastName":  "Kelly",
+        "team":  "Delaware",
+        "weight":  170,
+        "height":  68,
+        "jersey":  9,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153853",
+        "firstName":  "Anthony",
+        "lastName":  "Crenshaw Jr.",
+        "team":  "Delaware",
+        "weight":  205,
+        "height":  72,
+        "jersey":  21,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153855",
+        "firstName":  "Saeed",
+        "lastName":  "St. Fleur",
+        "team":  "Delaware",
+        "weight":  200,
+        "height":  70,
+        "jersey":  28,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Roselle",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.650392499999995,
+        "homeLongitude":  -74.26088332752404,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153856",
+        "firstName":  "Nyair",
+        "lastName":  "Domnie",
+        "team":  "Delaware",
+        "weight":  175,
+        "height":  69,
+        "jersey":  29,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Jersey City",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7281575,
+        "homeLongitude":  -74.0776417,
+        "homeCountyFIPS":  "34017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153857",
+        "firstName":  "Kshawn",
+        "lastName":  "Cox Jr.",
+        "team":  "Delaware",
+        "weight":  175,
+        "height":  70,
+        "jersey":  6,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Bridgeville",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7427231,
+        "homeLongitude":  -75.6032026,
+        "homeCountyFIPS":  "10005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153858",
+        "firstName":  "Gavin",
+        "lastName":  "Moul",
+        "team":  "Delaware",
+        "weight":  227,
+        "height":  72,
+        "jersey":  35,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Bethel Park",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3275697,
+        "homeLongitude":  -80.0394977,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153860",
+        "firstName":  "Nate",
+        "lastName":  "Spak",
+        "team":  "Delaware",
+        "weight":  200,
+        "height":  75,
+        "jersey":  23,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153863",
+        "firstName":  "Chris",
+        "lastName":  "Collot",
+        "team":  "Delaware",
+        "weight":  225,
+        "height":  74,
+        "jersey":  48,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Sicklerville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7173375,
+        "homeLongitude":  -74.9693329,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153864",
+        "firstName":  "Mekhi",
+        "lastName":  "Carmon",
+        "team":  "Delaware",
+        "weight":  200,
+        "height":  74,
+        "jersey":  56,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153865",
+        "firstName":  "Noah",
+        "lastName":  "Vitko",
+        "team":  "Delaware",
+        "weight":  230,
+        "height":  72,
+        "jersey":  57,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Dunkirk",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.712250499999996,
+        "homeLongitude":  -76.67464664776816,
+        "homeCountyFIPS":  "24009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153866",
+        "firstName":  "Anthony",
+        "lastName":  "Caccese",
+        "team":  "Delaware",
+        "weight":  305,
+        "height":  78,
+        "jersey":  62,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Reading",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.335345,
+        "homeLongitude":  -75.9279495,
+        "homeCountyFIPS":  "42011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153869",
+        "firstName":  "Dan",
+        "lastName":  "Parisi",
+        "team":  "Delaware",
+        "weight":  185,
+        "height":  71,
+        "jersey":  81,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Wyckoff",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0095417,
+        "homeLongitude":  -74.1729222,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153870",
+        "firstName":  "Donovan",
+        "lastName":  "Lewis",
+        "team":  "Delaware",
+        "weight":  185,
+        "height":  69,
+        "jersey":  87,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Westminster",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5752639,
+        "homeLongitude":  -76.9959277,
+        "homeCountyFIPS":  "24013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153871",
+        "firstName":  "Nate",
+        "lastName":  "Ray",
+        "team":  "Delaware",
+        "weight":  250,
+        "height":  74,
+        "jersey":  89,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Wilmington",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7459468,
+        "homeLongitude":  -75.546589,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153872",
+        "firstName":  "Nate",
+        "lastName":  "Reed",
+        "team":  "Delaware",
+        "weight":  188,
+        "height":  75,
+        "jersey":  91,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Manheim",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1637359,
+        "homeLongitude":  -76.3952429,
+        "homeCountyFIPS":  "42071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161800",
+        "firstName":  "Viron",
+        "lastName":  "Ellison Jr.",
+        "team":  "Delaware",
+        "weight":  195,
+        "height":  72,
+        "jersey":  23,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Lewisville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.046233,
+        "homeLongitude":  -96.994174,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "110180"
+                       ]
+    },
+    {
+        "id":  "5224762",
+        "firstName":  "Braden",
+        "lastName":  "Streeter",
+        "team":  "Delaware",
+        "weight":  207,
+        "height":  74,
+        "jersey":  16,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224763",
+        "firstName":  "Mysonne",
+        "lastName":  "Pollard",
+        "team":  "Delaware",
+        "weight":  187,
+        "height":  74,
+        "jersey":  2,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Norwalk",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1175966,
+        "homeLongitude":  -73.4078968,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224764",
+        "firstName":  "Sean",
+        "lastName":  "Wilson",
+        "team":  "Delaware",
+        "weight":  185,
+        "height":  72,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224765",
+        "firstName":  "Meikhi",
+        "lastName":  "Cuttino",
+        "team":  "Delaware",
+        "weight":  215,
+        "height":  75,
+        "jersey":  20,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Paramus",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9452911,
+        "homeLongitude":  -74.0735899,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224766",
+        "firstName":  "Greg",
+        "lastName":  "Spiller",
+        "team":  "Delaware",
+        "weight":  205,
+        "height":  70,
+        "jersey":  26,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224767",
+        "firstName":  "Alex",
+        "lastName":  "Nash-Lally",
+        "team":  "Delaware",
+        "weight":  185,
+        "height":  71,
+        "jersey":  30,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Osceola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224768",
+        "firstName":  "Trace",
+        "lastName":  "Scott III",
+        "team":  "Delaware",
+        "weight":  265,
+        "height":  76,
+        "jersey":  33,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224769",
+        "firstName":  "Daniel",
+        "lastName":  "McConomy",
+        "team":  "Delaware",
+        "weight":  175,
+        "height":  70,
+        "jersey":  34,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Middletown",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4496857,
+        "homeLongitude":  -75.7166811,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224770",
+        "firstName":  "Kingsley",
+        "lastName":  "Royal",
+        "team":  "Delaware",
+        "weight":  188,
+        "height":  71,
+        "jersey":  38,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224771",
+        "firstName":  "Austin",
+        "lastName":  "Troyer",
+        "team":  "Delaware",
+        "weight":  205,
+        "height":  75,
+        "jersey":  5,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Millington",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224772",
+        "firstName":  "Nick",
+        "lastName":  "Tyree",
+        "team":  "Delaware",
+        "weight":  176,
+        "height":  68,
+        "jersey":  6,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Chester",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3569086,
+        "homeLongitude":  -77.4421818,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224773",
+        "firstName":  "Luke",
+        "lastName":  "Brown",
+        "team":  "Delaware",
+        "weight":  180,
+        "height":  70,
+        "jersey":  43,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Marlton",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8912248,
+        "homeLongitude":  -74.9218325,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224774",
+        "firstName":  "Kaeden",
+        "lastName":  "Singleton",
+        "team":  "Delaware",
+        "weight":  240,
+        "height":  75,
+        "jersey":  44,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Lawrence",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224776",
+        "firstName":  "Carson",
+        "lastName":  "Shockley",
+        "team":  "Delaware",
+        "weight":  235,
+        "height":  74,
+        "jersey":  53,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224777",
+        "firstName":  "Colin",
+        "lastName":  "Gallagher",
+        "team":  "Delaware",
+        "weight":  220,
+        "height":  73,
+        "jersey":  58,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Middletown",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3942754,
+        "homeLongitude":  -74.117086,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224778",
+        "firstName":  "Carter",
+        "lastName":  "Sareyka",
+        "team":  "Delaware",
+        "weight":  315,
+        "height":  77,
+        "jersey":  60,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Newark",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6852191,
+        "homeLongitude":  -75.7508289,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224779",
+        "firstName":  "Wahkeem",
+        "lastName":  "Roman",
+        "team":  "Delaware",
+        "weight":  315,
+        "height":  78,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Elizabeth",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6639916,
+        "homeLongitude":  -74.2107006,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224783",
+        "firstName":  "Matthew",
+        "lastName":  "McKinley-Daniels",
+        "team":  "Delaware",
+        "weight":  185,
+        "height":  72,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224784",
+        "firstName":  "Declan",
+        "lastName":  "O\u0027Brien",
+        "team":  "Delaware",
+        "weight":  185,
+        "height":  71,
+        "jersey":  82,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Irwin",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3301738,
+        "homeLongitude":  -79.7093339,
+        "homeCountyFIPS":  "42129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224785",
+        "firstName":  "Jackson",
+        "lastName":  "Whitacre",
+        "team":  "Delaware",
+        "weight":  245,
+        "height":  75,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Oceanport",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3181663,
+        "homeLongitude":  -74.0151382,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224786",
+        "firstName":  "Logan",
+        "lastName":  "Klein",
+        "team":  "Delaware",
+        "weight":  220,
+        "height":  77,
+        "jersey":  90,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Newark",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6852191,
+        "homeLongitude":  -75.7508289,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224787",
+        "firstName":  "Skyler",
+        "lastName":  "Sholder",
+        "team":  "Delaware",
+        "weight":  185,
+        "height":  70,
+        "jersey":  92,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Voorhees",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8512162,
+        "homeLongitude":  -74.9619779,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296312",
+        "firstName":  "EJ",
+        "lastName":  "Archield Jr.",
+        "team":  "Delaware",
+        "weight":  230,
+        "height":  76,
+        "jersey":  11,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296313",
+        "firstName":  "Ty",
+        "lastName":  "Salazer",
+        "team":  "Delaware",
+        "weight":  171,
+        "height":  71,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "State College",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7944504,
+        "homeLongitude":  -77.8616386,
+        "homeCountyFIPS":  "42027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296314",
+        "firstName":  "Gevaris",
+        "lastName":  "Lassiter",
+        "team":  "Delaware",
+        "weight":  215,
+        "height":  74,
+        "jersey":  15,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296315",
+        "firstName":  "Noah",
+        "lastName":  "Jefferson",
+        "team":  "Delaware",
+        "weight":  194,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Hampton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0520315,
+        "homeLongitude":  -76.2856365,
+        "homeCountyFIPS":  "51650",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296316",
+        "firstName":  "Emmanuel",
+        "lastName":  "Doku",
+        "team":  "Delaware",
+        "weight":  195,
+        "height":  77,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Willingboro",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0278894,
+        "homeLongitude":  -74.8690542,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296317",
+        "firstName":  "Jamarion",
+        "lastName":  "Kolagbodi",
+        "team":  "Delaware",
+        "weight":  175,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+                           "108391"
+                       ]
+    },
+    {
+        "id":  "5296318",
+        "firstName":  "Jawarren",
+        "lastName":  "Corbin",
+        "team":  "Delaware",
+        "weight":  235,
+        "height":  73,
+        "jersey":  22,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Wildwood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.865264,
+        "homeLongitude":  -82.0389743,
+        "homeCountyFIPS":  "12119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296319",
+        "firstName":  "Jalen",
+        "lastName":  "Ross",
+        "team":  "Delaware",
+        "weight":  170,
+        "height":  72,
+        "jersey":  24,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296320",
+        "firstName":  "Azir",
+        "lastName":  "Lee",
+        "team":  "Delaware",
+        "weight":  175,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "107426"
+                       ]
+    },
+    {
+        "id":  "5296321",
+        "firstName":  "Jared",
+        "lastName":  "Porter",
+        "team":  "Delaware",
+        "weight":  175,
+        "height":  67,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296322",
+        "firstName":  "AJ",
+        "lastName":  "Graham",
+        "team":  "Delaware",
+        "weight":  190,
+        "height":  73,
+        "jersey":  27,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Mooresville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5848596,
+        "homeLongitude":  -80.8100724,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296324",
+        "firstName":  "Brandon",
+        "lastName":  "Gorham",
+        "team":  "Delaware",
+        "weight":  245,
+        "height":  75,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Odenton",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0897199,
+        "homeLongitude":  -76.7073534,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296325",
+        "firstName":  "Oliver",
+        "lastName":  "Redd",
+        "team":  "Delaware",
+        "weight":  170,
+        "height":  68,
+        "jersey":  35,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Reisterstown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4695489,
+        "homeLongitude":  -76.8294213,
+        "homeCountyFIPS":  "24005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296326",
+        "firstName":  "Nasir",
+        "lastName":  "Eatmon",
+        "team":  "Delaware",
+        "weight":  180,
+        "height":  72,
+        "jersey":  36,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Waldorf",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6263882,
+        "homeLongitude":  -76.9106581,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296327",
+        "firstName":  "Dillon",
+        "lastName":  "Griffith",
+        "team":  "Delaware",
+        "weight":  190,
+        "height":  72,
+        "jersey":  37,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Newark",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6852191,
+        "homeLongitude":  -75.7508289,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296328",
+        "firstName":  "Scott",
+        "lastName":  "Moore",
+        "team":  "Delaware",
+        "weight":  235,
+        "height":  77,
+        "jersey":  40,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Girard",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5111596,
+        "homeLongitude":  -94.8380215,
+        "homeCountyFIPS":  "20037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296329",
+        "firstName":  "Alex",
+        "lastName":  "Adebayo",
+        "team":  "Delaware",
+        "weight":  194,
+        "height":  73,
+        "jersey":  42,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Elkridge",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2128338,
+        "homeLongitude":  -76.7137155,
+        "homeCountyFIPS":  "24027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296330",
+        "firstName":  "Julius",
+        "lastName":  "Puryear",
+        "team":  "Delaware",
+        "weight":  220,
+        "height":  74,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Stuart",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.197983,
+        "homeLongitude":  -80.2519175,
+        "homeCountyFIPS":  "12085",
+        "recruitIds":  [
+                           "108485"
+                       ]
+    },
+    {
+        "id":  "5296331",
+        "firstName":  "Yamdry",
+        "lastName":  "Hernandez",
+        "team":  "Delaware",
+        "weight":  218,
+        "height":  75,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Atlantic City",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3642852,
+        "homeLongitude":  -74.4229351,
+        "homeCountyFIPS":  "34001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296332",
+        "firstName":  "Maddox",
+        "lastName":  "Sills",
+        "team":  "Delaware",
+        "weight":  230,
+        "height":  78,
+        "jersey":  49,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Benson",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3814368,
+        "homeLongitude":  -78.5480563,
+        "homeCountyFIPS":  "37101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296333",
+        "firstName":  "Chandler",
+        "lastName":  "Telfaire",
+        "team":  "Delaware",
+        "weight":  285,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Garner",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7112642,
+        "homeLongitude":  -78.6141709,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296334",
+        "firstName":  "Dylan",
+        "lastName":  "Stewart",
+        "team":  "Delaware",
+        "weight":  314,
+        "height":  76,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Burlington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.02756,
+        "homeLongitude":  -84.7241133,
+        "homeCountyFIPS":  "21015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296335",
+        "firstName":  "Patrick",
+        "lastName":  "Methlie",
+        "team":  "Delaware",
+        "weight":  305,
+        "height":  75,
+        "jersey":  59,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Avondale",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.824277699999996,
+        "homeLongitude":  -75.78214857932903,
+        "homeCountyFIPS":  "42029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296336",
+        "firstName":  "Bodie",
+        "lastName":  "Frederick",
+        "team":  "Delaware",
+        "weight":  275,
+        "height":  74,
+        "jersey":  66,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Bethany Beach",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296338",
+        "firstName":  "Bentley",
+        "lastName":  "Allen II",
+        "team":  "Delaware",
+        "weight":  325,
+        "height":  77,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bowie",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9429659,
+        "homeLongitude":  -76.731234,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296341",
+        "firstName":  "Calvin",
+        "lastName":  "Thomas",
+        "team":  "Delaware",
+        "weight":  205,
+        "height":  74,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296342",
+        "firstName":  "Ashton",
+        "lastName":  "Navarrete",
+        "team":  "Delaware",
+        "weight":  180,
+        "height":  69,
+        "jersey":  84,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Hawthorne",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296343",
+        "firstName":  "Jaxson",
+        "lastName":  "Bowman",
+        "team":  "Delaware",
+        "weight":  250,
+        "height":  77,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cherry Hill",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9348351,
+        "homeLongitude":  -75.0307264,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296344",
+        "firstName":  "Micah",
+        "lastName":  "Pryor",
+        "team":  "Delaware",
+        "weight":  250,
+        "height":  75,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Stone Mountain",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8080924,
+        "homeLongitude":  -84.1706273,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+
+                       ]
+    }
+]

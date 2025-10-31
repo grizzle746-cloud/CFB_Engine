@@ -1,0 +1,2082 @@
+﻿[
+    {
+        "id":  "4600980",
+        "firstName":  "Mattheus",
+        "lastName":  "Carroll",
+        "team":  "Kent State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  17,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4613093",
+        "firstName":  "Terrell",
+        "lastName":  "Miller",
+        "team":  "Kent State",
+        "weight":  175,
+        "height":  71,
+        "jersey":  18,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Fairburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5670562,
+        "homeLongitude":  -84.5810418,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683316",
+        "firstName":  "Kevin",
+        "lastName":  "Toth",
+        "team":  "Kent State",
+        "weight":  288,
+        "height":  78,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hudson",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.240056,
+        "homeLongitude":  -81.440667,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684140",
+        "firstName":  "Matt",
+        "lastName":  "Pajuste",
+        "team":  "Kent State",
+        "weight":  310,
+        "height":  76,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "117923"
+                       ]
+    },
+    {
+        "id":  "4684638",
+        "firstName":  "Ali",
+        "lastName":  "Fisher",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  19,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Belleville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2048414,
+        "homeLongitude":  -83.4852106,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+                           "117610"
+                       ]
+    },
+    {
+        "id":  "4685693",
+        "firstName":  "Devin",
+        "lastName":  "Kargman",
+        "team":  "Kent State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "114397"
+                       ]
+    },
+    {
+        "id":  "4687483",
+        "firstName":  "Antoine",
+        "lastName":  "Campbell Jr.",
+        "team":  "Kent State",
+        "weight":  250,
+        "height":  75,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Copley",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0989439,
+        "homeLongitude":  -81.6445685,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690159",
+        "firstName":  "Sebastian",
+        "lastName":  "Brown",
+        "team":  "Kent State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  85,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696124",
+        "firstName":  "Semaj",
+        "lastName":  "Cross",
+        "team":  "Kent State",
+        "weight":  217,
+        "height":  73,
+        "jersey":  2,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710001",
+        "firstName":  "CJ",
+        "lastName":  "Montes",
+        "team":  "Kent State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "117454"
+                       ]
+    },
+    {
+        "id":  "4832849",
+        "firstName":  "Gavin",
+        "lastName":  "Garcia",
+        "team":  "Kent State",
+        "weight":  192,
+        "height":  67,
+        "jersey":  5,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Catawissa",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9548267,
+        "homeLongitude":  -76.4609868,
+        "homeCountyFIPS":  "42037",
+        "recruitIds":  [
+                           "115403"
+                       ]
+    },
+    {
+        "id":  "4869964",
+        "firstName":  "Garrett",
+        "lastName":  "Masterson",
+        "team":  "Kent State",
+        "weight":  315,
+        "height":  78,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lapeer",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0514161,
+        "homeLongitude":  -83.3188341,
+        "homeCountyFIPS":  "26087",
+        "recruitIds":  [
+                           "115562"
+                       ]
+    },
+    {
+        "id":  "4875385",
+        "firstName":  "Jordan",
+        "lastName":  "Nubin",
+        "team":  "Kent State",
+        "weight":  215,
+        "height":  71,
+        "jersey":  27,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Saint Charles",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7946252,
+        "homeLongitude":  -90.519829,
+        "homeCountyFIPS":  "29183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875741",
+        "firstName":  "Gus",
+        "lastName":  "Goodell",
+        "team":  "Kent State",
+        "weight":  210,
+        "height":  73,
+        "jersey":  41,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Stafford",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4222681,
+        "homeLongitude":  -77.4084067,
+        "homeCountyFIPS":  "51179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877642",
+        "firstName":  "Tyler",
+        "lastName":  "Bivens",
+        "team":  "Kent State",
+        "weight":  175,
+        "height":  71,
+        "jersey":  14,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Ann Arbor",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2681569,
+        "homeLongitude":  -83.7312291,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+                           "115364"
+                       ]
+    },
+    {
+        "id":  "4878142",
+        "firstName":  "Mason",
+        "lastName":  "Woods",
+        "team":  "Kent State",
+        "weight":  215,
+        "height":  71,
+        "jersey":  0,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Woodbridge",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6581723,
+        "homeLongitude":  -77.2497049,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+                           "118027"
+                       ]
+    },
+    {
+        "id":  "4878199",
+        "firstName":  "Amon",
+        "lastName":  "Williams",
+        "team":  "Kent State",
+        "weight":  275,
+        "height":  73,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Warwick",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.256483,
+        "homeLongitude":  -74.3598755,
+        "homeCountyFIPS":  "36071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890065",
+        "firstName":  "Mason",
+        "lastName":  "Maddox",
+        "team":  "Kent State",
+        "weight":  275,
+        "height":  73,
+        "jersey":  6,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912198",
+        "firstName":  "Canaan",
+        "lastName":  "Williams",
+        "team":  "Kent State",
+        "weight":  205,
+        "height":  72,
+        "jersey":  10,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Waldorf",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6263882,
+        "homeLongitude":  -76.9106581,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912559",
+        "firstName":  "Mohammed",
+        "lastName":  "Hazime",
+        "team":  "Kent State",
+        "weight":  250,
+        "height":  75,
+        "jersey":  88,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Dearborn",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3222599,
+        "homeLongitude":  -83.1763145,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "115585"
+                       ]
+    },
+    {
+        "id":  "4912560",
+        "firstName":  "Dustyn",
+        "lastName":  "Morell",
+        "team":  "Kent State",
+        "weight":  280,
+        "height":  76,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lapeer",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0514161,
+        "homeLongitude":  -83.3188341,
+        "homeCountyFIPS":  "26087",
+        "recruitIds":  [
+                           "115639"
+                       ]
+    },
+    {
+        "id":  "4917266",
+        "firstName":  "Charlie",
+        "lastName":  "Durkin",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  61,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Ohio",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917286",
+        "firstName":  "Will",
+        "lastName":  "Hryszko",
+        "team":  "Kent State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  47,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Strongsville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3144733,
+        "homeLongitude":  -81.83511,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4940237",
+        "firstName":  "Jamond",
+        "lastName":  "Mathis",
+        "team":  "Kent State",
+        "weight":  245,
+        "height":  75,
+        "jersey":  4,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Saint Charles",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7946252,
+        "homeLongitude":  -90.519829,
+        "homeCountyFIPS":  "29183",
+        "recruitIds":  [
+                           "113214"
+                       ]
+    },
+    {
+        "id":  "5027432",
+        "firstName":  "Ardell",
+        "lastName":  "Banks",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  75,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077283",
+        "firstName":  "Joel",
+        "lastName":  "Boamah",
+        "team":  "Kent State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  12,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "113312"
+                       ]
+    },
+    {
+        "id":  "5078404",
+        "firstName":  "Marques",
+        "lastName":  "Hicks",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  68,
+        "jersey":  20,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Cherry Hill",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9348351,
+        "homeLongitude":  -75.0307264,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082040",
+        "firstName":  "Ashton",
+        "lastName":  "Rivera",
+        "team":  "Kent State",
+        "weight":  310,
+        "height":  74,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Cape Coral",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.6059432,
+        "homeLongitude":  -81.9806771,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082292",
+        "firstName":  "A\u0027tiq",
+        "lastName":  "Muhammad",
+        "team":  "Kent State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  1,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Rockford",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2713945,
+        "homeLongitude":  -89.093966,
+        "homeCountyFIPS":  "17201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083407",
+        "firstName":  "Hunter",
+        "lastName":  "Hopperton",
+        "team":  "Kent State",
+        "weight":  250,
+        "height":  74,
+        "jersey":  18,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Streetsboro",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.239223,
+        "homeLongitude":  -81.345941,
+        "homeCountyFIPS":  "39133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083788",
+        "firstName":  "Jamarcus",
+        "lastName":  "Hill",
+        "team":  "Kent State",
+        "weight":  297,
+        "height":  77,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Jefferson",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1170537,
+        "homeLongitude":  -83.5723876,
+        "homeCountyFIPS":  "13157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083983",
+        "firstName":  "Jelani",
+        "lastName":  "Davis",
+        "team":  "Kent State",
+        "weight":  285,
+        "height":  74,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085561",
+        "firstName":  "Hudson",
+        "lastName":  "Chasko",
+        "team":  "Kent State",
+        "weight":  300,
+        "height":  77,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Encino",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1591324,
+        "homeLongitude":  -118.5016166,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085666",
+        "firstName":  "Christian",
+        "lastName":  "Berry",
+        "team":  "Kent State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  11,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Montpelier",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8212538,
+        "homeLongitude":  -77.6844345,
+        "homeCountyFIPS":  "51085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086981",
+        "firstName":  "Angelo",
+        "lastName":  "Stockstill",
+        "team":  "Kent State",
+        "weight":  175,
+        "height":  75,
+        "jersey":  7,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "113374"
+                       ]
+    },
+    {
+        "id":  "5088113",
+        "firstName":  "DeWayne",
+        "lastName":  "Gissendanner",
+        "team":  "Kent State",
+        "weight":  172,
+        "height":  70,
+        "jersey":  20,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088143",
+        "firstName":  "Terik",
+        "lastName":  "Mulder",
+        "team":  "Kent State",
+        "weight":  245,
+        "height":  77,
+        "jersey":  89,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5109663",
+        "firstName":  "Dash",
+        "lastName":  "Dorsey",
+        "team":  "Kent State",
+        "weight":  175,
+        "height":  70,
+        "jersey":  81,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Naperville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7728699,
+        "homeLongitude":  -88.1479278,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "113161"
+                       ]
+    },
+    {
+        "id":  "5119841",
+        "firstName":  "Dru",
+        "lastName":  "DeShields",
+        "team":  "Kent State",
+        "weight":  185,
+        "height":  74,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Beloit",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9231141,
+        "homeLongitude":  -80.9937025,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+                           "113195"
+                       ]
+    },
+    {
+        "id":  "5122047",
+        "firstName":  "Jared",
+        "lastName":  "Kelley",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  69,
+        "jersey":  86,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "North Olmsted",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4156025,
+        "homeLongitude":  -81.9234726,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125525",
+        "firstName":  "Jahzae",
+        "lastName":  "Kimbrough",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  84,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Roanoke",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.270973,
+        "homeLongitude":  -79.9414313,
+        "homeCountyFIPS":  "51770",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125747",
+        "firstName":  "Tevin",
+        "lastName":  "Tucker",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  13,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Kannapolis",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4874708,
+        "homeLongitude":  -80.621438,
+        "homeCountyFIPS":  "37025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141625",
+        "firstName":  "Deante",
+        "lastName":  "Ruffin",
+        "team":  "Kent State",
+        "weight":  215,
+        "height":  74,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "107832"
+                       ]
+    },
+    {
+        "id":  "5141694",
+        "firstName":  "Maurice",
+        "lastName":  "Stephens",
+        "team":  "Kent State",
+        "weight":  177,
+        "height":  73,
+        "jersey":  23,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+                           "107581"
+                       ]
+    },
+    {
+        "id":  "5142743",
+        "firstName":  "Dakota",
+        "lastName":  "Taylor",
+        "team":  "Kent State",
+        "weight":  215,
+        "height":  76,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "110465"
+                       ]
+    },
+    {
+        "id":  "5146972",
+        "firstName":  "Ayden",
+        "lastName":  "Harris",
+        "team":  "Kent State",
+        "weight":  195,
+        "height":  68,
+        "jersey":  33,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Exton",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0289955,
+        "homeLongitude":  -75.6207651,
+        "homeCountyFIPS":  "42029",
+        "recruitIds":  [
+                           "111007"
+                       ]
+    },
+    {
+        "id":  "5146977",
+        "firstName":  "Jaire",
+        "lastName":  "Rawlison",
+        "team":  "Kent State",
+        "weight":  182,
+        "height":  69,
+        "jersey":  22,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "York",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.962398,
+        "homeLongitude":  -76.727392,
+        "homeCountyFIPS":  "42133",
+        "recruitIds":  [
+                           "110615"
+                       ]
+    },
+    {
+        "id":  "5147050",
+        "firstName":  "Josue",
+        "lastName":  "Cordoba",
+        "team":  "Kent State",
+        "weight":  280,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Plainfield",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6337136,
+        "homeLongitude":  -74.4073737,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+                           "110959"
+                       ]
+    },
+    {
+        "id":  "5147053",
+        "firstName":  "Wayne",
+        "lastName":  "Harris",
+        "team":  "Kent State",
+        "weight":  165,
+        "height":  69,
+        "jersey":  6,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Huntington",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4192496,
+        "homeLongitude":  -82.445154,
+        "homeCountyFIPS":  "54011",
+        "recruitIds":  [
+                           "111082"
+                       ]
+    },
+    {
+        "id":  "5148359",
+        "firstName":  "Nylan",
+        "lastName":  "Brown",
+        "team":  "Kent State",
+        "weight":  235,
+        "height":  71,
+        "jersey":  8,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "110665"
+                       ]
+    },
+    {
+        "id":  "5150447",
+        "firstName":  "Jackson",
+        "lastName":  "Locke",
+        "team":  "Kent State",
+        "weight":  175,
+        "height":  72,
+        "jersey":  29,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Granville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0681192,
+        "homeLongitude":  -82.5196037,
+        "homeCountyFIPS":  "39089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150825",
+        "firstName":  "Donovan",
+        "lastName":  "Delaney Jr.",
+        "team":  "Kent State",
+        "weight":  201,
+        "height":  70,
+        "jersey":  25,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Middletown",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4496857,
+        "homeLongitude":  -75.7166811,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151675",
+        "firstName":  "CJ",
+        "lastName":  "Young",
+        "team":  "Kent State",
+        "weight":  185,
+        "height":  71,
+        "jersey":  3,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Strongsville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3144733,
+        "homeLongitude":  -81.83511,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151679",
+        "firstName":  "Sayed",
+        "lastName":  "Abuhamdeh",
+        "team":  "Kent State",
+        "weight":  225,
+        "height":  72,
+        "jersey":  15,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "North Royalton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3136644,
+        "homeLongitude":  -81.7245739,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151681",
+        "firstName":  "Bryce",
+        "lastName":  "Faulk",
+        "team":  "Kent State",
+        "weight":  240,
+        "height":  73,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Mason",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3600586,
+        "homeLongitude":  -84.309939,
+        "homeCountyFIPS":  "39165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151685",
+        "firstName":  "Cecil",
+        "lastName":  "Wilson",
+        "team":  "Kent State",
+        "weight":  300,
+        "height":  76,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Lakeville",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.650051,
+        "homeLongitude":  -93.2432791,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154316",
+        "firstName":  "Thomas",
+        "lastName":  "Aden",
+        "team":  "Kent State",
+        "weight":  280,
+        "height":  73,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lakewood",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4819932,
+        "homeLongitude":  -81.7981908,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164329",
+        "firstName":  "TaRyan",
+        "lastName":  "Martin",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  68,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "East St. Louis",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6244952,
+        "homeLongitude":  -90.1509429,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+                           "107463"
+                       ]
+    },
+    {
+        "id":  "5165755",
+        "firstName":  "DJ",
+        "lastName":  "Barnes",
+        "team":  "Kent State",
+        "weight":  160,
+        "height":  70,
+        "jersey":  19,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Tallahassee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4380832,
+        "homeLongitude":  -84.2809332,
+        "homeCountyFIPS":  "12073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5189754",
+        "firstName":  "Brodyn",
+        "lastName":  "Bishop",
+        "team":  "Kent State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  28,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Carroll",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7989528,
+        "homeLongitude":  -82.7010016,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+                           "111224"
+                       ]
+    },
+    {
+        "id":  "5193272",
+        "firstName":  "Rico",
+        "lastName":  "Steele",
+        "team":  "Kent State",
+        "weight":  305,
+        "height":  76,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193274",
+        "firstName":  "Cade",
+        "lastName":  "Wolford",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Jackson",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0520169,
+        "homeLongitude":  -82.6365537,
+        "homeCountyFIPS":  "39079",
+        "recruitIds":  [
+                           "111146"
+                       ]
+    },
+    {
+        "id":  "5193532",
+        "firstName":  "Martell",
+        "lastName":  "Buchanan",
+        "team":  "Kent State",
+        "weight":  175,
+        "height":  73,
+        "jersey":  25,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Stilwell",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7691755,
+        "homeLongitude":  -94.6563454,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194677",
+        "firstName":  "Garrett",
+        "lastName":  "Dial",
+        "team":  "Kent State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Littleton",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.613321,
+        "homeLongitude":  -105.0166498,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194691",
+        "firstName":  "Tommy",
+        "lastName":  "Newcomb",
+        "team":  "Kent State",
+        "weight":  205,
+        "height":  71,
+        "jersey":  49,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Lagrange",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6417165,
+        "homeLongitude":  -85.4166502,
+        "homeCountyFIPS":  "18087",
+        "recruitIds":  [
+                           "111214"
+                       ]
+    },
+    {
+        "id":  "5198283",
+        "firstName":  "Jett",
+        "lastName":  "Hilding",
+        "team":  "Kent State",
+        "weight":  180,
+        "height":  74,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211188",
+        "firstName":  "Zy\u0027aire",
+        "lastName":  "Fletcher",
+        "team":  "Kent State",
+        "weight":  214,
+        "height":  76,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Springfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9242266,
+        "homeLongitude":  -83.8088172,
+        "homeCountyFIPS":  "39023",
+        "recruitIds":  [
+                           "108342"
+                       ]
+    },
+    {
+        "id":  "5211905",
+        "firstName":  "Joel",
+        "lastName":  "Cordoba",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  21,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Plainfield",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6337136,
+        "homeLongitude":  -74.4073737,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+                           "108085"
+                       ]
+    },
+    {
+        "id":  "5212938",
+        "firstName":  "Teaunn",
+        "lastName":  "Hunter",
+        "team":  "Kent State",
+        "weight":  172,
+        "height":  71,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Huber Heights",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.85902405,
+        "homeLongitude":  -84.11136295364687,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "108190"
+                       ]
+    },
+    {
+        "id":  "5215184",
+        "firstName":  "Rafael",
+        "lastName":  "Terrero Jr.",
+        "team":  "Kent State",
+        "weight":  211,
+        "height":  75,
+        "jersey":  34,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Emmaus",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5395421,
+        "homeLongitude":  -75.4968502,
+        "homeCountyFIPS":  "42077",
+        "recruitIds":  [
+                           "108308"
+                       ]
+    },
+    {
+        "id":  "5215186",
+        "firstName":  "BuddyRow",
+        "lastName":  "Garrer",
+        "team":  "Kent State",
+        "weight":  165,
+        "height":  69,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Evans",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5143065,
+        "homeLongitude":  -82.1387819734912,
+        "homeCountyFIPS":  "13073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215187",
+        "firstName":  "Trey",
+        "lastName":  "Rubinstein",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Napoleon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3922726,
+        "homeLongitude":  -84.1252243,
+        "homeCountyFIPS":  "39069",
+        "recruitIds":  [
+                           "108269"
+                       ]
+    },
+    {
+        "id":  "5215189",
+        "firstName":  "Anthony",
+        "lastName":  "Jeffery",
+        "team":  "Kent State",
+        "weight":  190,
+        "height":  68,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Thomson",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4707348,
+        "homeLongitude":  -82.5045956,
+        "homeCountyFIPS":  "13189",
+        "recruitIds":  [
+                           "108412"
+                       ]
+    },
+    {
+        "id":  "5222385",
+        "firstName":  "Nathan",
+        "lastName":  "Tager",
+        "team":  "Kent State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  91,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Chardon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.582466,
+        "homeLongitude":  -81.20334,
+        "homeCountyFIPS":  "39055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222386",
+        "firstName":  "Jay Jay",
+        "lastName":  "Etheridge",
+        "team":  "Kent State",
+        "weight":  160,
+        "height":  70,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "110126"
+                       ]
+    },
+    {
+        "id":  "5222389",
+        "firstName":  "Antonio",
+        "lastName":  "Bottiggi",
+        "team":  "Kent State",
+        "weight":  245,
+        "height":  74,
+        "jersey":  44,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Painesville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7244885,
+        "homeLongitude":  -81.245657,
+        "homeCountyFIPS":  "39085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222390",
+        "firstName":  "Aiden",
+        "lastName":  "Burgess",
+        "team":  "Kent State",
+        "weight":  305,
+        "height":  72,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Hanover",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1928853,
+        "homeLongitude":  -76.7241371,
+        "homeCountyFIPS":  "24027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222391",
+        "firstName":  "Jaxon",
+        "lastName":  "Dunn",
+        "team":  "Kent State",
+        "weight":  295,
+        "height":  77,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Brunswick",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2456819,
+        "homeLongitude":  -81.8275398,
+        "homeCountyFIPS":  "39103",
+        "recruitIds":  [
+                           "111194"
+                       ]
+    },
+    {
+        "id":  "5222392",
+        "firstName":  "Joseph",
+        "lastName":  "Federer",
+        "team":  "Kent State",
+        "weight":  185,
+        "height":  71,
+        "jersey":  35,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Ballwin",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5936028,
+        "homeLongitude":  -90.5385549,
+        "homeCountyFIPS":  "29189",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222394",
+        "firstName":  "Dashawn",
+        "lastName":  "Martin",
+        "team":  "Kent State",
+        "weight":  170,
+        "height":  72,
+        "jersey":  1,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Springfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9242266,
+        "homeLongitude":  -83.8088172,
+        "homeCountyFIPS":  "39023",
+        "recruitIds":  [
+                           "110750"
+                       ]
+    },
+    {
+        "id":  "5222396",
+        "firstName":  "Clinton",
+        "lastName":  "Robinson",
+        "team":  "Kent State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  38,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "110025"
+                       ]
+    },
+    {
+        "id":  "5222397",
+        "firstName":  "Jaihien",
+        "lastName":  "Roy",
+        "team":  "Kent State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Centreville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0420588,
+        "homeLongitude":  -76.0674344,
+        "homeCountyFIPS":  "24035",
+        "recruitIds":  [
+                           "110887"
+                       ]
+    },
+    {
+        "id":  "5222398",
+        "firstName":  "Ruel",
+        "lastName":  "Tomlinson",
+        "team":  "Kent State",
+        "weight":  217,
+        "height":  73,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222598",
+        "firstName":  "Bryce",
+        "lastName":  "Griffin",
+        "team":  "Kent State",
+        "weight":  211,
+        "height":  74,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Yorkville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6411409,
+        "homeLongitude":  -88.4472948,
+        "homeCountyFIPS":  "06045",
+        "recruitIds":  [
+                           "108406"
+                       ]
+    },
+    {
+        "id":  "5222633",
+        "firstName":  "Nolan",
+        "lastName":  "Good",
+        "team":  "Kent State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  2,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Avon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4516512,
+        "homeLongitude":  -82.0350598,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+                           "108433"
+                       ]
+    },
+    {
+        "id":  "5243578",
+        "firstName":  "Darian",
+        "lastName":  "Blachewicz",
+        "team":  "Kent State",
+        "weight":  270,
+        "height":  74,
+        "jersey":  58,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Millville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4020593,
+        "homeLongitude":  -75.0393368,
+        "homeCountyFIPS":  "34011",
+        "recruitIds":  [
+                           "108208"
+                       ]
+    },
+    {
+        "id":  "5257035",
+        "firstName":  "Tyler",
+        "lastName":  "Meadows",
+        "team":  "Kent State",
+        "weight":  320,
+        "height":  80,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "108494"
+                       ]
+    },
+    {
+        "id":  "5258021",
+        "firstName":  "Nate",
+        "lastName":  "Cross",
+        "team":  "Kent State",
+        "weight":  295,
+        "height":  72,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258022",
+        "firstName":  "Tanner",
+        "lastName":  "Mintz",
+        "team":  "Kent State",
+        "weight":  215,
+        "height":  72,
+        "jersey":  24,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258329",
+        "firstName":  "Boston",
+        "lastName":  "Crowell",
+        "team":  "Kent State",
+        "weight":  281,
+        "height":  75,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "New Philadelphia",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4897871,
+        "homeLongitude":  -81.4456706,
+        "homeCountyFIPS":  "39157",
+        "recruitIds":  [
+                           "108696"
+                       ]
+    },
+    {
+        "id":  "5258331",
+        "firstName":  "Sean",
+        "lastName":  "Leonard",
+        "team":  "Kent State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  96,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Xenia",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6847822,
+        "homeLongitude":  -83.9296526,
+        "homeCountyFIPS":  "39057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258332",
+        "firstName":  "Garrett",
+        "lastName":  "Long",
+        "team":  "Kent State",
+        "weight":  217,
+        "height":  75,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Columbus",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2014405,
+        "homeLongitude":  -85.9213796,
+        "homeCountyFIPS":  "18005",
+        "recruitIds":  [
+                           "108671"
+                       ]
+    },
+    {
+        "id":  "5263587",
+        "firstName":  "Matthew",
+        "lastName":  "Maxey",
+        "team":  "Kent State",
+        "weight":  175,
+        "height":  70,
+        "jersey":  36,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Avon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4516512,
+        "homeLongitude":  -82.0350598,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295588",
+        "firstName":  "Tommy",
+        "lastName":  "Arnold",
+        "team":  "Kent State",
+        "weight":  237,
+        "height":  74,
+        "jersey":  45,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Wadsworth",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0256101,
+        "homeLongitude":  -81.7298519,
+        "homeCountyFIPS":  "39103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295589",
+        "firstName":  "Ezekiel",
+        "lastName":  "Castex",
+        "team":  "Kent State",
+        "weight":  165,
+        "height":  70,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295590",
+        "firstName":  "Da\u0027Realyst",
+        "lastName":  "Clark",
+        "team":  "Kent State",
+        "weight":  150,
+        "height":  70,
+        "jersey":  30,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lima",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7399785,
+        "homeLongitude":  -84.105006,
+        "homeCountyFIPS":  "39003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295591",
+        "firstName":  "Junior",
+        "lastName":  "Diallo",
+        "team":  "Kent State",
+        "weight":  310,
+        "height":  78,
+        "jersey":  68,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Sandy Springs",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9242688,
+        "homeLongitude":  -84.3785379,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295592",
+        "firstName":  "Max",
+        "lastName":  "Gembus",
+        "team":  "Kent State",
+        "weight":  275,
+        "height":  73,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295593",
+        "firstName":  "Christian",
+        "lastName":  "Jackson",
+        "team":  "Kent State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  31,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295594",
+        "firstName":  "Derrick",
+        "lastName":  "Jackson",
+        "team":  "Kent State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "108419"
+                       ]
+    },
+    {
+        "id":  "5295595",
+        "firstName":  "Holtz",
+        "lastName":  "Maine",
+        "team":  "Kent State",
+        "weight":  230,
+        "height":  77,
+        "jersey":  37,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Milford Center",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1786706,
+        "homeLongitude":  -83.4354782,
+        "homeCountyFIPS":  "39159",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295596",
+        "firstName":  "Jake",
+        "lastName":  "Stoeckel",
+        "team":  "Kent State",
+        "weight":  null,
+        "height":  null,
+        "jersey":  97,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Sydney",
+        "homeState":  "NSW",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295597",
+        "firstName":  "John",
+        "lastName":  "Winner",
+        "team":  "Kent State",
+        "weight":  220,
+        "height":  71,
+        "jersey":  56,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5308075",
+        "firstName":  "Derrick",
+        "lastName":  "Jackson Iii",
+        "team":  "Kent State",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  2025,
+        "position":  null,
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

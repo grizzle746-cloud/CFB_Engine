@@ -1,0 +1,2142 @@
+﻿[
+    {
+        "id":  "4429028",
+        "firstName":  "Chris",
+        "lastName":  "Thompson Jr.",
+        "team":  "Tulsa",
+        "weight":  240,
+        "height":  75,
+        "jersey":  6,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "118608"
+                       ]
+    },
+    {
+        "id":  "4430689",
+        "firstName":  "Dominic",
+        "lastName":  "Richardson",
+        "team":  "Tulsa",
+        "weight":  210,
+        "height":  72,
+        "jersey":  21,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Oklahoma City",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4729886,
+        "homeLongitude":  -97.5170536,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431135",
+        "firstName":  "Sean",
+        "lastName":  "Hill",
+        "team":  "Tulsa",
+        "weight":  315,
+        "height":  75,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4433900",
+        "firstName":  "Anthony",
+        "lastName":  "Romphf",
+        "team":  "Tulsa",
+        "weight":  200,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Southfield",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4733689,
+        "homeLongitude":  -83.2218731,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4565195",
+        "firstName":  "Ender",
+        "lastName":  "Aguilar",
+        "team":  "Tulsa",
+        "weight":  305,
+        "height":  77,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "119706"
+                       ]
+    },
+    {
+        "id":  "4565554",
+        "firstName":  "Nahki",
+        "lastName":  "Johnson",
+        "team":  "Tulsa",
+        "weight":  285,
+        "height":  75,
+        "jersey":  88,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4576218",
+        "firstName":  "Sevion",
+        "lastName":  "Morrison",
+        "team":  "Tulsa",
+        "weight":  215,
+        "height":  72,
+        "jersey":  28,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "118740"
+                       ]
+    },
+    {
+        "id":  "4587723",
+        "firstName":  "Keuan",
+        "lastName":  "Parker",
+        "team":  "Tulsa",
+        "weight":  180,
+        "height":  69,
+        "jersey":  5,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4594281",
+        "firstName":  "Ty",
+        "lastName":  "Cooper",
+        "team":  "Tulsa",
+        "weight":  240,
+        "height":  76,
+        "jersey":  19,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Louisville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1237377,
+        "homeLongitude":  -89.0550624,
+        "homeCountyFIPS":  "28159",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4596364",
+        "firstName":  "Byron",
+        "lastName":  "Turner Jr.",
+        "team":  "Tulsa",
+        "weight":  255,
+        "height":  76,
+        "jersey":  54,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Port Sulphur",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4804947,
+        "homeLongitude":  -89.6939531,
+        "homeCountyFIPS":  "22075",
+        "recruitIds":  [
+                           "116150"
+                       ]
+    },
+    {
+        "id":  "4605527",
+        "firstName":  "Jehlen",
+        "lastName":  "Cannady",
+        "team":  "Tulsa",
+        "weight":  195,
+        "height":  71,
+        "jersey":  2,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Macon",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8406946,
+        "homeLongitude":  -83.6324022,
+        "homeCountyFIPS":  "13021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4682654",
+        "firstName":  "Jeremiah",
+        "lastName":  "Ballard",
+        "team":  "Tulsa",
+        "weight":  215,
+        "height":  75,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "118112"
+                       ]
+    },
+    {
+        "id":  "4683139",
+        "firstName":  "Ty",
+        "lastName":  "Williams",
+        "team":  "Tulsa",
+        "weight":  200,
+        "height":  72,
+        "jersey":  22,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Muskogee",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7478769,
+        "homeLongitude":  -95.3696909,
+        "homeCountyFIPS":  "40101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4687358",
+        "firstName":  "J\u0027Dan",
+        "lastName":  "Burnett",
+        "team":  "Tulsa",
+        "weight":  250,
+        "height":  72,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694447",
+        "firstName":  "Codie",
+        "lastName":  "Hornsby",
+        "team":  "Tulsa",
+        "weight":  330,
+        "height":  75,
+        "jersey":  54,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695966",
+        "firstName":  "Seth",
+        "lastName":  "Morgan",
+        "team":  "Tulsa",
+        "weight":  185,
+        "height":  71,
+        "jersey":  11,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702729",
+        "firstName":  "Braylin",
+        "lastName":  "Presley",
+        "team":  "Tulsa",
+        "weight":  170,
+        "height":  66,
+        "jersey":  1,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "113912"
+                       ]
+    },
+    {
+        "id":  "4710673",
+        "firstName":  "Calvin",
+        "lastName":  "Johnson II",
+        "team":  "Tulsa",
+        "weight":  180,
+        "height":  71,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "French Camp",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.293181,
+        "homeLongitude":  -89.3995159,
+        "homeCountyFIPS":  "28019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4712886",
+        "firstName":  "Mekhi",
+        "lastName":  "Miller",
+        "team":  "Tulsa",
+        "weight":  200,
+        "height":  73,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Overland Park",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9742502,
+        "homeLongitude":  -94.6851702,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "114182"
+                       ]
+    },
+    {
+        "id":  "4714989",
+        "firstName":  "Hunter",
+        "lastName":  "Erb",
+        "team":  "Tulsa",
+        "weight":  330,
+        "height":  78,
+        "jersey":  60,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Newark",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113809"
+                       ]
+    },
+    {
+        "id":  "4819226",
+        "firstName":  "Brody",
+        "lastName":  "Foley",
+        "team":  "Tulsa",
+        "weight":  260,
+        "height":  78,
+        "jersey":  80,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "114045"
+                       ]
+    },
+    {
+        "id":  "4833073",
+        "firstName":  "Zion",
+        "lastName":  "Steptoe",
+        "team":  "Tulsa",
+        "weight":  195,
+        "height":  71,
+        "jersey":  7,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Little Elm",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1626194,
+        "homeLongitude":  -96.9375051,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4833593",
+        "firstName":  "William",
+        "lastName":  "Alexander",
+        "team":  "Tulsa",
+        "weight":  230,
+        "height":  73,
+        "jersey":  33,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Magnolia",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2093794,
+        "homeLongitude":  -95.7507815,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4868341",
+        "firstName":  "Champ",
+        "lastName":  "Lewis",
+        "team":  "Tulsa",
+        "weight":  185,
+        "height":  73,
+        "jersey":  1,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869727",
+        "firstName":  "Cam",
+        "lastName":  "East",
+        "team":  "Tulsa",
+        "weight":  310,
+        "height":  79,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Marrero",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8993723,
+        "homeLongitude":  -90.1003506,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+                           "114163"
+                       ]
+    },
+    {
+        "id":  "4871069",
+        "firstName":  "Micah",
+        "lastName":  "Tease",
+        "team":  "Tulsa",
+        "weight":  185,
+        "height":  72,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "111467"
+                       ]
+    },
+    {
+        "id":  "4872955",
+        "firstName":  "Carson",
+        "lastName":  "Zilmer",
+        "team":  "Tulsa",
+        "weight":  195,
+        "height":  75,
+        "jersey":  91,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Mesa",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4151117,
+        "homeLongitude":  -111.8314773,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873010",
+        "firstName":  "Joah",
+        "lastName":  "Cash",
+        "team":  "Tulsa",
+        "weight":  220,
+        "height":  74,
+        "jersey":  52,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "120661"
+                       ]
+    },
+    {
+        "id":  "4878394",
+        "firstName":  "Ajay",
+        "lastName":  "Allen",
+        "team":  "Tulsa",
+        "weight":  200,
+        "height":  71,
+        "jersey":  2,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5093109,
+        "homeLongitude":  -92.1193012,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+                           "114048"
+                       ]
+    },
+    {
+        "id":  "4880085",
+        "firstName":  "Tim",
+        "lastName":  "Hardiman",
+        "team":  "Tulsa",
+        "weight":  290,
+        "height":  71,
+        "jersey":  10,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4888129",
+        "firstName":  "NuNu",
+        "lastName":  "Campbell",
+        "team":  "Tulsa",
+        "weight":  180,
+        "height":  70,
+        "jersey":  13,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "114837"
+                       ]
+    },
+    {
+        "id":  "4900577",
+        "firstName":  "JD",
+        "lastName":  "Drew",
+        "team":  "Tulsa",
+        "weight":  170,
+        "height":  72,
+        "jersey":  3,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "115118"
+                       ]
+    },
+    {
+        "id":  "4900934",
+        "firstName":  "Stephen",
+        "lastName":  "Kittleman",
+        "team":  "Tulsa",
+        "weight":  200,
+        "height":  70,
+        "jersey":  9,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4910395",
+        "firstName":  "Tai",
+        "lastName":  "Newhouse",
+        "team":  "Tulsa",
+        "weight":  320,
+        "height":  74,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lawrence",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9719384,
+        "homeLongitude":  -95.2359496,
+        "homeCountyFIPS":  "20045",
+        "recruitIds":  [
+                           "115725"
+                       ]
+    },
+    {
+        "id":  "4918128",
+        "firstName":  "C.J.",
+        "lastName":  "Turner",
+        "team":  "Tulsa",
+        "weight":  220,
+        "height":  72,
+        "jersey":  35,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Star City",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9428794,
+        "homeLongitude":  -91.8434668,
+        "homeCountyFIPS":  "05079",
+        "recruitIds":  [
+                           "112023"
+                       ]
+    },
+    {
+        "id":  "5079744",
+        "firstName":  "Zach",
+        "lastName":  "Williams",
+        "team":  "Tulsa",
+        "weight":  200,
+        "height":  73,
+        "jersey":  18,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Tyler",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3512601,
+        "homeLongitude":  -95.3010624,
+        "homeCountyFIPS":  "48423",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081897",
+        "firstName":  "Georderrial",
+        "lastName":  "Williams",
+        "team":  "Tulsa",
+        "weight":  180,
+        "height":  70,
+        "jersey":  29,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085399",
+        "firstName":  "Aidan",
+        "lastName":  "Fedigan",
+        "team":  "Tulsa",
+        "weight":  215,
+        "height":  70,
+        "jersey":  42,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "DeLand",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.0283213,
+        "homeLongitude":  -81.3031098,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091837",
+        "firstName":  "Devin",
+        "lastName":  "Robinson",
+        "team":  "Tulsa",
+        "weight":  210,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "113263"
+                       ]
+    },
+    {
+        "id":  "5096845",
+        "firstName":  "Eli",
+        "lastName":  "Potts",
+        "team":  "Tulsa",
+        "weight":  190,
+        "height":  70,
+        "jersey":  88,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Brock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6762432,
+        "homeLongitude":  -97.9408718,
+        "homeCountyFIPS":  "48367",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096846",
+        "firstName":  "Jayce",
+        "lastName":  "Morgan",
+        "team":  "Tulsa",
+        "weight":  205,
+        "height":  69,
+        "jersey":  20,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Gainesville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6259414,
+        "homeLongitude":  -97.1333453,
+        "homeCountyFIPS":  "48097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121616",
+        "firstName":  "Grayson",
+        "lastName":  "Tempest",
+        "team":  "Tulsa",
+        "weight":  180,
+        "height":  70,
+        "jersey":  19,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125741",
+        "firstName":  "Tyler",
+        "lastName":  "Rich",
+        "team":  "Tulsa",
+        "weight":  280,
+        "height":  74,
+        "jersey":  58,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Owasso",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.2661536,
+        "homeLongitude":  -95.8549456,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125742",
+        "firstName":  "Bennett",
+        "lastName":  "Ringleb",
+        "team":  "Tulsa",
+        "weight":  280,
+        "height":  76,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146727",
+        "firstName":  "Josh",
+        "lastName":  "Smith",
+        "team":  "Tulsa",
+        "weight":  225,
+        "height":  76,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Heartland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146745",
+        "firstName":  "Jacob",
+        "lastName":  "Emmers",
+        "team":  "Tulsa",
+        "weight":  205,
+        "height":  72,
+        "jersey":  6,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146761",
+        "firstName":  "Jewlyen",
+        "lastName":  "Roberts",
+        "team":  "Tulsa",
+        "weight":  255,
+        "height":  77,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "110115"
+                       ]
+    },
+    {
+        "id":  "5146941",
+        "firstName":  "Mason",
+        "lastName":  "Fleming",
+        "team":  "Tulsa",
+        "weight":  275,
+        "height":  74,
+        "jersey":  44,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Manvel",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4664706,
+        "homeLongitude":  -95.355714,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "110221"
+                       ]
+    },
+    {
+        "id":  "5147143",
+        "firstName":  "Aquavious",
+        "lastName":  "Dunbar",
+        "team":  "Tulsa",
+        "weight":  240,
+        "height":  73,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lake Village",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3287279,
+        "homeLongitude":  -91.2817806,
+        "homeCountyFIPS":  "05017",
+        "recruitIds":  [
+                           "110103"
+                       ]
+    },
+    {
+        "id":  "5147932",
+        "firstName":  "Will",
+        "lastName":  "Upshaw",
+        "team":  "Tulsa",
+        "weight":  245,
+        "height":  75,
+        "jersey":  41,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Flower Mound",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0283854,
+        "homeLongitude":  -97.0867203,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "110481"
+                       ]
+    },
+    {
+        "id":  "5150130",
+        "firstName":  "Dax",
+        "lastName":  "Collins",
+        "team":  "Tulsa",
+        "weight":  205,
+        "height":  72,
+        "jersey":  9,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Poteau",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0537094,
+        "homeLongitude":  -94.6235579,
+        "homeCountyFIPS":  "40079",
+        "recruitIds":  [
+                           "110436"
+                       ]
+    },
+    {
+        "id":  "5151009",
+        "firstName":  "Simon",
+        "lastName":  "Wilson",
+        "team":  "Tulsa",
+        "weight":  310,
+        "height":  73,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "East Moline",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183387"
+                       ]
+    },
+    {
+        "id":  "5151618",
+        "firstName":  "Kirk",
+        "lastName":  "Francis",
+        "team":  "Tulsa",
+        "weight":  200,
+        "height":  73,
+        "jersey":  11,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151621",
+        "firstName":  "Michael",
+        "lastName":  "Slaba",
+        "team":  "Tulsa",
+        "weight":  195,
+        "height":  71,
+        "jersey":  18,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Rogers",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3320197,
+        "homeLongitude":  -94.1185366,
+        "homeCountyFIPS":  "05007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151622",
+        "firstName":  "Zane",
+        "lastName":  "Woodham",
+        "team":  "Tulsa",
+        "weight":  190,
+        "height":  72,
+        "jersey":  27,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151623",
+        "firstName":  "Angus",
+        "lastName":  "Davies",
+        "team":  "Tulsa",
+        "weight":  205,
+        "height":  73,
+        "jersey":  29,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Torquay",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151627",
+        "firstName":  "Elijah",
+        "lastName":  "Wilson",
+        "team":  "Tulsa",
+        "weight":  240,
+        "height":  72,
+        "jersey":  34,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Duncanville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6518004,
+        "homeLongitude":  -96.9083366,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "113237"
+                       ]
+    },
+    {
+        "id":  "5151634",
+        "firstName":  "Will",
+        "lastName":  "Morris",
+        "team":  "Tulsa",
+        "weight":  295,
+        "height":  75,
+        "jersey":  66,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Edmond",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6571367,
+        "homeLongitude":  -97.4649038,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151635",
+        "firstName":  "Cole",
+        "lastName":  "Greene",
+        "team":  "Tulsa",
+        "weight":  180,
+        "height":  68,
+        "jersey":  85,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Edmond",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6571367,
+        "homeLongitude":  -97.4649038,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152863",
+        "firstName":  "JaQuan",
+        "lastName":  "Adams",
+        "team":  "Tulsa",
+        "weight":  300,
+        "height":  76,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153286",
+        "firstName":  "Landen",
+        "lastName":  "Lucas",
+        "team":  "Tulsa",
+        "weight":  235,
+        "height":  74,
+        "jersey":  23,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Modesto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6390972,
+        "homeLongitude":  -120.9968782,
+        "homeCountyFIPS":  "06099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153340",
+        "firstName":  "Ray",
+        "lastName":  "Coney",
+        "team":  "Tulsa",
+        "weight":  240,
+        "height":  74,
+        "jersey":  0,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fairfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3458953,
+        "homeLongitude":  -84.5605031,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+                           "113311"
+                       ]
+    },
+    {
+        "id":  "5155505",
+        "firstName":  "Ashton",
+        "lastName":  "Williams",
+        "team":  "Tulsa",
+        "weight":  205,
+        "height":  72,
+        "jersey":  15,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Trophy Club",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.00367,
+        "homeLongitude":  -97.20303354151261,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "110280"
+                       ]
+    },
+    {
+        "id":  "5155723",
+        "firstName":  "Dallen",
+        "lastName":  "Ponder",
+        "team":  "Tulsa",
+        "weight":  175,
+        "height":  69,
+        "jersey":  24,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+                           "110947"
+                       ]
+    },
+    {
+        "id":  "5157057",
+        "firstName":  "Jaxon",
+        "lastName":  "Lee",
+        "team":  "Tulsa",
+        "weight":  230,
+        "height":  75,
+        "jersey":  42,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "109805"
+                       ]
+    },
+    {
+        "id":  "5157259",
+        "firstName":  "Elijah",
+        "lastName":  "Green",
+        "team":  "Tulsa",
+        "weight":  195,
+        "height":  74,
+        "jersey":  7,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Midwest City",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4495097,
+        "homeLongitude":  -97.3967025,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159362",
+        "firstName":  "Zion",
+        "lastName":  "Booker",
+        "team":  "Tulsa",
+        "weight":  185,
+        "height":  70,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5183808",
+        "firstName":  "Dedaunte",
+        "lastName":  "Scott",
+        "team":  "Tulsa",
+        "weight":  185,
+        "height":  72,
+        "jersey":  12,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Kennedale",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.646801,
+        "homeLongitude":  -97.2258465,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193050",
+        "firstName":  "Alex",
+        "lastName":  "Green",
+        "team":  "Tulsa",
+        "weight":  200,
+        "height":  72,
+        "jersey":  4,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hutto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5427638,
+        "homeLongitude":  -97.5468898,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193111",
+        "firstName":  "Brody",
+        "lastName":  "Duffel",
+        "team":  "Tulsa",
+        "weight":  290,
+        "height":  77,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Bixby",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9420431,
+        "homeLongitude":  -95.8833235,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "110567"
+                       ]
+    },
+    {
+        "id":  "5193225",
+        "firstName":  "Maruio",
+        "lastName":  "White Jr.",
+        "team":  "Tulsa",
+        "weight":  230,
+        "height":  75,
+        "jersey":  30,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "110786"
+                       ]
+    },
+    {
+        "id":  "5193721",
+        "firstName":  "Colten",
+        "lastName":  "Christian",
+        "team":  "Tulsa",
+        "weight":  290,
+        "height":  76,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Collinsville",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3661205,
+        "homeLongitude":  -95.8398108,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "110819"
+                       ]
+    },
+    {
+        "id":  "5207611",
+        "firstName":  "Javion",
+        "lastName":  "Antai",
+        "team":  "Tulsa",
+        "weight":  290,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "107722"
+                       ]
+    },
+    {
+        "id":  "5216786",
+        "firstName":  "Ian",
+        "lastName":  "Mayes",
+        "team":  "Tulsa",
+        "weight":  285,
+        "height":  75,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Grand Prairie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.657368000000005,
+        "homeLongitude":  -97.02846624175038,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "107931"
+                       ]
+    },
+    {
+        "id":  "5217701",
+        "firstName":  "Jackson",
+        "lastName":  "Shockley",
+        "team":  "Tulsa",
+        "weight":  225,
+        "height":  75,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Lantana",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.094027600000004,
+        "homeLongitude":  -97.12449696030463,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "108524"
+                       ]
+    },
+    {
+        "id":  "5217753",
+        "firstName":  "Shane",
+        "lastName":  "Walker",
+        "team":  "Tulsa",
+        "weight":  175,
+        "height":  69,
+        "jersey":  12,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "108555"
+                       ]
+    },
+    {
+        "id":  "5218766",
+        "firstName":  "Evan",
+        "lastName":  "McClure",
+        "team":  "Tulsa",
+        "weight":  285,
+        "height":  76,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bixby",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9420431,
+        "homeLongitude":  -95.8833235,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219777",
+        "firstName":  "Issac",
+        "lastName":  "Covington",
+        "team":  "Tulsa",
+        "weight":  215,
+        "height":  71,
+        "jersey":  8,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219779",
+        "firstName":  "Buddha",
+        "lastName":  "Garrett",
+        "team":  "Tulsa",
+        "weight":  210,
+        "height":  71,
+        "jersey":  24,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Longview",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5007031,
+        "homeLongitude":  -94.74049,
+        "homeCountyFIPS":  "48183",
+        "recruitIds":  [
+                           "110533"
+                       ]
+    },
+    {
+        "id":  "5219780",
+        "firstName":  "Parker",
+        "lastName":  "Stone",
+        "team":  "Tulsa",
+        "weight":  210,
+        "height":  76,
+        "jersey":  34,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Grain Valley",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219781",
+        "firstName":  "Stockton",
+        "lastName":  "Ryan",
+        "team":  "Tulsa",
+        "weight":  220,
+        "height":  74,
+        "jersey":  38,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Owasso",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.2661536,
+        "homeLongitude":  -95.8549456,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219783",
+        "firstName":  "Henry",
+        "lastName":  "Simon",
+        "team":  "Tulsa",
+        "weight":  205,
+        "height":  75,
+        "jersey":  44,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219786",
+        "firstName":  "Marshall",
+        "lastName":  "Hefner",
+        "team":  "Tulsa",
+        "weight":  215,
+        "height":  74,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Owasso",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.2661536,
+        "homeLongitude":  -95.8549456,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219787",
+        "firstName":  "Caleb",
+        "lastName":  "Bowers",
+        "team":  "Tulsa",
+        "weight":  225,
+        "height":  75,
+        "jersey":  53,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219789",
+        "firstName":  "Josh",
+        "lastName":  "Love",
+        "team":  "Tulsa",
+        "weight":  290,
+        "height":  74,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Parker",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5184514,
+        "homeLongitude":  -104.7612638,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219790",
+        "firstName":  "Joe",
+        "lastName":  "Hjelle",
+        "team":  "Tulsa",
+        "weight":  300,
+        "height":  75,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Decorah",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.3033056,
+        "homeLongitude":  -91.7857092,
+        "homeCountyFIPS":  "19191",
+        "recruitIds":  [
+                           "183177"
+                       ]
+    },
+    {
+        "id":  "5219794",
+        "firstName":  "Evan",
+        "lastName":  "Guenthner",
+        "team":  "Tulsa",
+        "weight":  170,
+        "height":  70,
+        "jersey":  95,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Noblesville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0455918,
+        "homeLongitude":  -86.0085955,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222554",
+        "firstName":  "RJ",
+        "lastName":  "McIntosh",
+        "team":  "Tulsa",
+        "weight":  190,
+        "height":  72,
+        "jersey":  20,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Lucas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0842854,
+        "homeLongitude":  -96.5766577,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "108554"
+                       ]
+    },
+    {
+        "id":  "5222570",
+        "firstName":  "Luke",
+        "lastName":  "Tevis",
+        "team":  "Tulsa",
+        "weight":  225,
+        "height":  77,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "108155"
+                       ]
+    },
+    {
+        "id":  "5223788",
+        "firstName":  "Donnell",
+        "lastName":  "Gee Jr.",
+        "team":  "Tulsa",
+        "weight":  170,
+        "height":  71,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Allen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1031744,
+        "homeLongitude":  -96.6705503,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "108377"
+                       ]
+    },
+    {
+        "id":  "5224011",
+        "firstName":  "Baylor",
+        "lastName":  "Hayes",
+        "team":  "Tulsa",
+        "weight":  180,
+        "height":  72,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Brentwood",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0325687,
+        "homeLongitude":  -86.7825235,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224032",
+        "firstName":  "Jack",
+        "lastName":  "Hood",
+        "team":  "Tulsa",
+        "weight":  285,
+        "height":  78,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Clayton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224275",
+        "firstName":  "Josh",
+        "lastName":  "Anglin",
+        "team":  "Tulsa",
+        "weight":  220,
+        "height":  71,
+        "jersey":  26,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230742",
+        "firstName":  "Nathan",
+        "lastName":  "Price",
+        "team":  "Tulsa",
+        "weight":  300,
+        "height":  73,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Owasso",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.2661536,
+        "homeLongitude":  -95.8549456,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236289",
+        "firstName":  "Decari",
+        "lastName":  "Prater",
+        "team":  "Tulsa",
+        "weight":  175,
+        "height":  73,
+        "jersey":  28,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Prescott",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8026107,
+        "homeLongitude":  -93.3810057,
+        "homeCountyFIPS":  "05099",
+        "recruitIds":  [
+                           "108205"
+                       ]
+    },
+    {
+        "id":  "5257712",
+        "firstName":  "Hudson",
+        "lastName":  "Ball",
+        "team":  "Tulsa",
+        "weight":  240,
+        "height":  74,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Springdale",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1867442,
+        "homeLongitude":  -94.1288142,
+        "homeCountyFIPS":  "05143",
+        "recruitIds":  [
+                           "108273"
+                       ]
+    },
+    {
+        "id":  "5258019",
+        "firstName":  "Sam",
+        "lastName":  "Stone",
+        "team":  "Tulsa",
+        "weight":  215,
+        "height":  73,
+        "jersey":  25,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258476",
+        "firstName":  "Tristan",
+        "lastName":  "Lawyer",
+        "team":  "Tulsa",
+        "weight":  230,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "108357"
+                       ]
+    },
+    {
+        "id":  "5258478",
+        "firstName":  "Evan",
+        "lastName":  "Odom",
+        "team":  "Tulsa",
+        "weight":  285,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Edmond",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6571367,
+        "homeLongitude":  -97.4649038,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+                           "108160"
+                       ]
+    },
+    {
+        "id":  "5260763",
+        "firstName":  "Lento",
+        "lastName":  "Smith Jr.",
+        "team":  "Tulsa",
+        "weight":  185,
+        "height":  69,
+        "jersey":  21,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Harvey",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9035387,
+        "homeLongitude":  -90.0772944,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265441",
+        "firstName":  "Andrew",
+        "lastName":  "Alford",
+        "team":  "Tulsa",
+        "weight":  195,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265523",
+        "firstName":  "Kelvin",
+        "lastName":  "Washington",
+        "team":  "Tulsa",
+        "weight":  165,
+        "height":  69,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Longview",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5007031,
+        "homeLongitude":  -94.74049,
+        "homeCountyFIPS":  "48183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265524",
+        "firstName":  "Jace",
+        "lastName":  "Williams",
+        "team":  "Tulsa",
+        "weight":  185,
+        "height":  73,
+        "jersey":  23,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Mesquite",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7666103,
+        "homeLongitude":  -96.599472,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296086",
+        "firstName":  "Chris",
+        "lastName":  "Gacayan II",
+        "team":  "Tulsa",
+        "weight":  235,
+        "height":  75,
+        "jersey":  82,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Axtell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296087",
+        "firstName":  "Logan",
+        "lastName":  "Rich",
+        "team":  "Tulsa",
+        "weight":  270,
+        "height":  80,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Rockwall",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9312336,
+        "homeLongitude":  -96.4597089,
+        "homeCountyFIPS":  "48397",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296088",
+        "firstName":  "Jack",
+        "lastName":  "Wiltshire",
+        "team":  "Tulsa",
+        "weight":  265,
+        "height":  71,
+        "jersey":  43,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306509",
+        "firstName":  "Solento",
+        "lastName":  "Smith",
+        "team":  "Tulsa",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  2025,
+        "position":  null,
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

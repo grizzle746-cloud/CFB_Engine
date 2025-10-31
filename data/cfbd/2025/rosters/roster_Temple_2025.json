@@ -1,0 +1,2322 @@
+﻿[
+    {
+        "id":  "552356",
+        "firstName":  "Chris",
+        "lastName":  "Smith",
+        "team":  "Temple",
+        "weight":  280,
+        "height":  74,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "North Plainfield",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6301025,
+        "homeLongitude":  -74.4273743,
+        "homeCountyFIPS":  "34035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4258419",
+        "firstName":  "Hunter",
+        "lastName":  "Smith",
+        "team":  "Temple",
+        "weight":  190,
+        "height":  71,
+        "jersey":  29,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "117450"
+                       ]
+    },
+    {
+        "id":  "4428095",
+        "firstName":  "Thomas",
+        "lastName":  "Nance",
+        "team":  "Temple",
+        "weight":  270,
+        "height":  75,
+        "jersey":  44,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431074",
+        "firstName":  "Jay",
+        "lastName":  "Ducker",
+        "team":  "Temple",
+        "weight":  210,
+        "height":  70,
+        "jersey":  20,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431387",
+        "firstName":  "Evan",
+        "lastName":  "Simon",
+        "team":  "Temple",
+        "weight":  205,
+        "height":  75,
+        "jersey":  12,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Mount Joy",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1098561,
+        "homeLongitude":  -76.5033406,
+        "homeCountyFIPS":  "42071",
+        "recruitIds":  [
+                           "119396"
+                       ]
+    },
+    {
+        "id":  "4431415",
+        "firstName":  "Ian",
+        "lastName":  "Stewart",
+        "team":  "Temple",
+        "weight":  215,
+        "height":  75,
+        "jersey":  10,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Woodhaven",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1370519,
+        "homeLongitude":  -83.2451066,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432429",
+        "firstName":  "Demerick",
+        "lastName":  "Morris",
+        "team":  "Temple",
+        "weight":  305,
+        "height":  75,
+        "jersey":  40,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "120391"
+                       ]
+    },
+    {
+        "id":  "4576325",
+        "firstName":  "Aaron",
+        "lastName":  "Beckwith",
+        "team":  "Temple",
+        "weight":  300,
+        "height":  76,
+        "jersey":  88,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Germantown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1731621,
+        "homeLongitude":  -77.2716502,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4583901",
+        "firstName":  "Jamere",
+        "lastName":  "Jones",
+        "team":  "Temple",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  2025,
+        "position":  null,
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4600418",
+        "firstName":  "Kajiya",
+        "lastName":  "Hollawayne",
+        "team":  "Temple",
+        "weight":  210,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Hemet",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7475203,
+        "homeLongitude":  -116.9719684,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "116393"
+                       ]
+    },
+    {
+        "id":  "4682643",
+        "firstName":  "Cam\u0027Ron",
+        "lastName":  "Stewart",
+        "team":  "Temple",
+        "weight":  250,
+        "height":  77,
+        "jersey":  25,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Shillington",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3078702,
+        "homeLongitude":  -75.9654896,
+        "homeCountyFIPS":  "42011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683097",
+        "firstName":  "Allan",
+        "lastName":  "Haye",
+        "team":  "Temple",
+        "weight":  310,
+        "height":  74,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "North Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.2094962,
+        "homeLongitude":  -80.21792615233777,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685455",
+        "firstName":  "K.J.",
+        "lastName":  "Miles",
+        "team":  "Temple",
+        "weight":  295,
+        "height":  76,
+        "jersey":  56,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.77117355,
+        "homeLongitude":  -74.23102475098881,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "113971"
+                       ]
+    },
+    {
+        "id":  "4697587",
+        "firstName":  "Jake",
+        "lastName":  "Woods",
+        "team":  "Temple",
+        "weight":  230,
+        "height":  77,
+        "jersey":  82,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Santa Rosa",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4404925,
+        "homeLongitude":  -122.7141049,
+        "homeCountyFIPS":  "06097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4705515",
+        "firstName":  "Grayson",
+        "lastName":  "Mains",
+        "team":  "Temple",
+        "weight":  300,
+        "height":  77,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Cumming",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2073196,
+        "homeLongitude":  -84.1401926,
+        "homeCountyFIPS":  "13117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4726152",
+        "firstName":  "JoJo",
+        "lastName":  "Bermudez",
+        "team":  "Temple",
+        "weight":  170,
+        "height":  69,
+        "jersey":  17,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Egg Harbor Township",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3820672,
+        "homeLongitude":  -74.6171489,
+        "homeCountyFIPS":  "34001",
+        "recruitIds":  [
+                           "114194"
+                       ]
+    },
+    {
+        "id":  "4775291",
+        "firstName":  "Anthony",
+        "lastName":  "Chiccitt",
+        "team":  "Temple",
+        "weight":  210,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Bethel Park",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3275697,
+        "homeLongitude":  -80.0394977,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4808763",
+        "firstName":  "London",
+        "lastName":  "Hall",
+        "team":  "Temple",
+        "weight":  210,
+        "height":  74,
+        "jersey":  34,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Clearwater",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9658533,
+        "homeLongitude":  -82.8001026,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "114839"
+                       ]
+    },
+    {
+        "id":  "4832005",
+        "firstName":  "Jackson",
+        "lastName":  "Pruitt",
+        "team":  "Temple",
+        "weight":  315,
+        "height":  77,
+        "jersey":  54,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870647",
+        "firstName":  "Jayvant",
+        "lastName":  "Brown",
+        "team":  "Temple",
+        "weight":  220,
+        "height":  72,
+        "jersey":  30,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Deerfield Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.318342,
+        "homeLongitude":  -80.0996306,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "113640"
+                       ]
+    },
+    {
+        "id":  "4870836",
+        "firstName":  "Xavier",
+        "lastName":  "Irvin",
+        "team":  "Temple",
+        "weight":  180,
+        "height":  70,
+        "jersey":  86,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875760",
+        "firstName":  "Louis",
+        "lastName":  "Frye",
+        "team":  "Temple",
+        "weight":  210,
+        "height":  72,
+        "jersey":  14,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Teaneck",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8860164,
+        "homeLongitude":  -74.0072568,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880142",
+        "firstName":  "Dontae",
+        "lastName":  "Pollard",
+        "team":  "Temple",
+        "weight":  180,
+        "height":  70,
+        "jersey":  31,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4884103",
+        "firstName":  "C.J.",
+        "lastName":  "Van Buren",
+        "team":  "Temple",
+        "weight":  290,
+        "height":  75,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Stafford",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4222681,
+        "homeLongitude":  -77.4084067,
+        "homeCountyFIPS":  "51179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4884682",
+        "firstName":  "Isaiah",
+        "lastName":  "Hayse",
+        "team":  "Temple",
+        "weight":  225,
+        "height":  75,
+        "jersey":  49,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Danville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7606013,
+        "homeLongitude":  -86.5263879,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4887446",
+        "firstName":  "Gevani",
+        "lastName":  "McCoy",
+        "team":  "Temple",
+        "weight":  195,
+        "height":  72,
+        "jersey":  13,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Baldwin Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5667728,
+        "homeLongitude":  -76.4632972,
+        "homeCountyFIPS":  "24025",
+        "recruitIds":  [
+                           "112691"
+                       ]
+    },
+    {
+        "id":  "4888131",
+        "firstName":  "Antonio",
+        "lastName":  "Jones",
+        "team":  "Temple",
+        "weight":  185,
+        "height":  69,
+        "jersey":  19,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "183364"
+                       ]
+    },
+    {
+        "id":  "4920228",
+        "firstName":  "Joquez",
+        "lastName":  "Smith",
+        "team":  "Temple",
+        "weight":  190,
+        "height":  68,
+        "jersey":  24,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "112592"
+                       ]
+    },
+    {
+        "id":  "4921254",
+        "firstName":  "Eric",
+        "lastName":  "King",
+        "team":  "Temple",
+        "weight":  300,
+        "height":  75,
+        "jersey":  52,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Jersey City",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7281575,
+        "homeLongitude":  -74.0776417,
+        "homeCountyFIPS":  "34017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921324",
+        "firstName":  "Tyrese",
+        "lastName":  "Whitaker",
+        "team":  "Temple",
+        "weight":  230,
+        "height":  74,
+        "jersey":  35,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "113269"
+                       ]
+    },
+    {
+        "id":  "4950403",
+        "firstName":  "Zyil",
+        "lastName":  "Powell",
+        "team":  "Temple",
+        "weight":  195,
+        "height":  73,
+        "jersey":  23,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "113248"
+                       ]
+    },
+    {
+        "id":  "5076111",
+        "firstName":  "Tyler",
+        "lastName":  "Douglas",
+        "team":  "Temple",
+        "weight":  205,
+        "height":  74,
+        "jersey":  14,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Oakhurst",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2610555,
+        "homeLongitude":  -74.02658164459623,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+                           "112861"
+                       ]
+    },
+    {
+        "id":  "5077403",
+        "firstName":  "Preston",
+        "lastName":  "Everhart",
+        "team":  "Temple",
+        "weight":  180,
+        "height":  70,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Dublin",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0992294,
+        "homeLongitude":  -83.1140771,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "113361"
+                       ]
+    },
+    {
+        "id":  "5077814",
+        "firstName":  "Conlan",
+        "lastName":  "Greene",
+        "team":  "Temple",
+        "weight":  285,
+        "height":  76,
+        "jersey":  30,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Irwin",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3301738,
+        "homeLongitude":  -79.7093339,
+        "homeCountyFIPS":  "42129",
+        "recruitIds":  [
+                           "113478"
+                       ]
+    },
+    {
+        "id":  "5077959",
+        "firstName":  "Kevin",
+        "lastName":  "Terry",
+        "team":  "Temple",
+        "weight":  280,
+        "height":  77,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Palm Harbor",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0780718,
+        "homeLongitude":  -82.7637127,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "112936"
+                       ]
+    },
+    {
+        "id":  "5079143",
+        "firstName":  "Luke",
+        "lastName":  "Watson",
+        "team":  "Temple",
+        "weight":  290,
+        "height":  77,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Willow Grove",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113176"
+                       ]
+    },
+    {
+        "id":  "5079545",
+        "firstName":  "Earl",
+        "lastName":  "Kulp",
+        "team":  "Temple",
+        "weight":  190,
+        "height":  72,
+        "jersey":  11,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Canton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7989522,
+        "homeLongitude":  -81.3784445,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "109376"
+                       ]
+    },
+    {
+        "id":  "5080547",
+        "firstName":  "Peter",
+        "lastName":  "Clarke",
+        "team":  "Temple",
+        "weight":  265,
+        "height":  78,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "London",
+        "homeState":  null,
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081095",
+        "firstName":  "Javier",
+        "lastName":  "Morton",
+        "team":  "Temple",
+        "weight":  195,
+        "height":  74,
+        "jersey":  15,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "183442"
+                       ]
+    },
+    {
+        "id":  "5081241",
+        "firstName":  "Johnny",
+        "lastName":  "Martin",
+        "team":  "Temple",
+        "weight":  200,
+        "height":  70,
+        "jersey":  22,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Lawnside",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8665025,
+        "homeLongitude":  -75.0282253,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082638",
+        "firstName":  "Jalen",
+        "lastName":  "Stewart",
+        "team":  "Temple",
+        "weight":  230,
+        "height":  72,
+        "jersey":  17,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Bethlehem",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6178915,
+        "homeLongitude":  -75.3786521,
+        "homeCountyFIPS":  "42095",
+        "recruitIds":  [
+                           "183555"
+                       ]
+    },
+    {
+        "id":  "5086971",
+        "firstName":  "Ty",
+        "lastName":  "Davis",
+        "team":  "Temple",
+        "weight":  210,
+        "height":  75,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mount Laurel",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.934002,
+        "homeLongitude":  -74.8909988,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089003",
+        "firstName":  "Colin",
+        "lastName":  "Chase",
+        "team":  "Temple",
+        "weight":  195,
+        "height":  72,
+        "jersey":  81,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Tustin",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7458511,
+        "homeLongitude":  -117.826166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092790",
+        "firstName":  "Joseph",
+        "lastName":  "Auzenne",
+        "team":  "Temple",
+        "weight":  295,
+        "height":  73,
+        "jersey":  98,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Atascocita",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9990074,
+        "homeLongitude":  -95.1620137,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092986",
+        "firstName":  "Kevin",
+        "lastName":  "Smithwick",
+        "team":  "Temple",
+        "weight":  310,
+        "height":  75,
+        "jersey":  68,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Massapequa Park",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6803785,
+        "homeLongitude":  -73.4551241,
+        "homeCountyFIPS":  "36059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121622",
+        "firstName":  "Diego",
+        "lastName":  "Barajas",
+        "team":  "Temple",
+        "weight":  305,
+        "height":  78,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Alameda",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7652076,
+        "homeLongitude":  -122.2416355,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+                           "183367"
+                       ]
+    },
+    {
+        "id":  "5121722",
+        "firstName":  "Jordan",
+        "lastName":  "Montgomery",
+        "team":  "Temple",
+        "weight":  230,
+        "height":  74,
+        "jersey":  54,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121768",
+        "firstName":  "Dante",
+        "lastName":  "Atton",
+        "team":  "Temple",
+        "weight":  200,
+        "height":  72,
+        "jersey":  37,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121993",
+        "firstName":  "Ben",
+        "lastName":  "Osueke",
+        "team":  "Temple",
+        "weight":  190,
+        "height":  73,
+        "jersey":  24,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Richmond",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5821811,
+        "homeLongitude":  -95.7607832,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "183369"
+                       ]
+    },
+    {
+        "id":  "5135216",
+        "firstName":  "Adrian",
+        "lastName":  "Laing",
+        "team":  "Temple",
+        "weight":  180,
+        "height":  73,
+        "jersey":  32,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "North Bergen",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8042674,
+        "homeLongitude":  -74.012084,
+        "homeCountyFIPS":  "34017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141403",
+        "firstName":  "Kaegan",
+        "lastName":  "Chambers",
+        "team":  "Temple",
+        "weight":  170,
+        "height":  71,
+        "jersey":  87,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Monroe",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9854275,
+        "homeLongitude":  -80.5495112,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+                           "107926"
+                       ]
+    },
+    {
+        "id":  "5141703",
+        "firstName":  "Jett",
+        "lastName":  "White",
+        "team":  "Temple",
+        "weight":  175,
+        "height":  74,
+        "jersey":  20,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147225",
+        "firstName":  "Bryson",
+        "lastName":  "Goodwin",
+        "team":  "Temple",
+        "weight":  180,
+        "height":  74,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "110578"
+                       ]
+    },
+    {
+        "id":  "5147463",
+        "firstName":  "Tyler",
+        "lastName":  "Stewart",
+        "team":  "Temple",
+        "weight":  175,
+        "height":  69,
+        "jersey":  89,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Gray",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0095802,
+        "homeLongitude":  -83.5337816,
+        "homeCountyFIPS":  "13169",
+        "recruitIds":  [
+                           "110381"
+                       ]
+    },
+    {
+        "id":  "5147680",
+        "firstName":  "Denzel",
+        "lastName":  "Chavis",
+        "team":  "Temple",
+        "weight":  185,
+        "height":  72,
+        "jersey":  13,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Union City",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7795455,
+        "homeLongitude":  -74.0237512,
+        "homeCountyFIPS":  "34017",
+        "recruitIds":  [
+                           "110446"
+                       ]
+    },
+    {
+        "id":  "5151232",
+        "firstName":  "Patrick",
+        "lastName":  "Keller",
+        "team":  "Temple",
+        "weight":  205,
+        "height":  76,
+        "jersey":  18,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Abington",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1206656,
+        "homeLongitude":  -75.1179512,
+        "homeCountyFIPS":  "42091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151233",
+        "firstName":  "David",
+        "lastName":  "Kpeglo",
+        "team":  "Temple",
+        "weight":  230,
+        "height":  74,
+        "jersey":  28,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151237",
+        "firstName":  "Brandon",
+        "lastName":  "Enarusai",
+        "team":  "Temple",
+        "weight":  265,
+        "height":  75,
+        "jersey":  51,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Burlington",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0712218,
+        "homeLongitude":  -74.8648859,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151239",
+        "firstName":  "Reggie",
+        "lastName":  "Jones",
+        "team":  "Temple",
+        "weight":  235,
+        "height":  74,
+        "jersey":  53,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Leesburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1154496,
+        "homeLongitude":  -77.5645446,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+                           "115589"
+                       ]
+    },
+    {
+        "id":  "5151240",
+        "firstName":  "Carl",
+        "lastName":  "Hardin",
+        "team":  "Temple",
+        "weight":  160,
+        "height":  69,
+        "jersey":  98,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152664",
+        "firstName":  "Darren",
+        "lastName":  "Wu",
+        "team":  "Temple",
+        "weight":  160,
+        "height":  69,
+        "jersey":  32,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Medford",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9009472,
+        "homeLongitude":  -74.8234961,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154888",
+        "firstName":  "Jaylen",
+        "lastName":  "Castleberry",
+        "team":  "Temple",
+        "weight":  195,
+        "height":  72,
+        "jersey":  19,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155410",
+        "firstName":  "Omar",
+        "lastName":  "Ibrahim",
+        "team":  "Temple",
+        "weight":  185,
+        "height":  74,
+        "jersey":  21,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Union",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6976019,
+        "homeLongitude":  -74.2632024,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160148",
+        "firstName":  "Ihsim",
+        "lastName":  "Smith-Marsette",
+        "team":  "Temple",
+        "weight":  195,
+        "height":  71,
+        "jersey":  26,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160150",
+        "firstName":  "JoJo",
+        "lastName":  "Huntley",
+        "team":  "Temple",
+        "weight":  170,
+        "height":  70,
+        "jersey":  38,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Somerset",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2762189,
+        "homeLongitude":  -74.8490528,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160151",
+        "firstName":  "Cole",
+        "lastName":  "Sprague",
+        "team":  "Temple",
+        "weight":  205,
+        "height":  75,
+        "jersey":  43,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Springfield",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9306677,
+        "homeLongitude":  -75.3201879,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160152",
+        "firstName":  "Kian",
+        "lastName":  "Johnson",
+        "team":  "Temple",
+        "weight":  175,
+        "height":  68,
+        "jersey":  27,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Loxahatchee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8116033,
+        "homeLongitude":  -80.1567274,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160153",
+        "firstName":  "Brandon",
+        "lastName":  "Taylor",
+        "team":  "Temple",
+        "weight":  180,
+        "height":  73,
+        "jersey":  49,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Rockville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0840054,
+        "homeLongitude":  -77.1527573,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164597",
+        "firstName":  "Avery",
+        "lastName":  "Powell",
+        "team":  "Temple",
+        "weight":  170,
+        "height":  70,
+        "jersey":  29,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "East Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.767323,
+        "homeLongitude":  -74.2048677,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5172091",
+        "firstName":  "Wesley",
+        "lastName":  "Brown",
+        "team":  "Temple",
+        "weight":  210,
+        "height":  74,
+        "jersey":  36,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Decatur",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7737582,
+        "homeLongitude":  -84.296069,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194315",
+        "firstName":  "Sultan",
+        "lastName":  "Badmus",
+        "team":  "Temple",
+        "weight":  285,
+        "height":  75,
+        "jersey":  55,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Bowie",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9429659,
+        "homeLongitude":  -76.731234,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194317",
+        "firstName":  "Cameron",
+        "lastName":  "Jones",
+        "team":  "Temple",
+        "weight":  250,
+        "height":  77,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Leonardtown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2912431,
+        "homeLongitude":  -76.6357946,
+        "homeCountyFIPS":  "24037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5195282",
+        "firstName":  "Tyree",
+        "lastName":  "Alualu",
+        "team":  "Temple",
+        "weight":  230,
+        "height":  72,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Wexford",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6264561,
+        "homeLongitude":  -80.055891,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196486",
+        "firstName":  "Russell",
+        "lastName":  "Sykes IV",
+        "team":  "Temple",
+        "weight":  260,
+        "height":  75,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Rolesville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9232862,
+        "homeLongitude":  -78.4573914,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196487",
+        "firstName":  "Davray",
+        "lastName":  "Venu",
+        "team":  "Temple",
+        "weight":  295,
+        "height":  77,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5203589",
+        "firstName":  "Jamarcus",
+        "lastName":  "Pierre",
+        "team":  "Temple",
+        "weight":  180,
+        "height":  70,
+        "jersey":  42,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Deerfield Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.318342,
+        "homeLongitude":  -80.0996306,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "108295"
+                       ]
+    },
+    {
+        "id":  "5216572",
+        "firstName":  "Camren",
+        "lastName":  "Boykin",
+        "team":  "Temple",
+        "weight":  190,
+        "height":  74,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "108426"
+                       ]
+    },
+    {
+        "id":  "5218589",
+        "firstName":  "Nic",
+        "lastName":  "Reeves",
+        "team":  "Temple",
+        "weight":  300,
+        "height":  76,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Warrenton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4070837,
+        "homeLongitude":  -82.6620781,
+        "homeCountyFIPS":  "13301",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219861",
+        "firstName":  "Katin",
+        "lastName":  "Surprenant",
+        "team":  "Temple",
+        "weight":  235,
+        "height":  74,
+        "jersey":  18,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Upland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.09751,
+        "homeLongitude":  -117.6483876,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "183167"
+                       ]
+    },
+    {
+        "id":  "5219862",
+        "firstName":  "Eric",
+        "lastName":  "Stuart",
+        "team":  "Temple",
+        "weight":  215,
+        "height":  74,
+        "jersey":  22,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "East Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4688273,
+        "homeLongitude":  -122.1410751,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219864",
+        "firstName":  "Terrez",
+        "lastName":  "Worthy",
+        "team":  "Temple",
+        "weight":  180,
+        "height":  71,
+        "jersey":  25,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Salisbury",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3662114,
+        "homeLongitude":  -75.6008881,
+        "homeCountyFIPS":  "24045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219868",
+        "firstName":  "Jack",
+        "lastName":  "Paessler",
+        "team":  "Temple",
+        "weight":  170,
+        "height":  71,
+        "jersey":  41,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Newtown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2294046,
+        "homeLongitude":  -74.9365329,
+        "homeCountyFIPS":  "42017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219869",
+        "firstName":  "Aiden",
+        "lastName":  "Britton",
+        "team":  "Temple",
+        "weight":  215,
+        "height":  71,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Stroudsburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9864261,
+        "homeLongitude":  -75.1946649,
+        "homeCountyFIPS":  "42089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219870",
+        "firstName":  "James",
+        "lastName":  "Paessler",
+        "team":  "Temple",
+        "weight":  170,
+        "height":  71,
+        "jersey":  46,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Newtown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2294046,
+        "homeLongitude":  -74.9365329,
+        "homeCountyFIPS":  "42017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219871",
+        "firstName":  "Mausa",
+        "lastName":  "Palu",
+        "team":  "Temple",
+        "weight":  335,
+        "height":  76,
+        "jersey":  51,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Nuku\u0027alofa",
+        "homeState":  null,
+        "homeCountry":  "Tonga",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183193"
+                       ]
+    },
+    {
+        "id":  "5219872",
+        "firstName":  "Sekou",
+        "lastName":  "Kromah",
+        "team":  "Temple",
+        "weight":  280,
+        "height":  75,
+        "jersey":  58,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "East Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.767323,
+        "homeLongitude":  -74.2048677,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "183105"
+                       ]
+    },
+    {
+        "id":  "5219873",
+        "firstName":  "Carter",
+        "lastName":  "Sheehan",
+        "team":  "Temple",
+        "weight":  295,
+        "height":  76,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Duncansville",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4234058,
+        "homeLongitude":  -78.433903,
+        "homeCountyFIPS":  "42013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219874",
+        "firstName":  "Giakoby",
+        "lastName":  "Hills",
+        "team":  "Temple",
+        "weight":  290,
+        "height":  77,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Morristown",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7970384,
+        "homeLongitude":  -74.4809492,
+        "homeCountyFIPS":  "34027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219875",
+        "firstName":  "Lucas",
+        "lastName":  "Possenti",
+        "team":  "Temple",
+        "weight":  305,
+        "height":  77,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Aston",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.87265415,
+        "homeLongitude":  -75.44054729049847,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219877",
+        "firstName":  "Shane",
+        "lastName":  "Toolan",
+        "team":  "Temple",
+        "weight":  280,
+        "height":  76,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219878",
+        "firstName":  "Daniel",
+        "lastName":  "Evert",
+        "team":  "Temple",
+        "weight":  250,
+        "height":  77,
+        "jersey":  84,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Regensburg",
+        "homeState":  null,
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110761"
+                       ]
+    },
+    {
+        "id":  "5219879",
+        "firstName":  "Khalil",
+        "lastName":  "Poteat",
+        "team":  "Temple",
+        "weight":  280,
+        "height":  77,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Bronx",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.85048545,
+        "homeLongitude":  -73.84040355802088,
+        "homeCountyFIPS":  "36005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219880",
+        "firstName":  "Lucas",
+        "lastName":  "Glassburn",
+        "team":  "Temple",
+        "weight":  180,
+        "height":  70,
+        "jersey":  99,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Windermere",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.4944695,
+        "homeLongitude":  -81.5345547,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219881",
+        "firstName":  "Darius",
+        "lastName":  "Morant",
+        "team":  "Temple",
+        "weight":  215,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Hempstead",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7063185,
+        "homeLongitude":  -73.618684,
+        "homeCountyFIPS":  "36059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222551",
+        "firstName":  "Ryder",
+        "lastName":  "Kusch",
+        "team":  "Temple",
+        "weight":  250,
+        "height":  76,
+        "jersey":  33,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "White Rock",
+        "homeState":  "BC",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108626"
+                       ]
+    },
+    {
+        "id":  "5225662",
+        "firstName":  "Ken",
+        "lastName":  "Meir",
+        "team":  "Temple",
+        "weight":  295,
+        "height":  76,
+        "jersey":  59,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4443293,
+        "homeLongitude":  -122.1598465,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226674",
+        "firstName":  "Willy",
+        "lastName":  "Love",
+        "team":  "Temple",
+        "weight":  215,
+        "height":  75,
+        "jersey":  12,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "109346"
+                       ]
+    },
+    {
+        "id":  "5227760",
+        "firstName":  "David",
+        "lastName":  "Wise",
+        "team":  "Temple",
+        "weight":  230,
+        "height":  77,
+        "jersey":  40,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236979",
+        "firstName":  "Quaire",
+        "lastName":  "Locks",
+        "team":  "Temple",
+        "weight":  170,
+        "height":  73,
+        "jersey":  47,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238235",
+        "firstName":  "Semi",
+        "lastName":  "Odedele",
+        "team":  "Temple",
+        "weight":  320,
+        "height":  76,
+        "jersey":  96,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Penns Grove",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7295581,
+        "homeLongitude":  -75.4679734,
+        "homeCountyFIPS":  "34033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265254",
+        "firstName":  "Troy",
+        "lastName":  "Cunningham",
+        "team":  "Temple",
+        "weight":  265,
+        "height":  75,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "South Park",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.312149399999996,
+        "homeLongitude":  -80.00343121383315,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265318",
+        "firstName":  "Zavien",
+        "lastName":  "Bryant",
+        "team":  "Temple",
+        "weight":  180,
+        "height":  74,
+        "jersey":  38,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265492",
+        "firstName":  "Adriano",
+        "lastName":  "McLean",
+        "team":  "Temple",
+        "weight":  230,
+        "height":  78,
+        "jersey":  91,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lansdowne",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9381682,
+        "homeLongitude":  -75.2718507,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296361",
+        "firstName":  "Pooh",
+        "lastName":  "Lawton",
+        "team":  "Temple",
+        "weight":  175,
+        "height":  71,
+        "jersey":  16,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296362",
+        "firstName":  "De\u0027Carlos",
+        "lastName":  "Young",
+        "team":  "Temple",
+        "weight":  210,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Palmer Park",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9209449,
+        "homeLongitude":  -76.871639,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296363",
+        "firstName":  "Jordan",
+        "lastName":  "Miller",
+        "team":  "Temple",
+        "weight":  185,
+        "height":  67,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Bear",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6292788,
+        "homeLongitude":  -75.6582628,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296364",
+        "firstName":  "Keveun",
+        "lastName":  "Mason",
+        "team":  "Temple",
+        "weight":  190,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fort Meade",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7522526,
+        "homeLongitude":  -81.8017491,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "107843"
+                       ]
+    },
+    {
+        "id":  "5296365",
+        "firstName":  "Devontae",
+        "lastName":  "Ward-Grant",
+        "team":  "Temple",
+        "weight":  165,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Florida City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.4480101,
+        "homeLongitude":  -80.479102,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296366",
+        "firstName":  "Curly",
+        "lastName":  "Ordonez",
+        "team":  "Temple",
+        "weight":  220,
+        "height":  73,
+        "jersey":  33,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296367",
+        "firstName":  "Zander",
+        "lastName":  "Baptiste",
+        "team":  "Temple",
+        "weight":  185,
+        "height":  76,
+        "jersey":  48,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296368",
+        "firstName":  "Brian",
+        "lastName":  "Adderley",
+        "team":  "Temple",
+        "weight":  245,
+        "height":  74,
+        "jersey":  50,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Newark",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6852191,
+        "homeLongitude":  -75.7508289,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296369",
+        "firstName":  "Billy",
+        "lastName":  "Brown",
+        "team":  "Temple",
+        "weight":  315,
+        "height":  76,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Swarthmore",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296370",
+        "firstName":  "Ramier",
+        "lastName":  "Hardy",
+        "team":  "Temple",
+        "weight":  185,
+        "height":  74,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296371",
+        "firstName":  "Yamael",
+        "lastName":  "Wiggins",
+        "team":  "Temple",
+        "weight":  240,
+        "height":  74,
+        "jersey":  90,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Hershey",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2854881,
+        "homeLongitude":  -76.6506001,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296372",
+        "firstName":  "Charles",
+        "lastName":  "Calhoun",
+        "team":  "Temple",
+        "weight":  250,
+        "height":  74,
+        "jersey":  93,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306319",
+        "firstName":  "Jordan",
+        "lastName":  "Thomas",
+        "team":  "Temple",
+        "weight":  280,
+        "height":  74,
+        "jersey":  59,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    }
+]

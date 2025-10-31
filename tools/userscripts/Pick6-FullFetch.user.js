@@ -39,8 +39,8 @@
 
   // ------------------ UI ------------------
   const cssBtn = 'padding:4px 8px;border:1px solid #bbb;border-radius:8px;background:#fff;cursor:pointer;font:12px system-ui;';
-  function pad(n){return String(n).padStart(2,'0')} 
-  function ts(){const d=new Date();return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}_${pad(d.getHours())}${pad(d.getMinutes())}${pad(d.getSeconds())}`} 
+  function pad(n){return String(n).padStart(2,'0')}
+  function ts(){const d=new Date();return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}_${pad(d.getHours())}${pad(d.getMinutes())}${pad(d.getSeconds())}`}
   function setMsg(t){const el=document.getElementById('p6msg'); if(el) el.textContent=t}
 
   function buildBar(){

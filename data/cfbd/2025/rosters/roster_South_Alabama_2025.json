@@ -1,0 +1,2342 @@
+﻿[
+    {
+        "id":  "4429517",
+        "firstName":  "Brian",
+        "lastName":  "Dillard",
+        "team":  "South Alabama",
+        "weight":  199,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430992",
+        "firstName":  "Kentrel",
+        "lastName":  "Bullock",
+        "team":  "South Alabama",
+        "weight":  205,
+        "height":  70,
+        "jersey":  3,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Columbia",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2518439,
+        "homeLongitude":  -89.83758,
+        "homeCountyFIPS":  "28091",
+        "recruitIds":  [
+                           "118874"
+                       ]
+    },
+    {
+        "id":  "4432079",
+        "firstName":  "Daniel",
+        "lastName":  "Foster-Allen",
+        "team":  "South Alabama",
+        "weight":  290,
+        "height":  77,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "118924"
+                       ]
+    },
+    {
+        "id":  "4432677",
+        "firstName":  "Iverson",
+        "lastName":  "Celestine",
+        "team":  "South Alabama",
+        "weight":  224,
+        "height":  70,
+        "jersey":  23,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Mandeville",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3582305,
+        "homeLongitude":  -90.0657477,
+        "homeCountyFIPS":  "22103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4433939",
+        "firstName":  "Keyshawn",
+        "lastName":  "Woodyard",
+        "team":  "South Alabama",
+        "weight":  202,
+        "height":  73,
+        "jersey":  18,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "120050"
+                       ]
+    },
+    {
+        "id":  "4570507",
+        "firstName":  "Devin",
+        "lastName":  "Voisin",
+        "team":  "South Alabama",
+        "weight":  187,
+        "height":  70,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Crestview",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7621326,
+        "homeLongitude":  -86.5705084,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+                           "125284"
+                       ]
+    },
+    {
+        "id":  "4684008",
+        "firstName":  "Jordan",
+        "lastName":  "Davis",
+        "team":  "South Alabama",
+        "weight":  305,
+        "height":  77,
+        "jersey":  79,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fairburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5670562,
+        "homeLongitude":  -84.5810418,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "115593"
+                       ]
+    },
+    {
+        "id":  "4690871",
+        "firstName":  "Mike",
+        "lastName":  "Harris",
+        "team":  "South Alabama",
+        "weight":  173,
+        "height":  71,
+        "jersey":  8,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4692068",
+        "firstName":  "Ni",
+        "lastName":  "Mansell",
+        "team":  "South Alabama",
+        "weight":  295,
+        "height":  75,
+        "jersey":  62,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Anderson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5068601,
+        "homeLongitude":  -82.6506264,
+        "homeCountyFIPS":  "45007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4701944",
+        "firstName":  "Anthony",
+        "lastName":  "Brown",
+        "team":  "South Alabama",
+        "weight":  189,
+        "height":  72,
+        "jersey":  12,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710019",
+        "firstName":  "Dalton",
+        "lastName":  "Hughes",
+        "team":  "South Alabama",
+        "weight":  227,
+        "height":  75,
+        "jersey":  11,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Tupelo",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2576067,
+        "homeLongitude":  -88.7033859,
+        "homeCountyFIPS":  "28081",
+        "recruitIds":  [
+                           "117734"
+                       ]
+    },
+    {
+        "id":  "4710027",
+        "firstName":  "Ed",
+        "lastName":  "Smith IV",
+        "team":  "South Alabama",
+        "weight":  296,
+        "height":  75,
+        "jersey":  45,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4746127",
+        "firstName":  "Zach",
+        "lastName":  "Pyron",
+        "team":  "South Alabama",
+        "weight":  230,
+        "height":  75,
+        "jersey":  8,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Pinson",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.706205,
+        "homeLongitude":  -86.67007895992774,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "113958"
+                       ]
+    },
+    {
+        "id":  "4779142",
+        "firstName":  "Darius",
+        "lastName":  "McKenzie",
+        "team":  "South Alabama",
+        "weight":  230,
+        "height":  74,
+        "jersey":  28,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Ottawa",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4808718",
+        "firstName":  "Wesley",
+        "lastName":  "Miller",
+        "team":  "South Alabama",
+        "weight":  193,
+        "height":  71,
+        "jersey":  1,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Columbus",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4956744,
+        "homeLongitude":  -88.4272627,
+        "homeCountyFIPS":  "28087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869553",
+        "firstName":  "Bishop",
+        "lastName":  "Davenport",
+        "team":  "South Alabama",
+        "weight":  210,
+        "height":  74,
+        "jersey":  4,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "115143"
+                       ]
+    },
+    {
+        "id":  "4869966",
+        "firstName":  "Malachi",
+        "lastName":  "Preciado",
+        "team":  "South Alabama",
+        "weight":  294,
+        "height":  74,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870731",
+        "firstName":  "Adrian",
+        "lastName":  "Griffin",
+        "team":  "South Alabama",
+        "weight":  290,
+        "height":  76,
+        "jersey":  56,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Pleasant Grove",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4909405,
+        "homeLongitude":  -86.9702714,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870769",
+        "firstName":  "Tre\u0027Mon",
+        "lastName":  "Henry",
+        "team":  "South Alabama",
+        "weight":  234,
+        "height":  73,
+        "jersey":  25,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+                           "112773"
+                       ]
+    },
+    {
+        "id":  "4871084",
+        "firstName":  "Dallas",
+        "lastName":  "Young",
+        "team":  "South Alabama",
+        "weight":  198,
+        "height":  72,
+        "jersey":  17,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Gardendale",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6601033,
+        "homeLongitude":  -86.8127702,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4871087",
+        "firstName":  "Emmanuel",
+        "lastName":  "Waller",
+        "team":  "South Alabama",
+        "weight":  267,
+        "height":  75,
+        "jersey":  9,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875616",
+        "firstName":  "Chrystyile",
+        "lastName":  "Caldwell",
+        "team":  "South Alabama",
+        "weight":  234,
+        "height":  73,
+        "jersey":  15,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Elba",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4146108,
+        "homeLongitude":  -86.0677243,
+        "homeCountyFIPS":  "01031",
+        "recruitIds":  [
+                           "115210"
+                       ]
+    },
+    {
+        "id":  "4879603",
+        "firstName":  "Kenton",
+        "lastName":  "Jerido",
+        "team":  "South Alabama",
+        "weight":  330,
+        "height":  75,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+                           "115542"
+                       ]
+    },
+    {
+        "id":  "4879667",
+        "firstName":  "Sam",
+        "lastName":  "Williams",
+        "team":  "South Alabama",
+        "weight":  281,
+        "height":  72,
+        "jersey":  59,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Pascagoula",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3646795,
+        "homeLongitude":  -88.5585995,
+        "homeCountyFIPS":  "28059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4883937",
+        "firstName":  "IBK",
+        "lastName":  "Mafe",
+        "team":  "South Alabama",
+        "weight":  250,
+        "height":  72,
+        "jersey":  27,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Blaine",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.1607987,
+        "homeLongitude":  -93.2349489,
+        "homeCountyFIPS":  "27003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890402",
+        "firstName":  "Anthony",
+        "lastName":  "Zaccaro",
+        "team":  "South Alabama",
+        "weight":  227,
+        "height":  73,
+        "jersey":  42,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Melville",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7862225,
+        "homeLongitude":  -73.40799498062145,
+        "homeCountyFIPS":  "36103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4894449",
+        "firstName":  "Miller",
+        "lastName":  "McCrumby",
+        "team":  "South Alabama",
+        "weight":  234,
+        "height":  75,
+        "jersey":  2,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Mount Pleasant",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1570582,
+        "homeLongitude":  -94.9694007,
+        "homeCountyFIPS":  "48449",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4916956",
+        "firstName":  "Blayne",
+        "lastName":  "Myrick",
+        "team":  "South Alabama",
+        "weight":  226,
+        "height":  75,
+        "jersey":  32,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fairhope",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.507956,
+        "homeLongitude":  -87.89742922432941,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5041959",
+        "firstName":  "Tre",
+        "lastName":  "Brown",
+        "team":  "South Alabama",
+        "weight":  295,
+        "height":  75,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Natchitoches",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7606732,
+        "homeLongitude":  -93.0860209,
+        "homeCountyFIPS":  "22069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5075529",
+        "firstName":  "Anthony",
+        "lastName":  "Eager",
+        "team":  "South Alabama",
+        "weight":  182,
+        "height":  73,
+        "jersey":  11,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "112622"
+                       ]
+    },
+    {
+        "id":  "5078047",
+        "firstName":  "Stephen",
+        "lastName":  "Johnson",
+        "team":  "South Alabama",
+        "weight":  324,
+        "height":  75,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Fayetteville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4487257,
+        "homeLongitude":  -84.4549262,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+                           "112673"
+                       ]
+    },
+    {
+        "id":  "5078273",
+        "firstName":  "Ethan",
+        "lastName":  "Hubbard",
+        "team":  "South Alabama",
+        "weight":  310,
+        "height":  78,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "112741"
+                       ]
+    },
+    {
+        "id":  "5079412",
+        "firstName":  "Trae\u0027von",
+        "lastName":  "Dunbar",
+        "team":  "South Alabama",
+        "weight":  209,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Graniteville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5637483,
+        "homeLongitude":  -81.8078887,
+        "homeCountyFIPS":  "45003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081342",
+        "firstName":  "Dominic",
+        "lastName":  "Wiseman",
+        "team":  "South Alabama",
+        "weight":  300,
+        "height":  74,
+        "jersey":  96,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Davenport",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5236436,
+        "homeLongitude":  -90.5776368,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082545",
+        "firstName":  "Damon",
+        "lastName":  "Parr",
+        "team":  "South Alabama",
+        "weight":  310,
+        "height":  77,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8137163,
+        "homeLongitude":  -85.7613476,
+        "homeCountyFIPS":  "01015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084551",
+        "firstName":  "Jayvon",
+        "lastName":  "Henderson",
+        "team":  "South Alabama",
+        "weight":  190,
+        "height":  70,
+        "jersey":  2,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Auburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0136622,
+        "homeLongitude":  -83.8273503,
+        "homeCountyFIPS":  "13013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5087164",
+        "firstName":  "Nate",
+        "lastName":  "Forystek",
+        "team":  "South Alabama",
+        "weight":  263,
+        "height":  76,
+        "jersey":  84,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Green Bay",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.5126379,
+        "homeLongitude":  -88.0125794,
+        "homeCountyFIPS":  "55009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092447",
+        "firstName":  "Christopher",
+        "lastName":  "Wallace Jr.",
+        "team":  "South Alabama",
+        "weight":  198,
+        "height":  71,
+        "jersey":  0,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093215",
+        "firstName":  "Tylen",
+        "lastName":  "Campbell",
+        "team":  "South Alabama",
+        "weight":  179,
+        "height":  70,
+        "jersey":  27,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Jackson",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5090521,
+        "homeLongitude":  -87.8944435,
+        "homeCountyFIPS":  "01025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097969",
+        "firstName":  "Cole",
+        "lastName":  "Blaylock",
+        "team":  "South Alabama",
+        "weight":  191,
+        "height":  72,
+        "jersey":  14,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "113441"
+                       ]
+    },
+    {
+        "id":  "5101132",
+        "firstName":  "Brayden",
+        "lastName":  "Ramey",
+        "team":  "South Alabama",
+        "weight":  312,
+        "height":  77,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+                           "113125"
+                       ]
+    },
+    {
+        "id":  "5119659",
+        "firstName":  "Trent",
+        "lastName":  "Thomas",
+        "team":  "South Alabama",
+        "weight":  254,
+        "height":  77,
+        "jersey":  82,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121619",
+        "firstName":  "Tywon",
+        "lastName":  "Wray Jr.",
+        "team":  "South Alabama",
+        "weight":  198,
+        "height":  72,
+        "jersey":  3,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5124334",
+        "firstName":  "PJ",
+        "lastName":  "Martin",
+        "team":  "South Alabama",
+        "weight":  202,
+        "height":  70,
+        "jersey":  0,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "113115"
+                       ]
+    },
+    {
+        "id":  "5125776",
+        "firstName":  "Tyler",
+        "lastName":  "Thomas",
+        "team":  "South Alabama",
+        "weight":  259,
+        "height":  77,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "112836"
+                       ]
+    },
+    {
+        "id":  "5126534",
+        "firstName":  "Jeremy",
+        "lastName":  "Scott",
+        "team":  "South Alabama",
+        "weight":  208,
+        "height":  75,
+        "jersey":  9,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+                           "110242"
+                       ]
+    },
+    {
+        "id":  "5140721",
+        "firstName":  "Caleb",
+        "lastName":  "Dozier",
+        "team":  "South Alabama",
+        "weight":  239,
+        "height":  74,
+        "jersey":  22,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Dothan",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2237434,
+        "homeLongitude":  -85.3933906,
+        "homeCountyFIPS":  "01069",
+        "recruitIds":  [
+                           "109823"
+                       ]
+    },
+    {
+        "id":  "5146853",
+        "firstName":  "Tyler",
+        "lastName":  "Carter",
+        "team":  "South Alabama",
+        "weight":  288,
+        "height":  76,
+        "jersey":  41,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Vicksburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3528418,
+        "homeLongitude":  -90.8777342,
+        "homeCountyFIPS":  "28149",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147679",
+        "firstName":  "Nehemiah",
+        "lastName":  "Chandler",
+        "team":  "South Alabama",
+        "weight":  185,
+        "height":  74,
+        "jersey":  6,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147727",
+        "firstName":  "Asher",
+        "lastName":  "Hale",
+        "team":  "South Alabama",
+        "weight":  305,
+        "height":  77,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "110706"
+                       ]
+    },
+    {
+        "id":  "5148584",
+        "firstName":  "Cube",
+        "lastName":  "Gurley",
+        "team":  "South Alabama",
+        "weight":  185,
+        "height":  73,
+        "jersey":  23,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "110614"
+                       ]
+    },
+    {
+        "id":  "5148775",
+        "firstName":  "Parker",
+        "lastName":  "Shattuck",
+        "team":  "South Alabama",
+        "weight":  219,
+        "height":  73,
+        "jersey":  26,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "LaGrange",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.039291,
+        "homeLongitude":  -85.0313269,
+        "homeCountyFIPS":  "13285",
+        "recruitIds":  [
+                           "111090"
+                       ]
+    },
+    {
+        "id":  "5148792",
+        "firstName":  "Logan",
+        "lastName":  "Joellenbeck",
+        "team":  "South Alabama",
+        "weight":  316,
+        "height":  78,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Foley",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4065868,
+        "homeLongitude":  -87.6835974,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+                           "110700"
+                       ]
+    },
+    {
+        "id":  "5148845",
+        "firstName":  "Achilles",
+        "lastName":  "Woods",
+        "team":  "South Alabama",
+        "weight":  289,
+        "height":  75,
+        "jersey":  30,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Decatur",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6060203,
+        "homeLongitude":  -86.9838165,
+        "homeCountyFIPS":  "01103",
+        "recruitIds":  [
+                           "110419"
+                       ]
+    },
+    {
+        "id":  "5148858",
+        "firstName":  "Jared",
+        "lastName":  "Hollins",
+        "team":  "South Alabama",
+        "weight":  215,
+        "height":  76,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Semmes",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.778688,
+        "homeLongitude":  -88.2588427,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150272",
+        "firstName":  "Amaury",
+        "lastName":  "Wiggins",
+        "team":  "South Alabama",
+        "weight":  310,
+        "height":  76,
+        "jersey":  57,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Pensacola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.421309,
+        "homeLongitude":  -87.2169149,
+        "homeCountyFIPS":  "12033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151134",
+        "firstName":  "Leavy",
+        "lastName":  "Johnson",
+        "team":  "South Alabama",
+        "weight":  279,
+        "height":  76,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Panama City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1600827,
+        "homeLongitude":  -85.6545729,
+        "homeCountyFIPS":  "12005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151368",
+        "firstName":  "Micah",
+        "lastName":  "Woods",
+        "team":  "South Alabama",
+        "weight":  190,
+        "height":  72,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Pinson",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.706205,
+        "homeLongitude":  -86.67007895992774,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "183285"
+                       ]
+    },
+    {
+        "id":  "5154353",
+        "firstName":  "Bradley",
+        "lastName":  "Thomas",
+        "team":  "South Alabama",
+        "weight":  181,
+        "height":  71,
+        "jersey":  34,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154941",
+        "firstName":  "Reese",
+        "lastName":  "Osei-Wusu",
+        "team":  "South Alabama",
+        "weight":  321,
+        "height":  76,
+        "jersey":  68,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155696",
+        "firstName":  "Nathan",
+        "lastName":  "Jennings",
+        "team":  "South Alabama",
+        "weight":  290,
+        "height":  75,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Madison",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6928726,
+        "homeLongitude":  -86.7511427,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+                           "110728"
+                       ]
+    },
+    {
+        "id":  "5155776",
+        "firstName":  "Jerrian",
+        "lastName":  "Graham",
+        "team":  "South Alabama",
+        "weight":  206,
+        "height":  73,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Prichard",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7387998,
+        "homeLongitude":  -88.0788889,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156183",
+        "firstName":  "Brendan",
+        "lastName":  "Jenkins",
+        "team":  "South Alabama",
+        "weight":  194,
+        "height":  71,
+        "jersey":  12,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Hoschton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.096496,
+        "homeLongitude":  -83.7612839,
+        "homeCountyFIPS":  "13157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160223",
+        "firstName":  "RJ",
+        "lastName":  "Moss Jr.",
+        "team":  "South Alabama",
+        "weight":  273,
+        "height":  75,
+        "jersey":  18,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Biloxi",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.374673,
+        "homeLongitude":  -88.84594333482862,
+        "homeCountyFIPS":  "28047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160230",
+        "firstName":  "Aleksi",
+        "lastName":  "Pulkkinen",
+        "team":  "South Alabama",
+        "weight":  220,
+        "height":  76,
+        "jersey":  40,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Helsinki",
+        "homeState":  null,
+        "homeCountry":  "Finland",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160232",
+        "firstName":  "Jordan",
+        "lastName":  "Williams",
+        "team":  "South Alabama",
+        "weight":  223,
+        "height":  74,
+        "jersey":  48,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Metairie",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.001852,
+        "homeLongitude":  -90.1767149159888,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160235",
+        "firstName":  "Julius",
+        "lastName":  "Kidd",
+        "team":  "South Alabama",
+        "weight":  262,
+        "height":  74,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160236",
+        "firstName":  "Hollis",
+        "lastName":  "McDaniel",
+        "team":  "South Alabama",
+        "weight":  224,
+        "height":  75,
+        "jersey":  80,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160237",
+        "firstName":  "Jace",
+        "lastName":  "Larsen",
+        "team":  "South Alabama",
+        "weight":  173,
+        "height":  72,
+        "jersey":  17,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160238",
+        "firstName":  "Chris",
+        "lastName":  "Holifield Jr.",
+        "team":  "South Alabama",
+        "weight":  187,
+        "height":  68,
+        "jersey":  15,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160239",
+        "firstName":  "Baxter",
+        "lastName":  "Turner",
+        "team":  "South Alabama",
+        "weight":  186,
+        "height":  71,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Saraland",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.820742,
+        "homeLongitude":  -88.0705556,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160240",
+        "firstName":  "Hamilton",
+        "lastName":  "DiBoyan",
+        "team":  "South Alabama",
+        "weight":  170,
+        "height":  71,
+        "jersey":  94,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165957",
+        "firstName":  "Janier",
+        "lastName":  "Armstead",
+        "team":  "South Alabama",
+        "weight":  267,
+        "height":  74,
+        "jersey":  52,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Carneys Point",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7112247,
+        "homeLongitude":  -75.4701961,
+        "homeCountyFIPS":  "34033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166305",
+        "firstName":  "Johnathan",
+        "lastName":  "Street",
+        "team":  "South Alabama",
+        "weight":  299,
+        "height":  73,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "State Line",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5185701",
+        "firstName":  "Davis",
+        "lastName":  "Little",
+        "team":  "South Alabama",
+        "weight":  177,
+        "height":  72,
+        "jersey":  35,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "111144"
+                       ]
+    },
+    {
+        "id":  "5192749",
+        "firstName":  "Tirrell",
+        "lastName":  "Johnson Jr.",
+        "team":  "South Alabama",
+        "weight":  248,
+        "height":  74,
+        "jersey":  20,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Wynne",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.224533,
+        "homeLongitude":  -90.7867798,
+        "homeCountyFIPS":  "05037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5192954",
+        "firstName":  "Damyrion",
+        "lastName":  "Darby",
+        "team":  "South Alabama",
+        "weight":  181,
+        "height":  71,
+        "jersey":  24,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Bassfield",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4965591,
+        "homeLongitude":  -89.7395195,
+        "homeCountyFIPS":  "28065",
+        "recruitIds":  [
+                           "110995"
+                       ]
+    },
+    {
+        "id":  "5193332",
+        "firstName":  "Ty",
+        "lastName":  "Goodwill",
+        "team":  "South Alabama",
+        "weight":  200,
+        "height":  74,
+        "jersey":  7,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Prichard",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7387998,
+        "homeLongitude":  -88.0788889,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "110901"
+                       ]
+    },
+    {
+        "id":  "5198261",
+        "firstName":  "Jamal",
+        "lastName":  "Siler",
+        "team":  "South Alabama",
+        "weight":  304,
+        "height":  76,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Elba",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4146108,
+        "homeLongitude":  -86.0677243,
+        "homeCountyFIPS":  "01031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5217871",
+        "firstName":  "E\u0027Mauri",
+        "lastName":  "Smiley",
+        "team":  "South Alabama",
+        "weight":  250,
+        "height":  73,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Opelika",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.72667,
+        "homeLongitude":  -85.39249304591837,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+                           "108297"
+                       ]
+    },
+    {
+        "id":  "5218913",
+        "firstName":  "James",
+        "lastName":  "Whatley",
+        "team":  "South Alabama",
+        "weight":  196,
+        "height":  74,
+        "jersey":  39,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220194",
+        "firstName":  "Noah",
+        "lastName":  "Toster",
+        "team":  "South Alabama",
+        "weight":  189,
+        "height":  76,
+        "jersey":  10,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Apex",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7325352,
+        "homeLongitude":  -78.8505516,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220195",
+        "firstName":  "Rod",
+        "lastName":  "Gibbs",
+        "team":  "South Alabama",
+        "weight":  251,
+        "height":  76,
+        "jersey":  19,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220199",
+        "firstName":  "Dashaun",
+        "lastName":  "Caffee",
+        "team":  "South Alabama",
+        "weight":  163,
+        "height":  67,
+        "jersey":  31,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Prattville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4640245,
+        "homeLongitude":  -86.4596966,
+        "homeCountyFIPS":  "01001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220200",
+        "firstName":  "Kaleb",
+        "lastName":  "Jackson",
+        "team":  "South Alabama",
+        "weight":  180,
+        "height":  68,
+        "jersey":  29,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Bessemer",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3823635,
+        "homeLongitude":  -86.91720475,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220201",
+        "firstName":  "Matthew",
+        "lastName":  "Laseter",
+        "team":  "South Alabama",
+        "weight":  175,
+        "height":  72,
+        "jersey":  35,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Flowood",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3095903,
+        "homeLongitude":  -90.1389757,
+        "homeCountyFIPS":  "28121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220202",
+        "firstName":  "William",
+        "lastName":  "Felton IV",
+        "team":  "South Alabama",
+        "weight":  229,
+        "height":  73,
+        "jersey":  21,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pelham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3114985,
+        "homeLongitude":  -86.78242528471824,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+                           "110992"
+                       ]
+    },
+    {
+        "id":  "5220203",
+        "firstName":  "Davaris",
+        "lastName":  "Pilcher",
+        "team":  "South Alabama",
+        "weight":  188,
+        "height":  72,
+        "jersey":  33,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Greenwood",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5162315,
+        "homeLongitude":  -90.1795281,
+        "homeCountyFIPS":  "28083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220206",
+        "firstName":  "Jacob",
+        "lastName":  "Porco",
+        "team":  "South Alabama",
+        "weight":  211,
+        "height":  71,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220207",
+        "firstName":  "Donnie",
+        "lastName":  "Arnold",
+        "team":  "South Alabama",
+        "weight":  247,
+        "height":  71,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Deatsville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6081874,
+        "homeLongitude":  -86.3958072,
+        "homeCountyFIPS":  "01051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220208",
+        "firstName":  "Grant",
+        "lastName":  "Rountree",
+        "team":  "South Alabama",
+        "weight":  230,
+        "height":  73,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220210",
+        "firstName":  "DeShaun",
+        "lastName":  "Gonzales",
+        "team":  "South Alabama",
+        "weight":  311,
+        "height":  75,
+        "jersey":  65,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "El Paso",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7754152,
+        "homeLongitude":  -106.4646348,
+        "homeCountyFIPS":  "48141",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220588",
+        "firstName":  "Julyon",
+        "lastName":  "Jordan",
+        "team":  "South Alabama",
+        "weight":  177,
+        "height":  69,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Guntersville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3581474,
+        "homeLongitude":  -86.2947041,
+        "homeCountyFIPS":  "01095",
+        "recruitIds":  [
+                           "107715"
+                       ]
+    },
+    {
+        "id":  "5221511",
+        "firstName":  "Kohl",
+        "lastName":  "Bradley",
+        "team":  "South Alabama",
+        "weight":  193,
+        "height":  72,
+        "jersey":  4,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Lucedale",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9251869,
+        "homeLongitude":  -88.5900235,
+        "homeCountyFIPS":  "28039",
+        "recruitIds":  [
+                           "107818"
+                       ]
+    },
+    {
+        "id":  "5222214",
+        "firstName":  "Trae",
+        "lastName":  "Stevenson",
+        "team":  "South Alabama",
+        "weight":  182,
+        "height":  70,
+        "jersey":  87,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Madison",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4618086,
+        "homeLongitude":  -90.1153638,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+                           "108408"
+                       ]
+    },
+    {
+        "id":  "5229584",
+        "firstName":  "Jaylen",
+        "lastName":  "Booker",
+        "team":  "South Alabama",
+        "weight":  284,
+        "height":  77,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5237459",
+        "firstName":  "Camden",
+        "lastName":  "Lawson",
+        "team":  "South Alabama",
+        "weight":  186,
+        "height":  71,
+        "jersey":  38,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238145",
+        "firstName":  "Deuce",
+        "lastName":  "Vance",
+        "team":  "South Alabama",
+        "weight":  180,
+        "height":  70,
+        "jersey":  19,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+                           "108353"
+                       ]
+    },
+    {
+        "id":  "5258300",
+        "firstName":  "Kearius",
+        "lastName":  "Bivens",
+        "team":  "South Alabama",
+        "weight":  294,
+        "height":  77,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Chatom",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4651653,
+        "homeLongitude":  -88.2544557,
+        "homeCountyFIPS":  "01129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258368",
+        "firstName":  "Devin",
+        "lastName":  "White",
+        "team":  "South Alabama",
+        "weight":  290,
+        "height":  74,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5259827",
+        "firstName":  "Maddox",
+        "lastName":  "Lynch",
+        "team":  "South Alabama",
+        "weight":  245,
+        "height":  75,
+        "jersey":  14,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Vicksburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3528418,
+        "homeLongitude":  -90.8777342,
+        "homeCountyFIPS":  "28149",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295061",
+        "firstName":  "Noah",
+        "lastName":  "Boyd",
+        "team":  "South Alabama",
+        "weight":  286,
+        "height":  75,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Moss Point",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4115881,
+        "homeLongitude":  -88.5344601,
+        "homeCountyFIPS":  "28059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295062",
+        "firstName":  "Owen",
+        "lastName":  "Carlson",
+        "team":  "South Alabama",
+        "weight":  236,
+        "height":  73,
+        "jersey":  88,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Chelsea",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3467195,
+        "homeLongitude":  -86.63644825,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295063",
+        "firstName":  "David",
+        "lastName":  "Houston III",
+        "team":  "South Alabama",
+        "weight":  182,
+        "height":  72,
+        "jersey":  13,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295064",
+        "firstName":  "Jeremiah",
+        "lastName":  "Jones-Thomas",
+        "team":  "South Alabama",
+        "weight":  168,
+        "height":  69,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Crawfordville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1760358,
+        "homeLongitude":  -84.3751778,
+        "homeCountyFIPS":  "12129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295065",
+        "firstName":  "Saivion",
+        "lastName":  "Kenon",
+        "team":  "South Alabama",
+        "weight":  180,
+        "height":  70,
+        "jersey":  10,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Havana",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6255617,
+        "homeLongitude":  -84.4153769,
+        "homeCountyFIPS":  "12039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295066",
+        "firstName":  "Brec",
+        "lastName":  "Long",
+        "team":  "South Alabama",
+        "weight":  227,
+        "height":  75,
+        "jersey":  81,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Copan",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295067",
+        "firstName":  "Jordan",
+        "lastName":  "May",
+        "team":  "South Alabama",
+        "weight":  235,
+        "height":  75,
+        "jersey":  51,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Tallassee",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5368152,
+        "homeLongitude":  -85.8987271,
+        "homeCountyFIPS":  "01051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295068",
+        "firstName":  "Micah",
+        "lastName":  "McKay",
+        "team":  "South Alabama",
+        "weight":  178,
+        "height":  69,
+        "jersey":  36,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Pass Christian",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3157527,
+        "homeLongitude":  -89.247543,
+        "homeCountyFIPS":  "28047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295069",
+        "firstName":  "Blayne",
+        "lastName":  "Munson",
+        "team":  "South Alabama",
+        "weight":  198,
+        "height":  71,
+        "jersey":  46,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295070",
+        "firstName":  "Keenan",
+        "lastName":  "Phillips",
+        "team":  "South Alabama",
+        "weight":  188,
+        "height":  70,
+        "jersey":  21,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Bainbridge",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9038252,
+        "homeLongitude":  -84.5754768,
+        "homeCountyFIPS":  "13087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295071",
+        "firstName":  "Nick",
+        "lastName":  "Simmons",
+        "team":  "South Alabama",
+        "weight":  169,
+        "height":  69,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Gulf Breeze",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3612885,
+        "homeLongitude":  -87.1683428131116,
+        "homeCountyFIPS":  "12113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295072",
+        "firstName":  "Andre",
+        "lastName":  "Spence",
+        "team":  "South Alabama",
+        "weight":  224,
+        "height":  69,
+        "jersey":  34,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Navarre",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4019789,
+        "homeLongitude":  -86.8700821,
+        "homeCountyFIPS":  "12113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295073",
+        "firstName":  "Bubba",
+        "lastName":  "Thompson",
+        "team":  "South Alabama",
+        "weight":  200,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297781",
+        "firstName":  "Ti",
+        "lastName":  "Mims",
+        "team":  "South Alabama",
+        "weight":  172,
+        "height":  71,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bay Minette",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8829628,
+        "homeLongitude":  -87.7730474,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306406",
+        "firstName":  "Latrelle",
+        "lastName":  "Lett",
+        "team":  "South Alabama",
+        "weight":  247,
+        "height":  70,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306629",
+        "firstName":  "Lance",
+        "lastName":  "Byndon",
+        "team":  "South Alabama",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "ATH",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

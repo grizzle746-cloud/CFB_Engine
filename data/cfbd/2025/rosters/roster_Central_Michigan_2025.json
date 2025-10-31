@@ -1,0 +1,2142 @@
+﻿[
+    {
+        "id":  "4565357",
+        "firstName":  "Brenden",
+        "lastName":  "Deasfernandes",
+        "team":  "Central Michigan",
+        "weight":  195,
+        "height":  72,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Belleville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2048414,
+        "homeLongitude":  -83.4852106,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+                           "120754"
+                       ]
+    },
+    {
+        "id":  "4603198",
+        "firstName":  "Caleb",
+        "lastName":  "Spann",
+        "team":  "Central Michigan",
+        "weight":  195,
+        "height":  72,
+        "jersey":  15,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "117295"
+                       ]
+    },
+    {
+        "id":  "4683291",
+        "firstName":  "Joe",
+        "lastName":  "Labas",
+        "team":  "Central Michigan",
+        "weight":  210,
+        "height":  76,
+        "jersey":  2,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Brecksville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3197763,
+        "homeLongitude":  -81.6267904,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683329",
+        "firstName":  "Elijah",
+        "lastName":  "Rikard",
+        "team":  "Central Michigan",
+        "weight":  190,
+        "height":  73,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "117316"
+                       ]
+    },
+    {
+        "id":  "4683461",
+        "firstName":  "Tyson",
+        "lastName":  "Davis",
+        "team":  "Central Michigan",
+        "weight":  175,
+        "height":  70,
+        "jersey":  3,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Goodrich",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.91708,
+        "homeLongitude":  -83.501656,
+        "homeCountyFIPS":  "26049",
+        "recruitIds":  [
+                           "117933"
+                       ]
+    },
+    {
+        "id":  "4686844",
+        "firstName":  "Cairo",
+        "lastName":  "Rhodes",
+        "team":  "Central Michigan",
+        "weight":  230,
+        "height":  74,
+        "jersey":  26,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Grand Rapids",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9632405,
+        "homeLongitude":  -85.6678639,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4700609",
+        "firstName":  "Fernando",
+        "lastName":  "Sanchez III",
+        "team":  "Central Michigan",
+        "weight":  250,
+        "height":  75,
+        "jersey":  14,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Loganville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8389977,
+        "homeLongitude":  -83.9007382,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+                           "117433"
+                       ]
+    },
+    {
+        "id":  "4705926",
+        "firstName":  "Michael",
+        "lastName":  "Heldman",
+        "team":  "Central Michigan",
+        "weight":  260,
+        "height":  76,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Romeo",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.802808,
+        "homeLongitude":  -83.0129874,
+        "homeCountyFIPS":  "26099",
+        "recruitIds":  [
+                           "117878"
+                       ]
+    },
+    {
+        "id":  "4710842",
+        "firstName":  "Dakota",
+        "lastName":  "Cochran",
+        "team":  "Central Michigan",
+        "weight":  240,
+        "height":  74,
+        "jersey":  1,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Shaker Heights",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4739419,
+        "homeLongitude":  -81.5370671,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "117619"
+                       ]
+    },
+    {
+        "id":  "4716635",
+        "firstName":  "Brady",
+        "lastName":  "Ploucha",
+        "team":  "Central Michigan",
+        "weight":  305,
+        "height":  77,
+        "jersey":  59,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Allen Park",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2595071,
+        "homeLongitude":  -83.2107671,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "115085"
+                       ]
+    },
+    {
+        "id":  "4831971",
+        "firstName":  "Kalen",
+        "lastName":  "Carroll",
+        "team":  "Central Michigan",
+        "weight":  185,
+        "height":  73,
+        "jersey":  6,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832019",
+        "firstName":  "Jordan",
+        "lastName":  "Kwiatkowski",
+        "team":  "Central Michigan",
+        "weight":  235,
+        "height":  73,
+        "jersey":  12,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Sterling Heights",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5803122,
+        "homeLongitude":  -83.0302033,
+        "homeCountyFIPS":  "26099",
+        "recruitIds":  [
+                           "114814"
+                       ]
+    },
+    {
+        "id":  "4832020",
+        "firstName":  "Kade",
+        "lastName":  "Kostus",
+        "team":  "Central Michigan",
+        "weight":  260,
+        "height":  74,
+        "jersey":  44,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Rockford",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.119721,
+        "homeLongitude":  -85.559604,
+        "homeCountyFIPS":  "17201",
+        "recruitIds":  [
+                           "114867"
+                       ]
+    },
+    {
+        "id":  "4832956",
+        "firstName":  "Martin",
+        "lastName":  "Koivisto",
+        "team":  "Central Michigan",
+        "weight":  305,
+        "height":  79,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Shakopee",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.7980186,
+        "homeLongitude":  -93.5268986,
+        "homeCountyFIPS":  "27139",
+        "recruitIds":  [
+                           "115023"
+                       ]
+    },
+    {
+        "id":  "4868481",
+        "firstName":  "Ed",
+        "lastName":  "Conoran",
+        "team":  "Central Michigan",
+        "weight":  185,
+        "height":  70,
+        "jersey":  7,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Dover",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.883988,
+        "homeLongitude":  -74.5621025,
+        "homeCountyFIPS":  "34027",
+        "recruitIds":  [
+                           "115552"
+                       ]
+    },
+    {
+        "id":  "4869497",
+        "firstName":  "Tommy",
+        "lastName":  "McIntosh",
+        "team":  "Central Michigan",
+        "weight":  210,
+        "height":  77,
+        "jersey":  82,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Dewitt",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8423,
+        "homeLongitude":  -84.5691,
+        "homeCountyFIPS":  "21121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869694",
+        "firstName":  "Langston",
+        "lastName":  "Lewis",
+        "team":  "Central Michigan",
+        "weight":  195,
+        "height":  72,
+        "jersey":  20,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "115697"
+                       ]
+    },
+    {
+        "id":  "4869821",
+        "firstName":  "DeCorion",
+        "lastName":  "Temple",
+        "team":  "Central Michigan",
+        "weight":  245,
+        "height":  77,
+        "jersey":  8,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Ypsilanti",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.24253,
+        "homeLongitude":  -83.6171426940706,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+                           "115419"
+                       ]
+    },
+    {
+        "id":  "4875666",
+        "firstName":  "Nahree",
+        "lastName":  "Biggins",
+        "team":  "Central Michigan",
+        "weight":  210,
+        "height":  73,
+        "jersey":  5,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Hillside",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.701213,
+        "homeLongitude":  -74.2301459,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+                           "120133"
+                       ]
+    },
+    {
+        "id":  "4875673",
+        "firstName":  "Lawai\u0027a",
+        "lastName":  "Brown",
+        "team":  "Central Michigan",
+        "weight":  230,
+        "height":  72,
+        "jersey":  40,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875678",
+        "firstName":  "Jonathan",
+        "lastName":  "Decker",
+        "team":  "Central Michigan",
+        "weight":  300,
+        "height":  77,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Elkhart",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6819935,
+        "homeLongitude":  -85.9766671,
+        "homeCountyFIPS":  "18039",
+        "recruitIds":  [
+                           "122014"
+                       ]
+    },
+    {
+        "id":  "4876510",
+        "firstName":  "John",
+        "lastName":  "Iannuzzi",
+        "team":  "Central Michigan",
+        "weight":  315,
+        "height":  76,
+        "jersey":  60,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Belmont",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3959296,
+        "homeLongitude":  -71.1786655,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879026",
+        "firstName":  "Maddix",
+        "lastName":  "Blackwell",
+        "team":  "Central Michigan",
+        "weight":  190,
+        "height":  70,
+        "jersey":  17,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Bloomington",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1670396,
+        "homeLongitude":  -86.5342881,
+        "homeCountyFIPS":  "18105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880188",
+        "firstName":  "Ben",
+        "lastName":  "Pratt",
+        "team":  "Central Michigan",
+        "weight":  225,
+        "height":  72,
+        "jersey":  30,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Normal",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5117699,
+        "homeLongitude":  -88.9944815,
+        "homeCountyFIPS":  "17113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912914",
+        "firstName":  "Oumar",
+        "lastName":  "Conde",
+        "team":  "Central Michigan",
+        "weight":  260,
+        "height":  75,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Bronx",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.85048545,
+        "homeLongitude":  -73.84040355802088,
+        "homeCountyFIPS":  "36005",
+        "recruitIds":  [
+                           "190072"
+                       ]
+    },
+    {
+        "id":  "4923272",
+        "firstName":  "Mark-Allen",
+        "lastName":  "Gay",
+        "team":  "Central Michigan",
+        "weight":  180,
+        "height":  72,
+        "jersey":  9,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "113061"
+                       ]
+    },
+    {
+        "id":  "5021231",
+        "firstName":  "Jakivion",
+        "lastName":  "Calip",
+        "team":  "Central Michigan",
+        "weight":  200,
+        "height":  71,
+        "jersey":  4,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Lewis Center",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1983958,
+        "homeLongitude":  -83.0101843,
+        "homeCountyFIPS":  "39041",
+        "recruitIds":  [
+                           "113172"
+                       ]
+    },
+    {
+        "id":  "5044349",
+        "firstName":  "Mekhi",
+        "lastName":  "Jenkins",
+        "team":  "Central Michigan",
+        "weight":  190,
+        "height":  69,
+        "jersey":  24,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "113491"
+                       ]
+    },
+    {
+        "id":  "5075622",
+        "firstName":  "Rory",
+        "lastName":  "Callahan",
+        "team":  "Central Michigan",
+        "weight":  245,
+        "height":  76,
+        "jersey":  89,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "New Boston",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1625408,
+        "homeLongitude":  -83.4029885,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "113471"
+                       ]
+    },
+    {
+        "id":  "5075952",
+        "firstName":  "Trey",
+        "lastName":  "Cornist",
+        "team":  "Central Michigan",
+        "weight":  215,
+        "height":  72,
+        "jersey":  6,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5075985",
+        "firstName":  "Ryan",
+        "lastName":  "Blum",
+        "team":  "Central Michigan",
+        "weight":  295,
+        "height":  73,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "112893"
+                       ]
+    },
+    {
+        "id":  "5077108",
+        "firstName":  "Matthew",
+        "lastName":  "Nehf",
+        "team":  "Central Michigan",
+        "weight":  295,
+        "height":  75,
+        "jersey":  66,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Dewitt",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8423,
+        "homeLongitude":  -84.5691,
+        "homeCountyFIPS":  "21121",
+        "recruitIds":  [
+                           "113152"
+                       ]
+    },
+    {
+        "id":  "5077369",
+        "firstName":  "Jamari",
+        "lastName":  "Allen",
+        "team":  "Central Michigan",
+        "weight":  170,
+        "height":  71,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "113512"
+                       ]
+    },
+    {
+        "id":  "5077483",
+        "firstName":  "Keshawn",
+        "lastName":  "Hayden",
+        "team":  "Central Michigan",
+        "weight":  250,
+        "height":  75,
+        "jersey":  49,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "113385"
+                       ]
+    },
+    {
+        "id":  "5077819",
+        "firstName":  "Nathan",
+        "lastName":  "VanTimmeren",
+        "team":  "Central Michigan",
+        "weight":  225,
+        "height":  76,
+        "jersey":  48,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Grand Rapids",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9632405,
+        "homeLongitude":  -85.6678639,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+                           "113390"
+                       ]
+    },
+    {
+        "id":  "5084769",
+        "firstName":  "Angel",
+        "lastName":  "Flores",
+        "team":  "Central Michigan",
+        "weight":  210,
+        "height":  73,
+        "jersey":  7,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Casa Grande",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8795022,
+        "homeLongitude":  -111.7573521,
+        "homeCountyFIPS":  "04021",
+        "recruitIds":  [
+                           "115398"
+                       ]
+    },
+    {
+        "id":  "5086226",
+        "firstName":  "Malik",
+        "lastName":  "Denkins",
+        "team":  "Central Michigan",
+        "weight":  250,
+        "height":  75,
+        "jersey":  81,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086235",
+        "firstName":  "Jordan",
+        "lastName":  "Kelly",
+        "team":  "Central Michigan",
+        "weight":  180,
+        "height":  72,
+        "jersey":  84,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Beaumont",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0860459,
+        "homeLongitude":  -94.1018461,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+                           "115631"
+                       ]
+    },
+    {
+        "id":  "5086238",
+        "firstName":  "Kyle",
+        "lastName":  "Krebs",
+        "team":  "Central Michigan",
+        "weight":  195,
+        "height":  72,
+        "jersey":  23,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Denver",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7392364,
+        "homeLongitude":  -104.9848623,
+        "homeCountyFIPS":  "08031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086469",
+        "firstName":  "Tysen",
+        "lastName":  "Campbell",
+        "team":  "Central Michigan",
+        "weight":  180,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "110655"
+                       ]
+    },
+    {
+        "id":  "5088335",
+        "firstName":  "Aakeem",
+        "lastName":  "Snell",
+        "team":  "Central Michigan",
+        "weight":  180,
+        "height":  75,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Penn Hills",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4729398,
+        "homeLongitude":  -79.8176723,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091761",
+        "firstName":  "Bryce",
+        "lastName":  "Lambeth",
+        "team":  "Central Michigan",
+        "weight":  180,
+        "height":  74,
+        "jersey":  43,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "South Lyon",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.451377,
+        "homeLongitude":  -83.659179,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092240",
+        "firstName":  "Declan",
+        "lastName":  "Duley",
+        "team":  "Central Michigan",
+        "weight":  215,
+        "height":  73,
+        "jersey":  18,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "El Paso",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113350"
+                       ]
+    },
+    {
+        "id":  "5092347",
+        "firstName":  "Marcus",
+        "lastName":  "Badgett",
+        "team":  "Central Michigan",
+        "weight":  195,
+        "height":  72,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Red Oak",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5117104,
+        "homeLongitude":  -96.80836332870047,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120452",
+        "firstName":  "Jacob",
+        "lastName":  "Booth",
+        "team":  "Central Michigan",
+        "weight":  295,
+        "height":  77,
+        "jersey":  69,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Swartz Creek",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9572508,
+        "homeLongitude":  -83.8305144,
+        "homeCountyFIPS":  "26049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126290",
+        "firstName":  "Logan",
+        "lastName":  "Borodychuk",
+        "team":  "Central Michigan",
+        "weight":  215,
+        "height":  77,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Mount Pleasant",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.597646,
+        "homeLongitude":  -84.7668495,
+        "homeCountyFIPS":  "26073",
+        "recruitIds":  [
+                           "111074"
+                       ]
+    },
+    {
+        "id":  "5139527",
+        "firstName":  "Jaion",
+        "lastName":  "Jackson",
+        "team":  "Central Michigan",
+        "weight":  160,
+        "height":  70,
+        "jersey":  4,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "111103"
+                       ]
+    },
+    {
+        "id":  "5144361",
+        "firstName":  "Andre",
+        "lastName":  "Thomas",
+        "team":  "Central Michigan",
+        "weight":  210,
+        "height":  73,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "107656"
+                       ]
+    },
+    {
+        "id":  "5146689",
+        "firstName":  "Brock",
+        "lastName":  "Townsend",
+        "team":  "Central Michigan",
+        "weight":  220,
+        "height":  72,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Caledonia",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7891193,
+        "homeLongitude":  -85.5163391,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+                           "110694"
+                       ]
+    },
+    {
+        "id":  "5146738",
+        "firstName":  "Josiah",
+        "lastName":  "Booker",
+        "team":  "Central Michigan",
+        "weight":  150,
+        "height":  70,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+                           "110410"
+                       ]
+    },
+    {
+        "id":  "5146945",
+        "firstName":  "JJ",
+        "lastName":  "Douglas",
+        "team":  "Central Michigan",
+        "weight":  220,
+        "height":  77,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Janesville",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6829765,
+        "homeLongitude":  -89.0226793,
+        "homeCountyFIPS":  "55105",
+        "recruitIds":  [
+                           "110979"
+                       ]
+    },
+    {
+        "id":  "5147865",
+        "firstName":  "Victor",
+        "lastName":  "Earl",
+        "team":  "Central Michigan",
+        "weight":  215,
+        "height":  74,
+        "jersey":  33,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Romeo",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.802808,
+        "homeLongitude":  -83.0129874,
+        "homeCountyFIPS":  "26099",
+        "recruitIds":  [
+                           "110831"
+                       ]
+    },
+    {
+        "id":  "5148826",
+        "firstName":  "Bryce",
+        "lastName":  "Rowe",
+        "team":  "Central Michigan",
+        "weight":  165,
+        "height":  71,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Southfield",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4733689,
+        "homeLongitude":  -83.2218731,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "110195"
+                       ]
+    },
+    {
+        "id":  "5148857",
+        "firstName":  "Dasan",
+        "lastName":  "Smith",
+        "team":  "Central Michigan",
+        "weight":  290,
+        "height":  78,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Marquette",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.5434914,
+        "homeLongitude":  -87.396433,
+        "homeCountyFIPS":  "26103",
+        "recruitIds":  [
+                           "110960"
+                       ]
+    },
+    {
+        "id":  "5149056",
+        "firstName":  "Jadyn",
+        "lastName":  "Glasser",
+        "team":  "Central Michigan",
+        "weight":  230,
+        "height":  74,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Nokomis",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.1192213,
+        "homeLongitude":  -82.4442629,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+                           "110906"
+                       ]
+    },
+    {
+        "id":  "5150658",
+        "firstName":  "Rusty",
+        "lastName":  "VanWetzinga IV",
+        "team":  "Central Michigan",
+        "weight":  230,
+        "height":  72,
+        "jersey":  41,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Pleasant Valley",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151487",
+        "firstName":  "Ethan",
+        "lastName":  "Lane",
+        "team":  "Central Michigan",
+        "weight":  190,
+        "height":  73,
+        "jersey":  9,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151488",
+        "firstName":  "Trey",
+        "lastName":  "Liebhardt",
+        "team":  "Central Michigan",
+        "weight":  185,
+        "height":  71,
+        "jersey":  25,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Chardon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.582466,
+        "homeLongitude":  -81.20334,
+        "homeCountyFIPS":  "39055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151489",
+        "firstName":  "Jeremiah",
+        "lastName":  "Alston-Jackson",
+        "team":  "Central Michigan",
+        "weight":  210,
+        "height":  71,
+        "jersey":  37,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "113050"
+                       ]
+    },
+    {
+        "id":  "5151490",
+        "firstName":  "Germanuel",
+        "lastName":  "Tanelus",
+        "team":  "Central Michigan",
+        "weight":  205,
+        "height":  70,
+        "jersey":  46,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "North Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.2094962,
+        "homeLongitude":  -80.21792615233777,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151493",
+        "firstName":  "Mckeegan",
+        "lastName":  "Ferguson",
+        "team":  "Central Michigan",
+        "weight":  220,
+        "height":  72,
+        "jersey":  34,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Blanchard",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151494",
+        "firstName":  "Tayte",
+        "lastName":  "Vanderleest",
+        "team":  "Central Michigan",
+        "weight":  210,
+        "height":  75,
+        "jersey":  81,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Muskegon",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.2341813,
+        "homeLongitude":  -86.2483921,
+        "homeCountyFIPS":  "26121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152189",
+        "firstName":  "Korver",
+        "lastName":  "Demma",
+        "team":  "Central Michigan",
+        "weight":  245,
+        "height":  75,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Gretna",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1469269,
+        "homeLongitude":  -96.2390053,
+        "homeCountyFIPS":  "31153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157569",
+        "firstName":  "Jacob",
+        "lastName":  "Russell",
+        "team":  "Central Michigan",
+        "weight":  295,
+        "height":  76,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Glen Ridge",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160059",
+        "firstName":  "Khari",
+        "lastName":  "Johnson",
+        "team":  "Central Michigan",
+        "weight":  220,
+        "height":  71,
+        "jersey":  53,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Wixom",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5247729,
+        "homeLongitude":  -83.5363339,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160062",
+        "firstName":  "Jacob",
+        "lastName":  "Kaminski",
+        "team":  "Central Michigan",
+        "weight":  255,
+        "height":  78,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Cambridge",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5170142",
+        "firstName":  "Quavion",
+        "lastName":  "Bird",
+        "team":  "Central Michigan",
+        "weight":  310,
+        "height":  73,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lake Wales",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9014133,
+        "homeLongitude":  -81.5859099,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "111223"
+                       ]
+    },
+    {
+        "id":  "5183807",
+        "firstName":  "Travis",
+        "lastName":  "Ambrose",
+        "team":  "Central Michigan",
+        "weight":  250,
+        "height":  79,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Muskegon",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.2341813,
+        "homeLongitude":  -86.2483921,
+        "homeCountyFIPS":  "26121",
+        "recruitIds":  [
+                           "110595"
+                       ]
+    },
+    {
+        "id":  "5193288",
+        "firstName":  "Nasir",
+        "lastName":  "Williams",
+        "team":  "Central Michigan",
+        "weight":  195,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Tallahassee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4380832,
+        "homeLongitude":  -84.2809332,
+        "homeCountyFIPS":  "12073",
+        "recruitIds":  [
+                           "111048"
+                       ]
+    },
+    {
+        "id":  "5194653",
+        "firstName":  "Adam",
+        "lastName":  "Kaminski",
+        "team":  "Central Michigan",
+        "weight":  240,
+        "height":  79,
+        "jersey":  80,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Cambridge",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194671",
+        "firstName":  "Xavier",
+        "lastName":  "White",
+        "team":  "Central Michigan",
+        "weight":  235,
+        "height":  72,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111206"
+                       ]
+    },
+    {
+        "id":  "5204394",
+        "firstName":  "Max",
+        "lastName":  "Macklem",
+        "team":  "Central Michigan",
+        "weight":  190,
+        "height":  72,
+        "jersey":  39,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Grand Blanc",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9275277,
+        "homeLongitude":  -83.6299518,
+        "homeCountyFIPS":  "26049",
+        "recruitIds":  [
+                           "108665"
+                       ]
+    },
+    {
+        "id":  "5216575",
+        "firstName":  "Braylen",
+        "lastName":  "Naves",
+        "team":  "Central Michigan",
+        "weight":  190,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Davison",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0346872,
+        "homeLongitude":  -83.5180155,
+        "homeCountyFIPS":  "26049",
+        "recruitIds":  [
+                           "108392"
+                       ]
+    },
+    {
+        "id":  "5219535",
+        "firstName":  "Keyton",
+        "lastName":  "Jones",
+        "team":  "Central Michigan",
+        "weight":  185,
+        "height":  69,
+        "jersey":  41,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Avon",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7628227,
+        "homeLongitude":  -86.3997168,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219536",
+        "firstName":  "Lincoln",
+        "lastName":  "Epstein",
+        "team":  "Central Michigan",
+        "weight":  230,
+        "height":  70,
+        "jersey":  50,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "St. Charles",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9139509,
+        "homeLongitude":  -88.31253,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219537",
+        "firstName":  "Zac",
+        "lastName":  "Chapeau",
+        "team":  "Central Michigan",
+        "weight":  215,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Athens",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9597677,
+        "homeLongitude":  -83.376398,
+        "homeCountyFIPS":  "13059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219539",
+        "firstName":  "Kadenn",
+        "lastName":  "Rose",
+        "team":  "Central Michigan",
+        "weight":  190,
+        "height":  68,
+        "jersey":  32,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Mount Pleasant",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.597646,
+        "homeLongitude":  -84.7668495,
+        "homeCountyFIPS":  "26073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219540",
+        "firstName":  "Camden",
+        "lastName":  "Kruisenga",
+        "team":  "Central Michigan",
+        "weight":  175,
+        "height":  74,
+        "jersey":  35,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Rockford",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.119721,
+        "homeLongitude":  -85.559604,
+        "homeCountyFIPS":  "17201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219541",
+        "firstName":  "Cade",
+        "lastName":  "Graham",
+        "team":  "Central Michigan",
+        "weight":  165,
+        "height":  68,
+        "jersey":  47,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Caledonia",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7891193,
+        "homeLongitude":  -85.5163391,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219542",
+        "firstName":  "Braeden",
+        "lastName":  "Tillman-Jones",
+        "team":  "Central Michigan",
+        "weight":  180,
+        "height":  71,
+        "jersey":  43,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Novi",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.48059,
+        "homeLongitude":  -83.4754913,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219543",
+        "firstName":  "Jason",
+        "lastName":  "Philpot-Dixon",
+        "team":  "Central Michigan",
+        "weight":  200,
+        "height":  72,
+        "jersey":  49,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219544",
+        "firstName":  "Landon",
+        "lastName":  "Swanson",
+        "team":  "Central Michigan",
+        "weight":  220,
+        "height":  75,
+        "jersey":  51,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Charlevoix",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.317649,
+        "homeLongitude":  -85.258348,
+        "homeCountyFIPS":  "26029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219548",
+        "firstName":  "Luis",
+        "lastName":  "Martinez",
+        "team":  "Central Michigan",
+        "weight":  300,
+        "height":  77,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Oceanside",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1958696,
+        "homeLongitude":  -117.3794834,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219549",
+        "firstName":  "Dane",
+        "lastName":  "Sickler",
+        "team":  "Central Michigan",
+        "weight":  315,
+        "height":  82,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mount Horeb",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.008665,
+        "homeLongitude":  -89.7384145,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219550",
+        "firstName":  "Jacob",
+        "lastName":  "Saurbeck",
+        "team":  "Central Michigan",
+        "weight":  315,
+        "height":  79,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Oregon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6436603,
+        "homeLongitude":  -83.4868768,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+                           "110943"
+                       ]
+    },
+    {
+        "id":  "5219552",
+        "firstName":  "Daniel",
+        "lastName":  "Bennett",
+        "team":  "Central Michigan",
+        "weight":  250,
+        "height":  77,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "White Springs",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222213",
+        "firstName":  "Nolan",
+        "lastName":  "Anderson",
+        "team":  "Central Michigan",
+        "weight":  195,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Menomonee Falls",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1790768,
+        "homeLongitude":  -88.1170784,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+                           "108148"
+                       ]
+    },
+    {
+        "id":  "5222590",
+        "firstName":  "Jeremiah",
+        "lastName":  "McKenzie",
+        "team":  "Central Michigan",
+        "weight":  195,
+        "height":  74,
+        "jersey":  36,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Starke",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9443488,
+        "homeLongitude":  -82.1101137,
+        "homeCountyFIPS":  "12007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236375",
+        "firstName":  "Triston",
+        "lastName":  "Pierre",
+        "team":  "Central Michigan",
+        "weight":  260,
+        "height":  76,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Martinsburg",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4562528,
+        "homeLongitude":  -77.9639604,
+        "homeCountyFIPS":  "54003",
+        "recruitIds":  [
+                           "107654"
+                       ]
+    },
+    {
+        "id":  "5236376",
+        "firstName":  "Talon",
+        "lastName":  "Smith",
+        "team":  "Central Michigan",
+        "weight":  280,
+        "height":  78,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Marquette",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.5434914,
+        "homeLongitude":  -87.396433,
+        "homeCountyFIPS":  "26103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5252199",
+        "firstName":  "Caden",
+        "lastName":  "VanHuis",
+        "team":  "Central Michigan",
+        "weight":  175,
+        "height":  72,
+        "jersey":  38,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Holland",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7876022,
+        "homeLongitude":  -86.1090828,
+        "homeCountyFIPS":  "26139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295480",
+        "firstName":  "Marcus",
+        "lastName":  "Beamon",
+        "team":  "Central Michigan",
+        "weight":  195,
+        "height":  72,
+        "jersey":  10,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7703841,
+        "homeLongitude":  -89.1153488,
+        "homeCountyFIPS":  "28099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295481",
+        "firstName":  "Daniel",
+        "lastName":  "Gomez",
+        "team":  "Central Michigan",
+        "weight":  205,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Hanford",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3274502,
+        "homeLongitude":  -119.6456844,
+        "homeCountyFIPS":  "06031",
+        "recruitIds":  [
+                           "108646"
+                       ]
+    },
+    {
+        "id":  "5295482",
+        "firstName":  "Kendall",
+        "lastName":  "Jones",
+        "team":  "Central Michigan",
+        "weight":  175,
+        "height":  74,
+        "jersey":  18,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Valrico",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9484265,
+        "homeLongitude":  -82.23621545220522,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295483",
+        "firstName":  "Elijah",
+        "lastName":  "Gordon",
+        "team":  "Central Michigan",
+        "weight":  205,
+        "height":  72,
+        "jersey":  29,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Midland",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6155825,
+        "homeLongitude":  -84.2472117,
+        "homeCountyFIPS":  "26111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295484",
+        "firstName":  "Dominique",
+        "lastName":  "Maiava",
+        "team":  "Central Michigan",
+        "weight":  300,
+        "height":  74,
+        "jersey":  52,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Pago Pago",
+        "homeState":  "",
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295485",
+        "firstName":  "Apisa",
+        "lastName":  "Poumele",
+        "team":  "Central Michigan",
+        "weight":  300,
+        "height":  74,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Pago Pago",
+        "homeState":  "",
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295486",
+        "firstName":  "Alex",
+        "lastName":  "Toothman",
+        "team":  "Central Michigan",
+        "weight":  270,
+        "height":  76,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Stevensville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0144871,
+        "homeLongitude":  -86.5194654,
+        "homeCountyFIPS":  "26021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295487",
+        "firstName":  "Blake",
+        "lastName":  "Schlegel",
+        "team":  "Central Michigan",
+        "weight":  320,
+        "height":  78,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Bruning",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295488",
+        "firstName":  "Justin",
+        "lastName":  "Ruffin Jr.",
+        "team":  "Central Michigan",
+        "weight":  160,
+        "height":  69,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Buckner",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3928715,
+        "homeLongitude":  -85.44010498754153,
+        "homeCountyFIPS":  "21185",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295489",
+        "firstName":  "Collin",
+        "lastName":  "Payne",
+        "team":  "Central Michigan",
+        "weight":  205,
+        "height":  74,
+        "jersey":  86,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lake Forest",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6469261,
+        "homeLongitude":  -117.6859213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295490",
+        "firstName":  "Henry",
+        "lastName":  "Dryden",
+        "team":  "Central Michigan",
+        "weight":  220,
+        "height":  75,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Boise",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6166163,
+        "homeLongitude":  -116.200886,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295491",
+        "firstName":  "Daniel",
+        "lastName":  "Viramontes",
+        "team":  "Central Michigan",
+        "weight":  250,
+        "height":  74,
+        "jersey":  91,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Anaheim",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8347516,
+        "homeLongitude":  -117.911732,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295492",
+        "firstName":  "Dylan",
+        "lastName":  "Fisher",
+        "team":  "Central Michigan",
+        "weight":  285,
+        "height":  73,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295493",
+        "firstName":  "Joey",
+        "lastName":  "VanWetzinga",
+        "team":  "Central Michigan",
+        "weight":  260,
+        "height":  74,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Pleasant Valley",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306184",
+        "firstName":  "Jr. Justin",
+        "lastName":  "Ruffin",
+        "team":  "Central Michigan",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306186",
+        "firstName":  "Jr. Andre",
+        "lastName":  "Thomas",
+        "team":  "Central Michigan",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

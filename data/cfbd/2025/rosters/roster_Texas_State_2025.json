@@ -1,0 +1,2242 @@
+﻿[
+    {
+        "id":  "4431497",
+        "firstName":  "Mavin",
+        "lastName":  "Anderson",
+        "team":  "Texas State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "116033"
+                       ]
+    },
+    {
+        "id":  "4432676",
+        "firstName":  "Bryce",
+        "lastName":  "Carter",
+        "team":  "Texas State",
+        "weight":  274,
+        "height":  75,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Chesterfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3770935,
+        "homeLongitude":  -77.5058196,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+                           "115862"
+                       ]
+    },
+    {
+        "id":  "4586313",
+        "firstName":  "Terrence",
+        "lastName":  "Cooks II",
+        "team":  "Texas State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "116062"
+                       ]
+    },
+    {
+        "id":  "4608607",
+        "firstName":  "Lincoln",
+        "lastName":  "Pare",
+        "team":  "Texas State",
+        "weight":  200,
+        "height":  69,
+        "jersey":  7,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Germantown",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0867577,
+        "homeLongitude":  -89.8100858,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+                           "122173"
+                       ]
+    },
+    {
+        "id":  "4680601",
+        "firstName":  "Darius",
+        "lastName":  "Jackson",
+        "team":  "Texas State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  5,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683182",
+        "firstName":  "Nate",
+        "lastName":  "Yarnell",
+        "team":  "Texas State",
+        "weight":  215,
+        "height":  78,
+        "jersey":  19,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683503",
+        "firstName":  "Ezra",
+        "lastName":  "Dotson-Oyetade",
+        "team":  "Texas State",
+        "weight":  290,
+        "height":  75,
+        "jersey":  52,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Garland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.912624,
+        "homeLongitude":  -96.6388833,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685157",
+        "firstName":  "Blake",
+        "lastName":  "Smith",
+        "team":  "Texas State",
+        "weight":  247,
+        "height":  76,
+        "jersey":  16,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Southlake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9412363,
+        "homeLongitude":  -97.1341783,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "183211"
+                       ]
+    },
+    {
+        "id":  "4686105",
+        "firstName":  "DJ",
+        "lastName":  "Taylor Jr.",
+        "team":  "Texas State",
+        "weight":  195,
+        "height":  70,
+        "jersey":  25,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4689930",
+        "firstName":  "David",
+        "lastName":  "Nunez",
+        "team":  "Texas State",
+        "weight":  182,
+        "height":  70,
+        "jersey":  38,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702916",
+        "firstName":  "Treylin",
+        "lastName":  "Payne",
+        "team":  "Texas State",
+        "weight":  215,
+        "height":  72,
+        "jersey":  29,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Converse",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5180081,
+        "homeLongitude":  -98.3161241,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4714300",
+        "firstName":  "Holden",
+        "lastName":  "Geriner",
+        "team":  "Texas State",
+        "weight":  205,
+        "height":  75,
+        "jersey":  13,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "113814"
+                       ]
+    },
+    {
+        "id":  "4725522",
+        "firstName":  "Dorion",
+        "lastName":  "Strawn",
+        "team":  "Texas State",
+        "weight":  315,
+        "height":  78,
+        "jersey":  64,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Ennis",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3293111,
+        "homeLongitude":  -96.6252679,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4794105",
+        "firstName":  "DonTerry",
+        "lastName":  "Russell",
+        "team":  "Texas State",
+        "weight":  225,
+        "height":  76,
+        "jersey":  15,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4812378",
+        "firstName":  "Tellek",
+        "lastName":  "Lockette",
+        "team":  "Texas State",
+        "weight":  327,
+        "height":  75,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "115285"
+                       ]
+    },
+    {
+        "id":  "4833619",
+        "firstName":  "J.P.",
+        "lastName":  "Deeter",
+        "team":  "Texas State",
+        "weight":  280,
+        "height":  75,
+        "jersey":  91,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Manvel",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4664706,
+        "homeLongitude":  -95.355714,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "114941"
+                       ]
+    },
+    {
+        "id":  "4870675",
+        "firstName":  "Justin",
+        "lastName":  "DeLeon",
+        "team":  "Texas State",
+        "weight":  315,
+        "height":  75,
+        "jersey":  66,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Kingsville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.5158689,
+        "homeLongitude":  -97.856109,
+        "homeCountyFIPS":  "48273",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4874461",
+        "firstName":  "Austin",
+        "lastName":  "Turner",
+        "team":  "Texas State",
+        "weight":  251,
+        "height":  73,
+        "jersey":  48,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Elon",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1029132,
+        "homeLongitude":  -79.5066895,
+        "homeCountyFIPS":  "37001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875687",
+        "firstName":  "Tyrin",
+        "lastName":  "Smith",
+        "team":  "Texas State",
+        "weight":  173,
+        "height":  67,
+        "jersey":  10,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Cibolo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5707831,
+        "homeLongitude":  -98.2330927,
+        "homeCountyFIPS":  "48187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878107",
+        "firstName":  "Sully",
+        "lastName":  "Burns",
+        "team":  "Texas State",
+        "weight":  320,
+        "height":  79,
+        "jersey":  68,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "115525"
+                       ]
+    },
+    {
+        "id":  "4879482",
+        "firstName":  "Canden",
+        "lastName":  "Grogan",
+        "team":  "Texas State",
+        "weight":  175,
+        "height":  75,
+        "jersey":  11,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Mont Belvieu",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8477222,
+        "homeLongitude":  -94.890758,
+        "homeCountyFIPS":  "48071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879531",
+        "firstName":  "Kamren",
+        "lastName":  "Washington",
+        "team":  "Texas State",
+        "weight":  290,
+        "height":  74,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4882043",
+        "firstName":  "Drew",
+        "lastName":  "Edwards",
+        "team":  "Texas State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  29,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Cibolo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5707831,
+        "homeLongitude":  -98.2330927,
+        "homeCountyFIPS":  "48187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899471",
+        "firstName":  "Kyran",
+        "lastName":  "Bourda",
+        "team":  "Texas State",
+        "weight":  295,
+        "height":  75,
+        "jersey":  90,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "111971"
+                       ]
+    },
+    {
+        "id":  "4911919",
+        "firstName":  "Khamari",
+        "lastName":  "Terrell",
+        "team":  "Texas State",
+        "weight":  185,
+        "height":  73,
+        "jersey":  4,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Killeen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1171441,
+        "homeLongitude":  -97.727796,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+                           "113924"
+                       ]
+    },
+    {
+        "id":  "4916885",
+        "firstName":  "Jaylen",
+        "lastName":  "Jenkins",
+        "team":  "Texas State",
+        "weight":  175,
+        "height":  68,
+        "jersey":  5,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Allen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1031744,
+        "homeLongitude":  -96.6705503,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "114847"
+                       ]
+    },
+    {
+        "id":  "4921298",
+        "firstName":  "Ashton",
+        "lastName":  "Heflin",
+        "team":  "Texas State",
+        "weight":  223,
+        "height":  73,
+        "jersey":  19,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Newnan",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3806716,
+        "homeLongitude":  -84.7996573,
+        "homeCountyFIPS":  "13077",
+        "recruitIds":  [
+                           "112876"
+                       ]
+    },
+    {
+        "id":  "4927787",
+        "firstName":  "Chantz",
+        "lastName":  "Johnson",
+        "team":  "Texas State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  30,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Fort Pierce",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4467056,
+        "homeLongitude":  -80.3256056,
+        "homeCountyFIPS":  "12111",
+        "recruitIds":  [
+                           "113638"
+                       ]
+    },
+    {
+        "id":  "5075392",
+        "firstName":  "Keldric",
+        "lastName":  "Luster",
+        "team":  "Texas State",
+        "weight":  225,
+        "height":  70,
+        "jersey":  6,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "112786"
+                       ]
+    },
+    {
+        "id":  "5077812",
+        "firstName":  "Chase",
+        "lastName":  "Davis",
+        "team":  "Texas State",
+        "weight":  185,
+        "height":  75,
+        "jersey":  26,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Little Elm",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1626194,
+        "homeLongitude":  -96.9375051,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077873",
+        "firstName":  "Chris",
+        "lastName":  "Dawn Jr.",
+        "team":  "Texas State",
+        "weight":  170,
+        "height":  67,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "112672"
+                       ]
+    },
+    {
+        "id":  "5077881",
+        "firstName":  "Amarion",
+        "lastName":  "Atwood",
+        "team":  "Texas State",
+        "weight":  185,
+        "height":  73,
+        "jersey":  23,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Mesquite",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7666103,
+        "homeLongitude":  -96.599472,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "113198"
+                       ]
+    },
+    {
+        "id":  "5077899",
+        "firstName":  "Etueni",
+        "lastName":  "Ropati",
+        "team":  "Texas State",
+        "weight":  285,
+        "height":  76,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Harker Heights",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.0746347,
+        "homeLongitude":  -97.6590473,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+                           "113417"
+                       ]
+    },
+    {
+        "id":  "5078104",
+        "firstName":  "Jo\u0027Laison",
+        "lastName":  "Landry",
+        "team":  "Texas State",
+        "weight":  245,
+        "height":  75,
+        "jersey":  6,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081486",
+        "firstName":  "Amipeleasi",
+        "lastName":  "Langi Jr.",
+        "team":  "Texas State",
+        "weight":  312,
+        "height":  78,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Lihue",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.9769622,
+        "homeLongitude":  -159.3687721,
+        "homeCountyFIPS":  "15007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082487",
+        "firstName":  "Kenard",
+        "lastName":  "Snyder",
+        "team":  "Texas State",
+        "weight":  248,
+        "height":  72,
+        "jersey":  12,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Vero Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.6387163,
+        "homeLongitude":  -80.3975399,
+        "homeCountyFIPS":  "12061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082564",
+        "firstName":  "Titus",
+        "lastName":  "Lyons",
+        "team":  "Texas State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  86,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Pottsboro",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.759271,
+        "homeLongitude":  -96.6694402,
+        "homeCountyFIPS":  "48181",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083164",
+        "firstName":  "Jordan",
+        "lastName":  "Sanders",
+        "team":  "Texas State",
+        "weight":  285,
+        "height":  76,
+        "jersey":  88,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Hawthorne",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9188589,
+        "homeLongitude":  -118.3483256,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084520",
+        "firstName":  "Javis",
+        "lastName":  "Mynatt",
+        "team":  "Texas State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  10,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Knoxville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9603948,
+        "homeLongitude":  -83.9210261,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085497",
+        "firstName":  "Ty",
+        "lastName":  "Stamey",
+        "team":  "Texas State",
+        "weight":  237,
+        "height":  78,
+        "jersey":  18,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "113218"
+                       ]
+    },
+    {
+        "id":  "5088888",
+        "firstName":  "Torrance",
+        "lastName":  "Burgess Jr.",
+        "team":  "Texas State",
+        "weight":  175,
+        "height":  68,
+        "jersey":  4,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "183532"
+                       ]
+    },
+    {
+        "id":  "5092470",
+        "firstName":  "Ty",
+        "lastName":  "Mims",
+        "team":  "Texas State",
+        "weight":  175,
+        "height":  69,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Bay Minette",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8829628,
+        "homeLongitude":  -87.7730474,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+                           "115544"
+                       ]
+    },
+    {
+        "id":  "5093934",
+        "firstName":  "Jaden",
+        "lastName":  "Rios",
+        "team":  "Texas State",
+        "weight":  190,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093984",
+        "firstName":  "Ian",
+        "lastName":  "Langford",
+        "team":  "Texas State",
+        "weight":  310,
+        "height":  77,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Carrollton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9537349,
+        "homeLongitude":  -96.8902816,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5094684",
+        "firstName":  "Karson",
+        "lastName":  "Kaiser",
+        "team":  "Texas State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  44,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096519",
+        "firstName":  "Michael",
+        "lastName":  "James",
+        "team":  "Texas State",
+        "weight":  195,
+        "height":  76,
+        "jersey":  43,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Rockwall",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9312336,
+        "homeLongitude":  -96.4597089,
+        "homeCountyFIPS":  "48397",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096888",
+        "firstName":  "Emeka",
+        "lastName":  "Obigbo",
+        "team":  "Texas State",
+        "weight":  357,
+        "height":  77,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120316",
+        "firstName":  "Ta\u0027Derius",
+        "lastName":  "Collins",
+        "team":  "Texas State",
+        "weight":  250,
+        "height":  76,
+        "jersey":  35,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+                           "111711"
+                       ]
+    },
+    {
+        "id":  "5121467",
+        "firstName":  "Bamidele",
+        "lastName":  "Badusi",
+        "team":  "Texas State",
+        "weight":  317,
+        "height":  78,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Grand Prairie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.657368000000005,
+        "homeLongitude":  -97.02846624175038,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "112806"
+                       ]
+    },
+    {
+        "id":  "5121615",
+        "firstName":  "Jake",
+        "lastName":  "Simpson",
+        "team":  "Texas State",
+        "weight":  248,
+        "height":  77,
+        "jersey":  80,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "113120"
+                       ]
+    },
+    {
+        "id":  "5147734",
+        "firstName":  "Cole",
+        "lastName":  "Snodgrass",
+        "team":  "Texas State",
+        "weight":  230,
+        "height":  77,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "109997"
+                       ]
+    },
+    {
+        "id":  "5147756",
+        "firstName":  "Taji",
+        "lastName":  "Atkins",
+        "team":  "Texas State",
+        "weight":  177,
+        "height":  67,
+        "jersey":  21,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "110586"
+                       ]
+    },
+    {
+        "id":  "5148803",
+        "firstName":  "Brad",
+        "lastName":  "Jackson",
+        "team":  "Texas State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  8,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+                           "110975"
+                       ]
+    },
+    {
+        "id":  "5149265",
+        "firstName":  "Kylen",
+        "lastName":  "Evans",
+        "team":  "Texas State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  2,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "109688"
+                       ]
+    },
+    {
+        "id":  "5149747",
+        "firstName":  "Tice",
+        "lastName":  "Williams",
+        "team":  "Texas State",
+        "weight":  201,
+        "height":  74,
+        "jersey":  28,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "110292"
+                       ]
+    },
+    {
+        "id":  "5149908",
+        "firstName":  "Greg",
+        "lastName":  "Burrell",
+        "team":  "Texas State",
+        "weight":  205,
+        "height":  73,
+        "jersey":  9,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "110719"
+                       ]
+    },
+    {
+        "id":  "5151340",
+        "firstName":  "Charlie",
+        "lastName":  "Leota",
+        "team":  "Texas State",
+        "weight":  371,
+        "height":  75,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Auckland",
+        "homeState":  "",
+        "homeCountry":  "New Zealand",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151821",
+        "firstName":  "Nick",
+        "lastName":  "Salmon",
+        "team":  "Texas State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  33,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152222",
+        "firstName":  "Michael",
+        "lastName":  "Boudoin III",
+        "team":  "Texas State",
+        "weight":  235,
+        "height":  76,
+        "jersey":  3,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Buda",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.082475,
+        "homeLongitude":  -97.8417144,
+        "homeCountyFIPS":  "48209",
+        "recruitIds":  [
+                           "183329"
+                       ]
+    },
+    {
+        "id":  "5152227",
+        "firstName":  "Kalil",
+        "lastName":  "Alexander",
+        "team":  "Texas State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152229",
+        "firstName":  "Bobby",
+        "lastName":  "Crosby",
+        "team":  "Texas State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  1,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152414",
+        "firstName":  "Beau",
+        "lastName":  "Sparks",
+        "team":  "Texas State",
+        "weight":  175,
+        "height":  71,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "El Paso",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7754152,
+        "homeLongitude":  -106.4646348,
+        "homeCountyFIPS":  "48141",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153154",
+        "firstName":  "Tyler",
+        "lastName":  "Robles",
+        "team":  "Texas State",
+        "weight":  175,
+        "height":  67,
+        "jersey":  95,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Encinitas",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0369867,
+        "homeLongitude":  -117.2919818,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154582",
+        "firstName":  "Ayden",
+        "lastName":  "Jones",
+        "team":  "Texas State",
+        "weight":  215,
+        "height":  74,
+        "jersey":  46,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155081",
+        "firstName":  "Lysander",
+        "lastName":  "Moeolo",
+        "team":  "Texas State",
+        "weight":  360,
+        "height":  78,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Viatogi",
+        "homeState":  "",
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183315"
+                       ]
+    },
+    {
+        "id":  "5156851",
+        "firstName":  "Christopher",
+        "lastName":  "Jones",
+        "team":  "Texas State",
+        "weight":  185,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "110816"
+                       ]
+    },
+    {
+        "id":  "5156893",
+        "firstName":  "Jordan",
+        "lastName":  "Martin",
+        "team":  "Texas State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "110226"
+                       ]
+    },
+    {
+        "id":  "5157120",
+        "firstName":  "Malik",
+        "lastName":  "Willis",
+        "team":  "Texas State",
+        "weight":  175,
+        "height":  74,
+        "jersey":  37,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Riviera Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.7753405,
+        "homeLongitude":  -80.0580969,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159343",
+        "firstName":  "Trez",
+        "lastName":  "Moore",
+        "team":  "Texas State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  24,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160477",
+        "firstName":  "Tyler",
+        "lastName":  "Norris",
+        "team":  "Texas State",
+        "weight":  296,
+        "height":  76,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "110333"
+                       ]
+    },
+    {
+        "id":  "5161894",
+        "firstName":  "Aidin",
+        "lastName":  "Rhodes",
+        "team":  "Texas State",
+        "weight":  283,
+        "height":  75,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Sugar Land",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6196787,
+        "homeLongitude":  -95.6349463,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5171684",
+        "firstName":  "Brock",
+        "lastName":  "Riker",
+        "team":  "Texas State",
+        "weight":  290,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Brock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6762432,
+        "homeLongitude":  -97.9408718,
+        "homeCountyFIPS":  "48367",
+        "recruitIds":  [
+                           "110543"
+                       ]
+    },
+    {
+        "id":  "5193336",
+        "firstName":  "Will",
+        "lastName":  "Mitchell II",
+        "team":  "Texas State",
+        "weight":  185,
+        "height":  70,
+        "jersey":  22,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "111202"
+                       ]
+    },
+    {
+        "id":  "5202460",
+        "firstName":  "Gavin",
+        "lastName":  "Parkhurst",
+        "team":  "Texas State",
+        "weight":  205,
+        "height":  75,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "108248"
+                       ]
+    },
+    {
+        "id":  "5209994",
+        "firstName":  "Colt",
+        "lastName":  "Sparks",
+        "team":  "Texas State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Gladewater",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5365333,
+        "homeLongitude":  -94.9427169,
+        "homeCountyFIPS":  "48183",
+        "recruitIds":  [
+                           "108466"
+                       ]
+    },
+    {
+        "id":  "5215565",
+        "firstName":  "Cordarian",
+        "lastName":  "Powell",
+        "team":  "Texas State",
+        "weight":  165,
+        "height":  73,
+        "jersey":  27,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Royse City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9761045,
+        "homeLongitude":  -96.331334,
+        "homeCountyFIPS":  "48397",
+        "recruitIds":  [
+                           "108301"
+                       ]
+    },
+    {
+        "id":  "5215627",
+        "firstName":  "Skylar",
+        "lastName":  "Lewis",
+        "team":  "Texas State",
+        "weight":  184,
+        "height":  74,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Sulphur Springs",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1384886,
+        "homeLongitude":  -95.6010143,
+        "homeCountyFIPS":  "48223",
+        "recruitIds":  [
+                           "108213"
+                       ]
+    },
+    {
+        "id":  "5217451",
+        "firstName":  "Ameer",
+        "lastName":  "Ross",
+        "team":  "Texas State",
+        "weight":  370,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Duncanville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6518004,
+        "homeLongitude":  -96.9083366,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "108298"
+                       ]
+    },
+    {
+        "id":  "5217705",
+        "firstName":  "Julius",
+        "lastName":  "Spencer",
+        "team":  "Texas State",
+        "weight":  185,
+        "height":  73,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Garland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.912624,
+        "homeLongitude":  -96.6388833,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "108436"
+                       ]
+    },
+    {
+        "id":  "5217799",
+        "firstName":  "Arvis",
+        "lastName":  "Battle Jr.",
+        "team":  "Texas State",
+        "weight":  220,
+        "height":  76,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Red Oak",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5117104,
+        "homeLongitude":  -96.80836332870047,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+                           "108443"
+                       ]
+    },
+    {
+        "id":  "5219046",
+        "firstName":  "Anfernee",
+        "lastName":  "Crease",
+        "team":  "Texas State",
+        "weight":  316,
+        "height":  78,
+        "jersey":  78,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Tomball",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0971621,
+        "homeLongitude":  -95.6160549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220107",
+        "firstName":  "L.J.",
+        "lastName":  "Johnson Jr.",
+        "team":  "Texas State",
+        "weight":  180,
+        "height":  70,
+        "jersey":  12,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Madisonville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9498688,
+        "homeLongitude":  -95.9127773,
+        "homeCountyFIPS":  "48313",
+        "recruitIds":  [
+                           "109820"
+                       ]
+    },
+    {
+        "id":  "5220895",
+        "firstName":  "Mike",
+        "lastName":  "Nwokocha",
+        "team":  "Texas State",
+        "weight":  312,
+        "height":  77,
+        "jersey":  13,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "183038"
+                       ]
+    },
+    {
+        "id":  "5220909",
+        "firstName":  "Tymere",
+        "lastName":  "Jackson",
+        "team":  "Texas State",
+        "weight":  235,
+        "height":  77,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Monterey",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.600256,
+        "homeLongitude":  -121.8946388,
+        "homeCountyFIPS":  "06053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220910",
+        "firstName":  "Jermy",
+        "lastName":  "Jackson Jr.",
+        "team":  "Texas State",
+        "weight":  218,
+        "height":  75,
+        "jersey":  34,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Waxahachie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3944908,
+        "homeLongitude":  -96.8439365,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+                           "110490"
+                       ]
+    },
+    {
+        "id":  "5220911",
+        "firstName":  "Nick",
+        "lastName":  "Johnson",
+        "team":  "Texas State",
+        "weight":  270,
+        "height":  75,
+        "jersey":  50,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220914",
+        "firstName":  "Ryan",
+        "lastName":  "Nolan",
+        "team":  "Texas State",
+        "weight":  181,
+        "height":  70,
+        "jersey":  7,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+                           "183187"
+                       ]
+    },
+    {
+        "id":  "5220919",
+        "firstName":  "Darian",
+        "lastName":  "Snell",
+        "team":  "Texas State",
+        "weight":  250,
+        "height":  75,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220921",
+        "firstName":  "Jordan",
+        "lastName":  "Williams",
+        "team":  "Texas State",
+        "weight":  243,
+        "height":  76,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Midland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9973662,
+        "homeLongitude":  -102.0779482,
+        "homeCountyFIPS":  "48329",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222547",
+        "firstName":  "Blake",
+        "lastName":  "Isbell",
+        "team":  "Texas State",
+        "weight":  235,
+        "height":  75,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "108512"
+                       ]
+    },
+    {
+        "id":  "5226287",
+        "firstName":  "Cole",
+        "lastName":  "Nilles",
+        "team":  "Texas State",
+        "weight":  252,
+        "height":  76,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236321",
+        "firstName":  "Tucker",
+        "lastName":  "Cusano",
+        "team":  "Texas State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "108151"
+                       ]
+    },
+    {
+        "id":  "5248292",
+        "firstName":  "TJ",
+        "lastName":  "Burkhalter",
+        "team":  "Texas State",
+        "weight":  220,
+        "height":  74,
+        "jersey":  56,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258044",
+        "firstName":  "Javarius",
+        "lastName":  "Bell",
+        "team":  "Texas State",
+        "weight":  260,
+        "height":  73,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Brownsboro",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3023706,
+        "homeLongitude":  -95.6135715,
+        "homeCountyFIPS":  "48213",
+        "recruitIds":  [
+                           "108249"
+                       ]
+    },
+    {
+        "id":  "5258046",
+        "firstName":  "Simeon",
+        "lastName":  "Garner",
+        "team":  "Texas State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  40,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Tyler",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3512601,
+        "homeLongitude":  -95.3010624,
+        "homeCountyFIPS":  "48423",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258048",
+        "firstName":  "D\u0027Ante",
+        "lastName":  "Keys",
+        "team":  "Texas State",
+        "weight":  215,
+        "height":  75,
+        "jersey":  41,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Bellville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9502253,
+        "homeLongitude":  -96.2571858,
+        "homeCountyFIPS":  "48015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258054",
+        "firstName":  "Greg",
+        "lastName":  "Gipson Jr.",
+        "team":  "Texas State",
+        "weight":  180,
+        "height":  73,
+        "jersey":  36,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258487",
+        "firstName":  "Cole",
+        "lastName":  "Pryor",
+        "team":  "Texas State",
+        "weight":  180,
+        "height":  69,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+                           "108354"
+                       ]
+    },
+    {
+        "id":  "5265569",
+        "firstName":  "Preston",
+        "lastName":  "Ward",
+        "team":  "Texas State",
+        "weight":  265,
+        "height":  74,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295874",
+        "firstName":  "Jayden",
+        "lastName":  "Bradley",
+        "team":  "Texas State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  14,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Pensacola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.421309,
+        "homeLongitude":  -87.2169149,
+        "homeCountyFIPS":  "12033",
+        "recruitIds":  [
+                           "107863"
+                       ]
+    },
+    {
+        "id":  "5295875",
+        "firstName":  "Craig",
+        "lastName":  "Royal Jr.",
+        "team":  "Texas State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  18,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "183001"
+                       ]
+    },
+    {
+        "id":  "5295877",
+        "firstName":  "Caleb",
+        "lastName":  "Carter",
+        "team":  "Texas State",
+        "weight":  160,
+        "height":  68,
+        "jersey":  24,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295878",
+        "firstName":  "Bradley",
+        "lastName":  "Sowersby",
+        "team":  "Texas State",
+        "weight":  165,
+        "height":  69,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Spring Branch",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.885073249999998,
+        "homeLongitude":  -98.4196833729311,
+        "homeCountyFIPS":  "48091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295880",
+        "firstName":  "Jacob",
+        "lastName":  "Bonilla",
+        "team":  "Texas State",
+        "weight":  160,
+        "height":  70,
+        "jersey":  41,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Ontario",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.065846,
+        "homeLongitude":  -117.6484304,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295881",
+        "firstName":  "Blaine",
+        "lastName":  "Carver",
+        "team":  "Texas State",
+        "weight":  185,
+        "height":  70,
+        "jersey":  49,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Victoria",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.8202926,
+        "homeLongitude":  -96.9848646,
+        "homeCountyFIPS":  "48469",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295882",
+        "firstName":  "Cameron",
+        "lastName":  "Schultz",
+        "team":  "Texas State",
+        "weight":  280,
+        "height":  76,
+        "jersey":  53,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Foley",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4065868,
+        "homeLongitude":  -87.6835974,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+                           "183002"
+                       ]
+    },
+    {
+        "id":  "5295883",
+        "firstName":  "Kirk",
+        "lastName":  "Gildon",
+        "team":  "Texas State",
+        "weight":  285,
+        "height":  78,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Temple",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.098207,
+        "homeLongitude":  -97.3427847,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295884",
+        "firstName":  "Alan",
+        "lastName":  "Grimme",
+        "team":  "Texas State",
+        "weight":  285,
+        "height":  77,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Vancleave",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5404745,
+        "homeLongitude":  -88.6875237,
+        "homeCountyFIPS":  "28059",
+        "recruitIds":  [
+                           "182973"
+                       ]
+    },
+    {
+        "id":  "5295885",
+        "firstName":  "Jonah",
+        "lastName":  "Jones",
+        "team":  "Texas State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295886",
+        "firstName":  "Kris",
+        "lastName":  "Willis",
+        "team":  "Texas State",
+        "weight":  188,
+        "height":  70,
+        "jersey":  87,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295887",
+        "firstName":  "Zephaniah",
+        "lastName":  "Amosa",
+        "team":  "Texas State",
+        "weight":  330,
+        "height":  73,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295888",
+        "firstName":  "Devarrick",
+        "lastName":  "Woods",
+        "team":  "Texas State",
+        "weight":  290,
+        "height":  75,
+        "jersey":  97,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Bossier City",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5369356,
+        "homeLongitude":  -93.6952689,
+        "homeCountyFIPS":  "22015",
+        "recruitIds":  [
+
+                       ]
+    }
+]

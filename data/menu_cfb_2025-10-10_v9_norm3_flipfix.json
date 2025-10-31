@@ -1,0 +1,1372 @@
+[
+    {
+        "player_name":  "Behren Morton",
+        "team":  "TTU",
+        "opponent":  "KU",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  294.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Tommy Castellanos",
+        "team":  "FSU",
+        "opponent":  "PITT",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  220.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "CJ Bailey",
+        "team":  "NCST",
+        "opponent":  "ND",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  250.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Tommy Castellanos",
+        "team":  "FSU",
+        "opponent":  "PITT",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  68.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Dante Moore",
+        "team":  "ORE",
+        "opponent":  "IU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  257.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Fernando Mendoza",
+        "team":  "ORE",
+        "opponent":  "IU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  231.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Preston Stone",
+        "team":  "PSU",
+        "opponent":  "NW",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  124.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Luke Altmyer",
+        "team":  "ILL",
+        "opponent":  "OHIOST",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  211.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Micah Ford",
+        "team":  "SMU",
+        "opponent":  "STAN",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  45.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Kevin Jennings",
+        "team":  "SMU",
+        "opponent":  "STAN",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  290.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Malik Washington",
+        "team":  "UMD",
+        "opponent":  "NEB",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  234.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Avery Johnson",
+        "team":  "KSU",
+        "opponent":  "TCU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  238.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jayce Brown",
+        "team":  "KSU",
+        "opponent":  "TCU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  73.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Eric Singleton Jr.",
+        "team":  "AUB",
+        "opponent":  "UGA",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  45.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "DJ Lagway",
+        "team":  "TAMU",
+        "opponent":  "UF",
+        "kickoff_et":  "2025-10-11T23:00:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  209.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Emmett Johnson",
+        "team":  "UMD",
+        "opponent":  "NEB",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  29.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Emmett Johnson",
+        "team":  "UMD",
+        "opponent":  "NEB",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  83.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Justin Joly",
+        "team":  "NCST",
+        "opponent":  "ND",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  45.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jonah Coleman",
+        "team":  "UW",
+        "opponent":  "RU",
+        "kickoff_et":  "2025-10-11T01:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  101.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Demond Williams Jr.",
+        "team":  "UW",
+        "opponent":  "RU",
+        "kickoff_et":  "2025-10-11T01:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  57.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Drew Allar",
+        "team":  "PSU",
+        "opponent":  "NW",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  224.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Bryce Underwood",
+        "team":  "MICH",
+        "opponent":  "USC",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  186.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Dylan Lonergan",
+        "team":  "BC",
+        "opponent":  "CLEM",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  233.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Caleb Douglas",
+        "team":  "TTU",
+        "opponent":  "KU",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  67.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Roman Hemby",
+        "team":  "ORE",
+        "opponent":  "IU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  63.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "CJ Carr",
+        "team":  "ND",
+        "opponent":  "NCST",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  263.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Josh Hoover",
+        "team":  "TCU",
+        "opponent":  "KSU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  279.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Raleek Brown",
+        "team":  "ASU",
+        "opponent":  "UTAH",
+        "kickoff_et":  "2025-10-12T02:15:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  71.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jackson Arnold",
+        "team":  "AUB",
+        "opponent":  "UGA",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  38.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Arch Manning",
+        "team":  "TEX",
+        "opponent":  "OU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  21.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Athan Kaliakmanis",
+        "team":  "UW",
+        "opponent":  "RU",
+        "kickoff_et":  "2025-10-11T01:00:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  271.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Shaleak Knotts",
+        "team":  "UMD",
+        "opponent":  "NEB",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  41.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jeremiyah Love",
+        "team":  "ND",
+        "opponent":  "NCST",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  103.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Fernando Mendoza",
+        "team":  "ORE",
+        "opponent":  "IU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  16.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Taylen Green",
+        "team":  "ARK",
+        "opponent":  "TENN",
+        "kickoff_et":  "2025-10-11T20:15:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  251.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Gunner Stockton",
+        "team":  "AUB",
+        "opponent":  "UGA",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  209.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Coy Eakin",
+        "team":  "TTU",
+        "opponent":  "KU",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  59.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Ian Strong",
+        "team":  "UW",
+        "opponent":  "RU",
+        "kickoff_et":  "2025-10-11T01:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  80.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Nico Iamaleava",
+        "team":  "UCLA",
+        "opponent":  "MSU",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  58.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jalon Daniels",
+        "team":  "TTU",
+        "opponent":  "KU",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  237.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Beau Pribula",
+        "team":  "MIZZ",
+        "opponent":  "BAMA",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  205.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Devon Dampier",
+        "team":  "UTAH",
+        "opponent":  "ASU",
+        "kickoff_et":  "2025-10-12T02:15:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  206.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Kaytron Allen",
+        "team":  "PSU",
+        "opponent":  "NW",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  87.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Elijah Sarratt",
+        "team":  "ORE",
+        "opponent":  "IU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  75.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Carnell Tate",
+        "team":  "OHIOST",
+        "opponent":  "ILL",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  69.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Makhi Frazier",
+        "team":  "MSU",
+        "opponent":  "UCLA",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  65.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Germie Bernard",
+        "team":  "MIZZ",
+        "opponent":  "BAMA",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  63.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Arch Manning",
+        "team":  "TEX",
+        "opponent":  "OU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  205.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Nicholas Singleton",
+        "team":  "PSU",
+        "opponent":  "NW",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  76.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Lewis Bond",
+        "team":  "BC",
+        "opponent":  "CLEM",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  63.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "J\u0027Koby Williams",
+        "team":  "TTU",
+        "opponent":  "KU",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  63.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Gavin Sawchuk",
+        "team":  "FSU",
+        "opponent":  "PITT",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  57.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Joseph Manjack IV",
+        "team":  "TCU",
+        "opponent":  "KSU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  57.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Isaiah Horton",
+        "team":  "MIZZ",
+        "opponent":  "BAMA",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  47.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Ja\u0027Kobi Lane",
+        "team":  "USC",
+        "opponent":  "MICH",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  44.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jayden Maiava",
+        "team":  "USC",
+        "opponent":  "MICH",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  266.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jaron Tibbs",
+        "team":  "KSU",
+        "opponent":  "TCU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  59.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jeremiyah Love",
+        "team":  "ND",
+        "opponent":  "NCST",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  26.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jordan Dwyer",
+        "team":  "TCU",
+        "opponent":  "KSU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  46.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Marcel Reed",
+        "team":  "TAMU",
+        "opponent":  "UF",
+        "kickoff_et":  "2025-10-11T23:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  37.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Ben Gulbranson",
+        "team":  "SMU",
+        "opponent":  "STAN",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  229.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Julian Sayin",
+        "team":  "OHIOST",
+        "opponent":  "ILL",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  271.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Cameron Dickey",
+        "team":  "TTU",
+        "opponent":  "KU",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  73.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Ahmad Hardy",
+        "team":  "MIZZ",
+        "opponent":  "BAMA",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  96.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Terrell Anderson",
+        "team":  "NCST",
+        "opponent":  "ND",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  40.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Drew Mestemaker",
+        "team":  "UNT",
+        "opponent":  "USF",
+        "kickoff_et":  "2025-10-10T23:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  257.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "NaQuari Rogers",
+        "team":  "UTAH",
+        "opponent":  "ASU",
+        "kickoff_et":  "2025-10-12T02:15:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  53.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jalon Daniels",
+        "team":  "TTU",
+        "opponent":  "KU",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  29.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Waymond Jordan",
+        "team":  "USC",
+        "opponent":  "MICH",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  73.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Joey Aguilar",
+        "team":  "TENN",
+        "opponent":  "ARK",
+        "kickoff_et":  "2025-10-11T20:15:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  290.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Reggie Virgil",
+        "team":  "TTU",
+        "opponent":  "KU",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  51.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Griffin Wilde",
+        "team":  "PSU",
+        "opponent":  "NW",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  41.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Demond Williams Jr.",
+        "team":  "UW",
+        "opponent":  "RU",
+        "kickoff_et":  "2025-10-11T01:00:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  262.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Antwan Raymond",
+        "team":  "UW",
+        "opponent":  "RU",
+        "kickoff_et":  "2025-10-11T01:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  72.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Braylon Staley",
+        "team":  "TENN",
+        "opponent":  "ARK",
+        "kickoff_et":  "2025-10-11T20:15:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  51.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "J\u0027Koby Williams",
+        "team":  "TTU",
+        "opponent":  "KU",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  23.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Bo Jackson",
+        "team":  "OHIOST",
+        "opponent":  "ILL",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  73.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "KC Concepcion",
+        "team":  "TAMU",
+        "opponent":  "UF",
+        "kickoff_et":  "2025-10-11T23:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  67.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Mario Craver",
+        "team":  "TAMU",
+        "opponent":  "UF",
+        "kickoff_et":  "2025-10-11T23:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  89.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jam Miller",
+        "team":  "MIZZ",
+        "opponent":  "BAMA",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  68.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Star Thomas",
+        "team":  "TENN",
+        "opponent":  "ARK",
+        "kickoff_et":  "2025-10-11T20:15:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  53.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jordan Faison",
+        "team":  "ND",
+        "opponent":  "NCST",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  74.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Dakorien Moore",
+        "team":  "ORE",
+        "opponent":  "IU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  54.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Caleb Komolafe",
+        "team":  "PSU",
+        "opponent":  "NW",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  47.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Makai Lemon",
+        "team":  "USC",
+        "opponent":  "MICH",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  83.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Taylen Green",
+        "team":  "ARK",
+        "opponent":  "TENN",
+        "kickoff_et":  "2025-10-11T20:15:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  58.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Dallen Bentley",
+        "team":  "UTAH",
+        "opponent":  "ASU",
+        "kickoff_et":  "2025-10-12T02:15:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  46.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Duce Robinson",
+        "team":  "FSU",
+        "opponent":  "PITT",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  66.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Marcel Reed",
+        "team":  "TAMU",
+        "opponent":  "UF",
+        "kickoff_et":  "2025-10-11T23:00:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  229.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jordan Marshall",
+        "team":  "MICH",
+        "opponent":  "USC",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  43.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Gunner Stockton",
+        "team":  "AUB",
+        "opponent":  "UGA",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  25.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Garrett Oakley",
+        "team":  "KSU",
+        "opponent":  "TCU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  33.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jayden Limar",
+        "team":  "ORE",
+        "opponent":  "IU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  34.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jacory Barney Jr.",
+        "team":  "UMD",
+        "opponent":  "NEB",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  52.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Reed Harris",
+        "team":  "BC",
+        "opponent":  "CLEM",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  58.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Malachi Fields",
+        "team":  "ND",
+        "opponent":  "NCST",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  49.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jeremiah Smith",
+        "team":  "OHIOST",
+        "opponent":  "ILL",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  91.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Kaelon Black",
+        "team":  "ORE",
+        "opponent":  "IU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  32.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Byrum Brown",
+        "team":  "UNT",
+        "opponent":  "USF",
+        "kickoff_et":  "2025-10-10T23:30:00+00:00",
+        "stat_name":  "pass_yds",
+        "threshold":  242.5,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Byrum Brown",
+        "team":  "UNT",
+        "opponent":  "USF",
+        "kickoff_et":  "2025-10-10T23:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  62.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Mike Matthews",
+        "team":  "TENN",
+        "opponent":  "ARK",
+        "kickoff_et":  "2025-10-11T20:15:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  65.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "DeAndre Moore Jr.",
+        "team":  "TEX",
+        "opponent":  "OU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  39.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "DeSean Bishop",
+        "team":  "TENN",
+        "opponent":  "ARK",
+        "kickoff_et":  "2025-10-11T20:15:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  63.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Octavian Smith Jr.",
+        "team":  "UMD",
+        "opponent":  "NEB",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  44.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jadarian Price",
+        "team":  "ND",
+        "opponent":  "NCST",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  73.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Cam Pickett",
+        "team":  "TTU",
+        "opponent":  "KU",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  36.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jadan Baugh",
+        "team":  "TAMU",
+        "opponent":  "UF",
+        "kickoff_et":  "2025-10-11T23:00:00+00:00",
+        "stat_name":  "rush_yds",
+        "threshold":  64.5,
+        "prop":  "Rushing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Raphael Williams Jr.",
+        "team":  "PITT",
+        "opponent":  "FSU",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  49.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Donaven McCulley",
+        "team":  "MICH",
+        "opponent":  "USC",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  51.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "DJ Rogers",
+        "team":  "TCU",
+        "opponent":  "KSU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  30.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Chas Nimrod",
+        "team":  "UNT",
+        "opponent":  "USF",
+        "kickoff_et":  "2025-10-10T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  68.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Colbie Young",
+        "team":  "AUB",
+        "opponent":  "UGA",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  50.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Gary Bryant Jr.",
+        "team":  "ORE",
+        "opponent":  "IU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  44.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Cam Coleman",
+        "team":  "AUB",
+        "opponent":  "UGA",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  50.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jeremiah Franklin",
+        "team":  "BC",
+        "opponent":  "CLEM",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  34.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Trebor Pena",
+        "team":  "PSU",
+        "opponent":  "NW",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  44.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Bryce Farrell",
+        "team":  "SMU",
+        "opponent":  "STAN",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  52.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Yamir Knight",
+        "team":  "SMU",
+        "opponent":  "STAN",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  40.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Hayden Hansen",
+        "team":  "TAMU",
+        "opponent":  "UF",
+        "kickoff_et":  "2025-10-11T23:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  28.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Kwazi Gilmer",
+        "team":  "UCLA",
+        "opponent":  "MSU",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  60.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Will Pauling",
+        "team":  "ND",
+        "opponent":  "NCST",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  35.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Dane Key",
+        "team":  "UMD",
+        "opponent":  "NEB",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  42.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "E.J. Williams Jr.",
+        "team":  "ORE",
+        "opponent":  "IU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  27.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Lake McRee",
+        "team":  "USC",
+        "opponent":  "MICH",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  28.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Vernell Brown III",
+        "team":  "TAMU",
+        "opponent":  "UF",
+        "kickoff_et":  "2025-10-11T23:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  46.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Dorian Fleming",
+        "team":  "UMD",
+        "opponent":  "NEB",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  34.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Semaj Morgan",
+        "team":  "MICH",
+        "opponent":  "USC",
+        "kickoff_et":  "2025-10-11T23:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  26.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Cataurus Hicks",
+        "team":  "PITT",
+        "opponent":  "FSU",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  27.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Kyron Hudson",
+        "team":  "PSU",
+        "opponent":  "NW",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  40.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jack Endries",
+        "team":  "TEX",
+        "opponent":  "OU",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  25.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Luke Reynolds",
+        "team":  "PSU",
+        "opponent":  "NW",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  33.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Eli Raridon",
+        "team":  "ND",
+        "opponent":  "NCST",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  28.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Jalil Farooq",
+        "team":  "UMD",
+        "opponent":  "NEB",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  47.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Luke Lindenmeyer",
+        "team":  "UMD",
+        "opponent":  "NEB",
+        "kickoff_et":  "2025-10-11T19:30:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  29.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Sam Roush",
+        "team":  "SMU",
+        "opponent":  "STAN",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  34.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Decker DeGraaf",
+        "team":  "UW",
+        "opponent":  "RU",
+        "kickoff_et":  "2025-10-11T01:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  28.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Rico Flores Jr.",
+        "team":  "UCLA",
+        "opponent":  "MSU",
+        "kickoff_et":  "2025-10-11T16:00:00+00:00",
+        "stat_name":  "rec_yds",
+        "threshold":  40.5,
+        "prop":  "Receiving Yards",
+        "league":  "cfb"
+    }
+]

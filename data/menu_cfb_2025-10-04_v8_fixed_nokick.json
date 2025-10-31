@@ -1,0 +1,22 @@
+﻿[
+    {
+        "player_name":  "Arch Manning",
+        "team":  "TEX",
+        "opponent":  "UF",
+        "kickoff_et":  "",
+        "stat_name":  "pass_yds",
+        "threshold":  0.0,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    },
+    {
+        "player_name":  "Arch Manning",
+        "team":  "TEX",
+        "opponent":  "UF",
+        "kickoff_et":  "",
+        "stat_name":  "pass_yds",
+        "threshold":  1.0,
+        "prop":  "Passing Yards",
+        "league":  "cfb"
+    }
+]

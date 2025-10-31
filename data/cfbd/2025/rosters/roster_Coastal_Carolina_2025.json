@@ -1,0 +1,2142 @@
+﻿[
+    {
+        "id":  "4429159",
+        "firstName":  "Eric",
+        "lastName":  "Taylor",
+        "team":  "Coastal Carolina",
+        "weight":  323,
+        "height":  76,
+        "jersey":  93,
+        "year":  4,
+        "position":  "NT",
+        "homeCity":  "Trussville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.626629,
+        "homeLongitude":  -86.5549335251678,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "114016"
+                       ]
+    },
+    {
+        "id":  "4430853",
+        "firstName":  "Darrion",
+        "lastName":  "Henry-Young",
+        "team":  "Coastal Carolina",
+        "weight":  283,
+        "height":  76,
+        "jersey":  15,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "118561"
+                       ]
+    },
+    {
+        "id":  "4432360",
+        "firstName":  "Dontae",
+        "lastName":  "Lunan",
+        "team":  "Coastal Carolina",
+        "weight":  217,
+        "height":  70,
+        "jersey":  30,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Miami Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.9423108,
+        "homeLongitude":  -80.23976495072381,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432662",
+        "firstName":  "Cane",
+        "lastName":  "Berrong",
+        "team":  "Coastal Carolina",
+        "weight":  230,
+        "height":  76,
+        "jersey":  18,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Hartwell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3528825,
+        "homeLongitude":  -82.932087,
+        "homeCountyFIPS":  "13147",
+        "recruitIds":  [
+                           "115979"
+                       ]
+    },
+    {
+        "id":  "4570636",
+        "firstName":  "Malick",
+        "lastName":  "Meiga",
+        "team":  "Coastal Carolina",
+        "weight":  200,
+        "height":  76,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Saint Jerome",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4576317",
+        "firstName":  "Shane",
+        "lastName":  "Bruce",
+        "team":  "Coastal Carolina",
+        "weight":  235,
+        "height":  72,
+        "jersey":  1,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Carrollton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5801103,
+        "homeLongitude":  -85.0766113,
+        "homeCountyFIPS":  "13045",
+        "recruitIds":  [
+                           "120825"
+                       ]
+    },
+    {
+        "id":  "4578494",
+        "firstName":  "Sawyer",
+        "lastName":  "Goram-Welch",
+        "team":  "Coastal Carolina",
+        "weight":  307,
+        "height":  76,
+        "jersey":  99,
+        "year":  4,
+        "position":  "NT",
+        "homeCity":  "Longview",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5007031,
+        "homeLongitude":  -94.74049,
+        "homeCountyFIPS":  "48183",
+        "recruitIds":  [
+                           "119586"
+                       ]
+    },
+    {
+        "id":  "4592781",
+        "firstName":  "Luke",
+        "lastName":  "Murphy",
+        "team":  "Coastal Carolina",
+        "weight":  235,
+        "height":  75,
+        "jersey":  20,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "120736"
+                       ]
+    },
+    {
+        "id":  "4597334",
+        "firstName":  "Xamarion",
+        "lastName":  "Gordon",
+        "team":  "Coastal Carolina",
+        "weight":  215,
+        "height":  74,
+        "jersey":  6,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "116044"
+                       ]
+    },
+    {
+        "id":  "4606658",
+        "firstName":  "Samari",
+        "lastName":  "Collier",
+        "team":  "Coastal Carolina",
+        "weight":  225,
+        "height":  75,
+        "jersey":  10,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684977",
+        "firstName":  "Dre",
+        "lastName":  "Pinckney",
+        "team":  "Coastal Carolina",
+        "weight":  205,
+        "height":  72,
+        "jersey":  9,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Boiling Springs",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.04136,
+        "homeLongitude":  -81.97882024148419,
+        "homeCountyFIPS":  "45083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685488",
+        "firstName":  "MJ",
+        "lastName":  "Morris",
+        "team":  "Coastal Carolina",
+        "weight":  209,
+        "height":  73,
+        "jersey":  7,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Carrollton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5801103,
+        "homeLongitude":  -85.0766113,
+        "homeCountyFIPS":  "13045",
+        "recruitIds":  [
+                           "113960"
+                       ]
+    },
+    {
+        "id":  "4685602",
+        "firstName":  "Ja\u0027Marion",
+        "lastName":  "Wayne",
+        "team":  "Coastal Carolina",
+        "weight":  208,
+        "height":  74,
+        "jersey":  2,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "113829"
+                       ]
+    },
+    {
+        "id":  "4692512",
+        "firstName":  "Noah",
+        "lastName":  "Arinze",
+        "team":  "Coastal Carolina",
+        "weight":  270,
+        "height":  78,
+        "jersey":  42,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4697741",
+        "firstName":  "Jalen",
+        "lastName":  "John",
+        "team":  "Coastal Carolina",
+        "weight":  220,
+        "height":  71,
+        "jersey":  21,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+                           "119239"
+                       ]
+    },
+    {
+        "id":  "4710765",
+        "firstName":  "Jameson",
+        "lastName":  "Tucker",
+        "team":  "Coastal Carolina",
+        "weight":  190,
+        "height":  74,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Mauldin",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.77873,
+        "homeLongitude":  -82.310119,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "117357"
+                       ]
+    },
+    {
+        "id":  "4713305",
+        "firstName":  "Dante",
+        "lastName":  "Thomas",
+        "team":  "Coastal Carolina",
+        "weight":  180,
+        "height":  71,
+        "jersey":  13,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Hammond",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5043583,
+        "homeLongitude":  -90.4611995,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+                           "183061"
+                       ]
+    },
+    {
+        "id":  "4812334",
+        "firstName":  "Tray",
+        "lastName":  "Brown",
+        "team":  "Coastal Carolina",
+        "weight":  235,
+        "height":  73,
+        "jersey":  55,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Margate",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.242509,
+        "homeLongitude":  -80.21414780863701,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "114800"
+                       ]
+    },
+    {
+        "id":  "4823975",
+        "firstName":  "Avyonne",
+        "lastName":  "Jones",
+        "team":  "Coastal Carolina",
+        "weight":  190,
+        "height":  71,
+        "jersey":  12,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Southlake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9412363,
+        "homeLongitude":  -97.1341783,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832848",
+        "firstName":  "Nick",
+        "lastName":  "Del Grande",
+        "team":  "Coastal Carolina",
+        "weight":  300,
+        "height":  76,
+        "jersey":  62,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lancaster",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.03813,
+        "homeLongitude":  -76.3056686,
+        "homeCountyFIPS":  "42071",
+        "recruitIds":  [
+                           "115250"
+                       ]
+    },
+    {
+        "id":  "4833356",
+        "firstName":  "Zach",
+        "lastName":  "Courtney",
+        "team":  "Coastal Carolina",
+        "weight":  250,
+        "height":  78,
+        "jersey":  33,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Post",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870699",
+        "firstName":  "Karmello",
+        "lastName":  "English",
+        "team":  "Coastal Carolina",
+        "weight":  184,
+        "height":  72,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+                           "111434"
+                       ]
+    },
+    {
+        "id":  "4870793",
+        "firstName":  "Tad",
+        "lastName":  "Hudson",
+        "team":  "Coastal Carolina",
+        "weight":  225,
+        "height":  75,
+        "jersey":  12,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Huntersville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.410845,
+        "homeLongitude":  -80.8429094,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "111648"
+                       ]
+    },
+    {
+        "id":  "4871022",
+        "firstName":  "Robby",
+        "lastName":  "Washington",
+        "team":  "Coastal Carolina",
+        "weight":  180,
+        "height":  71,
+        "jersey":  16,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111454"
+                       ]
+    },
+    {
+        "id":  "4873015",
+        "firstName":  "Thomas",
+        "lastName":  "Johnson",
+        "team":  "Coastal Carolina",
+        "weight":  300,
+        "height":  75,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Aynor",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9998881,
+        "homeLongitude":  -79.1994874,
+        "homeCountyFIPS":  "45051",
+        "recruitIds":  [
+                           "120025"
+                       ]
+    },
+    {
+        "id":  "4873018",
+        "firstName":  "Anthony",
+        "lastName":  "Walton",
+        "team":  "Coastal Carolina",
+        "weight":  305,
+        "height":  76,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lamar",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4950527,
+        "homeLongitude":  -94.2768736,
+        "homeCountyFIPS":  "29011",
+        "recruitIds":  [
+                           "118201"
+                       ]
+    },
+    {
+        "id":  "4884292",
+        "firstName":  "Zac",
+        "lastName":  "Elam",
+        "team":  "Coastal Carolina",
+        "weight":  290,
+        "height":  73,
+        "jersey":  57,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Clearwater",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9658533,
+        "homeLongitude":  -82.8001026,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4887460",
+        "firstName":  "Aamarii",
+        "lastName":  "Notice",
+        "team":  "Coastal Carolina",
+        "weight":  285,
+        "height":  75,
+        "jersey":  91,
+        "year":  4,
+        "position":  "NT",
+        "homeCity":  "Toronto",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4891901",
+        "firstName":  "Heston",
+        "lastName":  "Edwards",
+        "team":  "Coastal Carolina",
+        "weight":  315,
+        "height":  76,
+        "jersey":  51,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4911897",
+        "firstName":  "Lionell",
+        "lastName":  "Whitaker",
+        "team":  "Coastal Carolina",
+        "weight":  194,
+        "height":  71,
+        "jersey":  4,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917370",
+        "firstName":  "Brooks",
+        "lastName":  "Johnson",
+        "team":  "Coastal Carolina",
+        "weight":  230,
+        "height":  77,
+        "jersey":  11,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Fort Mill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0073697,
+        "homeLongitude":  -80.9450759,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+                           "115696"
+                       ]
+    },
+    {
+        "id":  "5077358",
+        "firstName":  "Wyatt",
+        "lastName":  "Gedeon",
+        "team":  "Coastal Carolina",
+        "weight":  230,
+        "height":  73,
+        "jersey":  34,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Avon Lake",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.510033,
+        "homeLongitude":  -82.0185895,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+                           "112964"
+                       ]
+    },
+    {
+        "id":  "5081152",
+        "firstName":  "Ja\u0027Varis",
+        "lastName":  "Bufford",
+        "team":  "Coastal Carolina",
+        "weight":  178,
+        "height":  70,
+        "jersey":  27,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082432",
+        "firstName":  "Nate",
+        "lastName":  "Merchant",
+        "team":  "Coastal Carolina",
+        "weight":  215,
+        "height":  73,
+        "jersey":  43,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Easley",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8269276,
+        "homeLongitude":  -82.5817053,
+        "homeCountyFIPS":  "45077",
+        "recruitIds":  [
+                           "115739"
+                       ]
+    },
+    {
+        "id":  "5082921",
+        "firstName":  "Myles",
+        "lastName":  "Mooyoung",
+        "team":  "Coastal Carolina",
+        "weight":  195,
+        "height":  71,
+        "jersey":  8,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "117884"
+                       ]
+    },
+    {
+        "id":  "5085112",
+        "firstName":  "Emmett",
+        "lastName":  "Brown",
+        "team":  "Coastal Carolina",
+        "weight":  187,
+        "height":  70,
+        "jersey":  19,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "San Marcos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1433723,
+        "homeLongitude":  -117.1661449,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089174",
+        "firstName":  "Jeffrey",
+        "lastName":  "Ugochukwu",
+        "team":  "Coastal Carolina",
+        "weight":  205,
+        "height":  73,
+        "jersey":  11,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Richmond",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5821811,
+        "homeLongitude":  -95.7607832,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "114423"
+                       ]
+    },
+    {
+        "id":  "5093187",
+        "firstName":  "Javen",
+        "lastName":  "Augustus",
+        "team":  "Coastal Carolina",
+        "weight":  223,
+        "height":  76,
+        "jersey":  46,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "182971"
+                       ]
+    },
+    {
+        "id":  "5093829",
+        "firstName":  "Javen",
+        "lastName":  "Johnson",
+        "team":  "Coastal Carolina",
+        "weight":  308,
+        "height":  74,
+        "jersey":  96,
+        "year":  3,
+        "position":  "NT",
+        "homeCity":  "Courtland",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7162613,
+        "homeLongitude":  -77.0680195,
+        "homeCountyFIPS":  "51175",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095256",
+        "firstName":  "Tray",
+        "lastName":  "Franklin",
+        "team":  "Coastal Carolina",
+        "weight":  330,
+        "height":  78,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096871",
+        "firstName":  "Haden",
+        "lastName":  "Tessier",
+        "team":  "Coastal Carolina",
+        "weight":  195,
+        "height":  71,
+        "jersey":  48,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120096",
+        "firstName":  "Travis",
+        "lastName":  "Nesbitt",
+        "team":  "Coastal Carolina",
+        "weight":  275,
+        "height":  75,
+        "jersey":  98,
+        "year":  4,
+        "position":  "NT",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125303",
+        "firstName":  "Desmond",
+        "lastName":  "Jackson",
+        "team":  "Coastal Carolina",
+        "weight":  306,
+        "height":  76,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Clemmons",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0215258,
+        "homeLongitude":  -80.3819984,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125728",
+        "firstName":  "Joseph",
+        "lastName":  "Hanson",
+        "team":  "Coastal Carolina",
+        "weight":  290,
+        "height":  77,
+        "jersey":  68,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Niceville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5168639,
+        "homeLongitude":  -86.482172,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5139101",
+        "firstName":  "Obinna",
+        "lastName":  "Onwuka",
+        "team":  "Coastal Carolina",
+        "weight":  247,
+        "height":  76,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "109364"
+                       ]
+    },
+    {
+        "id":  "5145659",
+        "firstName":  "Julius",
+        "lastName":  "Tate",
+        "team":  "Coastal Carolina",
+        "weight":  315,
+        "height":  75,
+        "jersey":  61,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "109815"
+                       ]
+    },
+    {
+        "id":  "5146427",
+        "firstName":  "Xakery",
+        "lastName":  "Wiedner",
+        "team":  "Coastal Carolina",
+        "weight":  180,
+        "height":  70,
+        "jersey":  84,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Pace",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.607689,
+        "homeLongitude":  -81.9307201,
+        "homeCountyFIPS":  "12107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146639",
+        "firstName":  "Daniel",
+        "lastName":  "Jones",
+        "team":  "Coastal Carolina",
+        "weight":  280,
+        "height":  78,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "110466"
+                       ]
+    },
+    {
+        "id":  "5146822",
+        "firstName":  "Myles",
+        "lastName":  "Woods",
+        "team":  "Coastal Carolina",
+        "weight":  165,
+        "height":  69,
+        "jersey":  14,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Grayson",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8942729,
+        "homeLongitude":  -83.95574,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "110505"
+                       ]
+    },
+    {
+        "id":  "5147515",
+        "firstName":  "Chris",
+        "lastName":  "Henry",
+        "team":  "Coastal Carolina",
+        "weight":  194,
+        "height":  72,
+        "jersey":  17,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Dunnellon",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.0491426,
+        "homeLongitude":  -82.4609331,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+                           "110034"
+                       ]
+    },
+    {
+        "id":  "5149939",
+        "firstName":  "Zach",
+        "lastName":  "Cody",
+        "team":  "Coastal Carolina",
+        "weight":  165,
+        "height":  71,
+        "jersey":  15,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Coppell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9552598,
+        "homeLongitude":  -97.0155703,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150994",
+        "firstName":  "Zeke",
+        "lastName":  "Campbell",
+        "team":  "Coastal Carolina",
+        "weight":  243,
+        "height":  77,
+        "jersey":  18,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151456",
+        "firstName":  "Malaki",
+        "lastName":  "Te\u0027o",
+        "team":  "Coastal Carolina",
+        "weight":  231,
+        "height":  72,
+        "jersey":  44,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Oahu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114815"
+                       ]
+    },
+    {
+        "id":  "5151982",
+        "firstName":  "Malcolm",
+        "lastName":  "Gillie",
+        "team":  "Coastal Carolina",
+        "weight":  204,
+        "height":  74,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Milwaukee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0349931,
+        "homeLongitude":  -87.922497,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153389",
+        "firstName":  "Colton",
+        "lastName":  "Hinton",
+        "team":  "Coastal Carolina",
+        "weight":  175,
+        "height":  71,
+        "jersey":  14,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156390",
+        "firstName":  "Nate",
+        "lastName":  "Gregory",
+        "team":  "Coastal Carolina",
+        "weight":  225,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lakewood",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4819932,
+        "homeLongitude":  -81.7981908,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "108314"
+                       ]
+    },
+    {
+        "id":  "5157261",
+        "firstName":  "Ja\u0027Vin",
+        "lastName":  "Simpkins",
+        "team":  "Coastal Carolina",
+        "weight":  190,
+        "height":  69,
+        "jersey":  5,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111743"
+                       ]
+    },
+    {
+        "id":  "5157266",
+        "firstName":  "Bryson",
+        "lastName":  "Graves",
+        "team":  "Coastal Carolina",
+        "weight":  180,
+        "height":  72,
+        "jersey":  4,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Florence",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1984435,
+        "homeLongitude":  -79.7671658,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157274",
+        "firstName":  "Cameron",
+        "lastName":  "Avery",
+        "team":  "Coastal Carolina",
+        "weight":  220,
+        "height":  71,
+        "jersey":  37,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Summerville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0206179,
+        "homeLongitude":  -80.1747537,
+        "homeCountyFIPS":  "45035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157275",
+        "firstName":  "Jayden",
+        "lastName":  "Jackson",
+        "team":  "Coastal Carolina",
+        "weight":  190,
+        "height":  72,
+        "jersey":  43,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Reedsville",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114829"
+                       ]
+    },
+    {
+        "id":  "5157282",
+        "firstName":  "Nathan",
+        "lastName":  "Schuessler",
+        "team":  "Coastal Carolina",
+        "weight":  185,
+        "height":  71,
+        "jersey":  82,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Myrtle Beach",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6956461,
+        "homeLongitude":  -78.8900409,
+        "homeCountyFIPS":  "45051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5177381",
+        "firstName":  "Shaikh",
+        "lastName":  "Thompson",
+        "team":  "Coastal Carolina",
+        "weight":  249,
+        "height":  77,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Hilton Head Island",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1618488,
+        "homeLongitude":  -80.7512616,
+        "homeCountyFIPS":  "45013",
+        "recruitIds":  [
+                           "110413"
+                       ]
+    },
+    {
+        "id":  "5193339",
+        "firstName":  "Xavier",
+        "lastName":  "McIntyre",
+        "team":  "Coastal Carolina",
+        "weight":  190,
+        "height":  71,
+        "jersey":  23,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193350",
+        "firstName":  "Chase",
+        "lastName":  "Jackson",
+        "team":  "Coastal Carolina",
+        "weight":  180,
+        "height":  74,
+        "jersey":  26,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Moody",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5909365,
+        "homeLongitude":  -86.4908168,
+        "homeCountyFIPS":  "01115",
+        "recruitIds":  [
+                           "110729"
+                       ]
+    },
+    {
+        "id":  "5193652",
+        "firstName":  "Geajorm",
+        "lastName":  "Akpaloo",
+        "team":  "Coastal Carolina",
+        "weight":  220,
+        "height":  75,
+        "jersey":  39,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Warrenton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7135498,
+        "homeLongitude":  -77.795367,
+        "homeCountyFIPS":  "51061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193653",
+        "firstName":  "Jayden",
+        "lastName":  "Bryant",
+        "team":  "Coastal Carolina",
+        "weight":  220,
+        "height":  76,
+        "jersey":  40,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Clover",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0380716,
+        "homeLongitude":  -87.7016818,
+        "homeCountyFIPS":  "55071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193658",
+        "firstName":  "Se\u0027Von",
+        "lastName":  "McDowell",
+        "team":  "Coastal Carolina",
+        "weight":  215,
+        "height":  74,
+        "jersey":  19,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Dinwiddie",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0779278,
+        "homeLongitude":  -77.586655,
+        "homeCountyFIPS":  "51053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5197121",
+        "firstName":  "Paul",
+        "lastName":  "Hartman",
+        "team":  "Coastal Carolina",
+        "weight":  228,
+        "height":  77,
+        "jersey":  87,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Springfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7990175,
+        "homeLongitude":  -89.6439575,
+        "homeCountyFIPS":  "17167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5203477",
+        "firstName":  "Dominic",
+        "lastName":  "Knicely",
+        "team":  "Coastal Carolina",
+        "weight":  185,
+        "height":  69,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Vienna",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9013729,
+        "homeLongitude":  -77.2651762,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+                           "107274"
+                       ]
+    },
+    {
+        "id":  "5204860",
+        "firstName":  "Trishstin",
+        "lastName":  "Glass",
+        "team":  "Coastal Carolina",
+        "weight":  201,
+        "height":  77,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Copperas Cove",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.124062,
+        "homeLongitude":  -97.9030785,
+        "homeCountyFIPS":  "48099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210078",
+        "firstName":  "Kain",
+        "lastName":  "McDonald",
+        "team":  "Coastal Carolina",
+        "weight":  300,
+        "height":  74,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hudson",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8484645,
+        "homeLongitude":  -81.4959267,
+        "homeCountyFIPS":  "37027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210194",
+        "firstName":  "Dominic",
+        "lastName":  "Rijos",
+        "team":  "Coastal Carolina",
+        "weight":  300,
+        "height":  75,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Springfield",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1014831,
+        "homeLongitude":  -72.589811,
+        "homeCountyFIPS":  "25013",
+        "recruitIds":  [
+                           "107805"
+                       ]
+    },
+    {
+        "id":  "5212695",
+        "firstName":  "Brandon",
+        "lastName":  "Rose",
+        "team":  "Coastal Carolina",
+        "weight":  185,
+        "height":  71,
+        "jersey":  25,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "107147"
+                       ]
+    },
+    {
+        "id":  "5219602",
+        "firstName":  "Kian",
+        "lastName":  "Afrookhteh",
+        "team":  "Coastal Carolina",
+        "weight":  195,
+        "height":  68,
+        "jersey":  91,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Laguna Niguel",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5225261,
+        "homeLongitude":  -117.7075526,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221078",
+        "firstName":  "Alex",
+        "lastName":  "Walker",
+        "team":  "Coastal Carolina",
+        "weight":  190,
+        "height":  73,
+        "jersey":  19,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Concord",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4093772,
+        "homeLongitude":  -80.5797416,
+        "homeCountyFIPS":  "37025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221079",
+        "firstName":  "Cameron",
+        "lastName":  "Wright",
+        "team":  "Coastal Carolina",
+        "weight":  210,
+        "height":  76,
+        "jersey":  17,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Batesville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3114982,
+        "homeLongitude":  -89.9442567,
+        "homeCountyFIPS":  "28107",
+        "recruitIds":  [
+                           "183064"
+                       ]
+    },
+    {
+        "id":  "5221084",
+        "firstName":  "Kadon",
+        "lastName":  "Crawford",
+        "team":  "Coastal Carolina",
+        "weight":  180,
+        "height":  74,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Clinton",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4726277,
+        "homeLongitude":  -81.8806562,
+        "homeCountyFIPS":  "45059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221086",
+        "firstName":  "Ibrahim",
+        "lastName":  "Diawara",
+        "team":  "Coastal Carolina",
+        "weight":  245,
+        "height":  75,
+        "jersey":  52,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221088",
+        "firstName":  "Gavin",
+        "lastName":  "McLaughlin",
+        "team":  "Coastal Carolina",
+        "weight":  270,
+        "height":  77,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Concord",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4093772,
+        "homeLongitude":  -80.5797416,
+        "homeCountyFIPS":  "37025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221089",
+        "firstName":  "Sam",
+        "lastName":  "Ross",
+        "team":  "Coastal Carolina",
+        "weight":  249,
+        "height":  75,
+        "jersey":  58,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221091",
+        "firstName":  "Brayson",
+        "lastName":  "McIver",
+        "team":  "Coastal Carolina",
+        "weight":  265,
+        "height":  73,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221092",
+        "firstName":  "Michael",
+        "lastName":  "Cogoni",
+        "team":  "Coastal Carolina",
+        "weight":  285,
+        "height":  75,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Hopewell Junction",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.584752,
+        "homeLongitude":  -73.80004907608696,
+        "homeCountyFIPS":  "36027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221100",
+        "firstName":  "Emile",
+        "lastName":  "Sebafundi",
+        "team":  "Coastal Carolina",
+        "weight":  205,
+        "height":  73,
+        "jersey":  97,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222652",
+        "firstName":  "Kareem",
+        "lastName":  "Williams",
+        "team":  "Coastal Carolina",
+        "weight":  180,
+        "height":  75,
+        "jersey":  20,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Asheville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6009498,
+        "homeLongitude":  -82.5540161,
+        "homeCountyFIPS":  "37021",
+        "recruitIds":  [
+                           "108489"
+                       ]
+    },
+    {
+        "id":  "5225935",
+        "firstName":  "Tyler",
+        "lastName":  "Moore",
+        "team":  "Coastal Carolina",
+        "weight":  297,
+        "height":  72,
+        "jersey":  90,
+        "year":  2,
+        "position":  "NT",
+        "homeCity":  "Locust Grove",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3459495,
+        "homeLongitude":  -84.109083,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226314",
+        "firstName":  "Eli",
+        "lastName":  "Aragon",
+        "team":  "Coastal Carolina",
+        "weight":  186,
+        "height":  72,
+        "jersey":  15,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Oxnard",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1976308,
+        "homeLongitude":  -119.1803818,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5264590",
+        "firstName":  "Brown",
+        "lastName":  "Reaves",
+        "team":  "Coastal Carolina",
+        "weight":  229,
+        "height":  76,
+        "jersey":  44,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Myrtle Beach",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6956461,
+        "homeLongitude":  -78.8900409,
+        "homeCountyFIPS":  "45051",
+        "recruitIds":  [
+                           "108261"
+                       ]
+    },
+    {
+        "id":  "5265058",
+        "firstName":  "Philippe",
+        "lastName":  "Laforge",
+        "team":  "Coastal Carolina",
+        "weight":  204,
+        "height":  73,
+        "jersey":  41,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265184",
+        "firstName":  "Dwayne",
+        "lastName":  "White",
+        "team":  "Coastal Carolina",
+        "weight":  202,
+        "height":  75,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Prescott",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8026107,
+        "homeLongitude":  -93.3810057,
+        "homeCountyFIPS":  "05099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265312",
+        "firstName":  "Johnathan",
+        "lastName":  "Ashley",
+        "team":  "Coastal Carolina",
+        "weight":  300,
+        "height":  76,
+        "jersey":  77,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Augusta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4709714,
+        "homeLongitude":  -81.9748429,
+        "homeCountyFIPS":  "13245",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265325",
+        "firstName":  "Jevon",
+        "lastName":  "Edwards",
+        "team":  "Coastal Carolina",
+        "weight":  185,
+        "height":  69,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Aiken",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5598586,
+        "homeLongitude":  -81.721952,
+        "homeCountyFIPS":  "45003",
+        "recruitIds":  [
+                           "107284"
+                       ]
+    },
+    {
+        "id":  "5295750",
+        "firstName":  "D\u0027Mariun",
+        "lastName":  "Perteet",
+        "team":  "Coastal Carolina",
+        "weight":  205,
+        "height":  71,
+        "jersey":  6,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Courtland",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2409438,
+        "homeLongitude":  -89.9428679,
+        "homeCountyFIPS":  "28107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295751",
+        "firstName":  "Larell",
+        "lastName":  "Howling",
+        "team":  "Coastal Carolina",
+        "weight":  187,
+        "height":  71,
+        "jersey":  7,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Channelview",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7760599,
+        "homeLongitude":  -95.1146533,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "182993"
+                       ]
+    },
+    {
+        "id":  "5295752",
+        "firstName":  "Noah",
+        "lastName":  "Gibson",
+        "team":  "Coastal Carolina",
+        "weight":  171,
+        "height":  74,
+        "jersey":  13,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7494749,
+        "homeLongitude":  -77.4208221,
+        "homeCountyFIPS":  "37133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295753",
+        "firstName":  "Fredd",
+        "lastName":  "Adams",
+        "team":  "Coastal Carolina",
+        "weight":  160,
+        "height":  69,
+        "jersey":  18,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Tupelo",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2576067,
+        "homeLongitude":  -88.7033859,
+        "homeCountyFIPS":  "28081",
+        "recruitIds":  [
+                           "183016"
+                       ]
+    },
+    {
+        "id":  "5295755",
+        "firstName":  "Jacob",
+        "lastName":  "Robinson",
+        "team":  "Coastal Carolina",
+        "weight":  204,
+        "height":  74,
+        "jersey":  22,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Warrenton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7135498,
+        "homeLongitude":  -77.795367,
+        "homeCountyFIPS":  "51061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295756",
+        "firstName":  "Breyahn",
+        "lastName":  "Townsend",
+        "team":  "Coastal Carolina",
+        "weight":  186,
+        "height":  70,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Midlothian",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6253116,
+        "homeLongitude":  -87.7175491,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "182999"
+                       ]
+    },
+    {
+        "id":  "5295757",
+        "firstName":  "Rilan",
+        "lastName":  "Cunningham",
+        "team":  "Coastal Carolina",
+        "weight":  175,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "West Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9934867,
+        "homeLongitude":  -81.0739826,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295758",
+        "firstName":  "Joe",
+        "lastName":  "Ober",
+        "team":  "Coastal Carolina",
+        "weight":  217,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Myrtle Beach",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6956461,
+        "homeLongitude":  -78.8900409,
+        "homeCountyFIPS":  "45051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295759",
+        "firstName":  "Jon",
+        "lastName":  "Hunt",
+        "team":  "Coastal Carolina",
+        "weight":  215,
+        "height":  74,
+        "jersey":  30,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295760",
+        "firstName":  "Walt",
+        "lastName":  "Gray",
+        "team":  "Coastal Carolina",
+        "weight":  245,
+        "height":  75,
+        "jersey":  33,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295761",
+        "firstName":  "Kaden",
+        "lastName":  "Sapp",
+        "team":  "Coastal Carolina",
+        "weight":  200,
+        "height":  74,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Miami Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.9423108,
+        "homeLongitude":  -80.23976495072381,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295762",
+        "firstName":  "Gavin",
+        "lastName":  "Carrick",
+        "team":  "Coastal Carolina",
+        "weight":  240,
+        "height":  71,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Bluffton",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2371465,
+        "homeLongitude":  -80.8603868,
+        "homeCountyFIPS":  "45013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295763",
+        "firstName":  "La\u0027Damion",
+        "lastName":  "Williams",
+        "team":  "Coastal Carolina",
+        "weight":  305,
+        "height":  74,
+        "jersey":  54,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Centreville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.0896202,
+        "homeLongitude":  -91.068438,
+        "homeCountyFIPS":  "28157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295764",
+        "firstName":  "Josh",
+        "lastName":  "Daniels",
+        "team":  "Coastal Carolina",
+        "weight":  323,
+        "height":  76,
+        "jersey":  65,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295765",
+        "firstName":  "Josh",
+        "lastName":  "Humes",
+        "team":  "Coastal Carolina",
+        "weight":  245,
+        "height":  74,
+        "jersey":  86,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Hernando",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.823987,
+        "homeLongitude":  -89.9937018,
+        "homeCountyFIPS":  "28033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295766",
+        "firstName":  "Jordan",
+        "lastName":  "Mack",
+        "team":  "Coastal Carolina",
+        "weight":  260,
+        "height":  78,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Waldorf",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6263882,
+        "homeLongitude":  -76.9106581,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+
+                       ]
+    }
+]

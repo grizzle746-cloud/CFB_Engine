@@ -1,19 +1,18 @@
-﻿# path: engine.py
+# path: engine.py
 from __future__ import annotations
 
 import argparse
 import json
+from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
 import pandas as pd
-
 
 # --------------------------
 # Default menu (unchanged)
 # --------------------------
-DEFAULT_ENGINE_MENU: List[Tuple[str, Optional[str], float]] = [
+DEFAULT_ENGINE_MENU: list[tuple[str, str | None, float]] = [
     ("60+ Receiving Yards", "Receiving Yards", 60.0),
     ("80+ Rushing Yards", "Rushing Yards", 80.0),
     ("250+ Passing Yards", "Passing Yards", 250.0),
@@ -46,18 +45,18 @@ REQUIRED_COLS = {
 @dataclass(frozen=True)
 class MenuItem:
     prop_name: str
-    stat_name: Optional[str]  # None for composite
+    stat_name: str | None  # None for composite
     threshold: float
 
 
-def _to_menu(items: Sequence[Tuple[str, Optional[str], float]]) -> List[MenuItem]:
+def _to_menu(items: Sequence[tuple[str, str | None, float]]) -> list[MenuItem]:
     return [MenuItem(*t) for t in items]
 
 
 # --------------------------
 # Menu loader
 # --------------------------
-def _load_menu(path: Optional[str]) -> List[MenuItem]:
+def _load_menu(path: str | None) -> list[MenuItem]:
     """
     Load menu from JSON or CSV. Falls back to DEFAULT_ENGINE_MENU.
 
@@ -75,7 +74,7 @@ def _load_menu(path: Optional[str]) -> List[MenuItem]:
 
     if p.suffix.lower() == ".json":
         data = json.loads(p.read_text(encoding="utf-8"))
-        out: List[MenuItem] = []
+        out: list[MenuItem] = []
         for item in data:
             if isinstance(item, dict):
                 out.append(
@@ -87,7 +86,9 @@ def _load_menu(path: Optional[str]) -> List[MenuItem]:
                 )
             elif isinstance(item, (list, tuple)) and len(item) == 3:
                 prop, stat, thr = item
-                out.append(MenuItem(str(prop), (str(stat) if stat is not None else None), float(thr)))
+                out.append(
+                    MenuItem(str(prop), (str(stat) if stat is not None else None), float(thr))
+                )
             else:
                 raise SystemExit(f"Invalid menu JSON item: {item!r}")
         return out
@@ -123,7 +124,16 @@ def _validate_df(df: pd.DataFrame) -> pd.DataFrame:
         raise SystemExit(f"Missing columns in projections: {sorted(missing)}")
 
     # Trim common string columns for stability.
-    for col in ["player_name", "pos", "team", "opponent", "game_date", "kickoff_et", "stat_name", "source"]:
+    for col in [
+        "player_name",
+        "pos",
+        "team",
+        "opponent",
+        "game_date",
+        "kickoff_et",
+        "stat_name",
+        "source",
+    ]:
         if col in df.columns:
             df[col] = df[col].astype(str).str.strip()
 
@@ -141,7 +151,7 @@ def _validate_df(df: pd.DataFrame) -> pd.DataFrame:
 # --------------------------
 def build_board(
     long_df: pd.DataFrame,
-    menu: Optional[Sequence[MenuItem | Tuple[str, Optional[str], float]]] = None,
+    menu: Sequence[MenuItem | tuple[str, str | None, float]] | None = None,
 ) -> pd.DataFrame:
     """
     Turn normalized (long) projections into a menu-aligned board.
@@ -175,7 +185,7 @@ def build_board(
             ]
         )
 
-    menu_items: List[MenuItem]
+    menu_items: list[MenuItem]
     if menu is None:
         menu_items = _to_menu(DEFAULT_ENGINE_MENU)
     else:
@@ -205,21 +215,18 @@ def build_board(
         df["spread"] = pd.NA
         index_cols.append("spread")
 
-    wide = (
-        df.pivot_table(
-            index=index_cols,
-            columns="stat_name",
-            values="projection",
-            aggfunc="mean",
-            observed=False,
-        )
-        .reset_index()
-    )
+    wide = df.pivot_table(
+        index=index_cols,
+        columns="stat_name",
+        values="projection",
+        aggfunc="mean",
+        observed=False,
+    ).reset_index()
 
     # --- FIX 1: normalize pivot column labels to plain trimmed strings
     wide.columns = [str(c).strip() for c in wide.columns]
 
-    rows: List[Dict[str, object]] = []
+    rows: list[dict[str, object]] = []
 
     # Iterate wide rows and compute edges for each menu item.
     for _, r in wide.iterrows():
@@ -288,7 +295,9 @@ def _read_projections(path: str) -> pd.DataFrame:
     return df
 
 
-def _apply_filters(df: pd.DataFrame, game_date: Optional[str], sources: Optional[List[str]]) -> pd.DataFrame:
+def _apply_filters(
+    df: pd.DataFrame, game_date: str | None, sources: list[str] | None
+) -> pd.DataFrame:
     out = df
     if game_date:
         out = out[out["game_date"].astype(str).str.strip() == str(game_date).strip()]
@@ -330,12 +339,12 @@ def cli_evaluate(args: argparse.Namespace) -> None:
 # EV engine (ticket-ev)
 # --------------------------
 def _ticket_ev(
-    win_prob: List[float],
-    void_prob: List[float],
-    min_multipliers: Dict[int, Dict[int, float]],
+    win_prob: list[float],
+    void_prob: list[float],
+    min_multipliers: dict[int, dict[int, float]],
     stake: float,
     entry_sizes: Iterable[int],
-) -> Tuple[float, Dict[int, Dict[int, float]]]:
+) -> tuple[float, dict[int, dict[int, float]]]:
     """
     Dynamic-program the distribution over (non-void m, correct k).
     Each leg has: hit = (1-void)*win, miss = (1-void)*(1-win), void = void.
@@ -344,14 +353,14 @@ def _ticket_ev(
       dist: nested dict dist[m][k] = probability
     """
     # dp[m][k] = probability after processing i legs
-    dp: Dict[int, Dict[int, float]] = {0: {0: 1.0}}
+    dp: dict[int, dict[int, float]] = {0: {0: 1.0}}
 
-    for w, v in zip(win_prob, void_prob):
+    for w, v in zip(win_prob, void_prob, strict=False):
         hit = (1.0 - v) * max(0.0, min(1.0, w))
         voi = max(0.0, min(1.0, v))
         mis = max(0.0, 1.0 - voi - hit)
 
-        next_dp: Dict[int, Dict[int, float]] = {}
+        next_dp: dict[int, dict[int, float]] = {}
         for m, row in dp.items():
             for k, p in row.items():
                 # void -> (m, k)
@@ -395,7 +404,7 @@ def cli_ticket_ev(args: argparse.Namespace) -> None:
 
     min_multipliers_raw = cfg.get("min_multipliers", {})
     # Normalize keys to int->int->float
-    min_multipliers: Dict[int, Dict[int, float]] = {}
+    min_multipliers: dict[int, dict[int, float]] = {}
     for m_str, obj in min_multipliers_raw.items():
         m = int(m_str)
         min_multipliers[m] = {int(k): float(v) for k, v in obj.items()}
@@ -451,7 +460,12 @@ def _build_arg_parser() -> argparse.ArgumentParser:
         default=None,
         help="Optional custom menu file (.json or .csv) with columns/keys: prop, stat (optional), threshold",
     )
-    ap_eval.add_argument("--date", required=False, default=None, help="Optional exact game_date filter (e.g., 2025-09-28)")
+    ap_eval.add_argument(
+        "--date",
+        required=False,
+        default=None,
+        help="Optional exact game_date filter (e.g., 2025-09-28)",
+    )
     ap_eval.add_argument(
         "--source",
         required=False,
@@ -463,9 +477,13 @@ def _build_arg_parser() -> argparse.ArgumentParser:
     # ticket-ev
     ap_tev = sub.add_parser("ticket-ev", help="Compute EV for a ticket using provider config")
     ap_tev.add_argument("--provider-config", required=True, help="Path to provider JSON")
-    ap_tev.add_argument("--ticket", required=True, help="Path to ticket CSV (Prop,Player,win_prob,void_prob)")
+    ap_tev.add_argument(
+        "--ticket", required=True, help="Path to ticket CSV (Prop,Player,win_prob,void_prob)"
+    )
     ap_tev.add_argument("--export", required=True, help="Where to write EV CSV")
-    ap_tev.add_argument("--dist-export", required=False, default=None, help="Optional distribution CSV")
+    ap_tev.add_argument(
+        "--dist-export", required=False, default=None, help="Optional distribution CSV"
+    )
     ap_tev.set_defaults(func=cli_ticket_ev)
 
     return ap

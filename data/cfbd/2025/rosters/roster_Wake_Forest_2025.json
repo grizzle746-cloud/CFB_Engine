@@ -1,0 +1,2422 @@
+﻿[
+    {
+        "id":  "4430180",
+        "firstName":  "Devin",
+        "lastName":  "Kylany",
+        "team":  "Wake Forest",
+        "weight":  319,
+        "height":  76,
+        "jersey":  70,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lake Stevens",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.0197794,
+        "homeLongitude":  -122.0660914,
+        "homeCountyFIPS":  "53061",
+        "recruitIds":  [
+                           "119946"
+                       ]
+    },
+    {
+        "id":  "4431377",
+        "firstName":  "George",
+        "lastName":  "Sell",
+        "team":  "Wake Forest",
+        "weight":  303,
+        "height":  76,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Chagrin Falls",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.436589,
+        "homeLongitude":  -81.3855058,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432506",
+        "firstName":  "Sawyer",
+        "lastName":  "Racanelli",
+        "team":  "Wake Forest",
+        "weight":  208,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Brush Prairie",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.7328835,
+        "homeLongitude":  -122.54325434095071,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4592886",
+        "firstName":  "BJ",
+        "lastName":  "Williams",
+        "team":  "Wake Forest",
+        "weight":  273,
+        "height":  76,
+        "jersey":  18,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Johnston",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.83208,
+        "homeLongitude":  -81.8009424,
+        "homeCountyFIPS":  "45037",
+        "recruitIds":  [
+                           "117045"
+                       ]
+    },
+    {
+        "id":  "4602646",
+        "firstName":  "Dylan",
+        "lastName":  "Hazen",
+        "team":  "Wake Forest",
+        "weight":  239,
+        "height":  73,
+        "jersey":  24,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "The Woodlands",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1734194,
+        "homeLongitude":  -95.504686,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4606666",
+        "firstName":  "Karon",
+        "lastName":  "Prunty",
+        "team":  "Wake Forest",
+        "weight":  192,
+        "height":  74,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Portsmouth",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8354258,
+        "homeLongitude":  -76.2982742,
+        "homeCountyFIPS":  "51740",
+        "recruitIds":  [
+                           "119885"
+                       ]
+    },
+    {
+        "id":  "4606830",
+        "firstName":  "Rodrick",
+        "lastName":  "Tialavea",
+        "team":  "Wake Forest",
+        "weight":  321,
+        "height":  77,
+        "jersey":  57,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "West Valley City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.696629,
+        "homeLongitude":  -111.9867271,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "119870"
+                       ]
+    },
+    {
+        "id":  "4643646",
+        "firstName":  "Matthew",
+        "lastName":  "Dennis",
+        "team":  "Wake Forest",
+        "weight":  207,
+        "height":  71,
+        "jersey":  99,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "118087"
+                       ]
+    },
+    {
+        "id":  "4683205",
+        "firstName":  "Quincy",
+        "lastName":  "Bryant",
+        "team":  "Wake Forest",
+        "weight":  228,
+        "height":  72,
+        "jersey":  9,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Lilburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901036,
+        "homeLongitude":  -84.1429719,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683571",
+        "firstName":  "Eni",
+        "lastName":  "Falayi",
+        "team":  "Wake Forest",
+        "weight":  240,
+        "height":  76,
+        "jersey":  null,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Boston",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3602534,
+        "homeLongitude":  -71.0582912,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+                           "118133"
+                       ]
+    },
+    {
+        "id":  "4683727",
+        "firstName":  "Langston",
+        "lastName":  "Hardy",
+        "team":  "Wake Forest",
+        "weight":  250,
+        "height":  76,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "117507"
+                       ]
+    },
+    {
+        "id":  "4688216",
+        "firstName":  "Karate",
+        "lastName":  "Brenson",
+        "team":  "Wake Forest",
+        "weight":  215,
+        "height":  74,
+        "jersey":  null,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4688609",
+        "firstName":  "Alec",
+        "lastName":  "Marenco",
+        "team":  "Wake Forest",
+        "weight":  234,
+        "height":  74,
+        "jersey":  null,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "El Paso",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7754152,
+        "homeLongitude":  -106.4646348,
+        "homeCountyFIPS":  "48141",
+        "recruitIds":  [
+                           "117836"
+                       ]
+    },
+    {
+        "id":  "4690182",
+        "firstName":  "Nick",
+        "lastName":  "Andersen",
+        "team":  "Wake Forest",
+        "weight":  197,
+        "height":  71,
+        "jersey":  45,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Clifton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7802204,
+        "homeLongitude":  -77.3864722,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690185",
+        "firstName":  "Will",
+        "lastName":  "Cobb",
+        "team":  "Wake Forest",
+        "weight":  201,
+        "height":  70,
+        "jersey":  32,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Matthews",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1170873,
+        "homeLongitude":  -80.723718,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690186",
+        "firstName":  "Wyatt",
+        "lastName":  "Crespi",
+        "team":  "Wake Forest",
+        "weight":  280,
+        "height":  73,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Concord",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9768525,
+        "homeLongitude":  -122.0335624,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "122153"
+                       ]
+    },
+    {
+        "id":  "4693233",
+        "firstName":  "Jacob",
+        "lastName":  "Dennison",
+        "team":  "Wake Forest",
+        "weight":  306,
+        "height":  77,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Mansfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.75839,
+        "homeLongitude":  -82.5154471,
+        "homeCountyFIPS":  "39139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4697512",
+        "firstName":  "Robby",
+        "lastName":  "Ashford",
+        "team":  "Wake Forest",
+        "weight":  220,
+        "height":  74,
+        "jersey":  2,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "118713"
+                       ]
+    },
+    {
+        "id":  "4697624",
+        "firstName":  "Fa\u0027alili",
+        "lastName":  "Fa\u0027amoe",
+        "team":  "Wake Forest",
+        "weight":  317,
+        "height":  77,
+        "jersey":  79,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Pago Pago",
+        "homeState":  "",
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4808993",
+        "firstName":  "Derrell",
+        "lastName":  "Johnson II",
+        "team":  "Wake Forest",
+        "weight":  306,
+        "height":  75,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "114412"
+                       ]
+    },
+    {
+        "id":  "4832846",
+        "firstName":  "Demond",
+        "lastName":  "Claiborne",
+        "team":  "Wake Forest",
+        "weight":  195,
+        "height":  70,
+        "jersey":  1,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Aylett",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113872"
+                       ]
+    },
+    {
+        "id":  "4868171",
+        "firstName":  "Tate",
+        "lastName":  "Carney",
+        "team":  "Wake Forest",
+        "weight":  207,
+        "height":  72,
+        "jersey":  30,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Mocksville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8940236,
+        "homeLongitude":  -80.5617846,
+        "homeCountyFIPS":  "37059",
+        "recruitIds":  [
+                           "114907"
+                       ]
+    },
+    {
+        "id":  "4868600",
+        "firstName":  "Zamari",
+        "lastName":  "Stevenson",
+        "team":  "Wake Forest",
+        "weight":  180,
+        "height":  70,
+        "jersey":  17,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Statesville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7826363,
+        "homeLongitude":  -80.8872959,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+                           "114480"
+                       ]
+    },
+    {
+        "id":  "4870826",
+        "firstName":  "Micah",
+        "lastName":  "Mays Jr.",
+        "team":  "Wake Forest",
+        "weight":  196,
+        "height":  74,
+        "jersey":  7,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Palm Beach Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8418256,
+        "homeLongitude":  -80.13590694666684,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "111623"
+                       ]
+    },
+    {
+        "id":  "4870841",
+        "firstName":  "Devin",
+        "lastName":  "McRae",
+        "team":  "Wake Forest",
+        "weight":  294,
+        "height":  75,
+        "jersey":  51,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "McRae",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1128642,
+        "homeLongitude":  -91.8223618,
+        "homeCountyFIPS":  "05145",
+        "recruitIds":  [
+                           "112017"
+                       ]
+    },
+    {
+        "id":  "4871029",
+        "firstName":  "Ka\u0027Shawn",
+        "lastName":  "Thomas",
+        "team":  "Wake Forest",
+        "weight":  292,
+        "height":  73,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Brunswick",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1499528,
+        "homeLongitude":  -81.4914894,
+        "homeCountyFIPS":  "13127",
+        "recruitIds":  [
+                           "112548"
+                       ]
+    },
+    {
+        "id":  "4874358",
+        "firstName":  "Zach",
+        "lastName":  "Lohavichan",
+        "team":  "Wake Forest",
+        "weight":  285,
+        "height":  75,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876915",
+        "firstName":  "Ashaad",
+        "lastName":  "Williams",
+        "team":  "Wake Forest",
+        "weight":  178,
+        "height":  74,
+        "jersey":  null,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Russellville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5067141,
+        "homeLongitude":  -87.7294591,
+        "homeCountyFIPS":  "01059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877376",
+        "firstName":  "Jayden",
+        "lastName":  "Loving",
+        "team":  "Wake Forest",
+        "weight":  317,
+        "height":  74,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Hamilton",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1423235,
+        "homeLongitude":  -87.9886438,
+        "homeCountyFIPS":  "01093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880307",
+        "firstName":  "Anthony",
+        "lastName":  "Borriello",
+        "team":  "Wake Forest",
+        "weight":  203,
+        "height":  71,
+        "jersey":  38,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Red Bank",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3470543,
+        "homeLongitude":  -74.0643065,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4882122",
+        "firstName":  "Sterling",
+        "lastName":  "Berkhalter",
+        "team":  "Wake Forest",
+        "weight":  203,
+        "height":  75,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4893815",
+        "firstName":  "JaMario",
+        "lastName":  "Clements",
+        "team":  "Wake Forest",
+        "weight":  205,
+        "height":  71,
+        "jersey":  null,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Lafayette",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917270",
+        "firstName":  "Harry",
+        "lastName":  "Lodge",
+        "team":  "Wake Forest",
+        "weight":  240,
+        "height":  78,
+        "jersey":  null,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Cambridge",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3750997,
+        "homeLongitude":  -71.1056157,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+                           "114947"
+                       ]
+    },
+    {
+        "id":  "4917490",
+        "firstName":  "Nuer",
+        "lastName":  "Gatkuoth",
+        "team":  "Wake Forest",
+        "weight":  237,
+        "height":  75,
+        "jersey":  7,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Edmonton",
+        "homeState":  "AB",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918426",
+        "firstName":  "Drew",
+        "lastName":  "Pickett",
+        "team":  "Wake Forest",
+        "weight":  186,
+        "height":  70,
+        "jersey":  26,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921302",
+        "firstName":  "Braylon",
+        "lastName":  "Johnson",
+        "team":  "Wake Forest",
+        "weight":  185,
+        "height":  73,
+        "jersey":  null,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "113876"
+                       ]
+    },
+    {
+        "id":  "4921325",
+        "firstName":  "Travon",
+        "lastName":  "West",
+        "team":  "Wake Forest",
+        "weight":  185,
+        "height":  72,
+        "jersey":  27,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Piedmont",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7105655,
+        "homeLongitude":  -82.4576113634228,
+        "homeCountyFIPS":  "45007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4924149",
+        "firstName":  "Kerrington",
+        "lastName":  "Lee",
+        "team":  "Wake Forest",
+        "weight":  252,
+        "height":  76,
+        "jersey":  46,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Palm Beach Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8418256,
+        "homeLongitude":  -80.13590694666684,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4954451",
+        "firstName":  "Rushaun",
+        "lastName":  "Tongue",
+        "team":  "Wake Forest",
+        "weight":  193,
+        "height":  73,
+        "jersey":  6,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Pasadena",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1361859,
+        "homeLongitude":  -76.5490844,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+                           "112093"
+                       ]
+    },
+    {
+        "id":  "4954454",
+        "firstName":  "Tyler",
+        "lastName":  "Walton",
+        "team":  "Wake Forest",
+        "weight":  265,
+        "height":  77,
+        "jersey":  42,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "112171"
+                       ]
+    },
+    {
+        "id":  "5023096",
+        "firstName":  "George",
+        "lastName":  "Steih",
+        "team":  "Wake Forest",
+        "weight":  295,
+        "height":  77,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+                           "112903"
+                       ]
+    },
+    {
+        "id":  "5054378",
+        "firstName":  "Davaughn",
+        "lastName":  "Patterson",
+        "team":  "Wake Forest",
+        "weight":  217,
+        "height":  72,
+        "jersey":  5,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5075568",
+        "firstName":  "Uber",
+        "lastName":  "Ajongo",
+        "team":  "Wake Forest",
+        "weight":  308,
+        "height":  78,
+        "jersey":  52,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Ottawa",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113155"
+                       ]
+    },
+    {
+        "id":  "5085129",
+        "firstName":  "Ian",
+        "lastName":  "VerSteeg",
+        "team":  "Wake Forest",
+        "weight":  183,
+        "height":  72,
+        "jersey":  88,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Severn",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1278864,
+        "homeLongitude":  -76.6869128,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085130",
+        "firstName":  "Caleb",
+        "lastName":  "Carlson",
+        "team":  "Wake Forest",
+        "weight":  210,
+        "height":  73,
+        "jersey":  97,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Coconut Grove",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7398164,
+        "homeLongitude":  -80.2388468,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085328",
+        "firstName":  "David",
+        "lastName":  "Egbe",
+        "team":  "Wake Forest",
+        "weight":  206,
+        "height":  70,
+        "jersey":  28,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Millstone",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4992707,
+        "homeLongitude":  -74.5887679,
+        "homeCountyFIPS":  "34035",
+        "recruitIds":  [
+                           "112757"
+                       ]
+    },
+    {
+        "id":  "5086180",
+        "firstName":  "Mateen",
+        "lastName":  "Ibirogba",
+        "team":  "Wake Forest",
+        "weight":  296,
+        "height":  75,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Clarksburg",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2387164,
+        "homeLongitude":  -77.2794288,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086448",
+        "firstName":  "Kamrean",
+        "lastName":  "Johnson",
+        "team":  "Wake Forest",
+        "weight":  230,
+        "height":  77,
+        "jersey":  null,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089193",
+        "firstName":  "Gabe",
+        "lastName":  "Kirschke",
+        "team":  "Wake Forest",
+        "weight":  249,
+        "height":  77,
+        "jersey":  10,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lone Tree",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5360997,
+        "homeLongitude":  -104.8963682,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089576",
+        "firstName":  "Brandon",
+        "lastName":  "Smiley",
+        "team":  "Wake Forest",
+        "weight":  306,
+        "height":  74,
+        "jersey":  null,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Durham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.996653,
+        "homeLongitude":  -78.9018053,
+        "homeCountyFIPS":  "37063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097140",
+        "firstName":  "Mason",
+        "lastName":  "Andrade",
+        "team":  "Wake Forest",
+        "weight":  222,
+        "height":  71,
+        "jersey":  43,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097141",
+        "firstName":  "Kevin",
+        "lastName":  "Check",
+        "team":  "Wake Forest",
+        "weight":  227,
+        "height":  77,
+        "jersey":  46,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097167",
+        "firstName":  "Cale",
+        "lastName":  "Doyle",
+        "team":  "Wake Forest",
+        "weight":  307,
+        "height":  75,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097168",
+        "firstName":  "Brandon",
+        "lastName":  "Hoyle",
+        "team":  "Wake Forest",
+        "weight":  259,
+        "height":  74,
+        "jersey":  57,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097169",
+        "firstName":  "Matthew",
+        "lastName":  "Lusardi",
+        "team":  "Wake Forest",
+        "weight":  247,
+        "height":  73,
+        "jersey":  58,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097460",
+        "firstName":  "Jaxon",
+        "lastName":  "Mull",
+        "team":  "Wake Forest",
+        "weight":  180,
+        "height":  70,
+        "jersey":  12,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5101129",
+        "firstName":  "Darius",
+        "lastName":  "Jones",
+        "team":  "Wake Forest",
+        "weight":  224,
+        "height":  73,
+        "jersey":  34,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5105335",
+        "firstName":  "Aiden",
+        "lastName":  "Hall",
+        "team":  "Wake Forest",
+        "weight":  231,
+        "height":  72,
+        "jersey":  21,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Pleasant Grove",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4909405,
+        "homeLongitude":  -86.9702714,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "112716"
+                       ]
+    },
+    {
+        "id":  "5110251",
+        "firstName":  "Luke",
+        "lastName":  "White",
+        "team":  "Wake Forest",
+        "weight":  218,
+        "height":  72,
+        "jersey":  51,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Los Gatos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.226611,
+        "homeLongitude":  -121.9746797,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121994",
+        "firstName":  "Melvin",
+        "lastName":  "Siani",
+        "team":  "Wake Forest",
+        "weight":  302,
+        "height":  78,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Hamilton",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122003",
+        "firstName":  "Ja\u0027Marion",
+        "lastName":  "Kennedy",
+        "team":  "Wake Forest",
+        "weight":  323,
+        "height":  75,
+        "jersey":  null,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+                           "112857"
+                       ]
+    },
+    {
+        "id":  "5126291",
+        "firstName":  "Camden",
+        "lastName":  "Hardy",
+        "team":  "Wake Forest",
+        "weight":  231,
+        "height":  75,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "109481"
+                       ]
+    },
+    {
+        "id":  "5126850",
+        "firstName":  "Whittman",
+        "lastName":  "Whaley",
+        "team":  "Wake Forest",
+        "weight":  222,
+        "height":  74,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Sevierville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8681455,
+        "homeLongitude":  -83.561835,
+        "homeCountyFIPS":  "47155",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5132641",
+        "firstName":  "Jack",
+        "lastName":  "Hines",
+        "team":  "Wake Forest",
+        "weight":  311,
+        "height":  79,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Avon",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8098209,
+        "homeLongitude":  -72.8306541,
+        "homeCountyFIPS":  "09003",
+        "recruitIds":  [
+                           "109312"
+                       ]
+    },
+    {
+        "id":  "5137042",
+        "firstName":  "Josh",
+        "lastName":  "Harrison",
+        "team":  "Wake Forest",
+        "weight":  248,
+        "height":  74,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5138131",
+        "firstName":  "Deshawn",
+        "lastName":  "Purdie",
+        "team":  "Wake Forest",
+        "weight":  228,
+        "height":  76,
+        "jersey":  5,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "110207"
+                       ]
+    },
+    {
+        "id":  "5139525",
+        "firstName":  "Devin",
+        "lastName":  "Cook",
+        "team":  "Wake Forest",
+        "weight":  170,
+        "height":  71,
+        "jersey":  15,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+                           "110119"
+                       ]
+    },
+    {
+        "id":  "5140619",
+        "firstName":  "Kendal",
+        "lastName":  "Howard",
+        "team":  "Wake Forest",
+        "weight":  259,
+        "height":  75,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Troutville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4181901,
+        "homeLongitude":  -79.8747687,
+        "homeCountyFIPS":  "51023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141634",
+        "firstName":  "Steele",
+        "lastName":  "Pizzella",
+        "team":  "Wake Forest",
+        "weight":  180,
+        "height":  71,
+        "jersey":  6,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Simi Valley",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2694474,
+        "homeLongitude":  -118.781482,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+                           "107738"
+                       ]
+    },
+    {
+        "id":  "5142237",
+        "firstName":  "Myles",
+        "lastName":  "Turpin",
+        "team":  "Wake Forest",
+        "weight":  202,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+                           "110237"
+                       ]
+    },
+    {
+        "id":  "5144288",
+        "firstName":  "Ben",
+        "lastName":  "Grice",
+        "team":  "Wake Forest",
+        "weight":  194,
+        "height":  72,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5145453",
+        "firstName":  "Jeremiah",
+        "lastName":  "Melvin",
+        "team":  "Wake Forest",
+        "weight":  195,
+        "height":  76,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Fayetteville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0525759,
+        "homeLongitude":  -78.878292,
+        "homeCountyFIPS":  "37051",
+        "recruitIds":  [
+                           "109210"
+                       ]
+    },
+    {
+        "id":  "5146836",
+        "firstName":  "Clinton",
+        "lastName":  "Richard",
+        "team":  "Wake Forest",
+        "weight":  305,
+        "height":  75,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hiram",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8756601,
+        "homeLongitude":  -84.7621592,
+        "homeCountyFIPS":  "13223",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148414",
+        "firstName":  "Frank",
+        "lastName":  "Cusano",
+        "team":  "Wake Forest",
+        "weight":  222,
+        "height":  74,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Granite Bay",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7632346,
+        "homeLongitude":  -121.1638361,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+                           "110236"
+                       ]
+    },
+    {
+        "id":  "5148822",
+        "firstName":  "Chris",
+        "lastName":  "Barnes",
+        "team":  "Wake Forest",
+        "weight":  168,
+        "height":  67,
+        "jersey":  10,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "110458"
+                       ]
+    },
+    {
+        "id":  "5150131",
+        "firstName":  "Jaylon",
+        "lastName":  "Edmond",
+        "team":  "Wake Forest",
+        "weight":  171,
+        "height":  69,
+        "jersey":  2,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Carson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8322043,
+        "homeLongitude":  -118.2517547,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "110628"
+                       ]
+    },
+    {
+        "id":  "5151144",
+        "firstName":  "Lardarius",
+        "lastName":  "Webb Jr.",
+        "team":  "Wake Forest",
+        "weight":  168,
+        "height":  69,
+        "jersey":  null,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Opelika",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.72667,
+        "homeLongitude":  -85.39249304591837,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152155",
+        "firstName":  "Wesley",
+        "lastName":  "Stroebel",
+        "team":  "Wake Forest",
+        "weight":  184,
+        "height":  73,
+        "jersey":  48,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Cedarburg",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.2966545,
+        "homeLongitude":  -87.9875348,
+        "homeCountyFIPS":  "55089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152159",
+        "firstName":  "William",
+        "lastName":  "Tackie Jr.",
+        "team":  "Wake Forest",
+        "weight":  203,
+        "height":  71,
+        "jersey":  37,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Durham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.996653,
+        "homeLongitude":  -78.9018053,
+        "homeCountyFIPS":  "37063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153074",
+        "firstName":  "Carlos",
+        "lastName":  "Hernandez",
+        "team":  "Wake Forest",
+        "weight":  192,
+        "height":  72,
+        "jersey":  8,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Alhambra",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.093042,
+        "homeLongitude":  -118.12706,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154020",
+        "firstName":  "Sascha",
+        "lastName":  "Garcia",
+        "team":  "Wake Forest",
+        "weight":  192,
+        "height":  74,
+        "jersey":  4,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Clinton",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7651145,
+        "homeLongitude":  -76.8983059,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155870",
+        "firstName":  "Will",
+        "lastName":  "Loerzel",
+        "team":  "Wake Forest",
+        "weight":  244,
+        "height":  77,
+        "jersey":  null,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "111151"
+                       ]
+    },
+    {
+        "id":  "5159481",
+        "firstName":  "Dominic",
+        "lastName":  "Deluca",
+        "team":  "Wake Forest",
+        "weight":  250,
+        "height":  78,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Greenwich",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0264862,
+        "homeLongitude":  -73.6284598,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160619",
+        "firstName":  "Billy",
+        "lastName":  "Johnson",
+        "team":  "Wake Forest",
+        "weight":  180,
+        "height":  71,
+        "jersey":  null,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Atherton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4613272,
+        "homeLongitude":  -122.197743,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164311",
+        "firstName":  "Braxton",
+        "lastName":  "Winston III",
+        "team":  "Wake Forest",
+        "weight":  175,
+        "height":  72,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "107709"
+                       ]
+    },
+    {
+        "id":  "5165145",
+        "firstName":  "Dallas",
+        "lastName":  "Afalava",
+        "team":  "Wake Forest",
+        "weight":  291,
+        "height":  73,
+        "jersey":  52,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5169434",
+        "firstName":  "Jacob",
+        "lastName":  "Cosby-Mosley",
+        "team":  "Wake Forest",
+        "weight":  197,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "West Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.715364,
+        "homeLongitude":  -80.0532942,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "110083"
+                       ]
+    },
+    {
+        "id":  "5177423",
+        "firstName":  "Zeek",
+        "lastName":  "Jackson",
+        "team":  "Wake Forest",
+        "weight":  158,
+        "height":  66,
+        "jersey":  25,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5186586",
+        "firstName":  "Ty",
+        "lastName":  "Clark III",
+        "team":  "Wake Forest",
+        "weight":  207,
+        "height":  72,
+        "jersey":  23,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196575",
+        "firstName":  "Cole",
+        "lastName":  "Funderburk",
+        "team":  "Wake Forest",
+        "weight":  235,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "107566"
+                       ]
+    },
+    {
+        "id":  "5196894",
+        "firstName":  "Will",
+        "lastName":  "Saba",
+        "team":  "Wake Forest",
+        "weight":  272,
+        "height":  77,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Purcellville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1367717,
+        "homeLongitude":  -77.7147153,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+                           "107061"
+                       ]
+    },
+    {
+        "id":  "5198458",
+        "firstName":  "Koredell",
+        "lastName":  "Bartley",
+        "team":  "Wake Forest",
+        "weight":  173,
+        "height":  71,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5201108",
+        "firstName":  "Nathan",
+        "lastName":  "Pahanich",
+        "team":  "Wake Forest",
+        "weight":  291,
+        "height":  76,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Princeton",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3492744,
+        "homeLongitude":  -74.6592958,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+                           "107466"
+                       ]
+    },
+    {
+        "id":  "5201981",
+        "firstName":  "William",
+        "lastName":  "Wiebush",
+        "team":  "Wake Forest",
+        "weight":  182,
+        "height":  72,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210113",
+        "firstName":  "Charlie",
+        "lastName":  "Wingfield",
+        "team":  "Wake Forest",
+        "weight":  239,
+        "height":  76,
+        "jersey":  null,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Franklin Lakes",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0167639,
+        "homeLongitude":  -74.2057012,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+                           "107585"
+                       ]
+    },
+    {
+        "id":  "5211906",
+        "firstName":  "Kadear",
+        "lastName":  "Dembele",
+        "team":  "Wake Forest",
+        "weight":  285,
+        "height":  75,
+        "jersey":  59,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "West Haven",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2706527,
+        "homeLongitude":  -72.9470471,
+        "homeCountyFIPS":  "09009",
+        "recruitIds":  [
+                           "107161"
+                       ]
+    },
+    {
+        "id":  "5212353",
+        "firstName":  "Elijiah",
+        "lastName":  "Oehlke",
+        "team":  "Wake Forest",
+        "weight":  223,
+        "height":  74,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0525759,
+        "homeLongitude":  -78.878292,
+        "homeCountyFIPS":  "37051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216505",
+        "firstName":  "Jamar",
+        "lastName":  "Searcy",
+        "team":  "Wake Forest",
+        "weight":  180,
+        "height":  68,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Pittsburg",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0181745,
+        "homeLongitude":  -121.8901232,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "107771"
+                       ]
+    },
+    {
+        "id":  "5216577",
+        "firstName":  "Josiah",
+        "lastName":  "Pratt",
+        "team":  "Wake Forest",
+        "weight":  315,
+        "height":  72,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "108172"
+                       ]
+    },
+    {
+        "id":  "5216695",
+        "firstName":  "Bryce",
+        "lastName":  "Kania",
+        "team":  "Wake Forest",
+        "weight":  200,
+        "height":  76,
+        "jersey":  null,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Chatham",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7409242,
+        "homeLongitude":  -74.3836711,
+        "homeCountyFIPS":  "34027",
+        "recruitIds":  [
+                           "107784"
+                       ]
+    },
+    {
+        "id":  "5217436",
+        "firstName":  "Freddie",
+        "lastName":  "Gillens",
+        "team":  "Wake Forest",
+        "weight":  171,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "107573"
+                       ]
+    },
+    {
+        "id":  "5219007",
+        "firstName":  "Ryan",
+        "lastName":  "Henley",
+        "team":  "Wake Forest",
+        "weight":  199,
+        "height":  69,
+        "jersey":  39,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219010",
+        "firstName":  "Luke",
+        "lastName":  "Beemer",
+        "team":  "Wake Forest",
+        "weight":  313,
+        "height":  75,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219011",
+        "firstName":  "EJ",
+        "lastName":  "Reid",
+        "team":  "Wake Forest",
+        "weight":  178,
+        "height":  68,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Woodbridge",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6581723,
+        "homeLongitude":  -77.2497049,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+                           "110764"
+                       ]
+    },
+    {
+        "id":  "5219012",
+        "firstName":  "Jake",
+        "lastName":  "Ryan",
+        "team":  "Wake Forest",
+        "weight":  199,
+        "height":  72,
+        "jersey":  85,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Minden",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219014",
+        "firstName":  "Jack",
+        "lastName":  "Ploszay",
+        "team":  "Wake Forest",
+        "weight":  191,
+        "height":  74,
+        "jersey":  96,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Malvern",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.034444,
+        "homeLongitude":  -75.514444,
+        "homeCountyFIPS":  "01061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219592",
+        "firstName":  "Eli",
+        "lastName":  "Gilmour",
+        "team":  "Wake Forest",
+        "weight":  218,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222552",
+        "firstName":  "Joel",
+        "lastName":  "Lowenberg",
+        "team":  "Wake Forest",
+        "weight":  210,
+        "height":  74,
+        "jersey":  null,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+                           "108202"
+                       ]
+    },
+    {
+        "id":  "5222637",
+        "firstName":  "Aidan",
+        "lastName":  "Martin",
+        "team":  "Wake Forest",
+        "weight":  265,
+        "height":  78,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Denver",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7392364,
+        "homeLongitude":  -104.9848623,
+        "homeCountyFIPS":  "08031",
+        "recruitIds":  [
+                           "108105"
+                       ]
+    },
+    {
+        "id":  "5222669",
+        "firstName":  "Jerron",
+        "lastName":  "Blackwell",
+        "team":  "Wake Forest",
+        "weight":  190,
+        "height":  74,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+                           "107967"
+                       ]
+    },
+    {
+        "id":  "5223421",
+        "firstName":  "Jaishaun",
+        "lastName":  "Offutt",
+        "team":  "Wake Forest",
+        "weight":  342,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Winchester",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1852184,
+        "homeLongitude":  -78.1652404,
+        "homeCountyFIPS":  "51840",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227053",
+        "firstName":  "Seth",
+        "lastName":  "Carethers",
+        "team":  "Wake Forest",
+        "weight":  165,
+        "height":  72,
+        "jersey":  null,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Coppell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9552598,
+        "homeLongitude":  -97.0155703,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "108032"
+                       ]
+    },
+    {
+        "id":  "5228152",
+        "firstName":  "Connor",
+        "lastName":  "Calvert",
+        "team":  "Wake Forest",
+        "weight":  203,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Bend",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0581728,
+        "homeLongitude":  -121.3153096,
+        "homeCountyFIPS":  "41017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5232343",
+        "firstName":  "Reginald",
+        "lastName":  "Vick Jr.",
+        "team":  "Wake Forest",
+        "weight":  198,
+        "height":  75,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Wendell",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.780987,
+        "homeLongitude":  -78.3697213,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5239156",
+        "firstName":  "Jack",
+        "lastName":  "Foley",
+        "team":  "Wake Forest",
+        "weight":  205,
+        "height":  76,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bend",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0581728,
+        "homeLongitude":  -121.3153096,
+        "homeCountyFIPS":  "41017",
+        "recruitIds":  [
+                           "107622"
+                       ]
+    },
+    {
+        "id":  "5294105",
+        "firstName":  "Elliot",
+        "lastName":  "Demaine",
+        "team":  "Wake Forest",
+        "weight":  280,
+        "height":  79,
+        "jersey":  null,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Ottawa",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294106",
+        "firstName":  "Rohan",
+        "lastName":  "Macneill",
+        "team":  "Wake Forest",
+        "weight":  187,
+        "height":  75,
+        "jersey":  null,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Perth",
+        "homeState":  "",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294107",
+        "firstName":  "Hugh",
+        "lastName":  "O\u0027Brien",
+        "team":  "Wake Forest",
+        "weight":  190,
+        "height":  72,
+        "jersey":  null,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294109",
+        "firstName":  "Kalil",
+        "lastName":  "Townes",
+        "team":  "Wake Forest",
+        "weight":  200,
+        "height":  70,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304416",
+        "firstName":  "Austin",
+        "lastName":  "Rinello",
+        "team":  "Wake Forest",
+        "weight":  165,
+        "height":  71,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Greenwich",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0264862,
+        "homeLongitude":  -73.6284598,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304417",
+        "firstName":  "Cal",
+        "lastName":  "Joseph",
+        "team":  "Wake Forest",
+        "weight":  173,
+        "height":  72,
+        "jersey":  91,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

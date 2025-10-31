@@ -1,0 +1,2162 @@
+﻿[
+    {
+        "id":  "4430706",
+        "firstName":  "Nick",
+        "lastName":  "Session",
+        "team":  "New Mexico State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "120158"
+                       ]
+    },
+    {
+        "id":  "4430954",
+        "firstName":  "Lukas",
+        "lastName":  "Ungar",
+        "team":  "New Mexico State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  89,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Mendham",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7759334,
+        "homeLongitude":  -74.6007142,
+        "homeCountyFIPS":  "34027",
+        "recruitIds":  [
+                           "118806"
+                       ]
+    },
+    {
+        "id":  "4605998",
+        "firstName":  "Logan",
+        "lastName":  "Fife",
+        "team":  "New Mexico State",
+        "weight":  205,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Tracy",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7396513,
+        "homeLongitude":  -121.4252227,
+        "homeCountyFIPS":  "06077",
+        "recruitIds":  [
+                           "121686"
+                       ]
+    },
+    {
+        "id":  "4608612",
+        "firstName":  "Malik",
+        "lastName":  "Williams",
+        "team":  "New Mexico State",
+        "weight":  302,
+        "height":  76,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hayward",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6688205,
+        "homeLongitude":  -122.0807964,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+                           "120927"
+                       ]
+    },
+    {
+        "id":  "4613198",
+        "firstName":  "Larenzo",
+        "lastName":  "McMillan",
+        "team":  "New Mexico State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  16,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "San Bernardino",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1083449,
+        "homeLongitude":  -117.2897652,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683425",
+        "firstName":  "PJ",
+        "lastName":  "Johnson III",
+        "team":  "New Mexico State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lake Charles",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2265949,
+        "homeLongitude":  -93.2173759,
+        "homeCountyFIPS":  "22019",
+        "recruitIds":  [
+                           "117269"
+                       ]
+    },
+    {
+        "id":  "4710857",
+        "firstName":  "Janik",
+        "lastName":  "Ogunlade",
+        "team":  "New Mexico State",
+        "weight":  290,
+        "height":  77,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Waldorf",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6263882,
+        "homeLongitude":  -76.9106581,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4713156",
+        "firstName":  "Sioeli",
+        "lastName":  "Helu",
+        "team":  "New Mexico State",
+        "weight":  295,
+        "height":  74,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "San Mateo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5439684,
+        "homeLongitude":  -122.3066789,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "117991"
+                       ]
+    },
+    {
+        "id":  "4869443",
+        "firstName":  "TK",
+        "lastName":  "King",
+        "team":  "New Mexico State",
+        "weight":  180,
+        "height":  69,
+        "jersey":  12,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4872943",
+        "firstName":  "Tim",
+        "lastName":  "Gans",
+        "team":  "New Mexico State",
+        "weight":  195,
+        "height":  70,
+        "jersey":  20,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877422",
+        "firstName":  "Jamall",
+        "lastName":  "Thompson Jr.",
+        "team":  "New Mexico State",
+        "weight":  270,
+        "height":  75,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878146",
+        "firstName":  "Florian",
+        "lastName":  "Staehler",
+        "team":  "New Mexico State",
+        "weight":  330,
+        "height":  79,
+        "jersey":  79,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Koln",
+        "homeState":  "",
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879164",
+        "firstName":  "Ryan",
+        "lastName":  "Hawk",
+        "team":  "New Mexico State",
+        "weight":  165,
+        "height":  71,
+        "jersey":  17,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912352",
+        "firstName":  "Jaden",
+        "lastName":  "Robinson",
+        "team":  "New Mexico State",
+        "weight":  225,
+        "height":  76,
+        "jersey":  28,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "115401"
+                       ]
+    },
+    {
+        "id":  "4916220",
+        "firstName":  "Trevor",
+        "lastName":  "Stephens",
+        "team":  "New Mexico State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Lubbock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5635206,
+        "homeLongitude":  -101.879336,
+        "homeCountyFIPS":  "48303",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917309",
+        "firstName":  "Gabe",
+        "lastName":  "Peterson",
+        "team":  "New Mexico State",
+        "weight":  255,
+        "height":  74,
+        "jersey":  16,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Overland Park",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9742502,
+        "homeLongitude":  -94.6851702,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "117743"
+                       ]
+    },
+    {
+        "id":  "4917350",
+        "firstName":  "Bernock",
+        "lastName":  "Iya",
+        "team":  "New Mexico State",
+        "weight":  180,
+        "height":  74,
+        "jersey":  9,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Azle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8975875,
+        "homeLongitude":  -97.5437799,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "115664"
+                       ]
+    },
+    {
+        "id":  "4921413",
+        "firstName":  "BJ",
+        "lastName":  "Tolo",
+        "team":  "New Mexico State",
+        "weight":  310,
+        "height":  74,
+        "jersey":  61,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Santa Ana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7494951,
+        "homeLongitude":  -117.8732213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "113071"
+                       ]
+    },
+    {
+        "id":  "4922995",
+        "firstName":  "Dijon",
+        "lastName":  "Stanley",
+        "team":  "New Mexico State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  8,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Granada Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2661558,
+        "homeLongitude":  -118.5174342,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111675"
+                       ]
+    },
+    {
+        "id":  "5077222",
+        "firstName":  "Larry",
+        "lastName":  "Jones III",
+        "team":  "New Mexico State",
+        "weight":  250,
+        "height":  73,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "113100"
+                       ]
+    },
+    {
+        "id":  "5078018",
+        "firstName":  "Naeten",
+        "lastName":  "Mitchell",
+        "team":  "New Mexico State",
+        "weight":  175,
+        "height":  71,
+        "jersey":  4,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Temple",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.098207,
+        "homeLongitude":  -97.3427847,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078277",
+        "firstName":  "Joshua",
+        "lastName":  "Goines",
+        "team":  "New Mexico State",
+        "weight":  235,
+        "height":  75,
+        "jersey":  18,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "113319"
+                       ]
+    },
+    {
+        "id":  "5081165",
+        "firstName":  "Ma\u0027Kyi",
+        "lastName":  "Lee",
+        "team":  "New Mexico State",
+        "weight":  315,
+        "height":  79,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Metairie",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.001852,
+        "homeLongitude":  -90.1767149159888,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084182",
+        "firstName":  "Sone",
+        "lastName":  "Aupiu",
+        "team":  "New Mexico State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  14,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084186",
+        "firstName":  "Jeff",
+        "lastName":  "Davison",
+        "team":  "New Mexico State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  23,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Rio Rancho",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.269381,
+        "homeLongitude":  -106.632819,
+        "homeCountyFIPS":  "35043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084195",
+        "firstName":  "Bryant",
+        "lastName":  "Jackson",
+        "team":  "New Mexico State",
+        "weight":  230,
+        "height":  73,
+        "jersey":  57,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085667",
+        "firstName":  "Josiah",
+        "lastName":  "Jackson",
+        "team":  "New Mexico State",
+        "weight":  290,
+        "height":  73,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Smyrna",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9828413,
+        "homeLongitude":  -86.5186045,
+        "homeCountyFIPS":  "47149",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086236",
+        "firstName":  "Grayson",
+        "lastName":  "Curtis",
+        "team":  "New Mexico State",
+        "weight":  230,
+        "height":  73,
+        "jersey":  42,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "East Lansing",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7355416,
+        "homeLongitude":  -84.4852469,
+        "homeCountyFIPS":  "26065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088793",
+        "firstName":  "Josiah",
+        "lastName":  "Charles",
+        "team":  "New Mexico State",
+        "weight":  175,
+        "height":  72,
+        "jersey":  1,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095156",
+        "firstName":  "Obinna",
+        "lastName":  "Okeke",
+        "team":  "New Mexico State",
+        "weight":  246,
+        "height":  75,
+        "jersey":  25,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "113137"
+                       ]
+    },
+    {
+        "id":  "5099367",
+        "firstName":  "Allen",
+        "lastName":  "Ortiz",
+        "team":  "New Mexico State",
+        "weight":  200,
+        "height":  75,
+        "jersey":  81,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lakewood",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.631108499999996,
+        "homeLongitude":  -105.11005818223015,
+        "homeCountyFIPS":  "08059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5104269",
+        "firstName":  "Kai",
+        "lastName":  "Wheeler",
+        "team":  "New Mexico State",
+        "weight":  300,
+        "height":  76,
+        "jersey":  50,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "113220"
+                       ]
+    },
+    {
+        "id":  "5113460",
+        "firstName":  "Demanuel",
+        "lastName":  "Brown",
+        "team":  "New Mexico State",
+        "weight":  252,
+        "height":  74,
+        "jersey":  30,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "112646"
+                       ]
+    },
+    {
+        "id":  "5120485",
+        "firstName":  "Quincy",
+        "lastName":  "Davis",
+        "team":  "New Mexico State",
+        "weight":  230,
+        "height":  73,
+        "jersey":  13,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120866",
+        "firstName":  "Jalen",
+        "lastName":  "Brown",
+        "team":  "New Mexico State",
+        "weight":  225,
+        "height":  74,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121636",
+        "firstName":  "Adam",
+        "lastName":  "Parks",
+        "team":  "New Mexico State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  84,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Kansas City",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1134562,
+        "homeLongitude":  -94.626497,
+        "homeCountyFIPS":  "20209",
+        "recruitIds":  [
+                           "113363"
+                       ]
+    },
+    {
+        "id":  "5125534",
+        "firstName":  "Reeves",
+        "lastName":  "Baller",
+        "team":  "New Mexico State",
+        "weight":  208,
+        "height":  76,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Argyle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.110156,
+        "homeLongitude":  -97.17940980147037,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148654",
+        "firstName":  "Jaylen",
+        "lastName":  "Patterson",
+        "team":  "New Mexico State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Moreno Valley",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.937517,
+        "homeLongitude":  -117.2305944,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "107318"
+                       ]
+    },
+    {
+        "id":  "5151201",
+        "firstName":  "Dakerric",
+        "lastName":  "Hobbs",
+        "team":  "New Mexico State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  3,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "183330"
+                       ]
+    },
+    {
+        "id":  "5151421",
+        "firstName":  "Ezra",
+        "lastName":  "Christensen",
+        "team":  "New Mexico State",
+        "weight":  260,
+        "height":  74,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "183358"
+                       ]
+    },
+    {
+        "id":  "5151965",
+        "firstName":  "Kadarius",
+        "lastName":  "Calloway",
+        "team":  "New Mexico State",
+        "weight":  220,
+        "height":  72,
+        "jersey":  1,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7703841,
+        "homeLongitude":  -89.1153488,
+        "homeCountyFIPS":  "28099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152503",
+        "firstName":  "Adam",
+        "lastName":  "Damante",
+        "team":  "New Mexico State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  14,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154262",
+        "firstName":  "Gavin",
+        "lastName":  "Harris",
+        "team":  "New Mexico State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  2,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154587",
+        "firstName":  "Brad",
+        "lastName":  "Vislisel",
+        "team":  "New Mexico State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  8,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Mount Vernon",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9222443,
+        "homeLongitude":  -91.4171209,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159135",
+        "firstName":  "David",
+        "lastName":  "Barela",
+        "team":  "New Mexico State",
+        "weight":  200,
+        "height":  70,
+        "jersey":  34,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Las Cruces",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3140354,
+        "homeLongitude":  -106.7798078,
+        "homeCountyFIPS":  "35013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159137",
+        "firstName":  "Jayden",
+        "lastName":  "Bell",
+        "team":  "New Mexico State",
+        "weight":  170,
+        "height":  69,
+        "jersey":  25,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Muskogee",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7478769,
+        "homeLongitude":  -95.3696909,
+        "homeCountyFIPS":  "40101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159138",
+        "firstName":  "Paul",
+        "lastName":  "Cieremans",
+        "team":  "New Mexico State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  28,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Los Lunas",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8142093,
+        "homeLongitude":  -106.7613067,
+        "homeCountyFIPS":  "35061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159139",
+        "firstName":  "Donovan",
+        "lastName":  "Faupel",
+        "team":  "New Mexico State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  5,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Corona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8752945,
+        "homeLongitude":  -117.5664449,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159141",
+        "firstName":  "Dailan",
+        "lastName":  "Goodman",
+        "team":  "New Mexico State",
+        "weight":  205,
+        "height":  72,
+        "jersey":  30,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159145",
+        "firstName":  "Jerry",
+        "lastName":  "Lydiatt",
+        "team":  "New Mexico State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  86,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Colorado Springs",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8339578,
+        "homeLongitude":  -104.8253485,
+        "homeCountyFIPS":  "08041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159146",
+        "firstName":  "Colt",
+        "lastName":  "Mangino",
+        "team":  "New Mexico State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  29,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Albuquerque",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0841034,
+        "homeLongitude":  -106.6509851,
+        "homeCountyFIPS":  "35001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159147",
+        "firstName":  "Tyler",
+        "lastName":  "Martinez",
+        "team":  "New Mexico State",
+        "weight":  225,
+        "height":  74,
+        "jersey":  35,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Albuquerque",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0841034,
+        "homeLongitude":  -106.6509851,
+        "homeCountyFIPS":  "35001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159150",
+        "firstName":  "Isaiah",
+        "lastName":  "Rudison",
+        "team":  "New Mexico State",
+        "weight":  220,
+        "height":  71,
+        "jersey":  37,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "El Paso",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7754152,
+        "homeLongitude":  -106.4646348,
+        "homeCountyFIPS":  "48141",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159151",
+        "firstName":  "Siddeeq",
+        "lastName":  "Shabazz",
+        "team":  "New Mexico State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  32,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Las Cruces",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3140354,
+        "homeLongitude":  -106.7798078,
+        "homeCountyFIPS":  "35013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159153",
+        "firstName":  "Kaden",
+        "lastName":  "Trevino",
+        "team":  "New Mexico State",
+        "weight":  182,
+        "height":  71,
+        "jersey":  29,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Hobbs",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.707667,
+        "homeLongitude":  -103.1311314,
+        "homeCountyFIPS":  "35025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161246",
+        "firstName":  "Santos",
+        "lastName":  "Valdez",
+        "team":  "New Mexico State",
+        "weight":  320,
+        "height":  74,
+        "jersey":  68,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fillmore",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.38395800000001,
+        "homeLongitude":  -118.93659550000001,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161680",
+        "firstName":  "Jabril",
+        "lastName":  "White",
+        "team":  "New Mexico State",
+        "weight":  193,
+        "height":  70,
+        "jersey":  19,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163634",
+        "firstName":  "Zedekiah",
+        "lastName":  "Rodriguez-Brown",
+        "team":  "New Mexico State",
+        "weight":  185,
+        "height":  71,
+        "jersey":  21,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "La Puente",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.01979,
+        "homeLongitude":  -117.9503677,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5192832",
+        "firstName":  "Mateo",
+        "lastName":  "Rodriguez",
+        "team":  "New Mexico State",
+        "weight":  275,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "111235"
+                       ]
+    },
+    {
+        "id":  "5193263",
+        "firstName":  "Jakobe",
+        "lastName":  "Campbell",
+        "team":  "New Mexico State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Zephyrhills",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2336196,
+        "homeLongitude":  -82.1811947,
+        "homeCountyFIPS":  "12101",
+        "recruitIds":  [
+                           "111045"
+                       ]
+    },
+    {
+        "id":  "5207657",
+        "firstName":  "Brodrick",
+        "lastName":  "Malone",
+        "team":  "New Mexico State",
+        "weight":  205,
+        "height":  77,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209125",
+        "firstName":  "Sam",
+        "lastName":  "Garcia",
+        "team":  "New Mexico State",
+        "weight":  280,
+        "height":  76,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "San Tan Valley",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1775233,
+        "homeLongitude":  -111.5478925,
+        "homeCountyFIPS":  "04021",
+        "recruitIds":  [
+                           "108149"
+                       ]
+    },
+    {
+        "id":  "5220783",
+        "firstName":  "Parker",
+        "lastName":  "Awad",
+        "team":  "New Mexico State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220785",
+        "firstName":  "TJ",
+        "lastName":  "Pride",
+        "team":  "New Mexico State",
+        "weight":  170,
+        "height":  69,
+        "jersey":  7,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Midlothian",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.482361,
+        "homeLongitude":  -96.9944489,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220786",
+        "firstName":  "Desmin",
+        "lastName":  "Hatfield-Rushton",
+        "team":  "New Mexico State",
+        "weight":  190,
+        "height":  75,
+        "jersey":  18,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220788",
+        "firstName":  "Lanar",
+        "lastName":  "Kelley Jr.",
+        "team":  "New Mexico State",
+        "weight":  192,
+        "height":  70,
+        "jersey":  22,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220790",
+        "firstName":  "Roscoe",
+        "lastName":  "Burton",
+        "team":  "New Mexico State",
+        "weight":  180,
+        "height":  69,
+        "jersey":  22,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220793",
+        "firstName":  "Enzo-Pierre",
+        "lastName":  "Tayou",
+        "team":  "New Mexico State",
+        "weight":  280,
+        "height":  74,
+        "jersey":  44,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lawndale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8885217,
+        "homeLongitude":  -118.3531991,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220795",
+        "firstName":  "Ta\u0027Avili",
+        "lastName":  "Tuitama",
+        "team":  "New Mexico State",
+        "weight":  306,
+        "height":  74,
+        "jersey":  54,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Mapusagafou",
+        "homeState":  null,
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220799",
+        "firstName":  "Hayden",
+        "lastName":  "Harlan",
+        "team":  "New Mexico State",
+        "weight":  295,
+        "height":  76,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Clackamas",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.4103887,
+        "homeLongitude":  -122.5660663,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220800",
+        "firstName":  "Elijah",
+        "lastName":  "Harvey",
+        "team":  "New Mexico State",
+        "weight":  320,
+        "height":  77,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Fresno",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7295295,
+        "homeLongitude":  -119.70886126075588,
+        "homeCountyFIPS":  "06019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220803",
+        "firstName":  "Izeyah",
+        "lastName":  "Wright",
+        "team":  "New Mexico State",
+        "weight":  210,
+        "height":  76,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Santa Rosa",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4404925,
+        "homeLongitude":  -122.7141049,
+        "homeCountyFIPS":  "06097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220804",
+        "firstName":  "Max",
+        "lastName":  "Dean",
+        "team":  "New Mexico State",
+        "weight":  198,
+        "height":  73,
+        "jersey":  32,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Albury",
+        "homeState":  "NSW",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220806",
+        "firstName":  "Cole",
+        "lastName":  "Schnettgoecke",
+        "team":  "New Mexico State",
+        "weight":  300,
+        "height":  74,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Webster Groves",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.592339,
+        "homeLongitude":  -90.3564329,
+        "homeCountyFIPS":  "29189",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220807",
+        "firstName":  "Henry",
+        "lastName":  "Davis III",
+        "team":  "New Mexico State",
+        "weight":  280,
+        "height":  74,
+        "jersey":  97,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "San Marcos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1433723,
+        "homeLongitude":  -117.1661449,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222382",
+        "firstName":  "Armahn",
+        "lastName":  "Hale",
+        "team":  "New Mexico State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  2,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "183144"
+                       ]
+    },
+    {
+        "id":  "5229333",
+        "firstName":  "Braydyn",
+        "lastName":  "Sage",
+        "team":  "New Mexico State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+                           "108698"
+                       ]
+    },
+    {
+        "id":  "5229537",
+        "firstName":  "Jason",
+        "lastName":  "Gwan",
+        "team":  "New Mexico State",
+        "weight":  260,
+        "height":  74,
+        "jersey":  98,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5234256",
+        "firstName":  "Gavin",
+        "lastName":  "Jones",
+        "team":  "New Mexico State",
+        "weight":  300,
+        "height":  78,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Corona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8752945,
+        "homeLongitude":  -117.5664449,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "108556"
+                       ]
+    },
+    {
+        "id":  "5236319",
+        "firstName":  "Raylon",
+        "lastName":  "Carter",
+        "team":  "New Mexico State",
+        "weight":  275,
+        "height":  75,
+        "jersey":  17,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "107846"
+                       ]
+    },
+    {
+        "id":  "5258013",
+        "firstName":  "Zaiden",
+        "lastName":  "Davis",
+        "team":  "New Mexico State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  34,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Las Cruces",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3140354,
+        "homeLongitude":  -106.7798078,
+        "homeCountyFIPS":  "35013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258018",
+        "firstName":  "JR",
+        "lastName":  "Hecklinski",
+        "team":  "New Mexico State",
+        "weight":  280,
+        "height":  74,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Peoria",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5806115,
+        "homeLongitude":  -112.2372942,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "108689"
+                       ]
+    },
+    {
+        "id":  "5265366",
+        "firstName":  "David",
+        "lastName":  "Barker",
+        "team":  "New Mexico State",
+        "weight":  170,
+        "height":  72,
+        "jersey":  92,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Queensland",
+        "homeState":  "QLD",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265537",
+        "firstName":  "Drake",
+        "lastName":  "Williams",
+        "team":  "New Mexico State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  24,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295453",
+        "firstName":  "DJ",
+        "lastName":  "Hill-Smith",
+        "team":  "New Mexico State",
+        "weight":  180,
+        "height":  73,
+        "jersey":  0,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Tillar",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "182967"
+                       ]
+    },
+    {
+        "id":  "5295454",
+        "firstName":  "Shawn",
+        "lastName":  "Brown",
+        "team":  "New Mexico State",
+        "weight":  210,
+        "height":  75,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Greenville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1384488,
+        "homeLongitude":  -96.1108066,
+        "homeCountyFIPS":  "48231",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295455",
+        "firstName":  "Jackson",
+        "lastName":  "Owens",
+        "team":  "New Mexico State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Minnetonka",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9127229,
+        "homeLongitude":  -93.499059,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295456",
+        "firstName":  "Saveon",
+        "lastName":  "Freeman",
+        "team":  "New Mexico State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  7,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Water Valley",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1514989,
+        "homeLongitude":  -89.6314736,
+        "homeCountyFIPS":  "28161",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295457",
+        "firstName":  "Terrione",
+        "lastName":  "Graves",
+        "team":  "New Mexico State",
+        "weight":  170,
+        "height":  70,
+        "jersey":  9,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Jesup",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.6074365,
+        "homeLongitude":  -81.8853924,
+        "homeCountyFIPS":  "13305",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295458",
+        "firstName":  "Chance",
+        "lastName":  "Barron",
+        "team":  "New Mexico State",
+        "weight":  215,
+        "height":  72,
+        "jersey":  10,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295459",
+        "firstName":  "Walter",
+        "lastName":  "Owens",
+        "team":  "New Mexico State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  11,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Mendenhall",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9622006,
+        "homeLongitude":  -89.8702079,
+        "homeCountyFIPS":  "28127",
+        "recruitIds":  [
+                           "182989"
+                       ]
+    },
+    {
+        "id":  "5295460",
+        "firstName":  "AJ",
+        "lastName":  "Williams",
+        "team":  "New Mexico State",
+        "weight":  195,
+        "height":  76,
+        "jersey":  11,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295461",
+        "firstName":  "Tory",
+        "lastName":  "Gethers",
+        "team":  "New Mexico State",
+        "weight":  215,
+        "height":  73,
+        "jersey":  12,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Charleston",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7876012,
+        "homeLongitude":  -79.9402728,
+        "homeCountyFIPS":  "45019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295462",
+        "firstName":  "DJ",
+        "lastName":  "Cloyd",
+        "team":  "New Mexico State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  20,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Columbia",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2518439,
+        "homeLongitude":  -89.83758,
+        "homeCountyFIPS":  "28091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295463",
+        "firstName":  "Stilton",
+        "lastName":  "McKelvey",
+        "team":  "New Mexico State",
+        "weight":  175,
+        "height":  72,
+        "jersey":  23,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295464",
+        "firstName":  "Isaiah",
+        "lastName":  "Griffin",
+        "team":  "New Mexico State",
+        "weight":  175,
+        "height":  70,
+        "jersey":  26,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Albuquerque",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0841034,
+        "homeLongitude":  -106.6509851,
+        "homeCountyFIPS":  "35001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295465",
+        "firstName":  "Lorenzo",
+        "lastName":  "Smith",
+        "team":  "New Mexico State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  31,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Olive Branch",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9617605,
+        "homeLongitude":  -89.8295315,
+        "homeCountyFIPS":  "28033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295466",
+        "firstName":  "Nathan",
+        "lastName":  "Wallin",
+        "team":  "New Mexico State",
+        "weight":  210,
+        "height":  72,
+        "jersey":  36,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Albuquerque",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0841034,
+        "homeLongitude":  -106.6509851,
+        "homeCountyFIPS":  "35001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295467",
+        "firstName":  "Kyah",
+        "lastName":  "Francone",
+        "team":  "New Mexico State",
+        "weight":  165,
+        "height":  72,
+        "jersey":  40,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295468",
+        "firstName":  "Joey",
+        "lastName":  "Banegas",
+        "team":  "New Mexico State",
+        "weight":  230,
+        "height":  75,
+        "jersey":  52,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Las Cruces",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3140354,
+        "homeLongitude":  -106.7798078,
+        "homeCountyFIPS":  "35013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295469",
+        "firstName":  "Matthew",
+        "lastName":  "Saiz",
+        "team":  "New Mexico State",
+        "weight":  null,
+        "height":  null,
+        "jersey":  53,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Artesia",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8423345,
+        "homeLongitude":  -104.4032963,
+        "homeCountyFIPS":  "35015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295470",
+        "firstName":  "Ezra",
+        "lastName":  "Hensley",
+        "team":  "New Mexico State",
+        "weight":  295,
+        "height":  75,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Deming",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2627416,
+        "homeLongitude":  -107.7581979,
+        "homeCountyFIPS":  "35029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295471",
+        "firstName":  "Evan",
+        "lastName":  "Blaettler",
+        "team":  "New Mexico State",
+        "weight":  300,
+        "height":  77,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Vacaville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3565773,
+        "homeLongitude":  -121.9877444,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295472",
+        "firstName":  "Merrick",
+        "lastName":  "Becerra",
+        "team":  "New Mexico State",
+        "weight":  315,
+        "height":  78,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Chino Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9926803,
+        "homeLongitude":  -117.760056,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295473",
+        "firstName":  "Armando",
+        "lastName":  "Nieves",
+        "team":  "New Mexico State",
+        "weight":  315,
+        "height":  79,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304398",
+        "firstName":  "Kaeden",
+        "lastName":  "Kirk",
+        "team":  "New Mexico State",
+        "weight":  null,
+        "height":  null,
+        "jersey":  63,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Gallup",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304399",
+        "firstName":  "Rocky",
+        "lastName":  "Stallworth",
+        "team":  "New Mexico State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Yuma",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6926588,
+        "homeLongitude":  -114.6276157,
+        "homeCountyFIPS":  "04027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304400",
+        "firstName":  "Latrell",
+        "lastName":  "Treadwell",
+        "team":  "New Mexico State",
+        "weight":  265,
+        "height":  72,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Albuquerque",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0841034,
+        "homeLongitude":  -106.6509851,
+        "homeCountyFIPS":  "35001",
+        "recruitIds":  [
+
+                       ]
+    }
+]

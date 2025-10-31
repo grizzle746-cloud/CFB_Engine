@@ -1,0 +1,2102 @@
+﻿[
+    {
+        "id":  "4429089",
+        "firstName":  "Geirean",
+        "lastName":  "Hatchett",
+        "team":  "Washington",
+        "weight":  306,
+        "height":  76,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Ferndale",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.8466698,
+        "homeLongitude":  -122.5897235,
+        "homeCountyFIPS":  "53073",
+        "recruitIds":  [
+                           "118618"
+                       ]
+    },
+    {
+        "id":  "4429694",
+        "firstName":  "Makell",
+        "lastName":  "Esteen",
+        "team":  "Washington",
+        "weight":  205,
+        "height":  73,
+        "jersey":  24,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Hawthorne",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9188589,
+        "homeLongitude":  -118.3483256,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430246",
+        "firstName":  "Deshawn",
+        "lastName":  "Lynch",
+        "team":  "Washington",
+        "weight":  300,
+        "height":  77,
+        "jersey":  41,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Folsom",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6779591,
+        "homeLongitude":  -121.1760583,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4565779",
+        "firstName":  "Carver",
+        "lastName":  "Willis",
+        "team":  "Washington",
+        "weight":  291,
+        "height":  77,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Durango",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2713951,
+        "homeLongitude":  -107.8815978,
+        "homeCountyFIPS":  "08067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4588194",
+        "firstName":  "Dyson",
+        "lastName":  "McCutcheon",
+        "team":  "Washington",
+        "weight":  182,
+        "height":  71,
+        "jersey":  21,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Claremont",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0966764,
+        "homeLongitude":  -117.7197785,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "116228"
+                       ]
+    },
+    {
+        "id":  "4685239",
+        "firstName":  "Taariq",
+        "lastName":  "Al-Uqdah",
+        "team":  "Washington",
+        "weight":  232,
+        "height":  72,
+        "jersey":  3,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "114159"
+                       ]
+    },
+    {
+        "id":  "4685358",
+        "firstName":  "Kevin",
+        "lastName":  "Green Jr.",
+        "team":  "Washington",
+        "weight":  165,
+        "height":  71,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Mission Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.687584,
+        "homeLongitude":  -120.43901754304565,
+        "homeCountyFIPS":  "06083",
+        "recruitIds":  [
+                           "114030"
+                       ]
+    },
+    {
+        "id":  "4685506",
+        "firstName":  "Ryan",
+        "lastName":  "Otton",
+        "team":  "Washington",
+        "weight":  245,
+        "height":  78,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Tumwater",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.0080655,
+        "homeLongitude":  -122.9103689,
+        "homeCountyFIPS":  "53067",
+        "recruitIds":  [
+                           "113802"
+                       ]
+    },
+    {
+        "id":  "4685523",
+        "firstName":  "Ephesians",
+        "lastName":  "Prysock",
+        "team":  "Washington",
+        "weight":  195,
+        "height":  76,
+        "jersey":  7,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Canyon Country",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4233293,
+        "homeLongitude":  -118.4720281,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "113805"
+                       ]
+    },
+    {
+        "id":  "4697508",
+        "firstName":  "Logan",
+        "lastName":  "Sagapolu",
+        "team":  "Washington",
+        "weight":  345,
+        "height":  74,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4697675",
+        "firstName":  "Anthony",
+        "lastName":  "Ward",
+        "team":  "Washington",
+        "weight":  223,
+        "height":  72,
+        "jersey":  57,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Ontario",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.065846,
+        "homeLongitude":  -117.6484304,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702555",
+        "firstName":  "Jonah",
+        "lastName":  "Coleman",
+        "team":  "Washington",
+        "weight":  228,
+        "height":  69,
+        "jersey":  1,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Stockton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9577016,
+        "homeLongitude":  -121.2907796,
+        "homeCountyFIPS":  "06077",
+        "recruitIds":  [
+                           "114037"
+                       ]
+    },
+    {
+        "id":  "4702908",
+        "firstName":  "Omari",
+        "lastName":  "Evans",
+        "team":  "Washington",
+        "weight":  190,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Killeen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1171441,
+        "homeLongitude":  -97.727796,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+                           "114086"
+                       ]
+    },
+    {
+        "id":  "4708067",
+        "firstName":  "Kai",
+        "lastName":  "Horton",
+        "team":  "Washington",
+        "weight":  220,
+        "height":  76,
+        "jersey":  15,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Carthage",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1570412,
+        "homeLongitude":  -94.338114,
+        "homeCountyFIPS":  "48365",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710803",
+        "firstName":  "Simote",
+        "lastName":  "Pepa",
+        "team":  "Washington",
+        "weight":  350,
+        "height":  75,
+        "jersey":  77,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "South Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5621704,
+        "homeLongitude":  -111.929658,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4726127",
+        "firstName":  "Tacario",
+        "lastName":  "Davis",
+        "team":  "Washington",
+        "weight":  200,
+        "height":  76,
+        "jersey":  8,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4816094",
+        "firstName":  "Russell",
+        "lastName":  "Davis II",
+        "team":  "Washington",
+        "weight":  220,
+        "height":  75,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832800",
+        "firstName":  "Denzel",
+        "lastName":  "Boston",
+        "team":  "Washington",
+        "weight":  209,
+        "height":  76,
+        "jersey":  12,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "South Hill",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114427"
+                       ]
+    },
+    {
+        "id":  "4870578",
+        "firstName":  "Ethan",
+        "lastName":  "Moczulski",
+        "team":  "Washington",
+        "weight":  190,
+        "height":  71,
+        "jersey":  37,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Spokane",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6579425,
+        "homeLongitude":  -117.4212265,
+        "homeCountyFIPS":  "53063",
+        "recruitIds":  [
+                           "115131"
+                       ]
+    },
+    {
+        "id":  "4871068",
+        "firstName":  "Rashid",
+        "lastName":  "Williams",
+        "team":  "Washington",
+        "weight":  190,
+        "height":  73,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Brentwood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9317766,
+        "homeLongitude":  -121.6960266,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875348",
+        "firstName":  "Milton",
+        "lastName":  "Hopkins Jr.",
+        "team":  "Washington",
+        "weight":  240,
+        "height":  76,
+        "jersey":  14,
+        "year":  4,
+        "position":  "EDGE",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875350",
+        "firstName":  "Quentin",
+        "lastName":  "Moore",
+        "team":  "Washington",
+        "weight":  260,
+        "height":  76,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Kenmore",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.7573202,
+        "homeLongitude":  -122.2440148,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+                           "183589"
+                       ]
+    },
+    {
+        "id":  "4896317",
+        "firstName":  "Jacob",
+        "lastName":  "Manu",
+        "team":  "Washington",
+        "weight":  225,
+        "height":  71,
+        "jersey":  9,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Santa Ana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7494951,
+        "homeLongitude":  -117.8732213,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4900754",
+        "firstName":  "Drew",
+        "lastName":  "Azzopardi",
+        "team":  "Washington",
+        "weight":  315,
+        "height":  79,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Pacifica",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6138253,
+        "homeLongitude":  -122.4869194,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "115076"
+                       ]
+    },
+    {
+        "id":  "4910844",
+        "firstName":  "Grady",
+        "lastName":  "Gross",
+        "team":  "Washington",
+        "weight":  215,
+        "height":  71,
+        "jersey":  95,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4911674",
+        "firstName":  "Isaiah",
+        "lastName":  "Ward",
+        "team":  "Washington",
+        "weight":  235,
+        "height":  77,
+        "jersey":  91,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "Ontario",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.065846,
+        "homeLongitude":  -117.6484304,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4916379",
+        "firstName":  "Jayvon",
+        "lastName":  "Parker",
+        "team":  "Washington",
+        "weight":  320,
+        "height":  75,
+        "jersey":  94,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "115340"
+                       ]
+    },
+    {
+        "id":  "4916380",
+        "firstName":  "Armon",
+        "lastName":  "Parker",
+        "team":  "Washington",
+        "weight":  315,
+        "height":  75,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "115257"
+                       ]
+    },
+    {
+        "id":  "4918439",
+        "firstName":  "Elinneus",
+        "lastName":  "Davis",
+        "team":  "Washington",
+        "weight":  315,
+        "height":  74,
+        "jersey":  90,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Moorhead",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.8739081,
+        "homeLongitude":  -96.7538674,
+        "homeCountyFIPS":  "27027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921406",
+        "firstName":  "Landen",
+        "lastName":  "Hatchett",
+        "team":  "Washington",
+        "weight":  315,
+        "height":  74,
+        "jersey":  66,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Ferndale",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.8466698,
+        "homeLongitude":  -122.5897235,
+        "homeCountyFIPS":  "53073",
+        "recruitIds":  [
+                           "111686"
+                       ]
+    },
+    {
+        "id":  "4923048",
+        "firstName":  "Deven",
+        "lastName":  "Bryant",
+        "team":  "Washington",
+        "weight":  234,
+        "height":  71,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Carson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8322043,
+        "homeLongitude":  -118.2517547,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "112155"
+                       ]
+    },
+    {
+        "id":  "4923287",
+        "firstName":  "Elishah",
+        "lastName":  "Jackett",
+        "team":  "Washington",
+        "weight":  275,
+        "height":  79,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Orange",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7872568,
+        "homeLongitude":  -117.8503088,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "111677"
+                       ]
+    },
+    {
+        "id":  "4988081",
+        "firstName":  "Vincent",
+        "lastName":  "Holmes",
+        "team":  "Washington",
+        "weight":  190,
+        "height":  72,
+        "jersey":  27,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "San Jacinto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7839664,
+        "homeLongitude":  -116.9589086,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "111551"
+                       ]
+    },
+    {
+        "id":  "5077303",
+        "firstName":  "Jacob",
+        "lastName":  "Lane",
+        "team":  "Washington",
+        "weight":  260,
+        "height":  77,
+        "jersey":  48,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "Puyallup",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.1849009,
+        "homeLongitude":  -122.2921406,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077503",
+        "firstName":  "Hayden",
+        "lastName":  "Moore",
+        "team":  "Washington",
+        "weight":  222,
+        "height":  74,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Parker",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5184514,
+        "homeLongitude":  -104.7612638,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+                           "111768"
+                       ]
+    },
+    {
+        "id":  "5077668",
+        "firstName":  "Kade",
+        "lastName":  "Eldridge",
+        "team":  "Washington",
+        "weight":  250,
+        "height":  76,
+        "jersey":  44,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Lynden",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.9466041,
+        "homeLongitude":  -122.4569315,
+        "homeCountyFIPS":  "53073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077875",
+        "firstName":  "Zachary",
+        "lastName":  "Henning",
+        "team":  "Washington",
+        "weight":  310,
+        "height":  77,
+        "jersey":  58,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Centennial",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5680644,
+        "homeLongitude":  -104.97783081285026,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+                           "112707"
+                       ]
+    },
+    {
+        "id":  "5078347",
+        "firstName":  "Soane",
+        "lastName":  "Faasolo",
+        "team":  "Washington",
+        "weight":  325,
+        "height":  80,
+        "jersey":  68,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "East Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4688273,
+        "homeLongitude":  -122.1410751,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078420",
+        "firstName":  "Leroy",
+        "lastName":  "Bryant",
+        "team":  "Washington",
+        "weight":  185,
+        "height":  72,
+        "jersey":  0,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Fairfield",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2493581,
+        "homeLongitude":  -122.0399663,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079343",
+        "firstName":  "Rahshawn",
+        "lastName":  "Clark",
+        "team":  "Washington",
+        "weight":  195,
+        "height":  72,
+        "jersey":  2,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079373",
+        "firstName":  "Decker",
+        "lastName":  "DeGraaf",
+        "team":  "Washington",
+        "weight":  245,
+        "height":  75,
+        "jersey":  86,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "San Dimas",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1066756,
+        "homeLongitude":  -117.8067257,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079451",
+        "firstName":  "Paki",
+        "lastName":  "Finau",
+        "team":  "Washington",
+        "weight":  310,
+        "height":  77,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hesperia",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4263886,
+        "homeLongitude":  -117.3008784,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "108984"
+                       ]
+    },
+    {
+        "id":  "5079499",
+        "firstName":  "Audric",
+        "lastName":  "Harris",
+        "team":  "Washington",
+        "weight":  190,
+        "height":  72,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Bellflower",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8825705,
+        "homeLongitude":  -118.1167679,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079653",
+        "firstName":  "Demond",
+        "lastName":  "Williams Jr.",
+        "team":  "Washington",
+        "weight":  190,
+        "height":  71,
+        "jersey":  2,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081357",
+        "firstName":  "Maximus",
+        "lastName":  "McCree",
+        "team":  "Washington",
+        "weight":  295,
+        "height":  78,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "183516"
+                       ]
+    },
+    {
+        "id":  "5082027",
+        "firstName":  "CJ",
+        "lastName":  "Christian",
+        "team":  "Washington",
+        "weight":  205,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Normal",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5117699,
+        "homeLongitude":  -88.9944815,
+        "homeCountyFIPS":  "17113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082671",
+        "firstName":  "Tristan",
+        "lastName":  "Warner",
+        "team":  "Washington",
+        "weight":  206,
+        "height":  73,
+        "jersey":  32,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Tacoma",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.2495798,
+        "homeLongitude":  -122.4398746,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082675",
+        "firstName":  "Griffin",
+        "lastName":  "Miller",
+        "team":  "Washington",
+        "weight":  227,
+        "height":  74,
+        "jersey":  49,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Sammamish",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6088445,
+        "homeLongitude":  -122.0423067,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083223",
+        "firstName":  "Shea",
+        "lastName":  "Kuykendall",
+        "team":  "Washington",
+        "weight":  203,
+        "height":  73,
+        "jersey":  14,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "San Pedro",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7358518,
+        "homeLongitude":  -118.2922934,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086635",
+        "firstName":  "Ta\u0027ita\u0027i",
+        "lastName":  "Uiagalelei",
+        "team":  "Washington",
+        "weight":  280,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Costa Mesa",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6633386,
+        "homeLongitude":  -117.903317,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "115079"
+                       ]
+    },
+    {
+        "id":  "5088961",
+        "firstName":  "Ryan",
+        "lastName":  "Kean",
+        "team":  "Washington",
+        "weight":  210,
+        "height":  74,
+        "jersey":  33,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Corona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8752945,
+        "homeLongitude":  -117.5664449,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110452",
+        "firstName":  "Paul",
+        "lastName":  "Mencke Jr.",
+        "team":  "Washington",
+        "weight":  195,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Cibolo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5707831,
+        "homeLongitude":  -98.2330927,
+        "homeCountyFIPS":  "48187",
+        "recruitIds":  [
+                           "109186"
+                       ]
+    },
+    {
+        "id":  "5121433",
+        "firstName":  "Zach",
+        "lastName":  "Durfee",
+        "team":  "Washington",
+        "weight":  256,
+        "height":  77,
+        "jersey":  5,
+        "year":  4,
+        "position":  "EDGE",
+        "homeCity":  "Dawson",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5139858",
+        "firstName":  "Rahim",
+        "lastName":  "Wright II",
+        "team":  "Washington",
+        "weight":  197,
+        "height":  71,
+        "jersey":  15,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Fontana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0922335,
+        "homeLongitude":  -117.435048,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "109799"
+                       ]
+    },
+    {
+        "id":  "5141392",
+        "firstName":  "D\u0027Aryhian",
+        "lastName":  "Clemons",
+        "team":  "Washington",
+        "weight":  185,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Spanaway",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.0979462,
+        "homeLongitude":  -122.4243422,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+                           "107250"
+                       ]
+    },
+    {
+        "id":  "5141439",
+        "firstName":  "Jonathan",
+        "lastName":  "Epperson Jr.",
+        "team":  "Washington",
+        "weight":  221,
+        "height":  72,
+        "jersey":  22,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Meridian",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3643098,
+        "homeLongitude":  -88.703656,
+        "homeCountyFIPS":  "28075",
+        "recruitIds":  [
+                           "106632"
+                       ]
+    },
+    {
+        "id":  "5141447",
+        "firstName":  "Jake",
+        "lastName":  "Flores",
+        "team":  "Washington",
+        "weight":  295,
+        "height":  77,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141498",
+        "firstName":  "Marcus",
+        "lastName":  "Harris",
+        "team":  "Washington",
+        "weight":  190,
+        "height":  73,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Eastvale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9766799,
+        "homeLongitude":  -117.5598444,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "106544"
+                       ]
+    },
+    {
+        "id":  "5141559",
+        "firstName":  "Chris",
+        "lastName":  "Lawson",
+        "team":  "Washington",
+        "weight":  185,
+        "height":  73,
+        "jersey":  8,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7790262,
+        "homeLongitude":  -122.4199061,
+        "homeCountyFIPS":  "06075",
+        "recruitIds":  [
+                           "106571"
+                       ]
+    },
+    {
+        "id":  "5141724",
+        "firstName":  "Champ",
+        "lastName":  "Taulealea",
+        "team":  "Washington",
+        "weight":  330,
+        "height":  77,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Milpitas",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4282724,
+        "homeLongitude":  -121.9066238,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "106531"
+                       ]
+    },
+    {
+        "id":  "5142595",
+        "firstName":  "Zaydrius",
+        "lastName":  "Rainey-Sale",
+        "team":  "Washington",
+        "weight":  225,
+        "height":  75,
+        "jersey":  23,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Tacoma",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.2495798,
+        "homeLongitude":  -122.4398746,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+                           "106291"
+                       ]
+    },
+    {
+        "id":  "5146758",
+        "firstName":  "Justice",
+        "lastName":  "Williams",
+        "team":  "Washington",
+        "weight":  210,
+        "height":  76,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Westlake Village",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1460234,
+        "homeLongitude":  -118.8061794,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111568"
+                       ]
+    },
+    {
+        "id":  "5146766",
+        "firstName":  "Charlie",
+        "lastName":  "Crowell",
+        "team":  "Washington",
+        "weight":  250,
+        "height":  77,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Bend",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0581728,
+        "homeLongitude":  -121.3153096,
+        "homeCountyFIPS":  "41017",
+        "recruitIds":  [
+                           "110193"
+                       ]
+    },
+    {
+        "id":  "5147175",
+        "firstName":  "Elias",
+        "lastName":  "Johnson",
+        "team":  "Washington",
+        "weight":  175,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Tualatin",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3838546,
+        "homeLongitude":  -122.7663518,
+        "homeCountyFIPS":  "41067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147861",
+        "firstName":  "Adam",
+        "lastName":  "Mohammed",
+        "team":  "Washington",
+        "weight":  215,
+        "height":  72,
+        "jersey":  24,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Glendale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5386858,
+        "homeLongitude":  -112.1859941,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148540",
+        "firstName":  "Justin",
+        "lastName":  "Hylkema",
+        "team":  "Washington",
+        "weight":  325,
+        "height":  80,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Santa Clara",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3541132,
+        "homeLongitude":  -121.9551744,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148598",
+        "firstName":  "Dash",
+        "lastName":  "Beierly",
+        "team":  "Washington",
+        "weight":  215,
+        "height":  73,
+        "jersey":  9,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Temecula",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4946353,
+        "homeLongitude":  -117.1473661,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "106737"
+                       ]
+    },
+    {
+        "id":  "5148881",
+        "firstName":  "Omar",
+        "lastName":  "Khan",
+        "team":  "Washington",
+        "weight":  310,
+        "height":  75,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "110005"
+                       ]
+    },
+    {
+        "id":  "5150660",
+        "firstName":  "Anterio",
+        "lastName":  "Thompson",
+        "team":  "Washington",
+        "weight":  306,
+        "height":  76,
+        "jersey":  54,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Dubuque",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5006217,
+        "homeLongitude":  -90.6647967,
+        "homeCountyFIPS":  "19061",
+        "recruitIds":  [
+                           "183240"
+                       ]
+    },
+    {
+        "id":  "5151883",
+        "firstName":  "Luke",
+        "lastName":  "Luchini",
+        "team":  "Washington",
+        "weight":  195,
+        "height":  73,
+        "jersey":  31,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151885",
+        "firstName":  "Parker",
+        "lastName":  "Cross",
+        "team":  "Washington",
+        "weight":  284,
+        "height":  74,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151888",
+        "firstName":  "Aidan",
+        "lastName":  "Anderson",
+        "team":  "Washington",
+        "weight":  319,
+        "height":  76,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Olympia",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.0451022,
+        "homeLongitude":  -122.8950075,
+        "homeCountyFIPS":  "53067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152504",
+        "firstName":  "Alex",
+        "lastName":  "McLaughlin",
+        "team":  "Washington",
+        "weight":  198,
+        "height":  74,
+        "jersey":  12,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158451",
+        "firstName":  "Luke",
+        "lastName":  "Dunne",
+        "team":  "Washington",
+        "weight":  220,
+        "height":  77,
+        "jersey":  45,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Benalla",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164330",
+        "firstName":  "Julian",
+        "lastName":  "McMahan",
+        "team":  "Washington",
+        "weight":  230,
+        "height":  74,
+        "jersey":  29,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "San Ramon",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7799273,
+        "homeLongitude":  -121.9780153,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164338",
+        "firstName":  "Baron",
+        "lastName":  "Naone",
+        "team":  "Washington",
+        "weight":  235,
+        "height":  75,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "West Linn",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3656761,
+        "homeLongitude":  -122.6123141,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164362",
+        "firstName":  "Raiden",
+        "lastName":  "Vines-Bright",
+        "team":  "Washington",
+        "weight":  200,
+        "height":  73,
+        "jersey":  7,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Tempe",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4255056,
+        "homeLongitude":  -111.9400125,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "106681"
+                       ]
+    },
+    {
+        "id":  "5164656",
+        "firstName":  "John",
+        "lastName":  "Mills",
+        "team":  "Washington",
+        "weight":  320,
+        "height":  78,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7790262,
+        "homeLongitude":  -122.4199061,
+        "homeCountyFIPS":  "06075",
+        "recruitIds":  [
+                           "106658"
+                       ]
+    },
+    {
+        "id":  "5165125",
+        "firstName":  "Xe\u0027ree",
+        "lastName":  "Alexander",
+        "team":  "Washington",
+        "weight":  223,
+        "height":  74,
+        "jersey":  10,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Auburn",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.3075369,
+        "homeLongitude":  -122.2301808,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+                           "112557"
+                       ]
+    },
+    {
+        "id":  "5166797",
+        "firstName":  "Dezmen",
+        "lastName":  "Roebuck",
+        "team":  "Washington",
+        "weight":  175,
+        "height":  71,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Marana",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4446988,
+        "homeLongitude":  -111.2157091,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167175",
+        "firstName":  "Rylon",
+        "lastName":  "Dillard-Allen",
+        "team":  "Washington",
+        "weight":  180,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "106368"
+                       ]
+    },
+    {
+        "id":  "5172801",
+        "firstName":  "Davit",
+        "lastName":  "Boyajyan",
+        "team":  "Washington",
+        "weight":  310,
+        "height":  77,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Clovis",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8252277,
+        "homeLongitude":  -119.7029194,
+        "homeCountyFIPS":  "06019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5186444",
+        "firstName":  "Ramonz",
+        "lastName":  "Adams Jr.",
+        "team":  "Washington",
+        "weight":  175,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Smithville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0056275,
+        "homeLongitude":  -97.1559077,
+        "homeCountyFIPS":  "48021",
+        "recruitIds":  [
+                           "107163"
+                       ]
+    },
+    {
+        "id":  "5199955",
+        "firstName":  "Caleb",
+        "lastName":  "Smith",
+        "team":  "Washington",
+        "weight":  265,
+        "height":  77,
+        "jersey":  19,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5201879",
+        "firstName":  "Dylan",
+        "lastName":  "Robinson",
+        "team":  "Washington",
+        "weight":  195,
+        "height":  75,
+        "jersey":  6,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "La Verne",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1008426,
+        "homeLongitude":  -117.7678355,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "106331"
+                       ]
+    },
+    {
+        "id":  "5209302",
+        "firstName":  "Quaid",
+        "lastName":  "Carr",
+        "team":  "Washington",
+        "weight":  185,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Riverside",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9533546,
+        "homeLongitude":  -117.3961623,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "107471"
+                       ]
+    },
+    {
+        "id":  "5210065",
+        "firstName":  "Donovan",
+        "lastName":  "Robinson Jr.",
+        "team":  "Washington",
+        "weight":  220,
+        "height":  75,
+        "jersey":  25,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210418",
+        "firstName":  "Lowen",
+        "lastName":  "Colman-Brusa",
+        "team":  "Washington",
+        "weight":  300,
+        "height":  76,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+                           "107548"
+                       ]
+    },
+    {
+        "id":  "5210426",
+        "firstName":  "Dominic",
+        "lastName":  "Macon",
+        "team":  "Washington",
+        "weight":  315,
+        "height":  75,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210429",
+        "firstName":  "Austin",
+        "lastName":  "Simmons",
+        "team":  "Washington",
+        "weight":  238,
+        "height":  77,
+        "jersey":  45,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Albany",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.6365071,
+        "homeLongitude":  -123.1059324,
+        "homeCountyFIPS":  "41043",
+        "recruitIds":  [
+                           "107457"
+                       ]
+    },
+    {
+        "id":  "5210516",
+        "firstName":  "Jack",
+        "lastName":  "Shaffer",
+        "team":  "Washington",
+        "weight":  325,
+        "height":  78,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bismarck",
+        "homeState":  "ND",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.808327,
+        "homeLongitude":  -100.783739,
+        "homeCountyFIPS":  "38015",
+        "recruitIds":  [
+                           "107069"
+                       ]
+    },
+    {
+        "id":  "5211645",
+        "firstName":  "Treston",
+        "lastName":  "McMillan",
+        "team":  "Washington",
+        "weight":  205,
+        "height":  72,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Mililani",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.4508308,
+        "homeLongitude":  -158.0095783,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214500",
+        "firstName":  "Devin",
+        "lastName":  "Hyde",
+        "team":  "Washington",
+        "weight":  260,
+        "height":  77,
+        "jersey":  52,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Menlo Park",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4519671,
+        "homeLongitude":  -122.1779927,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219119",
+        "firstName":  "Jordan",
+        "lastName":  "Washington",
+        "team":  "Washington",
+        "weight":  185,
+        "height":  71,
+        "jersey":  4,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219120",
+        "firstName":  "Kayden",
+        "lastName":  "Greene",
+        "team":  "Washington",
+        "weight":  175,
+        "height":  74,
+        "jersey":  30,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Sammamish",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6088445,
+        "homeLongitude":  -122.0423067,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219121",
+        "firstName":  "Jace",
+        "lastName":  "Burton",
+        "team":  "Washington",
+        "weight":  165,
+        "height":  70,
+        "jersey":  35,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219123",
+        "firstName":  "Luke",
+        "lastName":  "Gayton",
+        "team":  "Washington",
+        "weight":  194,
+        "height":  73,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Palos Verdes Estates",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7872386,
+        "homeLongitude":  -118.401813,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219124",
+        "firstName":  "Bryce",
+        "lastName":  "Butler",
+        "team":  "Washington",
+        "weight":  315,
+        "height":  77,
+        "jersey":  92,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Toronto",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183074"
+                       ]
+    },
+    {
+        "id":  "5223442",
+        "firstName":  "Hunter",
+        "lastName":  "Solwold",
+        "team":  "Washington",
+        "weight":  240,
+        "height":  75,
+        "jersey":  84,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Fallston",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5145515,
+        "homeLongitude":  -76.4110732,
+        "homeCountyFIPS":  "24025",
+        "recruitIds":  [
+                           "108686"
+                       ]
+    },
+    {
+        "id":  "5228095",
+        "firstName":  "Annas",
+        "lastName":  "Davis",
+        "team":  "Washington",
+        "weight":  300,
+        "height":  74,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Rancho Cucamonga",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1033192,
+        "homeLongitude":  -117.5751735,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "112182"
+                       ]
+    },
+    {
+        "id":  "5294119",
+        "firstName":  "Deji",
+        "lastName":  "Ajose",
+        "team":  "Washington",
+        "weight":  200,
+        "height":  74,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hercules",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0171441,
+        "homeLongitude":  -122.2885808,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294120",
+        "firstName":  "Trevor",
+        "lastName":  "Allen",
+        "team":  "Washington",
+        "weight":  185,
+        "height":  74,
+        "jersey":  38,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Escondido",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1216751,
+        "homeLongitude":  -117.0814849,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294121",
+        "firstName":  "Ryken",
+        "lastName":  "Moon",
+        "team":  "Washington",
+        "weight":  200,
+        "height":  71,
+        "jersey":  32,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Bellevue",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6144219,
+        "homeLongitude":  -122.1923372,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294122",
+        "firstName":  "Victor",
+        "lastName":  "Sanchez Hernandez",
+        "team":  "Washington",
+        "weight":  250,
+        "height":  78,
+        "jersey":  55,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Mukilteo",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.9474034,
+        "homeLongitude":  -122.3036992,
+        "homeCountyFIPS":  "53061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294123",
+        "firstName":  "Beck",
+        "lastName":  "Walker",
+        "team":  "Washington",
+        "weight":  220,
+        "height":  73,
+        "jersey":  25,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Sammamish",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6088445,
+        "homeLongitude":  -122.0423067,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    }
+]

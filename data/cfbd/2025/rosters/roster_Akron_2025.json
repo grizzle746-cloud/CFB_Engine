@@ -1,0 +1,2082 @@
+﻿[
+    {
+        "id":  "4244849",
+        "firstName":  "Marcel",
+        "lastName":  "Williams",
+        "team":  "Akron",
+        "weight":  185,
+        "height":  71,
+        "jersey":  2,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hollywood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.0112014,
+        "homeLongitude":  -80.1494901,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4426415",
+        "firstName":  "Shammond",
+        "lastName":  "Cooper",
+        "team":  "Akron",
+        "weight":  220,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "122577"
+                       ]
+    },
+    {
+        "id":  "4430897",
+        "firstName":  "Alex",
+        "lastName":  "Adams",
+        "team":  "Akron",
+        "weight":  190,
+        "height":  73,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Osyka",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.0068453,
+        "homeLongitude":  -90.4723179,
+        "homeCountyFIPS":  "28113",
+        "recruitIds":  [
+                           "118815"
+                       ]
+    },
+    {
+        "id":  "4431091",
+        "firstName":  "Ben",
+        "lastName":  "Finley",
+        "team":  "Akron",
+        "weight":  200,
+        "height":  75,
+        "jersey":  10,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4570048",
+        "firstName":  "Michael",
+        "lastName":  "Johnson Jr.",
+        "team":  "Akron",
+        "weight":  213,
+        "height":  75,
+        "jersey":  15,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4570127",
+        "firstName":  "Jayme",
+        "lastName":  "Motley-Simmons",
+        "team":  "Akron",
+        "weight":  305,
+        "height":  79,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4595005",
+        "firstName":  "Iesa",
+        "lastName":  "Jarmon",
+        "team":  "Akron",
+        "weight":  185,
+        "height":  72,
+        "jersey":  12,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "183145"
+                       ]
+    },
+    {
+        "id":  "4600983",
+        "firstName":  "De\u0027Javion",
+        "lastName":  "Stepney",
+        "team":  "Akron",
+        "weight":  192,
+        "height":  72,
+        "jersey":  24,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Macomb",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6652,
+        "homeLongitude":  -82.9286,
+        "homeCountyFIPS":  "17109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4611697",
+        "firstName":  "DiMarco",
+        "lastName":  "Johnson",
+        "team":  "Akron",
+        "weight":  220,
+        "height":  72,
+        "jersey":  18,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683196",
+        "firstName":  "Alex",
+        "lastName":  "Branch",
+        "team":  "Akron",
+        "weight":  190,
+        "height":  72,
+        "jersey":  3,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Twinsburg",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3125552,
+        "homeLongitude":  -81.4401129,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "117866"
+                       ]
+    },
+    {
+        "id":  "4685337",
+        "firstName":  "Mehki",
+        "lastName":  "Flowers",
+        "team":  "Akron",
+        "weight":  186,
+        "height":  72,
+        "jersey":  20,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+                           "113725"
+                       ]
+    },
+    {
+        "id":  "4686939",
+        "firstName":  "Brayden",
+        "lastName":  "Johnson",
+        "team":  "Akron",
+        "weight":  215,
+        "height":  74,
+        "jersey":  34,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Warsaw",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2381017,
+        "homeLongitude":  -85.8530544,
+        "homeCountyFIPS":  "18085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4691828",
+        "firstName":  "Daymon",
+        "lastName":  "David",
+        "team":  "Akron",
+        "weight":  190,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Gwynn Oak",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3265775,
+        "homeLongitude":  -76.7181764750945,
+        "homeCountyFIPS":  "24005",
+        "recruitIds":  [
+                           "115983"
+                       ]
+    },
+    {
+        "id":  "4695711",
+        "firstName":  "Max",
+        "lastName":  "Whisner",
+        "team":  "Akron",
+        "weight":  250,
+        "height":  76,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Lee\u0027s Summit",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9107156,
+        "homeLongitude":  -94.3821295,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4697620",
+        "firstName":  "Justin",
+        "lastName":  "Anderson",
+        "team":  "Akron",
+        "weight":  200,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "East Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4688273,
+        "homeLongitude":  -122.1410751,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "183146"
+                       ]
+    },
+    {
+        "id":  "4709771",
+        "firstName":  "Colin",
+        "lastName":  "Lyons",
+        "team":  "Akron",
+        "weight":  295,
+        "height":  75,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Mckeesport",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3478472,
+        "homeLongitude":  -79.864215,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "118250"
+                       ]
+    },
+    {
+        "id":  "4709781",
+        "firstName":  "Myles",
+        "lastName":  "Walker",
+        "team":  "Akron",
+        "weight":  170,
+        "height":  69,
+        "jersey":  23,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Ellwood City",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8617303,
+        "homeLongitude":  -80.2864515,
+        "homeCountyFIPS":  "42073",
+        "recruitIds":  [
+                           "118097"
+                       ]
+    },
+    {
+        "id":  "4831973",
+        "firstName":  "Keylen",
+        "lastName":  "Davis",
+        "team":  "Akron",
+        "weight":  300,
+        "height":  74,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4871050",
+        "firstName":  "Marquese",
+        "lastName":  "Williams",
+        "team":  "Akron",
+        "weight":  180,
+        "height":  69,
+        "jersey":  24,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879864",
+        "firstName":  "AJ",
+        "lastName":  "George",
+        "team":  "Akron",
+        "weight":  305,
+        "height":  78,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Byesville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9697942,
+        "homeLongitude":  -81.5365108,
+        "homeCountyFIPS":  "39059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4882061",
+        "firstName":  "Jake",
+        "lastName":  "Newell",
+        "team":  "Akron",
+        "weight":  240,
+        "height":  76,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Springfield",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0462362,
+        "homeLongitude":  -123.0220289,
+        "homeCountyFIPS":  "41039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4903471",
+        "firstName":  "Elijah",
+        "lastName":  "Reed",
+        "team":  "Akron",
+        "weight":  190,
+        "height":  75,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+                           "114705"
+                       ]
+    },
+    {
+        "id":  "4907672",
+        "firstName":  "Adam",
+        "lastName":  "Samaha",
+        "team":  "Akron",
+        "weight":  195,
+        "height":  71,
+        "jersey":  19,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Ypsilanti",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.24253,
+        "homeLongitude":  -83.6171426940706,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+                           "113349"
+                       ]
+    },
+    {
+        "id":  "4912281",
+        "firstName":  "Taven",
+        "lastName":  "Curry",
+        "team":  "Akron",
+        "weight":  210,
+        "height":  72,
+        "jersey":  26,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Loxley",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115469"
+                       ]
+    },
+    {
+        "id":  "4917400",
+        "firstName":  "Kiawan",
+        "lastName":  "Murphy",
+        "team":  "Akron",
+        "weight":  315,
+        "height":  74,
+        "jersey":  54,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "East Hartford",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7823216,
+        "homeLongitude":  -72.6120346,
+        "homeCountyFIPS":  "09003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4922992",
+        "firstName":  "Israel",
+        "lastName":  "Polk",
+        "team":  "Akron",
+        "weight":  170,
+        "height":  73,
+        "jersey":  5,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Richmond",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9357576,
+        "homeLongitude":  -122.3477486,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5076653",
+        "firstName":  "Brandon",
+        "lastName":  "Hills",
+        "team":  "Akron",
+        "weight":  164,
+        "height":  70,
+        "jersey":  8,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Colorado Springs",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8339578,
+        "homeLongitude":  -104.8253485,
+        "homeCountyFIPS":  "08041",
+        "recruitIds":  [
+                           "112625"
+                       ]
+    },
+    {
+        "id":  "5081421",
+        "firstName":  "CJ",
+        "lastName":  "Murphy",
+        "team":  "Akron",
+        "weight":  240,
+        "height":  74,
+        "jersey":  94,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Bryn Mawr",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0238245,
+        "homeLongitude":  -75.31734069085473,
+        "homeCountyFIPS":  "42091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084582",
+        "firstName":  "Jordan",
+        "lastName":  "Gant",
+        "team":  "Akron",
+        "weight":  205,
+        "height":  70,
+        "jersey":  22,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086040",
+        "firstName":  "Dayne",
+        "lastName":  "Shor",
+        "team":  "Akron",
+        "weight":  315,
+        "height":  77,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086101",
+        "firstName":  "Cameron",
+        "lastName":  "Monteiro",
+        "team":  "Akron",
+        "weight":  180,
+        "height":  73,
+        "jersey":  12,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Brockton",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0834335,
+        "homeLongitude":  -71.0183787,
+        "homeCountyFIPS":  "25023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5087012",
+        "firstName":  "Chase",
+        "lastName":  "Brown",
+        "team":  "Akron",
+        "weight":  226,
+        "height":  74,
+        "jersey":  96,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088366",
+        "firstName":  "Jacob",
+        "lastName":  "Kumfert",
+        "team":  "Akron",
+        "weight":  320,
+        "height":  77,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Greencastle",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.790371,
+        "homeLongitude":  -77.7277714,
+        "homeCountyFIPS":  "42055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089444",
+        "firstName":  "Nick",
+        "lastName":  "Stopiak",
+        "team":  "Akron",
+        "weight":  290,
+        "height":  78,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Columbia Station",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3131066,
+        "homeLongitude":  -81.9468057,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110019",
+        "firstName":  "Kyan",
+        "lastName":  "Mason",
+        "team":  "Akron",
+        "weight":  145,
+        "height":  69,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "110366"
+                       ]
+    },
+    {
+        "id":  "5122026",
+        "firstName":  "Bruno",
+        "lastName":  "Dall",
+        "team":  "Akron",
+        "weight":  250,
+        "height":  79,
+        "jersey":  41,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Hamburg",
+        "homeState":  null,
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113464"
+                       ]
+    },
+    {
+        "id":  "5125720",
+        "firstName":  "Terence",
+        "lastName":  "Thomas",
+        "team":  "Akron",
+        "weight":  200,
+        "height":  69,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Boardman",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0242256,
+        "homeLongitude":  -80.6628528,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146708",
+        "firstName":  "Sean",
+        "lastName":  "Patrick",
+        "team":  "Akron",
+        "weight":  170,
+        "height":  71,
+        "jersey":  13,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Chagrin Falls",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.436589,
+        "homeLongitude":  -81.3855058,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "110072"
+                       ]
+    },
+    {
+        "id":  "5146770",
+        "firstName":  "Khalil",
+        "lastName":  "Witherspoon",
+        "team":  "Akron",
+        "weight":  195,
+        "height":  78,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Pleasantville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3898388,
+        "homeLongitude":  -74.5240422,
+        "homeCountyFIPS":  "34001",
+        "recruitIds":  [
+                           "110170"
+                       ]
+    },
+    {
+        "id":  "5146903",
+        "firstName":  "Brayden",
+        "lastName":  "Roggow",
+        "team":  "Akron",
+        "weight":  195,
+        "height":  76,
+        "jersey":  6,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Tiffin",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.114485,
+        "homeLongitude":  -83.1779537,
+        "homeCountyFIPS":  "39147",
+        "recruitIds":  [
+                           "110907"
+                       ]
+    },
+    {
+        "id":  "5148776",
+        "firstName":  "Rodrick",
+        "lastName":  "Hunter",
+        "team":  "Akron",
+        "weight":  190,
+        "height":  71,
+        "jersey":  13,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "110961"
+                       ]
+    },
+    {
+        "id":  "5148780",
+        "firstName":  "Keyveon",
+        "lastName":  "Johnson",
+        "team":  "Akron",
+        "weight":  175,
+        "height":  74,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sunrise",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1482449,
+        "homeLongitude":  -80.32888594100868,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "110892"
+                       ]
+    },
+    {
+        "id":  "5148824",
+        "firstName":  "Jason",
+        "lastName":  "Hocker",
+        "team":  "Akron",
+        "weight":  245,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "111145"
+                       ]
+    },
+    {
+        "id":  "5148834",
+        "firstName":  "Elijah",
+        "lastName":  "Davis",
+        "team":  "Akron",
+        "weight":  280,
+        "height":  73,
+        "jersey":  57,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Middletown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5150576,
+        "homeLongitude":  -84.3982763,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+                           "110813"
+                       ]
+    },
+    {
+        "id":  "5151135",
+        "firstName":  "Darrell",
+        "lastName":  "Johnson Jr.",
+        "team":  "Akron",
+        "weight":  300,
+        "height":  76,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151188",
+        "firstName":  "Dimitri",
+        "lastName":  "Madden",
+        "team":  "Akron",
+        "weight":  290,
+        "height":  75,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "London",
+        "homeState":  null,
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183414"
+                       ]
+    },
+    {
+        "id":  "5151397",
+        "firstName":  "Jacob",
+        "lastName":  "Dennis",
+        "team":  "Akron",
+        "weight":  205,
+        "height":  72,
+        "jersey":  49,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151403",
+        "firstName":  "Tim",
+        "lastName":  "Grear Jr.",
+        "team":  "Akron",
+        "weight":  180,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "183260"
+                       ]
+    },
+    {
+        "id":  "5151422",
+        "firstName":  "Jamari",
+        "lastName":  "Somerville",
+        "team":  "Akron",
+        "weight":  188,
+        "height":  71,
+        "jersey":  6,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Indian Head",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6005785,
+        "homeLongitude":  -77.1622733,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152586",
+        "firstName":  "Chris",
+        "lastName":  "Gee",
+        "team":  "Akron",
+        "weight":  215,
+        "height":  70,
+        "jersey":  25,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "112504"
+                       ]
+    },
+    {
+        "id":  "5153603",
+        "firstName":  "Joseph",
+        "lastName":  "Castle",
+        "team":  "Akron",
+        "weight":  210,
+        "height":  74,
+        "jersey":  95,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "North Huntingdon",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4847959,
+        "homeLongitude":  -78.0102813,
+        "homeCountyFIPS":  "42061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153604",
+        "firstName":  "Owen",
+        "lastName":  "Wiley",
+        "team":  "Akron",
+        "weight":  180,
+        "height":  72,
+        "jersey":  99,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Avon Lake",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.510033,
+        "homeLongitude":  -82.0185895,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156386",
+        "firstName":  "Ronald",
+        "lastName":  "Hull",
+        "team":  "Akron",
+        "weight":  310,
+        "height":  74,
+        "jersey":  5,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157298",
+        "firstName":  "Frank",
+        "lastName":  "Miner",
+        "team":  "Akron",
+        "weight":  204,
+        "height":  74,
+        "jersey":  48,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157312",
+        "firstName":  "Johnny",
+        "lastName":  "Brookhart",
+        "team":  "Akron",
+        "weight":  195,
+        "height":  71,
+        "jersey":  18,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Parker",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5184514,
+        "homeLongitude":  -104.7612638,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157314",
+        "firstName":  "Kam",
+        "lastName":  "Cheatom",
+        "team":  "Akron",
+        "weight":  235,
+        "height":  75,
+        "jersey":  22,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "113271"
+                       ]
+    },
+    {
+        "id":  "5157315",
+        "firstName":  "Conner",
+        "lastName":  "Cravaack",
+        "team":  "Akron",
+        "weight":  245,
+        "height":  76,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "113394"
+                       ]
+    },
+    {
+        "id":  "5157316",
+        "firstName":  "Paul",
+        "lastName":  "Davis",
+        "team":  "Akron",
+        "weight":  200,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Bowman",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2048296,
+        "homeLongitude":  -83.0307002,
+        "homeCountyFIPS":  "13105",
+        "recruitIds":  [
+                           "115073"
+                       ]
+    },
+    {
+        "id":  "5157324",
+        "firstName":  "Jean",
+        "lastName":  "Louis III",
+        "team":  "Akron",
+        "weight":  185,
+        "height":  68,
+        "jersey":  9,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "New York",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7127281,
+        "homeLongitude":  -74.0060152,
+        "homeCountyFIPS":  "36061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157325",
+        "firstName":  "Jonas",
+        "lastName":  "Mann",
+        "team":  "Akron",
+        "weight":  315,
+        "height":  79,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+                           "113429"
+                       ]
+    },
+    {
+        "id":  "5157327",
+        "firstName":  "Jon\u0027Trell",
+        "lastName":  "Mixon",
+        "team":  "Akron",
+        "weight":  260,
+        "height":  76,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157329",
+        "firstName":  "Delvin",
+        "lastName":  "Morris",
+        "team":  "Akron",
+        "weight":  275,
+        "height":  75,
+        "jersey":  57,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Caldwell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5305813,
+        "homeLongitude":  -96.6969703,
+        "homeCountyFIPS":  "48051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157335",
+        "firstName":  "Melvin",
+        "lastName":  "Spriggs",
+        "team":  "Akron",
+        "weight":  215,
+        "height":  73,
+        "jersey":  42,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Fredericksburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3031837,
+        "homeLongitude":  -77.4605399,
+        "homeCountyFIPS":  "51630",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157336",
+        "firstName":  "Gage",
+        "lastName":  "Summers",
+        "team":  "Akron",
+        "weight":  235,
+        "height":  72,
+        "jersey":  32,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157339",
+        "firstName":  "Catrell",
+        "lastName":  "White",
+        "team":  "Akron",
+        "weight":  180,
+        "height":  71,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "New York",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7127281,
+        "homeLongitude":  -74.0060152,
+        "homeCountyFIPS":  "36061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157340",
+        "firstName":  "Austin",
+        "lastName":  "Wondolowski",
+        "team":  "Akron",
+        "weight":  195,
+        "height":  70,
+        "jersey":  43,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "North Royalton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3136644,
+        "homeLongitude":  -81.7245739,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161269",
+        "firstName":  "Javirea",
+        "lastName":  "Moore",
+        "team":  "Akron",
+        "weight":  305,
+        "height":  77,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lancaster",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5920798,
+        "homeLongitude":  -96.7561083,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5178087",
+        "firstName":  "Kenneth",
+        "lastName":  "McManus IV",
+        "team":  "Akron",
+        "weight":  320,
+        "height":  74,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194632",
+        "firstName":  "Rich",
+        "lastName":  "Benenge",
+        "team":  "Akron",
+        "weight":  215,
+        "height":  73,
+        "jersey":  8,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Sioux Falls",
+        "homeState":  "SD",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.5499749,
+        "homeLongitude":  -96.700327,
+        "homeCountyFIPS":  "46099",
+        "recruitIds":  [
+                           "113163"
+                       ]
+    },
+    {
+        "id":  "5194633",
+        "firstName":  "Dahvon",
+        "lastName":  "Frazier",
+        "team":  "Akron",
+        "weight":  215,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "111034"
+                       ]
+    },
+    {
+        "id":  "5198324",
+        "firstName":  "Cibastian",
+        "lastName":  "Broughton",
+        "team":  "Akron",
+        "weight":  175,
+        "height":  71,
+        "jersey":  3,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Orange Park",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1654707,
+        "homeLongitude":  -81.7016346,
+        "homeCountyFIPS":  "12019",
+        "recruitIds":  [
+                           "108245"
+                       ]
+    },
+    {
+        "id":  "5209574",
+        "firstName":  "Tairan",
+        "lastName":  "Davis",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  71,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+                           "108299"
+                       ]
+    },
+    {
+        "id":  "5211902",
+        "firstName":  "Jaiden",
+        "lastName":  "Brown-Demery",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  76,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "West Mifflin",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3634026,
+        "homeLongitude":  -79.8664375,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "108174"
+                       ]
+    },
+    {
+        "id":  "5219147",
+        "firstName":  "Cyrus",
+        "lastName":  "Durham",
+        "team":  "Akron",
+        "weight":  250,
+        "height":  75,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Atherton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4613272,
+        "homeLongitude":  -122.197743,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222072",
+        "firstName":  "Ben",
+        "lastName":  "Kamara",
+        "team":  "Akron",
+        "weight":  200,
+        "height":  75,
+        "jersey":  14,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225251",
+        "firstName":  "Malcom",
+        "lastName":  "DeWalt IV",
+        "team":  "Akron",
+        "weight":  200,
+        "height":  74,
+        "jersey":  17,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Bremerton",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.5653663,
+        "homeLongitude":  -122.6246836,
+        "homeCountyFIPS":  "53035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225253",
+        "firstName":  "Luke",
+        "lastName":  "Reed",
+        "team":  "Akron",
+        "weight":  185,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Garfield Heights",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4169974,
+        "homeLongitude":  -81.6059581,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225254",
+        "firstName":  "Dominic",
+        "lastName":  "Monz",
+        "team":  "Akron",
+        "weight":  170,
+        "height":  67,
+        "jersey":  32,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Mcdonald",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3709025,
+        "homeLongitude":  -80.2347814,
+        "homeCountyFIPS":  "42125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225255",
+        "firstName":  "Danny",
+        "lastName":  "Nittoli",
+        "team":  "Akron",
+        "weight":  205,
+        "height":  72,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Poland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.024226,
+        "homeLongitude":  -80.614795,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225257",
+        "firstName":  "Matthew",
+        "lastName":  "Schramm",
+        "team":  "Akron",
+        "weight":  170,
+        "height":  69,
+        "jersey":  47,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Dublin",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0992294,
+        "homeLongitude":  -83.1140771,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225258",
+        "firstName":  "Jahvon",
+        "lastName":  "Frazier",
+        "team":  "Akron",
+        "weight":  220,
+        "height":  75,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "110841"
+                       ]
+    },
+    {
+        "id":  "5225259",
+        "firstName":  "Alex",
+        "lastName":  "Fox",
+        "team":  "Akron",
+        "weight":  300,
+        "height":  75,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "New Castle",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9999202,
+        "homeLongitude":  -80.3471856,
+        "homeCountyFIPS":  "42073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225262",
+        "firstName":  "Jeremiah",
+        "lastName":  "Ndaiga",
+        "team":  "Akron",
+        "weight":  280,
+        "height":  76,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Avon",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7628227,
+        "homeLongitude":  -86.3997168,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225263",
+        "firstName":  "Max",
+        "lastName":  "Mobley",
+        "team":  "Akron",
+        "weight":  290,
+        "height":  74,
+        "jersey":  62,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226088",
+        "firstName":  "Amarie",
+        "lastName":  "Archer",
+        "team":  "Akron",
+        "weight":  300,
+        "height":  75,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Nassau",
+        "homeState":  "",
+        "homeCountry":  "Bahamas",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226912",
+        "firstName":  "Marcel",
+        "lastName":  "Williams",
+        "team":  "Akron",
+        "weight":  202,
+        "height":  71,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hollywood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.0112014,
+        "homeLongitude":  -80.1494901,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "110249"
+                       ]
+    },
+    {
+        "id":  "5236346",
+        "firstName":  "Devin",
+        "lastName":  "Reeves",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  72,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Quantico",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5228755,
+        "homeLongitude":  -77.29018630447861,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+                           "108379"
+                       ]
+    },
+    {
+        "id":  "5236372",
+        "firstName":  "Vann",
+        "lastName":  "Kavals",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  77,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Coraopolis",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5184013,
+        "homeLongitude":  -80.1667247,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "108578"
+                       ]
+    },
+    {
+        "id":  "5241643",
+        "firstName":  "Ty",
+        "lastName":  "Watkins",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  77,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258330",
+        "firstName":  "Jonathan",
+        "lastName":  "Gould",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  77,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Maize",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7791787,
+        "homeLongitude":  -97.4672674,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295178",
+        "firstName":  "Aamii",
+        "lastName":  "Branch",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  70,
+        "jersey":  9,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Forney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.747893,
+        "homeLongitude":  -96.4719289,
+        "homeCountyFIPS":  "48257",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295179",
+        "firstName":  "Gavin",
+        "lastName":  "James",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  72,
+        "jersey":  31,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Tallahassee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4380832,
+        "homeLongitude":  -84.2809332,
+        "homeCountyFIPS":  "12073",
+        "recruitIds":  [
+                           "108519"
+                       ]
+    },
+    {
+        "id":  "5295180",
+        "firstName":  "Cam",
+        "lastName":  "Macon",
+        "team":  "Akron",
+        "weight":  210,
+        "height":  71,
+        "jersey":  34,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Barberton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.012833,
+        "homeLongitude":  -81.6051221,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295181",
+        "firstName":  "Markus",
+        "lastName":  "Boswell",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  null,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295182",
+        "firstName":  "Allen",
+        "lastName":  "Jones Jr.",
+        "team":  "Akron",
+        "weight":  310,
+        "height":  76,
+        "jersey":  50,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Cottonwood",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.0487933,
+        "homeLongitude":  -85.3049326,
+        "homeCountyFIPS":  "01069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295183",
+        "firstName":  "Omari",
+        "lastName":  "Bivens",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  72,
+        "jersey":  51,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lewis Center",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1983958,
+        "homeLongitude":  -83.0101843,
+        "homeCountyFIPS":  "39041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295184",
+        "firstName":  "Maasai",
+        "lastName":  "King",
+        "team":  "Akron",
+        "weight":  305,
+        "height":  76,
+        "jersey":  51,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295186",
+        "firstName":  "Eddie",
+        "lastName":  "Vega",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  75,
+        "jersey":  80,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Dinuba",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5432837,
+        "homeLongitude":  -119.3870656,
+        "homeCountyFIPS":  "06107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295187",
+        "firstName":  "Luke",
+        "lastName":  "Sivon",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  72,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Perry",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.760326,
+        "homeLongitude":  -81.140932,
+        "homeCountyFIPS":  "39085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295188",
+        "firstName":  "Troy",
+        "lastName":  "Hazuda",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  72,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Oregon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6436603,
+        "homeLongitude":  -83.4868768,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295189",
+        "firstName":  "Nehemiah",
+        "lastName":  "Musika",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  73,
+        "jersey":  91,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Milpitas",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4282724,
+        "homeLongitude":  -121.9066238,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295190",
+        "firstName":  "Israel",
+        "lastName":  "Duncan",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  74,
+        "jersey":  92,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Vancouver",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.6306954,
+        "homeLongitude":  -122.6744557,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295191",
+        "firstName":  "Julien",
+        "lastName":  "Laventure",
+        "team":  "Akron",
+        "weight":  null,
+        "height":  73,
+        "jersey":  98,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Upper Darby",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9284459,
+        "homeLongitude":  -75.2737955,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5305895",
+        "firstName":  "Jalen",
+        "lastName":  "Hightower",
+        "team":  "Akron",
+        "weight":  190,
+        "height":  71,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,2322 @@
+﻿[
+    {
+        "id":  "4429114",
+        "firstName":  "Zykeivous",
+        "lastName":  "Walker",
+        "team":  "Auburn",
+        "weight":  296,
+        "height":  76,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Ellaville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2382139,
+        "homeLongitude":  -84.3090798,
+        "homeCountyFIPS":  "13249",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429123",
+        "firstName":  "Jay",
+        "lastName":  "Hardy",
+        "team":  "Auburn",
+        "weight":  317,
+        "height":  75,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+                           "118508"
+                       ]
+    },
+    {
+        "id":  "4429233",
+        "firstName":  "James",
+        "lastName":  "Ash",
+        "team":  "Auburn",
+        "weight":  302,
+        "height":  75,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "119859"
+                       ]
+    },
+    {
+        "id":  "4430879",
+        "firstName":  "Tate",
+        "lastName":  "Johnson",
+        "team":  "Auburn",
+        "weight":  271,
+        "height":  75,
+        "jersey":  42,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Lagrange",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.039291,
+        "homeLongitude":  -85.0313269,
+        "homeCountyFIPS":  "13285",
+        "recruitIds":  [
+                           "118894"
+                       ]
+    },
+    {
+        "id":  "4433887",
+        "firstName":  "Jahquez",
+        "lastName":  "Robinson",
+        "team":  "Auburn",
+        "weight":  205,
+        "height":  74,
+        "jersey":  5,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "118692"
+                       ]
+    },
+    {
+        "id":  "4433938",
+        "firstName":  "Jeremiah",
+        "lastName":  "Wright",
+        "team":  "Auburn",
+        "weight":  348,
+        "height":  77,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Selma",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4078632,
+        "homeLongitude":  -87.0207473,
+        "homeCountyFIPS":  "01047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4581189",
+        "firstName":  "Dillon",
+        "lastName":  "Wade",
+        "team":  "Auburn",
+        "weight":  315,
+        "height":  76,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "120940"
+                       ]
+    },
+    {
+        "id":  "4682479",
+        "firstName":  "Mason",
+        "lastName":  "Murphy",
+        "team":  "Auburn",
+        "weight":  319,
+        "height":  77,
+        "jersey":  76,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Riverside",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9533546,
+        "homeLongitude":  -117.3961623,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "116127"
+                       ]
+    },
+    {
+        "id":  "4685393",
+        "firstName":  "Preston",
+        "lastName":  "Howard",
+        "team":  "Auburn",
+        "weight":  236,
+        "height":  77,
+        "jersey":  15,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Arbutus",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114009"
+                       ]
+    },
+    {
+        "id":  "4685465",
+        "firstName":  "Jacoby",
+        "lastName":  "Mathews",
+        "team":  "Auburn",
+        "weight":  216,
+        "height":  73,
+        "jersey":  20,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Ponchatoula",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4388041,
+        "homeLongitude":  -90.4414762,
+        "homeCountyFIPS":  "22105",
+        "recruitIds":  [
+                           "113582"
+                       ]
+    },
+    {
+        "id":  "4685604",
+        "firstName":  "Robert",
+        "lastName":  "Woodyard Jr.",
+        "team":  "Auburn",
+        "weight":  241,
+        "height":  72,
+        "jersey":  0,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "113684"
+                       ]
+    },
+    {
+        "id":  "4685699",
+        "firstName":  "Damari",
+        "lastName":  "Alston",
+        "team":  "Auburn",
+        "weight":  214,
+        "height":  69,
+        "jersey":  0,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "113871"
+                       ]
+    },
+    {
+        "id":  "4685964",
+        "firstName":  "Antwon",
+        "lastName":  "Fegans Jr.",
+        "team":  "Auburn",
+        "weight":  194,
+        "height":  73,
+        "jersey":  36,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Oxford",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5853695,
+        "homeLongitude":  -85.91428175037092,
+        "homeCountyFIPS":  "01121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4689087",
+        "firstName":  "Reed",
+        "lastName":  "Hughes",
+        "team":  "Auburn",
+        "weight":  228,
+        "height":  74,
+        "jersey":  44,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Conway",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0886963,
+        "homeLongitude":  -92.4421011,
+        "homeCountyFIPS":  "05045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4689090",
+        "firstName":  "Brandon",
+        "lastName":  "Frazier",
+        "team":  "Auburn",
+        "weight":  267,
+        "height":  79,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Mckinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "118748"
+                       ]
+    },
+    {
+        "id":  "4689654",
+        "firstName":  "Justin",
+        "lastName":  "Jones",
+        "team":  "Auburn",
+        "weight":  214,
+        "height":  73,
+        "jersey":  35,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4692683",
+        "firstName":  "Dallas",
+        "lastName":  "Walker IV",
+        "team":  "Auburn",
+        "weight":  362,
+        "height":  75,
+        "jersey":  35,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "118883"
+                       ]
+    },
+    {
+        "id":  "4711408",
+        "firstName":  "Horatio",
+        "lastName":  "Fields",
+        "team":  "Auburn",
+        "weight":  201,
+        "height":  74,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Douglasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7514966,
+        "homeLongitude":  -84.7477136,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+                           "117480"
+                       ]
+    },
+    {
+        "id":  "4838679",
+        "firstName":  "Ashton",
+        "lastName":  "Daniels",
+        "team":  "Auburn",
+        "weight":  219,
+        "height":  74,
+        "jersey":  12,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4868900",
+        "firstName":  "Rayshawn",
+        "lastName":  "Pleasant",
+        "team":  "Auburn",
+        "weight":  200,
+        "height":  71,
+        "jersey":  14,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "West Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5184775,
+        "homeLongitude":  -92.1476353,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+                           "114893"
+                       ]
+    },
+    {
+        "id":  "4869121",
+        "firstName":  "Caleb",
+        "lastName":  "Wheatland",
+        "team":  "Auburn",
+        "weight":  231,
+        "height":  73,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Centreville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8403909,
+        "homeLongitude":  -77.4288769,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870517",
+        "firstName":  "Xavier",
+        "lastName":  "Chaplin",
+        "team":  "Auburn",
+        "weight":  348,
+        "height":  79,
+        "jersey":  65,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Beaufort",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4315813,
+        "homeLongitude":  -80.6698286,
+        "homeCountyFIPS":  "45013",
+        "recruitIds":  [
+                           "114408"
+                       ]
+    },
+    {
+        "id":  "4870519",
+        "firstName":  "Alex",
+        "lastName":  "McPherson",
+        "team":  "Auburn",
+        "weight":  160,
+        "height":  69,
+        "jersey":  38,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Fort Payne",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4442547,
+        "homeLongitude":  -85.7196893,
+        "homeCountyFIPS":  "01049",
+        "recruitIds":  [
+                           "115053"
+                       ]
+    },
+    {
+        "id":  "4870607",
+        "firstName":  "Jackson",
+        "lastName":  "Arnold",
+        "team":  "Auburn",
+        "weight":  219,
+        "height":  73,
+        "jersey":  11,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "111254"
+                       ]
+    },
+    {
+        "id":  "4870642",
+        "firstName":  "Jeremiah",
+        "lastName":  "Cobb",
+        "team":  "Auburn",
+        "weight":  200,
+        "height":  71,
+        "jersey":  23,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "111405"
+                       ]
+    },
+    {
+        "id":  "4870707",
+        "firstName":  "Keldric",
+        "lastName":  "Faulk",
+        "team":  "Auburn",
+        "weight":  285,
+        "height":  78,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Highland Home",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.953702,
+        "homeLongitude":  -86.3142945,
+        "homeCountyFIPS":  "01041",
+        "recruitIds":  [
+                           "111323"
+                       ]
+    },
+    {
+        "id":  "4870855",
+        "firstName":  "Kayin",
+        "lastName":  "Lee",
+        "team":  "Auburn",
+        "weight":  180,
+        "height":  71,
+        "jersey":  4,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Ellenwood",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6101096,
+        "homeLongitude":  -84.287978,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+                           "111390"
+                       ]
+    },
+    {
+        "id":  "4870866",
+        "firstName":  "Connor",
+        "lastName":  "Lew",
+        "team":  "Auburn",
+        "weight":  300,
+        "height":  75,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "111695"
+                       ]
+    },
+    {
+        "id":  "4871006",
+        "firstName":  "Sylvester",
+        "lastName":  "Smith",
+        "team":  "Auburn",
+        "weight":  195,
+        "height":  72,
+        "jersey":  19,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Munford",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.545950000000005,
+        "homeLongitude":  -85.93939159874132,
+        "homeCountyFIPS":  "01121",
+        "recruitIds":  [
+                           "111486"
+                       ]
+    },
+    {
+        "id":  "4894661",
+        "firstName":  "Durell",
+        "lastName":  "Robinson",
+        "team":  "Auburn",
+        "weight":  207,
+        "height":  72,
+        "jersey":  21,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Seat Pleasant",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8962231,
+        "homeLongitude":  -76.9066399,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899485",
+        "firstName":  "Dylan",
+        "lastName":  "Senda",
+        "team":  "Auburn",
+        "weight":  303,
+        "height":  77,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Livonia",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.36837,
+        "homeLongitude":  -83.3527097,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4911904",
+        "firstName":  "Keyron",
+        "lastName":  "Crawford",
+        "team":  "Auburn",
+        "weight":  255,
+        "height":  76,
+        "jersey":  24,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5075797",
+        "firstName":  "Raion",
+        "lastName":  "Strader",
+        "team":  "Auburn",
+        "weight":  185,
+        "height":  72,
+        "jersey":  13,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079309",
+        "firstName":  "Xavier",
+        "lastName":  "Atkins",
+        "team":  "Auburn",
+        "weight":  210,
+        "height":  72,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "109032"
+                       ]
+    },
+    {
+        "id":  "5079333",
+        "firstName":  "DeAndre",
+        "lastName":  "Carter",
+        "team":  "Auburn",
+        "weight":  355,
+        "height":  76,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Temecula",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4946353,
+        "homeLongitude":  -117.1473661,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "108895"
+                       ]
+    },
+    {
+        "id":  "5079347",
+        "firstName":  "Jay",
+        "lastName":  "Crawford",
+        "team":  "Auburn",
+        "weight":  181,
+        "height":  71,
+        "jersey":  23,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "108940"
+                       ]
+    },
+    {
+        "id":  "5079376",
+        "firstName":  "Cam",
+        "lastName":  "Coleman",
+        "team":  "Auburn",
+        "weight":  201,
+        "height":  75,
+        "jersey":  8,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+                           "108701"
+                       ]
+    },
+    {
+        "id":  "5079688",
+        "firstName":  "Demarcus",
+        "lastName":  "Riddick",
+        "team":  "Auburn",
+        "weight":  228,
+        "height":  74,
+        "jersey":  6,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Clanton",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8387371,
+        "homeLongitude":  -86.6294262,
+        "homeCountyFIPS":  "01021",
+        "recruitIds":  [
+                           "108761"
+                       ]
+    },
+    {
+        "id":  "5079691",
+        "firstName":  "Malcolm",
+        "lastName":  "Simmons",
+        "team":  "Auburn",
+        "weight":  186,
+        "height":  72,
+        "jersey":  4,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "108928"
+                       ]
+    },
+    {
+        "id":  "5079743",
+        "firstName":  "Perry",
+        "lastName":  "Thompson",
+        "team":  "Auburn",
+        "weight":  220,
+        "height":  75,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Foley",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4065868,
+        "homeLongitude":  -87.6835974,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+                           "108742"
+                       ]
+    },
+    {
+        "id":  "5080140",
+        "firstName":  "Tyler",
+        "lastName":  "Johnson",
+        "team":  "Auburn",
+        "weight":  323,
+        "height":  78,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Natchitoches",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7606732,
+        "homeLongitude":  -93.0860209,
+        "homeCountyFIPS":  "22069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5080479",
+        "firstName":  "Taye",
+        "lastName":  "Seymore",
+        "team":  "Auburn",
+        "weight":  200,
+        "height":  71,
+        "jersey":  29,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "112286"
+                       ]
+    },
+    {
+        "id":  "5081042",
+        "firstName":  "Camden",
+        "lastName":  "Etheredge",
+        "team":  "Auburn",
+        "weight":  222,
+        "height":  72,
+        "jersey":  28,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Leeds",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.506102,
+        "homeLongitude":  -86.61711816402307,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081043",
+        "firstName":  "Joe",
+        "lastName":  "Frazier Jr.",
+        "team":  "Auburn",
+        "weight":  263,
+        "height":  72,
+        "jersey":  93,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Auburn",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6550905,
+        "homeLongitude":  -85.50364346309962,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081049",
+        "firstName":  "Paul",
+        "lastName":  "Thompson Jr.",
+        "team":  "Auburn",
+        "weight":  194,
+        "height":  72,
+        "jersey":  48,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088774",
+        "firstName":  "Hudson",
+        "lastName":  "Kaak",
+        "team":  "Auburn",
+        "weight":  222,
+        "height":  73,
+        "jersey":  14,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Seymour",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113412"
+                       ]
+    },
+    {
+        "id":  "5089326",
+        "firstName":  "Kaleb",
+        "lastName":  "Harris",
+        "team":  "Auburn",
+        "weight":  201,
+        "height":  73,
+        "jersey":  8,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Bessemer",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3823635,
+        "homeLongitude":  -86.91720475,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "109359"
+                       ]
+    },
+    {
+        "id":  "5095360",
+        "firstName":  "Eric",
+        "lastName":  "Singleton Jr.",
+        "team":  "Auburn",
+        "weight":  180,
+        "height":  70,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122102",
+        "firstName":  "Connor",
+        "lastName":  "Gibbs",
+        "team":  "Auburn",
+        "weight":  184,
+        "height":  70,
+        "jersey":  41,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "113410"
+                       ]
+    },
+    {
+        "id":  "5127027",
+        "firstName":  "Malik",
+        "lastName":  "Blocton",
+        "team":  "Auburn",
+        "weight":  300,
+        "height":  75,
+        "jersey":  47,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Pike Road",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.272931,
+        "homeLongitude":  -86.15018999518217,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "109133"
+                       ]
+    },
+    {
+        "id":  "5127811",
+        "firstName":  "Jamonta",
+        "lastName":  "Waller",
+        "team":  "Auburn",
+        "weight":  256,
+        "height":  72,
+        "jersey":  11,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Picayune",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5254692,
+        "homeLongitude":  -89.6795084,
+        "homeCountyFIPS":  "28109",
+        "recruitIds":  [
+                           "108793"
+                       ]
+    },
+    {
+        "id":  "5132630",
+        "firstName":  "Joe",
+        "lastName":  "Phillips",
+        "team":  "Auburn",
+        "weight":  261,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Shorter",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108829"
+                       ]
+    },
+    {
+        "id":  "5139139",
+        "firstName":  "Amaris",
+        "lastName":  "Williams",
+        "team":  "Auburn",
+        "weight":  260,
+        "height":  74,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Fayetteville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0525759,
+        "homeLongitude":  -78.878292,
+        "homeCountyFIPS":  "37051",
+        "recruitIds":  [
+                           "108760"
+                       ]
+    },
+    {
+        "id":  "5141363",
+        "firstName":  "Malik",
+        "lastName":  "Autry",
+        "team":  "Auburn",
+        "weight":  330,
+        "height":  77,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Opelika",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.72667,
+        "homeLongitude":  -85.39249304591837,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+                           "106239"
+                       ]
+    },
+    {
+        "id":  "5141397",
+        "firstName":  "Jourdin",
+        "lastName":  "Crawford",
+        "team":  "Auburn",
+        "weight":  337,
+        "height":  72,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "106355"
+                       ]
+    },
+    {
+        "id":  "5141433",
+        "firstName":  "AnQuon",
+        "lastName":  "Fegans",
+        "team":  "Auburn",
+        "weight":  191,
+        "height":  72,
+        "jersey":  21,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Anniston",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.695381,
+        "homeLongitude":  -85.83984227882328,
+        "homeCountyFIPS":  "01015",
+        "recruitIds":  [
+                           "106254"
+                       ]
+    },
+    {
+        "id":  "5141444",
+        "firstName":  "J.J.",
+        "lastName":  "Faulk",
+        "team":  "Auburn",
+        "weight":  244,
+        "height":  75,
+        "jersey":  18,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Highland Home",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.953702,
+        "homeLongitude":  -86.3142945,
+        "homeCountyFIPS":  "01041",
+        "recruitIds":  [
+                           "106344"
+                       ]
+    },
+    {
+        "id":  "5141461",
+        "firstName":  "Ryan",
+        "lastName":  "Ghea",
+        "team":  "Auburn",
+        "weight":  261,
+        "height":  77,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Milton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1321631,
+        "homeLongitude":  -84.300666,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141506",
+        "firstName":  "Deuce",
+        "lastName":  "Knight",
+        "team":  "Auburn",
+        "weight":  217,
+        "height":  76,
+        "jersey":  9,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Lucedale",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9251869,
+        "homeLongitude":  -88.5900235,
+        "homeCountyFIPS":  "28039",
+        "recruitIds":  [
+                           "106219"
+                       ]
+    },
+    {
+        "id":  "5141516",
+        "firstName":  "Alvin",
+        "lastName":  "Henderson",
+        "team":  "Auburn",
+        "weight":  202,
+        "height":  69,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Elba",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4146108,
+        "homeLongitude":  -86.0677243,
+        "homeCountyFIPS":  "01031",
+        "recruitIds":  [
+                           "106402"
+                       ]
+    },
+    {
+        "id":  "5141696",
+        "firstName":  "Jared",
+        "lastName":  "Smith",
+        "team":  "Auburn",
+        "weight":  260,
+        "height":  78,
+        "jersey":  41,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "106238"
+                       ]
+    },
+    {
+        "id":  "5141758",
+        "firstName":  "Devin",
+        "lastName":  "Williams",
+        "team":  "Auburn",
+        "weight":  168,
+        "height":  69,
+        "jersey":  27,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Dacula",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9887165,
+        "homeLongitude":  -83.8979573,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "106559"
+                       ]
+    },
+    {
+        "id":  "5141764",
+        "firstName":  "Blake",
+        "lastName":  "Woodby",
+        "team":  "Auburn",
+        "weight":  180,
+        "height":  71,
+        "jersey":  12,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "106307"
+                       ]
+    },
+    {
+        "id":  "5141769",
+        "firstName":  "Eric",
+        "lastName":  "Winters",
+        "team":  "Auburn",
+        "weight":  219,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Enterprise",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3151708,
+        "homeLongitude":  -85.8552161,
+        "homeCountyFIPS":  "01031",
+        "recruitIds":  [
+                           "106274"
+                       ]
+    },
+    {
+        "id":  "5142593",
+        "firstName":  "Antonio",
+        "lastName":  "Coleman",
+        "team":  "Auburn",
+        "weight":  256,
+        "height":  73,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Saraland",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.820742,
+        "homeLongitude":  -88.0705556,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "106422"
+                       ]
+    },
+    {
+        "id":  "5143922",
+        "firstName":  "Elijah",
+        "lastName":  "Melendez",
+        "team":  "Auburn",
+        "weight":  228,
+        "height":  72,
+        "jersey":  9,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Kissimmee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2918995,
+        "homeLongitude":  -81.4075838,
+        "homeCountyFIPS":  "12097",
+        "recruitIds":  [
+                           "106367"
+                       ]
+    },
+    {
+        "id":  "5143924",
+        "firstName":  "Broderick",
+        "lastName":  "Shull",
+        "team":  "Auburn",
+        "weight":  327,
+        "height":  77,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bixby",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9420431,
+        "homeLongitude":  -95.8833235,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "106397"
+                       ]
+    },
+    {
+        "id":  "5145207",
+        "firstName":  "Bryce",
+        "lastName":  "Cain",
+        "team":  "Auburn",
+        "weight":  165,
+        "height":  70,
+        "jersey":  6,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "108890"
+                       ]
+    },
+    {
+        "id":  "5146793",
+        "firstName":  "Favour Ebuka",
+        "lastName":  "Edwin",
+        "team":  "Auburn",
+        "weight":  317,
+        "height":  78,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147847",
+        "firstName":  "Jacobe\u0027",
+        "lastName":  "Ward",
+        "team":  "Auburn",
+        "weight":  353,
+        "height":  76,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148663",
+        "firstName":  "Darrion",
+        "lastName":  "Smith",
+        "team":  "Auburn",
+        "weight":  271,
+        "height":  74,
+        "jersey":  44,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Annapolis",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9786401,
+        "homeLongitude":  -76.492786,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+                           "106694"
+                       ]
+    },
+    {
+        "id":  "5150283",
+        "firstName":  "John",
+        "lastName":  "Colvin",
+        "team":  "Auburn",
+        "weight":  194,
+        "height":  75,
+        "jersey":  16,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150284",
+        "firstName":  "Champ",
+        "lastName":  "Anthony",
+        "team":  "Auburn",
+        "weight":  188,
+        "height":  71,
+        "jersey":  1,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "183261"
+                       ]
+    },
+    {
+        "id":  "5150285",
+        "firstName":  "Christian",
+        "lastName":  "Burnette",
+        "team":  "Auburn",
+        "weight":  194,
+        "height":  71,
+        "jersey":  26,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150287",
+        "firstName":  "Coleman",
+        "lastName":  "Granberry",
+        "team":  "Auburn",
+        "weight":  206,
+        "height":  71,
+        "jersey":  42,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Auburn",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6550905,
+        "homeLongitude":  -85.50364346309962,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150289",
+        "firstName":  "Harrison",
+        "lastName":  "Clemmer",
+        "team":  "Auburn",
+        "weight":  279,
+        "height":  72,
+        "jersey":  57,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150290",
+        "firstName":  "Izavion",
+        "lastName":  "Miller",
+        "team":  "Auburn",
+        "weight":  305,
+        "height":  77,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+                           "183226"
+                       ]
+    },
+    {
+        "id":  "5150291",
+        "firstName":  "Will",
+        "lastName":  "Upton",
+        "team":  "Auburn",
+        "weight":  181,
+        "height":  69,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151209",
+        "firstName":  "Chris",
+        "lastName":  "Murray",
+        "team":  "Auburn",
+        "weight":  256,
+        "height":  75,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Wichita Falls",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9137085,
+        "homeLongitude":  -98.4933873,
+        "homeCountyFIPS":  "48485",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155759",
+        "firstName":  "Bryce",
+        "lastName":  "Deas",
+        "team":  "Auburn",
+        "weight":  210,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Prince George County",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "106673"
+                       ]
+    },
+    {
+        "id":  "5159928",
+        "firstName":  "Quientrail",
+        "lastName":  "Jamison-Travis",
+        "team":  "Auburn",
+        "weight":  322,
+        "height":  76,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Minneapolis",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9772995,
+        "homeLongitude":  -93.2654692,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+                           "183258"
+                       ]
+    },
+    {
+        "id":  "5161005",
+        "firstName":  "Kail",
+        "lastName":  "Ellis",
+        "team":  "Auburn",
+        "weight":  315,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Canton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2367621,
+        "homeLongitude":  -84.4907621,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5179385",
+        "firstName":  "Hollis",
+        "lastName":  "Davidson III",
+        "team":  "Auburn",
+        "weight":  238,
+        "height":  77,
+        "jersey":  13,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Peachtree City",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3967829,
+        "homeLongitude":  -84.5957629,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+                           "106521"
+                       ]
+    },
+    {
+        "id":  "5192416",
+        "firstName":  "Towns",
+        "lastName":  "McGough",
+        "team":  "Auburn",
+        "weight":  200,
+        "height":  72,
+        "jersey":  33,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Auburn",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6550905,
+        "homeLongitude":  -85.50364346309962,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+                           "110355"
+                       ]
+    },
+    {
+        "id":  "5192417",
+        "firstName":  "Keaton",
+        "lastName":  "McNutt",
+        "team":  "Auburn",
+        "weight":  225,
+        "height":  71,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Newnan",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3806716,
+        "homeLongitude":  -84.7996573,
+        "homeCountyFIPS":  "13077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5198561",
+        "firstName":  "Sam",
+        "lastName":  "Turner",
+        "team":  "Auburn",
+        "weight":  207,
+        "height":  73,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lithonia",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7123305,
+        "homeLongitude":  -84.1051939,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+                           "106636"
+                       ]
+    },
+    {
+        "id":  "5207830",
+        "firstName":  "Tai",
+        "lastName":  "Buster",
+        "team":  "Auburn",
+        "weight":  313,
+        "height":  75,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kannapolis",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4874708,
+        "homeLongitude":  -80.621438,
+        "homeCountyFIPS":  "37025",
+        "recruitIds":  [
+                           "106601"
+                       ]
+    },
+    {
+        "id":  "5214386",
+        "firstName":  "Donovan",
+        "lastName":  "Starr",
+        "team":  "Auburn",
+        "weight":  182,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Bloomington",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4731073,
+        "homeLongitude":  -88.9941403,
+        "homeCountyFIPS":  "17113",
+        "recruitIds":  [
+                           "106390"
+                       ]
+    },
+    {
+        "id":  "5217041",
+        "firstName":  "Omar",
+        "lastName":  "Mabson II",
+        "team":  "Auburn",
+        "weight":  213,
+        "height":  69,
+        "jersey":  29,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Auburn",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6550905,
+        "homeLongitude":  -85.50364346309962,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219023",
+        "firstName":  "Cole",
+        "lastName":  "Gamble",
+        "team":  "Auburn",
+        "weight":  203,
+        "height":  73,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "110643"
+                       ]
+    },
+    {
+        "id":  "5219024",
+        "firstName":  "A\u0027mon",
+        "lastName":  "Lane-Ganus",
+        "team":  "Auburn",
+        "weight":  180,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Columbiana",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1781718,
+        "homeLongitude":  -86.6072054,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+                           "109092"
+                       ]
+    },
+    {
+        "id":  "5219025",
+        "firstName":  "Kensley",
+        "lastName":  "Louidor-Faustin",
+        "team":  "Auburn",
+        "weight":  183,
+        "height":  71,
+        "jersey":  28,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+                           "109155"
+                       ]
+    },
+    {
+        "id":  "5219026",
+        "firstName":  "Cade",
+        "lastName":  "Carlson",
+        "team":  "Auburn",
+        "weight":  206,
+        "height":  73,
+        "jersey":  32,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Eads",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2045325,
+        "homeLongitude":  -89.6492471,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219027",
+        "firstName":  "Hunter",
+        "lastName":  "Ousley",
+        "team":  "Auburn",
+        "weight":  243,
+        "height":  74,
+        "jersey":  40,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Clanton",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8387371,
+        "homeLongitude":  -86.6294262,
+        "homeCountyFIPS":  "01021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219029",
+        "firstName":  "Eli",
+        "lastName":  "Morton",
+        "team":  "Auburn",
+        "weight":  231,
+        "height":  77,
+        "jersey":  48,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Sardis City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219031",
+        "firstName":  "John Henry",
+        "lastName":  "Flatt",
+        "team":  "Auburn",
+        "weight":  299,
+        "height":  78,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219032",
+        "firstName":  "Isaac",
+        "lastName":  "Boulger",
+        "team":  "Auburn",
+        "weight":  285,
+        "height":  74,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Northport",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2449315,
+        "homeLongitude":  -87.6728397782913,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219033",
+        "firstName":  "Seth",
+        "lastName":  "Wilfred",
+        "team":  "Auburn",
+        "weight":  339,
+        "height":  77,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "183056"
+                       ]
+    },
+    {
+        "id":  "5219035",
+        "firstName":  "Cam\u0027Ron",
+        "lastName":  "King",
+        "team":  "Auburn",
+        "weight":  195,
+        "height":  72,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221273",
+        "firstName":  "John",
+        "lastName":  "McGuire",
+        "team":  "Auburn",
+        "weight":  202,
+        "height":  73,
+        "jersey":  37,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222157",
+        "firstName":  "Erick",
+        "lastName":  "Smith",
+        "team":  "Auburn",
+        "weight":  195,
+        "height":  76,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Selma",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4078632,
+        "homeLongitude":  -87.0207473,
+        "homeCountyFIPS":  "01047",
+        "recruitIds":  [
+                           "107565"
+                       ]
+    },
+    {
+        "id":  "5224130",
+        "firstName":  "Malachi",
+        "lastName":  "Harris",
+        "team":  "Auburn",
+        "weight":  375,
+        "height":  74,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Huntsville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.729847,
+        "homeLongitude":  -86.5859011,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224734",
+        "firstName":  "Cade",
+        "lastName":  "Barnett",
+        "team":  "Auburn",
+        "weight":  275,
+        "height":  77,
+        "jersey":  60,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Monroeville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5279399,
+        "homeLongitude":  -87.3247077,
+        "homeCountyFIPS":  "01099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229096",
+        "firstName":  "Jake",
+        "lastName":  "White",
+        "team":  "Auburn",
+        "weight":  185,
+        "height":  70,
+        "jersey":  40,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Auburn",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6550905,
+        "homeLongitude":  -85.50364346309962,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229097",
+        "firstName":  "Grey",
+        "lastName":  "Reebals",
+        "team":  "Auburn",
+        "weight":  184,
+        "height":  71,
+        "jersey":  46,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229099",
+        "firstName":  "William",
+        "lastName":  "Grier McDuffie",
+        "team":  "Auburn",
+        "weight":  217,
+        "height":  73,
+        "jersey":  52,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229101",
+        "firstName":  "Charley",
+        "lastName":  "Schwinger",
+        "team":  "Auburn",
+        "weight":  171,
+        "height":  74,
+        "jersey":  93,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294023",
+        "firstName":  "Tyler",
+        "lastName":  "Brown",
+        "team":  "Auburn",
+        "weight":  235,
+        "height":  71,
+        "jersey":  49,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Macon",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8406946,
+        "homeLongitude":  -83.6324022,
+        "homeCountyFIPS":  "13021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294024",
+        "firstName":  "Benton",
+        "lastName":  "Cantey",
+        "team":  "Auburn",
+        "weight":  217,
+        "height":  68,
+        "jersey":  64,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294026",
+        "firstName":  "Antonio",
+        "lastName":  "Melendez",
+        "team":  "Auburn",
+        "weight":  237,
+        "height":  71,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Kissimmee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2918995,
+        "homeLongitude":  -81.4075838,
+        "homeCountyFIPS":  "12097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294027",
+        "firstName":  "Will",
+        "lastName":  "Myers",
+        "team":  "Auburn",
+        "weight":  183,
+        "height":  68,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Homewood",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4717732,
+        "homeLongitude":  -86.8008228,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294028",
+        "firstName":  "Duke",
+        "lastName":  "Smith",
+        "team":  "Auburn",
+        "weight":  205,
+        "height":  72,
+        "jersey":  10,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Selma",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4078632,
+        "homeLongitude":  -87.0207473,
+        "homeCountyFIPS":  "01047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306166",
+        "firstName":  "Bobby",
+        "lastName":  "Jamison-Travis",
+        "team":  "Auburn",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306168",
+        "firstName":  "William Grier",
+        "lastName":  "Mcduffie",
+        "team":  "Auburn",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306169",
+        "firstName":  "N\u0027Nonye",
+        "lastName":  "Marcus",
+        "team":  "Auburn",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306170",
+        "firstName":  "Christian",
+        "lastName":  "Ose-Afiana",
+        "team":  "Auburn",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

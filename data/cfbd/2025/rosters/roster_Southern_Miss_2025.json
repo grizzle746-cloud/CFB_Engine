@@ -1,0 +1,2202 @@
+﻿[
+    {
+        "id":  "4427641",
+        "firstName":  "Broderick",
+        "lastName":  "Roman",
+        "team":  "Southern Miss",
+        "weight":  300,
+        "height":  73,
+        "jersey":  67,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lansing",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7337712,
+        "homeLongitude":  -84.5553805,
+        "homeCountyFIPS":  "26065",
+        "recruitIds":  [
+                           "125204"
+                       ]
+    },
+    {
+        "id":  "4431341",
+        "firstName":  "Jabari",
+        "lastName":  "Ishmael",
+        "team":  "Southern Miss",
+        "weight":  270,
+        "height":  78,
+        "jersey":  9,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "115989"
+                       ]
+    },
+    {
+        "id":  "4431552",
+        "firstName":  "Ishmael",
+        "lastName":  "Ibraheem",
+        "team":  "Southern Miss",
+        "weight":  180,
+        "height":  72,
+        "jersey":  8,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "115944"
+                       ]
+    },
+    {
+        "id":  "4431651",
+        "firstName":  "Elijah",
+        "lastName":  "Metcalf",
+        "team":  "Southern Miss",
+        "weight":  170,
+        "height":  69,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "117342"
+                       ]
+    },
+    {
+        "id":  "4432265",
+        "firstName":  "Dominick",
+        "lastName":  "Hill",
+        "team":  "Southern Miss",
+        "weight":  210,
+        "height":  73,
+        "jersey":  2,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4454902",
+        "firstName":  "Isaiah",
+        "lastName":  "Gibson Sr.",
+        "team":  "Southern Miss",
+        "weight":  320,
+        "height":  76,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Springfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9242266,
+        "homeLongitude":  -83.8088172,
+        "homeCountyFIPS":  "39023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4565181",
+        "firstName":  "Bralon",
+        "lastName":  "Brown",
+        "team":  "Southern Miss",
+        "weight":  205,
+        "height":  74,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Miramar",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.975911449999998,
+        "homeLongitude":  -80.33472128115224,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "116105"
+                       ]
+    },
+    {
+        "id":  "4600403",
+        "firstName":  "Braylon",
+        "lastName":  "Braxton",
+        "team":  "Southern Miss",
+        "weight":  230,
+        "height":  74,
+        "jersey":  1,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4611313",
+        "firstName":  "Eric",
+        "lastName":  "Thomas Jr.",
+        "team":  "Southern Miss",
+        "weight":  280,
+        "height":  75,
+        "jersey":  37,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Pensacola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.421309,
+        "homeLongitude":  -87.2169149,
+        "homeCountyFIPS":  "12033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4612189",
+        "firstName":  "Kadinn",
+        "lastName":  "Morris",
+        "team":  "Southern Miss",
+        "weight":  235,
+        "height":  75,
+        "jersey":  84,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Denham Springs",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4868564,
+        "homeLongitude":  -90.9562125,
+        "homeCountyFIPS":  "22063",
+        "recruitIds":  [
+                           "118024"
+                       ]
+    },
+    {
+        "id":  "4683287",
+        "firstName":  "Brendan",
+        "lastName":  "Toles",
+        "team":  "Southern Miss",
+        "weight":  181,
+        "height":  72,
+        "jersey":  0,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Oxford",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3664127,
+        "homeLongitude":  -89.5187664,
+        "homeCountyFIPS":  "28071",
+        "recruitIds":  [
+                           "117165"
+                       ]
+    },
+    {
+        "id":  "4685146",
+        "firstName":  "Josh",
+        "lastName":  "Moten",
+        "team":  "Southern Miss",
+        "weight":  185,
+        "height":  72,
+        "jersey":  1,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Waldorf",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6263882,
+        "homeLongitude":  -76.9106581,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685290",
+        "firstName":  "Tychaun",
+        "lastName":  "Chapman",
+        "team":  "Southern Miss",
+        "weight":  180,
+        "height":  72,
+        "jersey":  2,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "113737"
+                       ]
+    },
+    {
+        "id":  "4685575",
+        "firstName":  "J\u0027Mond",
+        "lastName":  "Tapp",
+        "team":  "Southern Miss",
+        "weight":  275,
+        "height":  75,
+        "jersey":  14,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Donaldsonville",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1010324,
+        "homeLongitude":  -90.9928774,
+        "homeCountyFIPS":  "22005",
+        "recruitIds":  [
+                           "113650"
+                       ]
+    },
+    {
+        "id":  "4687041",
+        "firstName":  "JJ",
+        "lastName":  "Hawkins",
+        "team":  "Southern Miss",
+        "weight":  280,
+        "height":  74,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "116507"
+                       ]
+    },
+    {
+        "id":  "4692531",
+        "firstName":  "Aaryn",
+        "lastName":  "Parks",
+        "team":  "Southern Miss",
+        "weight":  300,
+        "height":  76,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Seat Pleasant",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8962231,
+        "homeLongitude":  -76.9066399,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "118595"
+                       ]
+    },
+    {
+        "id":  "4693817",
+        "firstName":  "Micah",
+        "lastName":  "Davis",
+        "team":  "Southern Miss",
+        "weight":  195,
+        "height":  72,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695838",
+        "firstName":  "Cooper",
+        "lastName":  "Frazier",
+        "team":  "Southern Miss",
+        "weight":  300,
+        "height":  75,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Corinth",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9343599,
+        "homeLongitude":  -88.5223353,
+        "homeCountyFIPS":  "28003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696189",
+        "firstName":  "Kyle",
+        "lastName":  "Davis",
+        "team":  "Southern Miss",
+        "weight":  295,
+        "height":  75,
+        "jersey":  15,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Bloomfield",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.826488,
+        "homeLongitude":  -72.7300945,
+        "homeCountyFIPS":  "09003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702560",
+        "firstName":  "Grant",
+        "lastName":  "Page",
+        "team":  "Southern Miss",
+        "weight":  200,
+        "height":  74,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Boulder",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0149856,
+        "homeLongitude":  -105.2705456,
+        "homeCountyFIPS":  "08013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4706680",
+        "firstName":  "Jez",
+        "lastName":  "Janvier",
+        "team":  "Southern Miss",
+        "weight":  305,
+        "height":  77,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "118171"
+                       ]
+    },
+    {
+        "id":  "4784602",
+        "firstName":  "Cameron",
+        "lastName":  "Knox",
+        "team":  "Southern Miss",
+        "weight":  190,
+        "height":  68,
+        "jersey":  20,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "New Albany",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4942683,
+        "homeLongitude":  -89.0078418,
+        "homeCountyFIPS":  "28145",
+        "recruitIds":  [
+                           "115052"
+                       ]
+    },
+    {
+        "id":  "4833635",
+        "firstName":  "Landry",
+        "lastName":  "Lyddy",
+        "team":  "Southern Miss",
+        "weight":  200,
+        "height":  72,
+        "jersey":  18,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Stonewall",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2818252,
+        "homeLongitude":  -93.8240703,
+        "homeCountyFIPS":  "28023",
+        "recruitIds":  [
+                           "115132"
+                       ]
+    },
+    {
+        "id":  "4869552",
+        "firstName":  "Robert",
+        "lastName":  "Briggs",
+        "team":  "Southern Miss",
+        "weight":  185,
+        "height":  69,
+        "jersey":  14,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Bellville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9502253,
+        "homeLongitude":  -96.2571858,
+        "homeCountyFIPS":  "48015",
+        "recruitIds":  [
+                           "115341"
+                       ]
+    },
+    {
+        "id":  "4869745",
+        "firstName":  "Kyirin",
+        "lastName":  "Heath",
+        "team":  "Southern Miss",
+        "weight":  240,
+        "height":  77,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869802",
+        "firstName":  "Davis",
+        "lastName":  "Dalton",
+        "team":  "Southern Miss",
+        "weight":  210,
+        "height":  75,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Madison",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4618086,
+        "homeLongitude":  -90.1153638,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+                           "115253"
+                       ]
+    },
+    {
+        "id":  "4870718",
+        "firstName":  "Ahmere",
+        "lastName":  "Foster",
+        "team":  "Southern Miss",
+        "weight":  180,
+        "height":  70,
+        "jersey":  41,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "112638"
+                       ]
+    },
+    {
+        "id":  "4870777",
+        "firstName":  "Zachariah",
+        "lastName":  "Keith",
+        "team":  "Southern Miss",
+        "weight":  250,
+        "height":  78,
+        "jersey":  31,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875065",
+        "firstName":  "Matt",
+        "lastName":  "Jones",
+        "team":  "Southern Miss",
+        "weight":  202,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877026",
+        "firstName":  "Josh",
+        "lastName":  "Battle",
+        "team":  "Southern Miss",
+        "weight":  205,
+        "height":  72,
+        "jersey":  24,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Hoschton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.096496,
+        "homeLongitude":  -83.7612839,
+        "homeCountyFIPS":  "13157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877029",
+        "firstName":  "Christian",
+        "lastName":  "Anderson",
+        "team":  "Southern Miss",
+        "weight":  300,
+        "height":  78,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878440",
+        "firstName":  "Avery",
+        "lastName":  "Sledge",
+        "team":  "Southern Miss",
+        "weight":  220,
+        "height":  74,
+        "jersey":  33,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+                           "114402"
+                       ]
+    },
+    {
+        "id":  "4880845",
+        "firstName":  "Chuck",
+        "lastName":  "Montgomery",
+        "team":  "Southern Miss",
+        "weight":  180,
+        "height":  70,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Seffner",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.998541000000003,
+        "homeLongitude":  -82.27488400114905,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "116188"
+                       ]
+    },
+    {
+        "id":  "4910847",
+        "firstName":  "Kaden",
+        "lastName":  "Morgan",
+        "team":  "Southern Miss",
+        "weight":  173,
+        "height":  71,
+        "jersey":  94,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921111",
+        "firstName":  "TJ",
+        "lastName":  "Johnson",
+        "team":  "Southern Miss",
+        "weight":  230,
+        "height":  76,
+        "jersey":  21,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921512",
+        "firstName":  "Jonathan",
+        "lastName":  "Pennix",
+        "team":  "Southern Miss",
+        "weight":  180,
+        "height":  72,
+        "jersey":  11,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Concord",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "112642"
+                       ]
+    },
+    {
+        "id":  "4941004",
+        "firstName":  "Jaden",
+        "lastName":  "McKinney",
+        "team":  "Southern Miss",
+        "weight":  300,
+        "height":  75,
+        "jersey":  98,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Collierville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.042036,
+        "homeLongitude":  -89.6645266,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4949488",
+        "firstName":  "Jacobe",
+        "lastName":  "Robinson",
+        "team":  "Southern Miss",
+        "weight":  220,
+        "height":  75,
+        "jersey":  15,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Henderson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1532157,
+        "homeLongitude":  -94.7993802,
+        "homeCountyFIPS":  "48401",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5044425",
+        "firstName":  "Luke",
+        "lastName":  "Rogers",
+        "team":  "Southern Miss",
+        "weight":  290,
+        "height":  75,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Brandon",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2731475,
+        "homeLongitude":  -89.9868058,
+        "homeCountyFIPS":  "28121",
+        "recruitIds":  [
+                           "113130"
+                       ]
+    },
+    {
+        "id":  "5079628",
+        "firstName":  "John",
+        "lastName":  "White",
+        "team":  "Southern Miss",
+        "weight":  210,
+        "height":  72,
+        "jersey":  12,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "West",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110332"
+                       ]
+    },
+    {
+        "id":  "5082510",
+        "firstName":  "Brodarius",
+        "lastName":  "Lewis",
+        "team":  "Southern Miss",
+        "weight":  295,
+        "height":  74,
+        "jersey":  36,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Prattville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4640245,
+        "homeLongitude":  -86.4596966,
+        "homeCountyFIPS":  "01001",
+        "recruitIds":  [
+                           "183506"
+                       ]
+    },
+    {
+        "id":  "5084229",
+        "firstName":  "Hayes",
+        "lastName":  "Creel",
+        "team":  "Southern Miss",
+        "weight":  320,
+        "height":  79,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Mount Hermon",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092469",
+        "firstName":  "Kyle",
+        "lastName":  "McCormick",
+        "team":  "Southern Miss",
+        "weight":  200,
+        "height":  73,
+        "jersey":  17,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Lincoln",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8915741,
+        "homeLongitude":  -121.29318,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093009",
+        "firstName":  "Carl",
+        "lastName":  "Chester",
+        "team":  "Southern Miss",
+        "weight":  200,
+        "height":  75,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Manor",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3407629,
+        "homeLongitude":  -97.5569456,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093198",
+        "firstName":  "Garrick",
+        "lastName":  "Ponder",
+        "team":  "Southern Miss",
+        "weight":  250,
+        "height":  74,
+        "jersey":  30,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096170",
+        "firstName":  "Tyrese",
+        "lastName":  "Weeks",
+        "team":  "Southern Miss",
+        "weight":  252,
+        "height":  70,
+        "jersey":  43,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Queens",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7498243,
+        "homeLongitude":  -73.7976337,
+        "homeCountyFIPS":  "36081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5099860",
+        "firstName":  "Zavian",
+        "lastName":  "Hales",
+        "team":  "Southern Miss",
+        "weight":  195,
+        "height":  74,
+        "jersey":  80,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Brandon",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2731475,
+        "homeLongitude":  -89.9868058,
+        "homeCountyFIPS":  "28121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5116783",
+        "firstName":  "Chris",
+        "lastName":  "Hayes",
+        "team":  "Southern Miss",
+        "weight":  260,
+        "height":  75,
+        "jersey":  59,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Starkville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4503998,
+        "homeLongitude":  -88.8183872,
+        "homeCountyFIPS":  "28105",
+        "recruitIds":  [
+                           "113388"
+                       ]
+    },
+    {
+        "id":  "5125587",
+        "firstName":  "Cameron",
+        "lastName":  "Mackey",
+        "team":  "Southern Miss",
+        "weight":  290,
+        "height":  75,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Clarksdale",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2006479,
+        "homeLongitude":  -90.5702071,
+        "homeCountyFIPS":  "28027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141518",
+        "firstName":  "Amir",
+        "lastName":  "Leonard-Jean Charles",
+        "team":  "Southern Miss",
+        "weight":  305,
+        "height":  77,
+        "jersey":  54,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Brooklyn",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6501038,
+        "homeLongitude":  -73.9495823,
+        "homeCountyFIPS":  "36047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146687",
+        "firstName":  "Trey",
+        "lastName":  "Horne",
+        "team":  "Southern Miss",
+        "weight":  190,
+        "height":  74,
+        "jersey":  23,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "109477"
+                       ]
+    },
+    {
+        "id":  "5146968",
+        "firstName":  "Elijah",
+        "lastName":  "Kinsler",
+        "team":  "Southern Miss",
+        "weight":  265,
+        "height":  74,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Oradell",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9543943,
+        "homeLongitude":  -74.0308504,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+                           "110047"
+                       ]
+    },
+    {
+        "id":  "5147199",
+        "firstName":  "Guylijah",
+        "lastName":  "Theodule",
+        "team":  "Southern Miss",
+        "weight":  175,
+        "height":  74,
+        "jersey":  12,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148415",
+        "firstName":  "Larry",
+        "lastName":  "Edwards",
+        "team":  "Southern Miss",
+        "weight":  285,
+        "height":  76,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Belzoni",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1842912,
+        "homeLongitude":  -90.4892563,
+        "homeCountyFIPS":  "28053",
+        "recruitIds":  [
+                           "110562"
+                       ]
+    },
+    {
+        "id":  "5150929",
+        "firstName":  "Quinzavious",
+        "lastName":  "Warren",
+        "team":  "Southern Miss",
+        "weight":  330,
+        "height":  74,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Canton",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6126381,
+        "homeLongitude":  -90.0367512,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151292",
+        "firstName":  "Chase",
+        "lastName":  "Malamala",
+        "team":  "Southern Miss",
+        "weight":  300,
+        "height":  78,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Palm Beach Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8418256,
+        "homeLongitude":  -80.13590694666684,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "110440"
+                       ]
+    },
+    {
+        "id":  "5152209",
+        "firstName":  "Jeffery",
+        "lastName":  "Pittman",
+        "team":  "Southern Miss",
+        "weight":  215,
+        "height":  73,
+        "jersey":  0,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Taylorsville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.8296038,
+        "homeLongitude":  -89.4281208,
+        "homeCountyFIPS":  "28129",
+        "recruitIds":  [
+                           "183271"
+                       ]
+    },
+    {
+        "id":  "5152215",
+        "firstName":  "Luke",
+        "lastName":  "Beard",
+        "team":  "Southern Miss",
+        "weight":  220,
+        "height":  73,
+        "jersey":  46,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Ackerman",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3101243,
+        "homeLongitude":  -89.1728434,
+        "homeCountyFIPS":  "28019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152786",
+        "firstName":  "Michael",
+        "lastName":  "Montgomery",
+        "team":  "Southern Miss",
+        "weight":  250,
+        "height":  76,
+        "jersey":  17,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+                           "113074"
+                       ]
+    },
+    {
+        "id":  "5152925",
+        "firstName":  "David",
+        "lastName":  "Griffin",
+        "team":  "Southern Miss",
+        "weight":  285,
+        "height":  73,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152927",
+        "firstName":  "Jeramie",
+        "lastName":  "Posey",
+        "team":  "Southern Miss",
+        "weight":  270,
+        "height":  75,
+        "jersey":  57,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Oak Grove",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154455",
+        "firstName":  "Chris",
+        "lastName":  "Stokes",
+        "team":  "Southern Miss",
+        "weight":  300,
+        "height":  75,
+        "jersey":  88,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Dallas",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9237141,
+        "homeLongitude":  -84.8407732,
+        "homeCountyFIPS":  "13223",
+        "recruitIds":  [
+                           "110439"
+                       ]
+    },
+    {
+        "id":  "5156111",
+        "firstName":  "MaLik",
+        "lastName":  "Caswell",
+        "team":  "Southern Miss",
+        "weight":  180,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Midway",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.805769,
+        "homeLongitude":  -81.4306642,
+        "homeCountyFIPS":  "13179",
+        "recruitIds":  [
+                           "110727"
+                       ]
+    },
+    {
+        "id":  "5156253",
+        "firstName":  "Anthony",
+        "lastName":  "Richard Jr.",
+        "team":  "Southern Miss",
+        "weight":  195,
+        "height":  74,
+        "jersey":  23,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156930",
+        "firstName":  "Mason",
+        "lastName":  "Clinton",
+        "team":  "Southern Miss",
+        "weight":  300,
+        "height":  77,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156944",
+        "firstName":  "Aloali\u0027i",
+        "lastName":  "Maui",
+        "team":  "Southern Miss",
+        "weight":  310,
+        "height":  73,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Pago Pago",
+        "homeState":  "",
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159920",
+        "firstName":  "Reed",
+        "lastName":  "Harradine",
+        "team":  "Southern Miss",
+        "weight":  230,
+        "height":  75,
+        "jersey":  96,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160591",
+        "firstName":  "Najae",
+        "lastName":  "Hallenbeck",
+        "team":  "Southern Miss",
+        "weight":  350,
+        "height":  77,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Lakewood",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0978929,
+        "homeLongitude":  -74.2176435,
+        "homeCountyFIPS":  "34029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163074",
+        "firstName":  "Mathis",
+        "lastName":  "Haygood",
+        "team":  "Southern Miss",
+        "weight":  228,
+        "height":  75,
+        "jersey":  13,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4487257,
+        "homeLongitude":  -84.4549262,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163078",
+        "firstName":  "Ian",
+        "lastName":  "Foster",
+        "team":  "Southern Miss",
+        "weight":  195,
+        "height":  70,
+        "jersey":  3,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Brundidge",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7201615,
+        "homeLongitude":  -85.8160567,
+        "homeCountyFIPS":  "01109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5178086",
+        "firstName":  "Denzel",
+        "lastName":  "Gardner",
+        "team":  "Southern Miss",
+        "weight":  215,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Waldorf",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6263882,
+        "homeLongitude":  -76.9106581,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+                           "108055"
+                       ]
+    },
+    {
+        "id":  "5193354",
+        "firstName":  "Corey",
+        "lastName":  "Myrick",
+        "team":  "Southern Miss",
+        "weight":  200,
+        "height":  75,
+        "jersey":  22,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "110137"
+                       ]
+    },
+    {
+        "id":  "5209942",
+        "firstName":  "Zach",
+        "lastName":  "Ruffin",
+        "team":  "Southern Miss",
+        "weight":  198,
+        "height":  75,
+        "jersey":  25,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7703841,
+        "homeLongitude":  -89.1153488,
+        "homeCountyFIPS":  "28099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212939",
+        "firstName":  "Malakai",
+        "lastName":  "Murphy",
+        "team":  "Southern Miss",
+        "weight":  195,
+        "height":  72,
+        "jersey":  19,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Starke",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9443488,
+        "homeLongitude":  -82.1101137,
+        "homeCountyFIPS":  "12007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216843",
+        "firstName":  "Connor",
+        "lastName":  "Gooding",
+        "team":  "Southern Miss",
+        "weight":  225,
+        "height":  76,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Gilbert",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.488909,
+        "homeLongitude":  -92.4652,
+        "homeCountyFIPS":  "27137",
+        "recruitIds":  [
+                           "108371"
+                       ]
+    },
+    {
+        "id":  "5218179",
+        "firstName":  "Malachi",
+        "lastName":  "Henderson",
+        "team":  "Southern Miss",
+        "weight":  210,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+                           "108305"
+                       ]
+    },
+    {
+        "id":  "5220058",
+        "firstName":  "Blake",
+        "lastName":  "Bustard",
+        "team":  "Southern Miss",
+        "weight":  300,
+        "height":  79,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Muskegon",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.2341813,
+        "homeLongitude":  -86.2483921,
+        "homeCountyFIPS":  "26121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220332",
+        "firstName":  "Carlos",
+        "lastName":  "Slayden",
+        "team":  "Southern Miss",
+        "weight":  300,
+        "height":  75,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Corpus Christi",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7477253,
+        "homeLongitude":  -97.4014129,
+        "homeCountyFIPS":  "48355",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220369",
+        "firstName":  "Jameer",
+        "lastName":  "Lewis",
+        "team":  "Southern Miss",
+        "weight":  230,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Mccomb",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2437872,
+        "homeLongitude":  -90.4531536,
+        "homeCountyFIPS":  "28113",
+        "recruitIds":  [
+                           "183157"
+                       ]
+    },
+    {
+        "id":  "5220372",
+        "firstName":  "Zion",
+        "lastName":  "Edwards",
+        "team":  "Southern Miss",
+        "weight":  220,
+        "height":  70,
+        "jersey":  38,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Petal",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3465627,
+        "homeLongitude":  -89.2600605,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220377",
+        "firstName":  "Joseph",
+        "lastName":  "Harper",
+        "team":  "Southern Miss",
+        "weight":  235,
+        "height":  73,
+        "jersey":  53,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Baldwyn",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.509544,
+        "homeLongitude":  -88.6353313,
+        "homeCountyFIPS":  "28117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220378",
+        "firstName":  "Greg",
+        "lastName":  "Nunnery",
+        "team":  "Southern Miss",
+        "weight":  320,
+        "height":  76,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Mccomb",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2437872,
+        "homeLongitude":  -90.4531536,
+        "homeCountyFIPS":  "28113",
+        "recruitIds":  [
+                           "183091"
+                       ]
+    },
+    {
+        "id":  "5221011",
+        "firstName":  "RJ",
+        "lastName":  "Whitehead",
+        "team":  "Southern Miss",
+        "weight":  320,
+        "height":  77,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lambert",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2017783,
+        "homeLongitude":  -90.2834261,
+        "homeCountyFIPS":  "28119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221335",
+        "firstName":  "Cace",
+        "lastName":  "Reed",
+        "team":  "Southern Miss",
+        "weight":  150,
+        "height":  67,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hammond",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5043583,
+        "homeLongitude":  -90.4611995,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222671",
+        "firstName":  "Jaylin",
+        "lastName":  "Carter",
+        "team":  "Southern Miss",
+        "weight":  190,
+        "height":  70,
+        "jersey":  24,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "108296"
+                       ]
+    },
+    {
+        "id":  "5225526",
+        "firstName":  "Camden",
+        "lastName":  "Myers",
+        "team":  "Southern Miss",
+        "weight":  305,
+        "height":  75,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226891",
+        "firstName":  "Jackson",
+        "lastName":  "Klein",
+        "team":  "Southern Miss",
+        "weight":  290,
+        "height":  73,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Boca Raton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.3586885,
+        "homeLongitude":  -80.0830984,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228122",
+        "firstName":  "Chris",
+        "lastName":  "Jones",
+        "team":  "Southern Miss",
+        "weight":  230,
+        "height":  72,
+        "jersey":  35,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Byram",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1793163,
+        "homeLongitude":  -90.2453671,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+                           "113389"
+                       ]
+    },
+    {
+        "id":  "5228124",
+        "firstName":  "Hayden",
+        "lastName":  "Breal",
+        "team":  "Southern Miss",
+        "weight":  320,
+        "height":  72,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228129",
+        "firstName":  "Caston",
+        "lastName":  "Brown",
+        "team":  "Southern Miss",
+        "weight":  225,
+        "height":  73,
+        "jersey":  87,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Oak Grove",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236393",
+        "firstName":  "Shane",
+        "lastName":  "King",
+        "team":  "Southern Miss",
+        "weight":  230,
+        "height":  77,
+        "jersey":  19,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Gainesville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2978794,
+        "homeLongitude":  -83.8240663,
+        "homeCountyFIPS":  "13139",
+        "recruitIds":  [
+                           "108063"
+                       ]
+    },
+    {
+        "id":  "5254183",
+        "firstName":  "Creighton",
+        "lastName":  "Wilbanks",
+        "team":  "Southern Miss",
+        "weight":  185,
+        "height":  70,
+        "jersey":  40,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Mandeville",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3582305,
+        "homeLongitude":  -90.0657477,
+        "homeCountyFIPS":  "22103",
+        "recruitIds":  [
+                           "108613"
+                       ]
+    },
+    {
+        "id":  "5257199",
+        "firstName":  "Jahmir",
+        "lastName":  "Davis",
+        "team":  "Southern Miss",
+        "weight":  295,
+        "height":  76,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258477",
+        "firstName":  "Fred",
+        "lastName":  "Nicholson",
+        "team":  "Southern Miss",
+        "weight":  215,
+        "height":  70,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Gautier",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.385755,
+        "homeLongitude":  -88.6116855,
+        "homeCountyFIPS":  "28059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5264658",
+        "firstName":  "Jermane",
+        "lastName":  "Hayes",
+        "team":  "Southern Miss",
+        "weight":  165,
+        "height":  72,
+        "jersey":  22,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Orange City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.9488761,
+        "homeLongitude":  -81.2986741,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+                           "107604"
+                       ]
+    },
+    {
+        "id":  "5295900",
+        "firstName":  "Dylan",
+        "lastName":  "King",
+        "team":  "Southern Miss",
+        "weight":  190,
+        "height":  74,
+        "jersey":  6,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "182994"
+                       ]
+    },
+    {
+        "id":  "5295901",
+        "firstName":  "Khalil",
+        "lastName":  "Foster",
+        "team":  "Southern Miss",
+        "weight":  180,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Brundidge",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7201615,
+        "homeLongitude":  -85.8160567,
+        "homeCountyFIPS":  "01109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295902",
+        "firstName":  "Josiah",
+        "lastName":  "Basten",
+        "team":  "Southern Miss",
+        "weight":  180,
+        "height":  69,
+        "jersey":  25,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Bonduel",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295903",
+        "firstName":  "Shaddai",
+        "lastName":  "Carter",
+        "team":  "Southern Miss",
+        "weight":  165,
+        "height":  69,
+        "jersey":  26,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295904",
+        "firstName":  "Logan",
+        "lastName":  "Gregory",
+        "team":  "Southern Miss",
+        "weight":  185,
+        "height":  71,
+        "jersey":  26,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Clearwater",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9658533,
+        "homeLongitude":  -82.8001026,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295906",
+        "firstName":  "Andrew",
+        "lastName":  "Tate",
+        "team":  "Southern Miss",
+        "weight":  205,
+        "height":  70,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Madden",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295907",
+        "firstName":  "Peyton",
+        "lastName":  "Anderson",
+        "team":  "Southern Miss",
+        "weight":  215,
+        "height":  75,
+        "jersey":  32,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Columbia",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2518439,
+        "homeLongitude":  -89.83758,
+        "homeCountyFIPS":  "28091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295908",
+        "firstName":  "Jack",
+        "lastName":  "Murley",
+        "team":  "Southern Miss",
+        "weight":  215,
+        "height":  74,
+        "jersey":  34,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Cranbourne North",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295909",
+        "firstName":  "Colin",
+        "lastName":  "Kapilovic",
+        "team":  "Southern Miss",
+        "weight":  210,
+        "height":  71,
+        "jersey":  48,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295910",
+        "firstName":  "Liam",
+        "lastName":  "Cassidy",
+        "team":  "Southern Miss",
+        "weight":  325,
+        "height":  76,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295912",
+        "firstName":  "Dillon",
+        "lastName":  "Rowley",
+        "team":  "Southern Miss",
+        "weight":  175,
+        "height":  70,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Columbia",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2518439,
+        "homeLongitude":  -89.83758,
+        "homeCountyFIPS":  "28091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295913",
+        "firstName":  "Elijah",
+        "lastName":  "Zamora",
+        "team":  "Southern Miss",
+        "weight":  175,
+        "height":  70,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bedford",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.844017,
+        "homeLongitude":  -97.1430671,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295914",
+        "firstName":  "Mike",
+        "lastName":  "Duran",
+        "team":  "Southern Miss",
+        "weight":  175,
+        "height":  72,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296029",
+        "firstName":  "Robert",
+        "lastName":  "Henderson",
+        "team":  "Southern Miss",
+        "weight":  185,
+        "height":  69,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Griffin",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2467807,
+        "homeLongitude":  -84.2640904,
+        "homeCountyFIPS":  "13255",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306214",
+        "firstName":  "Guylijah",
+        "lastName":  "Theodale",
+        "team":  "Southern Miss",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "ATH",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

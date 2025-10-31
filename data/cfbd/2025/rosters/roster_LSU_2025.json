@@ -1,0 +1,2242 @@
+﻿[
+    {
+        "id":  "4429124",
+        "firstName":  "Jacobian",
+        "lastName":  "Guillory II",
+        "team":  "LSU",
+        "weight":  318,
+        "height":  74,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Alexandria",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.311248,
+        "homeLongitude":  -92.4449087,
+        "homeCountyFIPS":  "27041",
+        "recruitIds":  [
+                           "118503"
+                       ]
+    },
+    {
+        "id":  "4431334",
+        "firstName":  "Chris",
+        "lastName":  "Hilton Jr.",
+        "team":  "LSU",
+        "weight":  190,
+        "height":  72,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Zachary",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6485191,
+        "homeLongitude":  -91.1564961,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "115820"
+                       ]
+    },
+    {
+        "id":  "4567747",
+        "firstName":  "Garrett",
+        "lastName":  "Nussmeier",
+        "team":  "LSU",
+        "weight":  205,
+        "height":  73,
+        "jersey":  18,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Lake Charles",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2265949,
+        "homeLongitude":  -93.2173759,
+        "homeCountyFIPS":  "22019",
+        "recruitIds":  [
+                           "115825"
+                       ]
+    },
+    {
+        "id":  "4587724",
+        "firstName":  "West",
+        "lastName":  "Weeks",
+        "team":  "LSU",
+        "weight":  235,
+        "height":  74,
+        "jersey":  33,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Watkinsville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8628959,
+        "homeLongitude":  -83.4087709,
+        "homeCountyFIPS":  "13219",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4596679",
+        "firstName":  "Patrick",
+        "lastName":  "Payton",
+        "team":  "LSU",
+        "weight":  255,
+        "height":  78,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "116070"
+                       ]
+    },
+    {
+        "id":  "4599738",
+        "firstName":  "Jimari",
+        "lastName":  "Butler",
+        "team":  "LSU",
+        "weight":  265,
+        "height":  77,
+        "jersey":  12,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4603193",
+        "firstName":  "Jardin",
+        "lastName":  "Gilbert",
+        "team":  "LSU",
+        "weight":  193,
+        "height":  73,
+        "jersey":  2,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "White Castle",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1699194,
+        "homeLongitude":  -91.1470487,
+        "homeCountyFIPS":  "22047",
+        "recruitIds":  [
+                           "115999"
+                       ]
+    },
+    {
+        "id":  "4682692",
+        "firstName":  "Josh",
+        "lastName":  "Thompson",
+        "team":  "LSU",
+        "weight":  315,
+        "height":  77,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fenton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7978061,
+        "homeLongitude":  -83.7049498,
+        "homeCountyFIPS":  "29189",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684524",
+        "firstName":  "Bernard",
+        "lastName":  "Gooden",
+        "team":  "LSU",
+        "weight":  268,
+        "height":  73,
+        "jersey":  88,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685502",
+        "firstName":  "Harold",
+        "lastName":  "Perkins Jr.",
+        "team":  "LSU",
+        "weight":  222,
+        "height":  73,
+        "jersey":  7,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "113551"
+                       ]
+    },
+    {
+        "id":  "4685568",
+        "firstName":  "Shone",
+        "lastName":  "Washington",
+        "team":  "LSU",
+        "weight":  295,
+        "height":  76,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "183053"
+                       ]
+    },
+    {
+        "id":  "4691138",
+        "firstName":  "Aaron",
+        "lastName":  "Anderson",
+        "team":  "LSU",
+        "weight":  188,
+        "height":  68,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "113578"
+                       ]
+    },
+    {
+        "id":  "4698597",
+        "firstName":  "Barion",
+        "lastName":  "Brown",
+        "team":  "LSU",
+        "weight":  185,
+        "height":  71,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4699866",
+        "firstName":  "Nic",
+        "lastName":  "Anderson",
+        "team":  "LSU",
+        "weight":  208,
+        "height":  76,
+        "jersey":  4,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "113786"
+                       ]
+    },
+    {
+        "id":  "4713312",
+        "firstName":  "Princeton",
+        "lastName":  "Malbrue",
+        "team":  "LSU",
+        "weight":  216,
+        "height":  73,
+        "jersey":  52,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Carencro",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.317144,
+        "homeLongitude":  -92.0490096,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4714298",
+        "firstName":  "Bo",
+        "lastName":  "Bordelon",
+        "team":  "LSU",
+        "weight":  305,
+        "height":  78,
+        "jersey":  67,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Raceland",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7274331,
+        "homeLongitude":  -90.598976,
+        "homeCountyFIPS":  "21089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4735845",
+        "firstName":  "Braelin",
+        "lastName":  "Moore",
+        "team":  "LSU",
+        "weight":  300,
+        "height":  74,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bethlehem",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6178915,
+        "homeLongitude":  -75.3786521,
+        "homeCountyFIPS":  "42095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4794108",
+        "firstName":  "Austin",
+        "lastName":  "Ausberry",
+        "team":  "LSU",
+        "weight":  195,
+        "height":  72,
+        "jersey":  27,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "113729"
+                       ]
+    },
+    {
+        "id":  "4837252",
+        "firstName":  "Jack",
+        "lastName":  "Pyburn",
+        "team":  "LSU",
+        "weight":  264,
+        "height":  76,
+        "jersey":  44,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "113979"
+                       ]
+    },
+    {
+        "id":  "4869748",
+        "firstName":  "Zavion",
+        "lastName":  "Thomas",
+        "team":  "LSU",
+        "weight":  192,
+        "height":  70,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Woodmere",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "116504"
+                       ]
+    },
+    {
+        "id":  "4870586",
+        "firstName":  "Tyree",
+        "lastName":  "Adams",
+        "team":  "LSU",
+        "weight":  310,
+        "height":  79,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Marrero",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8993723,
+        "homeLongitude":  -90.1003506,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+                           "111432"
+                       ]
+    },
+    {
+        "id":  "4870756",
+        "firstName":  "Ja\u0027Keem",
+        "lastName":  "Jackson",
+        "team":  "LSU",
+        "weight":  190,
+        "height":  72,
+        "jersey":  8,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Kissimmee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2918995,
+        "homeLongitude":  -81.4075838,
+        "homeCountyFIPS":  "12097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870839",
+        "firstName":  "Kaleb",
+        "lastName":  "Jackson",
+        "team":  "LSU",
+        "weight":  234,
+        "height":  72,
+        "jersey":  28,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870908",
+        "firstName":  "Sydir",
+        "lastName":  "Mitchell",
+        "team":  "LSU",
+        "weight":  355,
+        "height":  78,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Paterson",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9167654,
+        "homeLongitude":  -74.171811,
+        "homeCountyFIPS":  "34031",
+        "recruitIds":  [
+                           "111453"
+                       ]
+    },
+    {
+        "id":  "4871034",
+        "firstName":  "Whit",
+        "lastName":  "Weeks",
+        "team":  "LSU",
+        "weight":  225,
+        "height":  74,
+        "jersey":  40,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Watkinsville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8628959,
+        "homeLongitude":  -83.4087709,
+        "homeCountyFIPS":  "13219",
+        "recruitIds":  [
+                           "111409"
+                       ]
+    },
+    {
+        "id":  "4871077",
+        "firstName":  "Javien",
+        "lastName":  "Toviano",
+        "team":  "LSU",
+        "weight":  197,
+        "height":  73,
+        "jersey":  25,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "111305"
+                       ]
+    },
+    {
+        "id":  "4873173",
+        "firstName":  "Jonathan",
+        "lastName":  "Ferguson",
+        "team":  "LSU",
+        "weight":  230,
+        "height":  74,
+        "jersey":  49,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880124",
+        "firstName":  "Mansoor",
+        "lastName":  "Delane",
+        "team":  "LSU",
+        "weight":  190,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Silver Spring",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9959461,
+        "homeLongitude":  -77.0276231,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "114193"
+                       ]
+    },
+    {
+        "id":  "4880502",
+        "firstName":  "Gabe",
+        "lastName":  "Leonards",
+        "team":  "LSU",
+        "weight":  228,
+        "height":  74,
+        "jersey":  49,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Crowley",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2140928,
+        "homeLongitude":  -92.3745761,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890373",
+        "firstName":  "Bauer",
+        "lastName":  "Sharp",
+        "team":  "LSU",
+        "weight":  246,
+        "height":  77,
+        "jersey":  10,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Dothan",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2237434,
+        "homeLongitude":  -85.3933906,
+        "homeCountyFIPS":  "01069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4893639",
+        "firstName":  "Damian",
+        "lastName":  "Ramos",
+        "team":  "LSU",
+        "weight":  190,
+        "height":  74,
+        "jersey":  34,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4900640",
+        "firstName":  "Kyle",
+        "lastName":  "Parker",
+        "team":  "LSU",
+        "weight":  195,
+        "height":  71,
+        "jersey":  12,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Allen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1031744,
+        "homeLongitude":  -96.6705503,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "111576"
+                       ]
+    },
+    {
+        "id":  "4905664",
+        "firstName":  "A.J.",
+        "lastName":  "Haulcy",
+        "team":  "LSU",
+        "weight":  222,
+        "height":  72,
+        "jersey":  13,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "115414"
+                       ]
+    },
+    {
+        "id":  "4923054",
+        "firstName":  "DJ",
+        "lastName":  "Chester",
+        "team":  "LSU",
+        "weight":  315,
+        "height":  78,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Conyers",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6676103,
+        "homeLongitude":  -84.0176904,
+        "homeCountyFIPS":  "13247",
+        "recruitIds":  [
+                           "111385"
+                       ]
+    },
+    {
+        "id":  "4941017",
+        "firstName":  "Paul",
+        "lastName":  "Mubenga",
+        "team":  "LSU",
+        "weight":  317,
+        "height":  77,
+        "jersey":  65,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078914",
+        "firstName":  "Tamarcus",
+        "lastName":  "Cooley",
+        "team":  "LSU",
+        "weight":  198,
+        "height":  72,
+        "jersey":  0,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Knightdale",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7878975,
+        "homeLongitude":  -78.4822938,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078918",
+        "firstName":  "Ashton",
+        "lastName":  "Stamps",
+        "team":  "LSU",
+        "weight":  190,
+        "height":  72,
+        "jersey":  1,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Harvey",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9035387,
+        "homeLongitude":  -90.0772944,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079379",
+        "firstName":  "Caden",
+        "lastName":  "Durham",
+        "team":  "LSU",
+        "weight":  205,
+        "height":  69,
+        "jersey":  29,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Oklahoma City",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4729886,
+        "homeLongitude":  -97.5170536,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+                           "108786"
+                       ]
+    },
+    {
+        "id":  "5079384",
+        "firstName":  "Kolaj",
+        "lastName":  "Cobbins",
+        "team":  "LSU",
+        "weight":  238,
+        "height":  75,
+        "jersey":  48,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Saint Rose",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6820405,
+        "homeLongitude":  -89.55343803342507,
+        "homeCountyFIPS":  "17027",
+        "recruitIds":  [
+                           "109024"
+                       ]
+    },
+    {
+        "id":  "5079420",
+        "firstName":  "Trey\u0027Dez",
+        "lastName":  "Green",
+        "team":  "LSU",
+        "weight":  240,
+        "height":  79,
+        "jersey":  14,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Jackson",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8374,
+        "homeLongitude":  -91.2176,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+                           "108738"
+                       ]
+    },
+    {
+        "id":  "5079431",
+        "firstName":  "Wallace",
+        "lastName":  "Foster IV",
+        "team":  "LSU",
+        "weight":  175,
+        "height":  70,
+        "jersey":  29,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "109472"
+                       ]
+    },
+    {
+        "id":  "5079537",
+        "firstName":  "Ju\u0027Juan",
+        "lastName":  "Johnson",
+        "team":  "LSU",
+        "weight":  210,
+        "height":  72,
+        "jersey":  8,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+                           "109054"
+                       ]
+    },
+    {
+        "id":  "5079550",
+        "firstName":  "Davhon",
+        "lastName":  "Keys",
+        "team":  "LSU",
+        "weight":  230,
+        "height":  72,
+        "jersey":  42,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Aledo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.69900905,
+        "homeLongitude":  -97.60396629774493,
+        "homeCountyFIPS":  "48367",
+        "recruitIds":  [
+                           "109100"
+                       ]
+    },
+    {
+        "id":  "5079620",
+        "firstName":  "Michael",
+        "lastName":  "Van Buren Jr.",
+        "team":  "LSU",
+        "weight":  190,
+        "height":  72,
+        "jersey":  11,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Bowie",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9429659,
+        "homeLongitude":  -76.731234,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "108937"
+                       ]
+    },
+    {
+        "id":  "5079693",
+        "firstName":  "Tylen",
+        "lastName":  "Singleton",
+        "team":  "LSU",
+        "weight":  226,
+        "height":  73,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Many",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5687848,
+        "homeLongitude":  -93.4840645,
+        "homeCountyFIPS":  "22085",
+        "recruitIds":  [
+                           "108849"
+                       ]
+    },
+    {
+        "id":  "5079747",
+        "firstName":  "Ory",
+        "lastName":  "Williams",
+        "team":  "LSU",
+        "weight":  335,
+        "height":  80,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "San Marcos",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8826436,
+        "homeLongitude":  -97.9405828,
+        "homeCountyFIPS":  "48209",
+        "recruitIds":  [
+                           "109129"
+                       ]
+    },
+    {
+        "id":  "5079759",
+        "firstName":  "Jelani",
+        "lastName":  "Watkins",
+        "team":  "LSU",
+        "weight":  162,
+        "height":  70,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Laplace",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0665907,
+        "homeLongitude":  -90.4800848,
+        "homeCountyFIPS":  "22095",
+        "recruitIds":  [
+                           "108865"
+                       ]
+    },
+    {
+        "id":  "5081134",
+        "firstName":  "Malachi",
+        "lastName":  "Lane",
+        "team":  "LSU",
+        "weight":  225,
+        "height":  72,
+        "jersey":  30,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Spring Branch",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.885073249999998,
+        "homeLongitude":  -98.4196833729311,
+        "homeCountyFIPS":  "48091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081137",
+        "firstName":  "GiVanni",
+        "lastName":  "Peterson",
+        "team":  "LSU",
+        "weight":  260,
+        "height":  77,
+        "jersey":  45,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Highlands Ranch",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5538771,
+        "homeLongitude":  -104.9694264,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081138",
+        "firstName":  "Noah",
+        "lastName":  "Nash",
+        "team":  "LSU",
+        "weight":  180,
+        "height":  71,
+        "jersey":  87,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086240",
+        "firstName":  "Donovan",
+        "lastName":  "Green",
+        "team":  "LSU",
+        "weight":  250,
+        "height":  76,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Dickinson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4607876,
+        "homeLongitude":  -95.0513173,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+                           "113648"
+                       ]
+    },
+    {
+        "id":  "5092221",
+        "firstName":  "Badger",
+        "lastName":  "Hargett",
+        "team":  "LSU",
+        "weight":  185,
+        "height":  69,
+        "jersey":  46,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095991",
+        "firstName":  "Cowinn",
+        "lastName":  "Helaire",
+        "team":  "LSU",
+        "weight":  165,
+        "height":  69,
+        "jersey":  26,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110446",
+        "firstName":  "Weston",
+        "lastName":  "Davis",
+        "team":  "LSU",
+        "weight":  317,
+        "height":  79,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Beaumont",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0860459,
+        "homeLongitude":  -94.1018461,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+                           "108809"
+                       ]
+    },
+    {
+        "id":  "5110449",
+        "firstName":  "Ethan",
+        "lastName":  "Calloway",
+        "team":  "LSU",
+        "weight":  305,
+        "height":  79,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Mooresville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5848596,
+        "homeLongitude":  -80.8100724,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+                           "109002"
+                       ]
+    },
+    {
+        "id":  "5111768",
+        "firstName":  "Colin",
+        "lastName":  "Hurley",
+        "team":  "LSU",
+        "weight":  218,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "109057"
+                       ]
+    },
+    {
+        "id":  "5113089",
+        "firstName":  "Khayree",
+        "lastName":  "Lee Jr.",
+        "team":  "LSU",
+        "weight":  305,
+        "height":  78,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Harvey",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9035387,
+        "homeLongitude":  -90.0772944,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "109315"
+                       ]
+    },
+    {
+        "id":  "5113179",
+        "firstName":  "Dylan",
+        "lastName":  "Carpenter",
+        "team":  "LSU",
+        "weight":  255,
+        "height":  76,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Saint Amant",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2246409,
+        "homeLongitude":  -90.868986,
+        "homeCountyFIPS":  "22005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122231",
+        "firstName":  "Harlem",
+        "lastName":  "Berry",
+        "team":  "LSU",
+        "weight":  190,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "106206"
+                       ]
+    },
+    {
+        "id":  "5124002",
+        "firstName":  "Joel",
+        "lastName":  "Rogers",
+        "team":  "LSU",
+        "weight":  198,
+        "height":  72,
+        "jersey":  22,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Saint Francisville",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7881,
+        "homeLongitude":  -91.3768,
+        "homeCountyFIPS":  "29045",
+        "recruitIds":  [
+                           "108958"
+                       ]
+    },
+    {
+        "id":  "5125302",
+        "firstName":  "Ahmad",
+        "lastName":  "Breaux",
+        "team":  "LSU",
+        "weight":  278,
+        "height":  75,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Ruston",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5232053,
+        "homeLongitude":  -92.637927,
+        "homeCountyFIPS":  "22061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5127935",
+        "firstName":  "Dominick",
+        "lastName":  "McKinley",
+        "team":  "LSU",
+        "weight":  308,
+        "height":  78,
+        "jersey":  96,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+                           "108712"
+                       ]
+    },
+    {
+        "id":  "5130412",
+        "firstName":  "CJ",
+        "lastName":  "Jackson",
+        "team":  "LSU",
+        "weight":  250,
+        "height":  76,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "111423"
+                       ]
+    },
+    {
+        "id":  "5139524",
+        "firstName":  "Aeron",
+        "lastName":  "Burrell",
+        "team":  "LSU",
+        "weight":  190,
+        "height":  74,
+        "jersey":  32,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Bossier City",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5369356,
+        "homeLongitude":  -93.6952689,
+        "homeCountyFIPS":  "22015",
+        "recruitIds":  [
+                           "110836"
+                       ]
+    },
+    {
+        "id":  "5141374",
+        "firstName":  "Brett",
+        "lastName":  "Bordelon",
+        "team":  "LSU",
+        "weight":  290,
+        "height":  77,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Raceland",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7274331,
+        "homeLongitude":  -90.598976,
+        "homeCountyFIPS":  "21089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141387",
+        "firstName":  "Brandon",
+        "lastName":  "Brown",
+        "team":  "LSU",
+        "weight":  295,
+        "height":  73,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Melbourne",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0836269,
+        "homeLongitude":  -80.6081089,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "106617"
+                       ]
+    },
+    {
+        "id":  "5141456",
+        "firstName":  "TaRon",
+        "lastName":  "Francis",
+        "team":  "LSU",
+        "weight":  207,
+        "height":  73,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Avondale",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9129834,
+        "homeLongitude":  -90.2036869,
+        "homeCountyFIPS":  "29047",
+        "recruitIds":  [
+                           "106351"
+                       ]
+    },
+    {
+        "id":  "5141532",
+        "firstName":  "CJ",
+        "lastName":  "Jimcoily",
+        "team":  "LSU",
+        "weight":  220,
+        "height":  75,
+        "jersey":  31,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "106578"
+                       ]
+    },
+    {
+        "id":  "5141550",
+        "firstName":  "JD",
+        "lastName":  "LaFleur",
+        "team":  "LSU",
+        "weight":  253,
+        "height":  79,
+        "jersey":  47,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Sulphur",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2365943,
+        "homeLongitude":  -93.3773783,
+        "homeCountyFIPS":  "40099",
+        "recruitIds":  [
+                           "106582"
+                       ]
+    },
+    {
+        "id":  "5141564",
+        "firstName":  "Keylan",
+        "lastName":  "Moses",
+        "team":  "LSU",
+        "weight":  222,
+        "height":  74,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "106595"
+                       ]
+    },
+    {
+        "id":  "5141606",
+        "firstName":  "Emile",
+        "lastName":  "Picarella III",
+        "team":  "LSU",
+        "weight":  212,
+        "height":  74,
+        "jersey":  19,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141632",
+        "firstName":  "DJ",
+        "lastName":  "Pickett",
+        "team":  "LSU",
+        "weight":  195,
+        "height":  77,
+        "jersey":  3,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Zephyrhills",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2336196,
+        "homeLongitude":  -82.1811947,
+        "homeCountyFIPS":  "12101",
+        "recruitIds":  [
+                           "106202"
+                       ]
+    },
+    {
+        "id":  "5141673",
+        "firstName":  "Damien",
+        "lastName":  "Shanklin",
+        "team":  "LSU",
+        "weight":  260,
+        "height":  77,
+        "jersey":  17,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "106395"
+                       ]
+    },
+    {
+        "id":  "5141738",
+        "firstName":  "Solomon",
+        "lastName":  "Thomas",
+        "team":  "LSU",
+        "weight":  325,
+        "height":  76,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "106232"
+                       ]
+    },
+    {
+        "id":  "5141765",
+        "firstName":  "Zion",
+        "lastName":  "Williams",
+        "team":  "LSU",
+        "weight":  360,
+        "height":  76,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Lufkin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3386242,
+        "homeLongitude":  -94.7288558,
+        "homeCountyFIPS":  "48005",
+        "recruitIds":  [
+                           "106551"
+                       ]
+    },
+    {
+        "id":  "5146166",
+        "firstName":  "Michael",
+        "lastName":  "Turner Jr.",
+        "team":  "LSU",
+        "weight":  158,
+        "height":  73,
+        "jersey":  21,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Kenner",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9942265,
+        "homeLongitude":  -90.2417806,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+                           "109088"
+                       ]
+    },
+    {
+        "id":  "5146829",
+        "firstName":  "Coen",
+        "lastName":  "Echols",
+        "team":  "LSU",
+        "weight":  315,
+        "height":  76,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "108954"
+                       ]
+    },
+    {
+        "id":  "5146862",
+        "firstName":  "Gabriel",
+        "lastName":  "Reliford",
+        "team":  "LSU",
+        "weight":  265,
+        "height":  75,
+        "jersey":  19,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+                           "108922"
+                       ]
+    },
+    {
+        "id":  "5147354",
+        "firstName":  "PJ",
+        "lastName":  "Woodland",
+        "team":  "LSU",
+        "weight":  165,
+        "height":  71,
+        "jersey":  11,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+                           "109200"
+                       ]
+    },
+    {
+        "id":  "5147373",
+        "firstName":  "Kylan",
+        "lastName":  "Billiot",
+        "team":  "LSU",
+        "weight":  193,
+        "height":  75,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houma",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5957696,
+        "homeLongitude":  -90.7195348,
+        "homeCountyFIPS":  "22109",
+        "recruitIds":  [
+                           "108837"
+                       ]
+    },
+    {
+        "id":  "5148599",
+        "firstName":  "Carius",
+        "lastName":  "Curne",
+        "team":  "LSU",
+        "weight":  320,
+        "height":  77,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hughes",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "106262"
+                       ]
+    },
+    {
+        "id":  "5149484",
+        "firstName":  "Phillip",
+        "lastName":  "Wright III",
+        "team":  "LSU",
+        "weight":  175,
+        "height":  72,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Shrewsbury",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "106590"
+                       ]
+    },
+    {
+        "id":  "5150407",
+        "firstName":  "Tyson",
+        "lastName":  "Short",
+        "team":  "LSU",
+        "weight":  198,
+        "height":  74,
+        "jersey":  39,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150412",
+        "firstName":  "Jake",
+        "lastName":  "Ibieta",
+        "team":  "LSU",
+        "weight":  238,
+        "height":  74,
+        "jersey":  55,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Metairie",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.001852,
+        "homeLongitude":  -90.1767149159888,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150414",
+        "firstName":  "Braden",
+        "lastName":  "Augustus",
+        "team":  "LSU",
+        "weight":  315,
+        "height":  74,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150834",
+        "firstName":  "Destyn",
+        "lastName":  "Hill",
+        "team":  "LSU",
+        "weight":  197,
+        "height":  73,
+        "jersey":  2,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "114029"
+                       ]
+    },
+    {
+        "id":  "5160219",
+        "firstName":  "Aidan",
+        "lastName":  "Corbello",
+        "team":  "LSU",
+        "weight":  195,
+        "height":  69,
+        "jersey":  36,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160221",
+        "firstName":  "Christian",
+        "lastName":  "Stamps",
+        "team":  "LSU",
+        "weight":  320,
+        "height":  73,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Metairie",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.001852,
+        "homeLongitude":  -90.1767149159888,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164655",
+        "firstName":  "Tyler",
+        "lastName":  "Miller",
+        "team":  "LSU",
+        "weight":  335,
+        "height":  78,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Laurel",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.74096,
+        "homeLongitude":  -89.13382003619111,
+        "homeCountyFIPS":  "28067",
+        "recruitIds":  [
+                           "106382"
+                       ]
+    },
+    {
+        "id":  "5167752",
+        "firstName":  "Walter",
+        "lastName":  "Mathis Jr.",
+        "team":  "LSU",
+        "weight":  285,
+        "height":  74,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "106659"
+                       ]
+    },
+    {
+        "id":  "5194616",
+        "firstName":  "Grant",
+        "lastName":  "Chadwick",
+        "team":  "LSU",
+        "weight":  205,
+        "height":  77,
+        "jersey":  90,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Tullahoma",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3620235,
+        "homeLongitude":  -86.2094342,
+        "homeCountyFIPS":  "47031",
+        "recruitIds":  [
+                           "111238"
+                       ]
+    },
+    {
+        "id":  "5201881",
+        "firstName":  "Charles",
+        "lastName":  "Ross II",
+        "team":  "LSU",
+        "weight":  225,
+        "height":  73,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "106324"
+                       ]
+    },
+    {
+        "id":  "5207618",
+        "firstName":  "Aidan",
+        "lastName":  "Anding",
+        "team":  "LSU",
+        "weight":  170,
+        "height":  71,
+        "jersey":  23,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Grambling",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5276503,
+        "homeLongitude":  -92.7140403,
+        "homeCountyFIPS":  "22061",
+        "recruitIds":  [
+                           "106401"
+                       ]
+    },
+    {
+        "id":  "5207896",
+        "firstName":  "Jacob",
+        "lastName":  "Bradford",
+        "team":  "LSU",
+        "weight":  195,
+        "height":  71,
+        "jersey":  24,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "106494"
+                       ]
+    },
+    {
+        "id":  "5209113",
+        "firstName":  "Jhase",
+        "lastName":  "Thomas",
+        "team":  "LSU",
+        "weight":  180,
+        "height":  73,
+        "jersey":  28,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Destrehan",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.960933,
+        "homeLongitude":  -90.3705407077716,
+        "homeCountyFIPS":  "22089",
+        "recruitIds":  [
+                           "106545"
+                       ]
+    },
+    {
+        "id":  "5209688",
+        "firstName":  "JT",
+        "lastName":  "Lindsey",
+        "team":  "LSU",
+        "weight":  191,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Alexandria",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.311248,
+        "homeLongitude":  -92.4449087,
+        "homeCountyFIPS":  "27041",
+        "recruitIds":  [
+                           "106343"
+                       ]
+    },
+    {
+        "id":  "5214492",
+        "firstName":  "Jaiden",
+        "lastName":  "Braker",
+        "team":  "LSU",
+        "weight":  220,
+        "height":  75,
+        "jersey":  15,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "106327"
+                       ]
+    },
+    {
+        "id":  "5217149",
+        "firstName":  "Zach",
+        "lastName":  "Weeks",
+        "team":  "LSU",
+        "weight":  230,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Oconee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "106528"
+                       ]
+    },
+    {
+        "id":  "5218718",
+        "firstName":  "Joseph",
+        "lastName":  "Ebun",
+        "team":  "LSU",
+        "weight":  201,
+        "height":  71,
+        "jersey":  34,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Johns Creek",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0181557,
+        "homeLongitude":  -84.190196,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218719",
+        "firstName":  "Craig",
+        "lastName":  "Walton Jr.",
+        "team":  "LSU",
+        "weight":  175,
+        "height":  71,
+        "jersey":  37,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218720",
+        "firstName":  "Isaiah",
+        "lastName":  "Stone",
+        "team":  "LSU",
+        "weight":  169,
+        "height":  70,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Smyrna",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.883887,
+        "homeLongitude":  -84.5147454,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218721",
+        "firstName":  "Joey",
+        "lastName":  "August",
+        "team":  "LSU",
+        "weight":  285,
+        "height":  72,
+        "jersey":  87,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218722",
+        "firstName":  "Kenzel",
+        "lastName":  "Kelly",
+        "team":  "LSU",
+        "weight":  230,
+        "height":  71,
+        "jersey":  50,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "South Bend",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6833813,
+        "homeLongitude":  -86.2500066,
+        "homeCountyFIPS":  "18141",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218723",
+        "firstName":  "Dashawn",
+        "lastName":  "Spears",
+        "team":  "LSU",
+        "weight":  208,
+        "height":  75,
+        "jersey":  10,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Denham Springs",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4868564,
+        "homeLongitude":  -90.9562125,
+        "homeCountyFIPS":  "22063",
+        "recruitIds":  [
+                           "108794"
+                       ]
+    },
+    {
+        "id":  "5229442",
+        "firstName":  "Justin",
+        "lastName":  "Echols",
+        "team":  "LSU",
+        "weight":  200,
+        "height":  73,
+        "jersey":  41,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229443",
+        "firstName":  "Landon",
+        "lastName":  "Craig",
+        "team":  "LSU",
+        "weight":  235,
+        "height":  75,
+        "jersey":  81,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294244",
+        "firstName":  "Reid",
+        "lastName":  "Chauvin",
+        "team":  "LSU",
+        "weight":  203,
+        "height":  69,
+        "jersey":  39,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294245",
+        "firstName":  "Sean",
+        "lastName":  "Perret",
+        "team":  "LSU",
+        "weight":  185,
+        "height":  70,
+        "jersey":  45,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294246",
+        "firstName":  "Silas",
+        "lastName":  "Hall",
+        "team":  "LSU",
+        "weight":  210,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294247",
+        "firstName":  "Hayes",
+        "lastName":  "Fuqua",
+        "team":  "LSU",
+        "weight":  275,
+        "height":  78,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "West Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5184775,
+        "homeLongitude":  -92.1476353,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306412",
+        "firstName":  "Tre",
+        "lastName":  "People",
+        "team":  "LSU",
+        "weight":  199,
+        "height":  73,
+        "jersey":  21,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Adelanto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5827699,
+        "homeLongitude":  -117.409215,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5308201",
+        "firstName":  "Jr.",
+        "lastName":  "Walter Mathis",
+        "team":  "LSU",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  2025,
+        "position":  null,
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

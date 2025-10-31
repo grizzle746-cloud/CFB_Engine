@@ -1,0 +1,2322 @@
+﻿[
+    {
+        "id":  "4362263",
+        "firstName":  "Jalynn",
+        "lastName":  "Williams",
+        "team":  "Pittsburgh",
+        "weight":  210,
+        "height":  70,
+        "jersey":  35,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "126860"
+                       ]
+    },
+    {
+        "id":  "4428559",
+        "firstName":  "Blaine",
+        "lastName":  "Spires",
+        "team":  "Pittsburgh",
+        "weight":  250,
+        "height":  75,
+        "jersey":  10,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+                           "125661"
+                       ]
+    },
+    {
+        "id":  "4428652",
+        "firstName":  "Nate",
+        "lastName":  "Temple",
+        "team":  "Pittsburgh",
+        "weight":  245,
+        "height":  76,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Abbeville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1779495,
+        "homeLongitude":  -82.3792463,
+        "homeCountyFIPS":  "45001",
+        "recruitIds":  [
+                           "123756"
+                       ]
+    },
+    {
+        "id":  "4429256",
+        "firstName":  "Rashad",
+        "lastName":  "Battle",
+        "team":  "Pittsburgh",
+        "weight":  195,
+        "height":  75,
+        "jersey":  15,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "118882"
+                       ]
+    },
+    {
+        "id":  "4431303",
+        "firstName":  "Jake",
+        "lastName":  "Overman",
+        "team":  "Pittsburgh",
+        "weight":  240,
+        "height":  76,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Yorba Linda",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901096,
+        "homeLongitude":  -117.8249705,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431317",
+        "firstName":  "Jeff",
+        "lastName":  "Persi",
+        "team":  "Pittsburgh",
+        "weight":  315,
+        "height":  80,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "118719"
+                       ]
+    },
+    {
+        "id":  "4431527",
+        "firstName":  "Derrick",
+        "lastName":  "Davis Jr.",
+        "team":  "Pittsburgh",
+        "weight":  210,
+        "height":  72,
+        "jersey":  34,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4565353",
+        "firstName":  "Tamon",
+        "lastName":  "Lynum",
+        "team":  "Pittsburgh",
+        "weight":  185,
+        "height":  74,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "119876"
+                       ]
+    },
+    {
+        "id":  "4611355",
+        "firstName":  "Javon",
+        "lastName":  "McIntyre",
+        "team":  "Pittsburgh",
+        "weight":  195,
+        "height":  73,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Bear",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6292788,
+        "homeLongitude":  -75.6582628,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685061",
+        "firstName":  "Nilay",
+        "lastName":  "Upadhyayula",
+        "team":  "Pittsburgh",
+        "weight":  225,
+        "height":  71,
+        "jersey":  47,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686063",
+        "firstName":  "Lyndon",
+        "lastName":  "Cooper",
+        "team":  "Pittsburgh",
+        "weight":  315,
+        "height":  74,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4688840",
+        "firstName":  "Jimmy",
+        "lastName":  "Scott",
+        "team":  "Pittsburgh",
+        "weight":  260,
+        "height":  75,
+        "jersey":  44,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Cheektowaga",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9033917,
+        "homeLongitude":  -78.7547536,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+                           "114024"
+                       ]
+    },
+    {
+        "id":  "4689578",
+        "firstName":  "Luke",
+        "lastName":  "DelGaudio",
+        "team":  "Pittsburgh",
+        "weight":  215,
+        "height":  74,
+        "jersey":  29,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Shavertown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3198025,
+        "homeLongitude":  -75.9379761,
+        "homeCountyFIPS":  "42079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696686",
+        "firstName":  "Deuce",
+        "lastName":  "Spann",
+        "team":  "Pittsburgh",
+        "weight":  210,
+        "height":  76,
+        "jersey":  22,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698243",
+        "firstName":  "Kavir",
+        "lastName":  "Bains-Marquez",
+        "team":  "Pittsburgh",
+        "weight":  175,
+        "height":  70,
+        "jersey":  20,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "121718"
+                       ]
+    },
+    {
+        "id":  "4806851",
+        "firstName":  "Sean",
+        "lastName":  "FitzSimmons",
+        "team":  "Pittsburgh",
+        "weight":  295,
+        "height":  75,
+        "jersey":  55,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Monaca",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6872885,
+        "homeLongitude":  -80.2714505,
+        "homeCountyFIPS":  "42007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4819223",
+        "firstName":  "Ryan",
+        "lastName":  "Baer",
+        "team":  "Pittsburgh",
+        "weight":  325,
+        "height":  79,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Eastlake",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.659241,
+        "homeLongitude":  -81.43220925,
+        "homeCountyFIPS":  "39085",
+        "recruitIds":  [
+                           "113903"
+                       ]
+    },
+    {
+        "id":  "4832899",
+        "firstName":  "Isaiah",
+        "lastName":  "Montgomery",
+        "team":  "Pittsburgh",
+        "weight":  305,
+        "height":  76,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870819",
+        "firstName":  "Eli",
+        "lastName":  "Holstein",
+        "team":  "Pittsburgh",
+        "weight":  225,
+        "height":  76,
+        "jersey":  10,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Zachary",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6485191,
+        "homeLongitude":  -91.1564961,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "111332"
+                       ]
+    },
+    {
+        "id":  "4870865",
+        "firstName":  "Isaiah",
+        "lastName":  "Neal",
+        "team":  "Pittsburgh",
+        "weight":  265,
+        "height":  74,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+                           "111769"
+                       ]
+    },
+    {
+        "id":  "4877558",
+        "firstName":  "Raphael",
+        "lastName":  "Williams Jr.",
+        "team":  "Pittsburgh",
+        "weight":  165,
+        "height":  70,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877904",
+        "firstName":  "Keith",
+        "lastName":  "Gouveia",
+        "team":  "Pittsburgh",
+        "weight":  310,
+        "height":  76,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Stephens City",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0834398,
+        "homeLongitude":  -78.2180567,
+        "homeCountyFIPS":  "51069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880227",
+        "firstName":  "Nick",
+        "lastName":  "Lapi",
+        "team":  "Pittsburgh",
+        "weight":  215,
+        "height":  74,
+        "jersey":  31,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Upper Saddle River",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0584299,
+        "homeLongitude":  -74.0984756,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880229",
+        "firstName":  "Caleb",
+        "lastName":  "Junko",
+        "team":  "Pittsburgh",
+        "weight":  205,
+        "height":  73,
+        "jersey":  91,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880273",
+        "firstName":  "Kyle",
+        "lastName":  "Louis",
+        "team":  "Pittsburgh",
+        "weight":  220,
+        "height":  73,
+        "jersey":  9,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "East Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.767323,
+        "homeLongitude":  -74.2048677,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4884000",
+        "firstName":  "Jackson",
+        "lastName":  "Brown",
+        "team":  "Pittsburgh",
+        "weight":  310,
+        "height":  78,
+        "jersey":  77,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Danville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8215929,
+        "homeLongitude":  -121.9999606,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4894676",
+        "firstName":  "Kendall",
+        "lastName":  "Stanley",
+        "team":  "Pittsburgh",
+        "weight":  295,
+        "height":  77,
+        "jersey":  53,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Albany",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5782062,
+        "homeLongitude":  -84.1556809,
+        "homeCountyFIPS":  "13095",
+        "recruitIds":  [
+                           "115624"
+                       ]
+    },
+    {
+        "id":  "4910711",
+        "firstName":  "Justin",
+        "lastName":  "Holmes",
+        "team":  "Pittsburgh",
+        "weight":  245,
+        "height":  75,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Kutztown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115191"
+                       ]
+    },
+    {
+        "id":  "4918122",
+        "firstName":  "Jayden",
+        "lastName":  "Bonsu",
+        "team":  "Pittsburgh",
+        "weight":  210,
+        "height":  74,
+        "jersey":  19,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Hillside",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.701213,
+        "homeLongitude":  -74.2301459,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+                           "111523"
+                       ]
+    },
+    {
+        "id":  "4921230",
+        "firstName":  "Ryan",
+        "lastName":  "Carretta",
+        "team":  "Pittsburgh",
+        "weight":  305,
+        "height":  77,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Galena",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2150625,
+        "homeLongitude":  -82.8799013,
+        "homeCountyFIPS":  "39041",
+        "recruitIds":  [
+                           "112123"
+                       ]
+    },
+    {
+        "id":  "4921442",
+        "firstName":  "Jaeden",
+        "lastName":  "Moore",
+        "team":  "Pittsburgh",
+        "weight":  240,
+        "height":  76,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Hanford",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3274502,
+        "homeLongitude":  -119.6456844,
+        "homeCountyFIPS":  "06031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4922981",
+        "firstName":  "Rasheem",
+        "lastName":  "Biles",
+        "team":  "Pittsburgh",
+        "weight":  220,
+        "height":  73,
+        "jersey":  3,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+                           "112162"
+                       ]
+    },
+    {
+        "id":  "4923030",
+        "firstName":  "Jesse",
+        "lastName":  "Anderson",
+        "team":  "Pittsburgh",
+        "weight":  180,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923295",
+        "firstName":  "Kenny",
+        "lastName":  "Johnson",
+        "team":  "Pittsburgh",
+        "weight":  205,
+        "height":  73,
+        "jersey":  2,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "York",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.962398,
+        "homeLongitude":  -76.727392,
+        "homeCountyFIPS":  "42133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5075536",
+        "firstName":  "Shadarian",
+        "lastName":  "Harrison",
+        "team":  "Pittsburgh",
+        "weight":  190,
+        "height":  73,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "111989"
+                       ]
+    },
+    {
+        "id":  "5077248",
+        "firstName":  "Braylan",
+        "lastName":  "Lovelace",
+        "team":  "Pittsburgh",
+        "weight":  220,
+        "height":  74,
+        "jersey":  0,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Leechburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "112169"
+                       ]
+    },
+    {
+        "id":  "5078145",
+        "firstName":  "Tai",
+        "lastName":  "Ray",
+        "team":  "Pittsburgh",
+        "weight":  325,
+        "height":  78,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Apopka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6779683,
+        "homeLongitude":  -81.5115214,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "112702"
+                       ]
+    },
+    {
+        "id":  "5079393",
+        "firstName":  "Jiavani",
+        "lastName":  "Cooley",
+        "team":  "Pittsburgh",
+        "weight":  295,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Erie",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1294712,
+        "homeLongitude":  -80.0852695,
+        "homeCountyFIPS":  "42049",
+        "recruitIds":  [
+                           "109821"
+                       ]
+    },
+    {
+        "id":  "5079445",
+        "firstName":  "Zion",
+        "lastName":  "Ferguson",
+        "team":  "Pittsburgh",
+        "weight":  175,
+        "height":  73,
+        "jersey":  22,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "109139"
+                       ]
+    },
+    {
+        "id":  "5079481",
+        "firstName":  "Caleb",
+        "lastName":  "Holmes",
+        "team":  "Pittsburgh",
+        "weight":  300,
+        "height":  75,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fairburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5670562,
+        "homeLongitude":  -84.5810418,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "108996"
+                       ]
+    },
+    {
+        "id":  "5079579",
+        "firstName":  "Cameron",
+        "lastName":  "Lindsey",
+        "team":  "Pittsburgh",
+        "weight":  210,
+        "height":  73,
+        "jersey":  24,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Aliquippa",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6102386,
+        "homeLongitude":  -80.267726,
+        "homeCountyFIPS":  "42007",
+        "recruitIds":  [
+                           "109214"
+                       ]
+    },
+    {
+        "id":  "5079595",
+        "firstName":  "Jeremiah",
+        "lastName":  "Marcelin",
+        "team":  "Pittsburgh",
+        "weight":  230,
+        "height":  74,
+        "jersey":  32,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Opa Locka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.896733849999997,
+        "homeLongitude":  -80.25949640850294,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "109377"
+                       ]
+    },
+    {
+        "id":  "5079765",
+        "firstName":  "Jahsear",
+        "lastName":  "Whittington",
+        "team":  "Pittsburgh",
+        "weight":  270,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081328",
+        "firstName":  "Nick",
+        "lastName":  "James",
+        "team":  "Pittsburgh",
+        "weight":  280,
+        "height":  74,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+                           "113850"
+                       ]
+    },
+    {
+        "id":  "5083030",
+        "firstName":  "BJ",
+        "lastName":  "Williams",
+        "team":  "Pittsburgh",
+        "weight":  320,
+        "height":  76,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083208",
+        "firstName":  "Joey",
+        "lastName":  "Zelinsky",
+        "team":  "Pittsburgh",
+        "weight":  250,
+        "height":  76,
+        "jersey":  45,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Cressona",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084942",
+        "firstName":  "Nico",
+        "lastName":  "Crawford",
+        "team":  "Pittsburgh",
+        "weight":  225,
+        "height":  74,
+        "jersey":  48,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Dublin",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0992294,
+        "homeLongitude":  -83.1140771,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088773",
+        "firstName":  "Maverick",
+        "lastName":  "Gracio",
+        "team":  "Pittsburgh",
+        "weight":  245,
+        "height":  76,
+        "jersey":  39,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "West Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.715364,
+        "homeLongitude":  -80.0532942,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "112801"
+                       ]
+    },
+    {
+        "id":  "5089535",
+        "firstName":  "Desmond",
+        "lastName":  "Reid",
+        "team":  "Pittsburgh",
+        "weight":  175,
+        "height":  68,
+        "jersey":  0,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Miami Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.9423108,
+        "homeLongitude":  -80.23976495072381,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089539",
+        "firstName":  "Censere",
+        "lastName":  "Lee",
+        "team":  "Pittsburgh",
+        "weight":  165,
+        "height":  71,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Clearwater",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9658533,
+        "homeLongitude":  -82.8001026,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089540",
+        "firstName":  "Cole",
+        "lastName":  "Gonzales",
+        "team":  "Pittsburgh",
+        "weight":  200,
+        "height":  72,
+        "jersey":  9,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092416",
+        "firstName":  "Caden",
+        "lastName":  "Smith",
+        "team":  "Pittsburgh",
+        "weight":  185,
+        "height":  76,
+        "jersey":  47,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Murrysville",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4284015,
+        "homeLongitude":  -79.697545,
+        "homeCountyFIPS":  "42129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092417",
+        "firstName":  "Drew",
+        "lastName":  "Foster",
+        "team":  "Pittsburgh",
+        "weight":  220,
+        "height":  74,
+        "jersey":  51,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092419",
+        "firstName":  "Josh",
+        "lastName":  "Altsman",
+        "team":  "Pittsburgh",
+        "weight":  235,
+        "height":  75,
+        "jersey":  85,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Zelienople",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7957622,
+        "homeLongitude":  -80.1370795,
+        "homeCountyFIPS":  "42019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5102556",
+        "firstName":  "Cataurus",
+        "lastName":  "Hicks",
+        "team":  "Pittsburgh",
+        "weight":  175,
+        "height":  70,
+        "jersey":  81,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "112727"
+                       ]
+    },
+    {
+        "id":  "5122404",
+        "firstName":  "Abe",
+        "lastName":  "Ibrahim",
+        "team":  "Pittsburgh",
+        "weight":  225,
+        "height":  73,
+        "jersey":  52,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Bridgeville",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3561805,
+        "homeLongitude":  -80.1100556,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5124975",
+        "firstName":  "Juelz",
+        "lastName":  "Goff",
+        "team":  "Pittsburgh",
+        "weight":  195,
+        "height":  69,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "York",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.962398,
+        "homeLongitude":  -76.727392,
+        "homeCountyFIPS":  "42133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126921",
+        "firstName":  "Ty",
+        "lastName":  "Yuhas",
+        "team":  "Pittsburgh",
+        "weight":  280,
+        "height":  75,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Munhall",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3922914,
+        "homeLongitude":  -79.9000499,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "110023"
+                       ]
+    },
+    {
+        "id":  "5136784",
+        "firstName":  "Francis",
+        "lastName":  "Brewu",
+        "team":  "Pittsburgh",
+        "weight":  280,
+        "height":  74,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Westerville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.126139,
+        "homeLongitude":  -82.9295287,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "109183"
+                       ]
+    },
+    {
+        "id":  "5138653",
+        "firstName":  "Zach",
+        "lastName":  "Crothers",
+        "team":  "Pittsburgh",
+        "weight":  260,
+        "height":  76,
+        "jersey":  53,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Weston",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.103632,
+        "homeLongitude":  -80.40310198173701,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141640",
+        "firstName":  "Cam",
+        "lastName":  "Sapp",
+        "team":  "Pittsburgh",
+        "weight":  175,
+        "height":  70,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "107664"
+                       ]
+    },
+    {
+        "id":  "5141677",
+        "firstName":  "Ja\u0027Kyrian",
+        "lastName":  "Turner",
+        "team":  "Pittsburgh",
+        "weight":  180,
+        "height":  69,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Wildwood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.865264,
+        "homeLongitude":  -82.0389743,
+        "homeCountyFIPS":  "12119",
+        "recruitIds":  [
+                           "107668"
+                       ]
+    },
+    {
+        "id":  "5144083",
+        "firstName":  "Davin",
+        "lastName":  "Brewton",
+        "team":  "Pittsburgh",
+        "weight":  230,
+        "height":  72,
+        "jersey":  37,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Neptune",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2239981,
+        "homeLongitude":  -74.0478216,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+                           "109988"
+                       ]
+    },
+    {
+        "id":  "5146366",
+        "firstName":  "Allen",
+        "lastName":  "Bryant",
+        "team":  "Pittsburgh",
+        "weight":  180,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Pahokee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8200607,
+        "homeLongitude":  -80.6653351,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146577",
+        "firstName":  "Davion",
+        "lastName":  "Pritchard",
+        "team":  "Pittsburgh",
+        "weight":  180,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146812",
+        "firstName":  "Mason",
+        "lastName":  "Lindsay",
+        "team":  "Pittsburgh",
+        "weight":  315,
+        "height":  78,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hyattsville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9529442,
+        "homeLongitude":  -76.9408647,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "110139"
+                       ]
+    },
+    {
+        "id":  "5146924",
+        "firstName":  "Nigel",
+        "lastName":  "Maynard",
+        "team":  "Pittsburgh",
+        "weight":  180,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Murfreesboro",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.845999,
+        "homeLongitude":  -86.3920452,
+        "homeCountyFIPS":  "47149",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154302",
+        "firstName":  "David",
+        "lastName":  "Lynch",
+        "team":  "Pittsburgh",
+        "weight":  220,
+        "height":  75,
+        "jersey":  16,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "East Greenwich",
+        "homeState":  "RI",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6603788,
+        "homeLongitude":  -71.4558911,
+        "homeCountyFIPS":  "44003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154303",
+        "firstName":  "Zion",
+        "lastName":  "Fowler-El",
+        "team":  "Pittsburgh",
+        "weight":  190,
+        "height":  72,
+        "jersey":  23,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Jersey City",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7281575,
+        "homeLongitude":  -74.0776417,
+        "homeCountyFIPS":  "34017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154304",
+        "firstName":  "Caleb",
+        "lastName":  "Williams",
+        "team":  "Pittsburgh",
+        "weight":  205,
+        "height":  71,
+        "jersey":  30,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154305",
+        "firstName":  "Cruce",
+        "lastName":  "Brookins",
+        "team":  "Pittsburgh",
+        "weight":  195,
+        "height":  74,
+        "jersey":  12,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154308",
+        "firstName":  "Adam",
+        "lastName":  "Howanitz",
+        "team":  "Pittsburgh",
+        "weight":  235,
+        "height":  76,
+        "jersey":  44,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Archbald",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4948038,
+        "homeLongitude":  -75.5368521,
+        "homeCountyFIPS":  "42069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154309",
+        "firstName":  "Zach",
+        "lastName":  "Zollers",
+        "team":  "Pittsburgh",
+        "weight":  225,
+        "height":  75,
+        "jersey":  46,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Royersford",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1842688,
+        "homeLongitude":  -75.5379639,
+        "homeCountyFIPS":  "42091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154310",
+        "firstName":  "Matthew",
+        "lastName":  "Amofa",
+        "team":  "Pittsburgh",
+        "weight":  180,
+        "height":  70,
+        "jersey":  48,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Hillsborough",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.498516,
+        "homeLongitude":  -74.69516247480118,
+        "homeCountyFIPS":  "34035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154315",
+        "firstName":  "Benny",
+        "lastName":  "Haselrig",
+        "team":  "Pittsburgh",
+        "weight":  185,
+        "height":  71,
+        "jersey":  29,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Allison Park",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5584013,
+        "homeLongitude":  -79.9581094,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154317",
+        "firstName":  "Sam",
+        "lastName":  "Carpenter",
+        "team":  "Pittsburgh",
+        "weight":  195,
+        "height":  71,
+        "jersey":  94,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Foxboro",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0584323,
+        "homeLongitude":  -71.2494975,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156160",
+        "firstName":  "Trevor",
+        "lastName":  "Sommers",
+        "team":  "Pittsburgh",
+        "weight":  270,
+        "height":  74,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Davie",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.075729,
+        "homeLongitude":  -80.28410897530864,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "107528"
+                       ]
+    },
+    {
+        "id":  "5160115",
+        "firstName":  "Ty",
+        "lastName":  "Banco",
+        "team":  "Pittsburgh",
+        "weight":  325,
+        "height":  73,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Washington",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.17396,
+        "homeLongitude":  -80.2461714,
+        "homeCountyFIPS":  "42125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165958",
+        "firstName":  "Cam",
+        "lastName":  "Rosinsky",
+        "team":  "Pittsburgh",
+        "weight":  240,
+        "height":  73,
+        "jersey":  57,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Noblestown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166106",
+        "firstName":  "James",
+        "lastName":  "London",
+        "team":  "Pittsburgh",
+        "weight":  185,
+        "height":  72,
+        "jersey":  83,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167176",
+        "firstName":  "Denim",
+        "lastName":  "Cook",
+        "team":  "Pittsburgh",
+        "weight":  240,
+        "height":  75,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "107464"
+                       ]
+    },
+    {
+        "id":  "5196024",
+        "firstName":  "Tyreek",
+        "lastName":  "Robinson",
+        "team":  "Pittsburgh",
+        "weight":  175,
+        "height":  70,
+        "jersey":  24,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+                           "110027"
+                       ]
+    },
+    {
+        "id":  "5197034",
+        "firstName":  "Malachi",
+        "lastName":  "Thomas",
+        "team":  "Pittsburgh",
+        "weight":  240,
+        "height":  76,
+        "jersey":  82,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Thomasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8365815,
+        "homeLongitude":  -83.9787808,
+        "homeCountyFIPS":  "13275",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5198312",
+        "firstName":  "Jaylin",
+        "lastName":  "Brown",
+        "team":  "Pittsburgh",
+        "weight":  190,
+        "height":  70,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "107569"
+                       ]
+    },
+    {
+        "id":  "5208095",
+        "firstName":  "Mason",
+        "lastName":  "Heintschel",
+        "team":  "Pittsburgh",
+        "weight":  215,
+        "height":  74,
+        "jersey":  6,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Oregon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6436603,
+        "homeLongitude":  -83.4868768,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210164",
+        "firstName":  "Bryce",
+        "lastName":  "Yates",
+        "team":  "Pittsburgh",
+        "weight":  180,
+        "height":  72,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Ettrick",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.24440895,
+        "homeLongitude":  -77.42935104798752,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+                           "107280"
+                       ]
+    },
+    {
+        "id":  "5212611",
+        "firstName":  "Tony",
+        "lastName":  "Kinsler",
+        "team":  "Pittsburgh",
+        "weight":  170,
+        "height":  71,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Daytona Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.2108147,
+        "homeLongitude":  -81.0228331,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212612",
+        "firstName":  "Shep",
+        "lastName":  "Turk",
+        "team":  "Pittsburgh",
+        "weight":  305,
+        "height":  76,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Jefferson Hills",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2911809,
+        "homeLongitude":  -79.9319942,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "107264"
+                       ]
+    },
+    {
+        "id":  "5213306",
+        "firstName":  "Emmanuel",
+        "lastName":  "Taylor",
+        "team":  "Pittsburgh",
+        "weight":  205,
+        "height":  73,
+        "jersey":  38,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "107327"
+                       ]
+    },
+    {
+        "id":  "5213307",
+        "firstName":  "Justin",
+        "lastName":  "Thompson",
+        "team":  "Pittsburgh",
+        "weight":  235,
+        "height":  74,
+        "jersey":  54,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Bowie",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9429659,
+        "homeLongitude":  -76.731234,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214524",
+        "firstName":  "Cole",
+        "lastName":  "Woodson",
+        "team":  "Pittsburgh",
+        "weight":  205,
+        "height":  73,
+        "jersey":  17,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Haymarket",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8121398,
+        "homeLongitude":  -77.6368038,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214561",
+        "firstName":  "Josh",
+        "lastName":  "Guerrier",
+        "team":  "Pittsburgh",
+        "weight":  175,
+        "height":  70,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Ocoee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5695186,
+        "homeLongitude":  -81.544117,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215277",
+        "firstName":  "JuJu",
+        "lastName":  "Anderson",
+        "team":  "Pittsburgh",
+        "weight":  230,
+        "height":  76,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "107461"
+                       ]
+    },
+    {
+        "id":  "5216307",
+        "firstName":  "Shawn",
+        "lastName":  "Lee Jr.",
+        "team":  "Pittsburgh",
+        "weight":  180,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+                           "107510"
+                       ]
+    },
+    {
+        "id":  "5216547",
+        "firstName":  "Synkwan",
+        "lastName":  "Smith",
+        "team":  "Pittsburgh",
+        "weight":  170,
+        "height":  67,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218427",
+        "firstName":  "Jordan",
+        "lastName":  "Fields",
+        "team":  "Pittsburgh",
+        "weight":  260,
+        "height":  76,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222246",
+        "firstName":  "Torian",
+        "lastName":  "Chester",
+        "team":  "Pittsburgh",
+        "weight":  325,
+        "height":  76,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Albany",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5782062,
+        "homeLongitude":  -84.1556809,
+        "homeCountyFIPS":  "13095",
+        "recruitIds":  [
+                           "107483"
+                       ]
+    },
+    {
+        "id":  "5222252",
+        "firstName":  "Max",
+        "lastName":  "Hunt",
+        "team":  "Pittsburgh",
+        "weight":  215,
+        "height":  76,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228043",
+        "firstName":  "Truitt",
+        "lastName":  "Brown",
+        "team":  "Pittsburgh",
+        "weight":  230,
+        "height":  76,
+        "jersey":  32,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228044",
+        "firstName":  "Amah",
+        "lastName":  "Agwu",
+        "team":  "Pittsburgh",
+        "weight":  195,
+        "height":  75,
+        "jersey":  40,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lynbrook",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6548253,
+        "homeLongitude":  -73.6717969,
+        "homeCountyFIPS":  "36059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228045",
+        "firstName":  "Jake",
+        "lastName":  "Sassic",
+        "team":  "Pittsburgh",
+        "weight":  180,
+        "height":  70,
+        "jersey":  41,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228046",
+        "firstName":  "Cade",
+        "lastName":  "Dowd",
+        "team":  "Pittsburgh",
+        "weight":  230,
+        "height":  73,
+        "jersey":  97,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265269",
+        "firstName":  "Rashan",
+        "lastName":  "Murray",
+        "team":  "Pittsburgh",
+        "weight":  180,
+        "height":  74,
+        "jersey":  18,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296230",
+        "firstName":  "Beau",
+        "lastName":  "Jackson",
+        "team":  "Pittsburgh",
+        "weight":  220,
+        "height":  75,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "West Bloomfield",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5679,
+        "homeLongitude":  -83.3733,
+        "homeCountyFIPS":  "36069",
+        "recruitIds":  [
+                           "108615"
+                       ]
+    },
+    {
+        "id":  "5296232",
+        "firstName":  "Justin",
+        "lastName":  "Cook",
+        "team":  "Pittsburgh",
+        "weight":  175,
+        "height":  70,
+        "jersey":  28,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296233",
+        "firstName":  "John",
+        "lastName":  "Wetzel",
+        "team":  "Pittsburgh",
+        "weight":  190,
+        "height":  71,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Latrobe",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.317287,
+        "homeLongitude":  -79.3840301,
+        "homeCountyFIPS":  "42129",
+        "recruitIds":  [
+                           "107941"
+                       ]
+    },
+    {
+        "id":  "5296234",
+        "firstName":  "Marcus",
+        "lastName":  "Serrano",
+        "team":  "Pittsburgh",
+        "weight":  185,
+        "height":  71,
+        "jersey":  34,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296235",
+        "firstName":  "Emory",
+        "lastName":  "Fluhr",
+        "team":  "Pittsburgh",
+        "weight":  200,
+        "height":  73,
+        "jersey":  36,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Willow Street",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9792659,
+        "homeLongitude":  -76.2763474,
+        "homeCountyFIPS":  "42071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296236",
+        "firstName":  "Valdez",
+        "lastName":  "Stuvaints",
+        "team":  "Pittsburgh",
+        "weight":  195,
+        "height":  70,
+        "jersey":  43,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Mckeesport",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3478472,
+        "homeLongitude":  -79.864215,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296237",
+        "firstName":  "Charlie",
+        "lastName":  "Donehue",
+        "team":  "Pittsburgh",
+        "weight":  285,
+        "height":  73,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Powell",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1578403,
+        "homeLongitude":  -83.0751869,
+        "homeCountyFIPS":  "39041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296238",
+        "firstName":  "Henry",
+        "lastName":  "Searcy",
+        "team":  "Pittsburgh",
+        "weight":  185,
+        "height":  75,
+        "jersey":  49,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Tallahassee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4380832,
+        "homeLongitude":  -84.2809332,
+        "homeCountyFIPS":  "12073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296239",
+        "firstName":  "Akram",
+        "lastName":  "Elnagmi",
+        "team":  "Pittsburgh",
+        "weight":  310,
+        "height":  78,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bristol",
+        "homeState":  "",
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107795"
+                       ]
+    },
+    {
+        "id":  "5296240",
+        "firstName":  "Josh",
+        "lastName":  "Nindl",
+        "team":  "Pittsburgh",
+        "weight":  290,
+        "height":  75,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gibsonia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6300671,
+        "homeLongitude":  -79.9695004,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296241",
+        "firstName":  "Ben",
+        "lastName":  "Kauffman",
+        "team":  "Pittsburgh",
+        "weight":  220,
+        "height":  75,
+        "jersey":  66,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Media",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9167783,
+        "homeLongitude":  -75.387693,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296242",
+        "firstName":  "Kaemon",
+        "lastName":  "Tijerina",
+        "team":  "Pittsburgh",
+        "weight":  220,
+        "height":  72,
+        "jersey":  92,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Redford",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3944,
+        "homeLongitude":  -83.2974,
+        "homeCountyFIPS":  "29179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296243",
+        "firstName":  "Trey",
+        "lastName":  "Butkowski",
+        "team":  "Pittsburgh",
+        "weight":  170,
+        "height":  72,
+        "jersey":  93,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,300 @@
+﻿from __future__ import annotations
+import argparse, json, re, sys
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+from collections import Counter, defaultdict
+
+# ---------- IO helpers ----------
+
+def _read_json_any(path: Path) -> Any:
+    txt = path.read_text(encoding="utf-8-sig").lstrip("\ufeff").strip()
+    if not txt:
+        raise SystemExit(f"Empty JSON: {path}")
+    try:
+        return json.loads(txt)
+    except json.JSONDecodeError as e:
+        raise SystemExit(f"Failed to parse JSON {path}: {e}")
+
+def _write_json(path: Path, obj: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj, indent=2, ensure_ascii=False), encoding="utf-8")
+
+# ---------- Normalizer ----------
+
+_YDS_WORDS = {"yd", "yds", "yard", "yards"}    # normalize to 'yards'
+_ATT_WORDS = {"att", "atts", "attempt", "attempts"}
+_TD_WORDS  = {"td", "tds", "touchdown", "touchdowns"}
+
+_LABEL_KEYS = {
+    "label","marketname","market","stat","statname","name","displayname",
+    "category","title","subtitle","group","metric","display",
+    "fulllabel","offerlabel","betlabel","propname",
+    "outcomelabel","outcomename","selectionlabel","selectionname",
+    "marketlabel","marketdisplayname","statcategory","stattype",
+    "headerlabel","grouplabel","description","metricname"
+}
+
+}
+
+_LINE_KEYS = {
+    "line","value","threshold","propLine","prop_point","propPoint",
+    "prop","number","overunder","points","total","k","linevalue",
+    "startpoint","startingpoint","linepoints","o_u","ou","point",
+    "propPoints"
+}
+
+}
+
+def _normalize_text(s: str) -> str:
+    s = (s or "").lower()
+    s = re.sub(r"[\W_]+", " ", s).strip()
+    s = re.sub(r"\brec\.\b", "rec", s)
+    # unify yd/yds/yard -> yards
+    s = re.sub(r"\byd(s)?\b", "yards", s)
+    s = re.sub(r"\byard(s)?\b", "yards", s)
+    return s
+
+def _num_from_any(x: Any) -> Optional[float]:
+    if isinstance(x, (int, float)):
+        return float(x)
+    if isinstance(x, str):
+        # pull first number like "60+" or "60.5"
+        m = re.search(r"(-?\d+(?:\.\d+)?)", x.replace(",", ""))
+        if m:
+            try:
+                return float(m.group(1))
+            except ValueError:
+                return None
+    return None
+
+def canonical_stat_from_label(raw_label: str, aliases_lc: Optional[Dict[str,str]]=None) -> Optional[str]:
+    """
+    Rule-based mapper from arbitrary DK-ish label to engine canonical stat_name.
+    1) token rules for yards/attempts/TDs
+    2) receptions/completions direct words
+    3) aliases (normalized key, then raw lowercase)
+    """
+    key = _normalize_text(raw_label)
+    tokens = set(key.split())
+
+    # yards families
+    if "yards" in tokens:
+        if "rec" in tokens or "receiving" in tokens:
+            return "Receiving Yards"
+        if "rush" in tokens or "rushing" in tokens:
+            return "Rushing Yards"
+        if "pass" in tokens or "passing" in tokens:
+            return "Passing Yards"
+
+    # attempts
+    if any(t in tokens for t in _ATT_WORDS):
+        if "pass" in tokens or "passing" in tokens:
+            return "Passing Attempts"
+        if "rush" in tokens or "rushing" in tokens:
+            return "Rushing Attempts"
+
+    # touchdowns
+    if any(t in tokens for t in _TD_WORDS):
+        if "pass" in tokens or "passing" in tokens:
+            return "Passing TDs"
+        if "rush" in tokens or "rushing" in tokens:
+            return "Rushing TDs"
+        if "rec" in tokens or "receiving" in tokens:
+            return "Receiving TDs"
+
+    # receptions/completions direct
+    if "receptions" in tokens or ("rec" in tokens and "yards" not in tokens):
+        return "Receptions"
+    if "completions" in tokens or "completion" in tokens or "comp" in tokens or "comps" in tokens:
+        return "Completions"
+
+    # alias fallback
+    if aliases_lc:
+        if key in aliases_lc:
+            return aliases_lc[key]
+        raw_lc = (raw_label or "").strip().lower()
+        if raw_lc in aliases_lc:
+            return aliases_lc[raw_lc]
+
+    return None
+
+# ---------- Offers traversal ----------
+
+def _gather_pairs(obj: Any,
+                  aliases_lc: Dict[str,str],
+                  label_stack: List[str],
+                  raw_label_counts: Counter,
+                  unknown_labels: Counter) -> List[Tuple[str, float]]:
+    """
+    Walks any nested dict/list, carrying the most recent label-ish text down.
+    Returns (stat_name, threshold) pairs when both are found in the same subtree.
+    """
+    found: List[Tuple[str, float]] = []
+
+    if isinstance(obj, dict):
+        # capture any label-like fields at this node
+        local_labels = []
+        for k, v in obj.items():
+            try:
+                kk = (k or "").lower()
+            except Exception:
+                kk = ""
+            if kk in _LABEL_KEYS and isinstance(v, str):
+                local_labels.append(v)
+
+        # merge with stack
+        next_stack = label_stack[:]
+        # prefer more specific local labels first
+        for L in local_labels:
+            if L and L.strip():
+                next_stack.append(L)
+
+        # find any numeric line/threshold at this node
+        lines_here: List[float] = []
+        for k, v in obj.items():
+            try:
+                kk = (k or "").lower()
+            except Exception:
+                kk = ""
+            if kk in _LINE_KEYS:
+                num = _num_from_any(v)
+                if num is not None:
+                    lines_here.append(num)
+
+        # if we have any labels + lines here, create pairs
+        if lines_here and next_stack:
+            # pick the most recent label as the stat hint
+            label_hint = next_stack[-1]
+            raw_label_counts[_normalize_text(label_hint)] += 1
+            stat = canonical_stat_from_label(label_hint, aliases_lc)
+            if stat is None:
+                unknown_labels[_normalize_text(label_hint)] += 1
+            else:
+                for ln in lines_here:
+                    found.append((stat, float(ln)))
+
+        # recurse
+        for v in obj.values():
+            found.extend(_gather_pairs(v, aliases_lc, next_stack, raw_label_counts, unknown_labels))
+
+    elif isinstance(obj, list):
+        for it in obj:
+            found.extend(_gather_pairs(it, aliases_lc, label_stack, raw_label_counts, unknown_labels))
+
+    # other primitives: ignore
+    return found
+
+# ---------- Build menu ----------
+
+def _prop_name(stat_name: str, threshold: float) -> str:
+    # format like "60+ Receiving Yards", "2+ Passing TDs" (integers where close)
+    if abs(threshold - round(threshold)) < 1e-6:
+        thr_txt = str(int(round(threshold)))
+    else:
+        thr_txt = f"{threshold:g}"
+    return f"{thr_txt}+ {stat_name}"
+
+def convert_offers_to_menu(offers_json: Any,
+                           league: str,
+                           aliases: Optional[Dict[str,str]],
+                           min_count: int = 1) -> Dict[str, Any]:
+    aliases_lc = { (k or "").lower().strip(): v for k, v in (aliases or {}).items() }
+    raw_label_counts: Counter = Counter()
+    unknown_labels: Counter = Counter()
+
+    pairs = _gather_pairs(offers_json, aliases_lc, [], raw_label_counts, unknown_labels)
+
+    # aggregate by (stat_name, threshold)
+    buckets: Dict[Tuple[str, float], int] = defaultdict(int)
+    for stat, thr in pairs:
+        if stat is None:
+            continue
+        # sanity: only keep non-negative reasonable thresholds
+        if thr is None or not (thr == thr):  # NaN
+            continue
+        if thr < 0:
+            continue
+        buckets[(stat, float(thr))] += 1
+
+    # filter by min_count
+    items = []
+    for (stat, thr), cnt in sorted(buckets.items(), key=lambda kv: (kv[0][0], kv[0][1])):
+        if cnt < min_count:
+            continue
+        items.append({
+            "prop": _prop_name(stat, thr),
+            "stat": stat,
+            "threshold": float(thr)
+        })
+
+    debug = {
+        "league": league,
+        "total_pairs_found": len(pairs),
+        "unique_pairs_kept": len(items),
+        "min_count": min_count,
+        "raw_label_top": raw_label_counts.most_common(50),
+        "unknown_label_top": unknown_labels.most_common(50)
+    }
+    return {"menu": items, "debug": debug}
+
+# ---------- CLI ----------
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Convert Pick6 offers JSON -> engine menu (auto-normalized).")
+    ap.add_argument("--in", dest="in_path", required=True, help="Path to offers JSON (from userscript or HAR)")
+    ap.add_argument("--out", dest="out_path", required=True, help="Where to write menu JSON")
+    ap.add_argument("--league", required=True, choices=["nfl","cfb"], help="League tag (affects nothing yet)")
+    ap.add_argument("--aliases", required=False, default=None, help="Optional aliases JSON (left->canonical stat)")
+    ap.add_argument("--thresholds", required=False, default=None, help="(Ignored for now; reserved)")
+    ap.add_argument("--min-count", type=int, default=1, help="Keep a (stat,threshold) only if seen >= N times (default 1)")
+    ap.add_argument("--debug-out", required=False, default=None, help="Write a debug JSON dump with label stats")
+    ap.add_argument("--dry-run", action="store_true", help="Do not write menu; just print summary")
+    args = ap.parse_args()
+
+    src = Path(args.in_path)
+    if not src.exists():
+        raise SystemExit(f"Offers JSON not found: {src}")
+
+    offers = _read_json_any(src)
+
+    aliases: Optional[Dict[str,str]] = None
+    if args.aliases:
+        apath = Path(args.aliases)
+        if apath.exists():
+            aliases = _read_json_any(apath)
+        else:
+            print(f"Aliases file not found (continuing without): {apath}", file=sys.stderr)
+
+    out = convert_offers_to_menu(offers, args.league, aliases, min_count=args.min_count)
+
+    menu_items = out["menu"]
+    debug = out["debug"]
+
+    if args.debug_out:
+        _write_json(Path(args.debug_out), debug)
+
+    if args.dry_run:
+        print(f"[dry-run] unique pairs kept={len(menu_items)} min_count={args.min_count}")
+        for it in menu_items[:50]:
+            print(f'  - {it["prop"]}  ({it["stat"]} @ {it["threshold"]})')
+        if not args.debug_out:
+            # show a tiny debug preview inline
+            print("[debug top labels]")
+            for s,n in debug["raw_label_top"][:20]:
+                print(f"  {n:4}  {s}")
+            print("[unknown labels]")
+            for s,n in debug["unknown_label_top"][:20]:
+                print(f"  {n:4}  {s}")
+        return
+
+    # write menu JSON in engine-friendly format: list of {prop, stat, threshold}
+    out_path = Path(args.out_path)
+    payload = [
+        {"prop": it["prop"], "stat": it["stat"], "threshold": it["threshold"]}
+        for it in menu_items
+    ]
+    _write_json(out_path, payload)
+    print(f"Wrote menu -> {out_path} (items={len(payload)})")
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,2302 @@
+﻿[
+    {
+        "id":  "4429557",
+        "firstName":  "Choe",
+        "lastName":  "Bryant-Strother",
+        "team":  "BYU",
+        "weight":  240,
+        "height":  75,
+        "jersey":  33,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "118837"
+                       ]
+    },
+    {
+        "id":  "4569988",
+        "firstName":  "Enoch",
+        "lastName":  "Nawahine",
+        "team":  "BYU",
+        "weight":  205,
+        "height":  70,
+        "jersey":  21,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Kahuku",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.679124,
+        "homeLongitude":  -157.94838,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4571221",
+        "firstName":  "Kason",
+        "lastName":  "Krebs",
+        "team":  "BYU",
+        "weight":  220,
+        "height":  72,
+        "jersey":  36,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Oahu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4578955",
+        "firstName":  "Logan",
+        "lastName":  "Lutui",
+        "team":  "BYU",
+        "weight":  260,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "West Valley City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.696629,
+        "homeLongitude":  -111.9867271,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685258",
+        "firstName":  "Tayvion",
+        "lastName":  "Beasley",
+        "team":  "BYU",
+        "weight":  180,
+        "height":  70,
+        "jersey":  15,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Inglewood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562003,
+        "homeLongitude":  -118.353132,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685540",
+        "firstName":  "Carsen",
+        "lastName":  "Ryan",
+        "team":  "BYU",
+        "weight":  250,
+        "height":  76,
+        "jersey":  20,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Orem",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2971825,
+        "homeLongitude":  -111.694943,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "113849"
+                       ]
+    },
+    {
+        "id":  "4688540",
+        "firstName":  "Treyson",
+        "lastName":  "Bourguet",
+        "team":  "BYU",
+        "weight":  205,
+        "height":  74,
+        "jersey":  10,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+                           "114789"
+                       ]
+    },
+    {
+        "id":  "4689122",
+        "firstName":  "Weylin",
+        "lastName":  "Lapuaho",
+        "team":  "BYU",
+        "weight":  310,
+        "height":  76,
+        "jersey":  61,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "South Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5621704,
+        "homeLongitude":  -111.929658,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "114797"
+                       ]
+    },
+    {
+        "id":  "4698440",
+        "firstName":  "Austin",
+        "lastName":  "Leausa",
+        "team":  "BYU",
+        "weight":  315,
+        "height":  77,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "West Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6096698,
+        "homeLongitude":  -111.9391031,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4714381",
+        "firstName":  "Talan",
+        "lastName":  "Alfrey",
+        "team":  "BYU",
+        "weight":  205,
+        "height":  74,
+        "jersey":  25,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Auburn",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.3075369,
+        "homeLongitude":  -122.2301808,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4714384",
+        "firstName":  "Ethan",
+        "lastName":  "Erickson",
+        "team":  "BYU",
+        "weight":  245,
+        "height":  77,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Laie",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.647244399999998,
+        "homeLongitude":  -157.93069756074482,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4714388",
+        "firstName":  "Chase",
+        "lastName":  "Roberts",
+        "team":  "BYU",
+        "weight":  210,
+        "height":  76,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Highland",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4190328,
+        "homeLongitude":  -111.7921626,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869973",
+        "firstName":  "Trevin",
+        "lastName":  "Ostler",
+        "team":  "BYU",
+        "weight":  320,
+        "height":  76,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bountiful",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8894611,
+        "homeLongitude":  -111.8804817,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+                           "115245"
+                       ]
+    },
+    {
+        "id":  "4870593",
+        "firstName":  "Tausili",
+        "lastName":  "Akana",
+        "team":  "BYU",
+        "weight":  235,
+        "height":  75,
+        "jersey":  13,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Laie",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.647244399999998,
+        "homeLongitude":  -157.93069756074482,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "111387"
+                       ]
+    },
+    {
+        "id":  "4875435",
+        "firstName":  "Tanner",
+        "lastName":  "Wall",
+        "team":  "BYU",
+        "weight":  205,
+        "height":  73,
+        "jersey":  28,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Arlington",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8903961,
+        "homeLongitude":  -77.0841585,
+        "homeCountyFIPS":  "51013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876346",
+        "firstName":  "Kyle",
+        "lastName":  "Sfarcioc",
+        "team":  "BYU",
+        "weight":  310,
+        "height":  76,
+        "jersey":  64,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Peoria",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5806115,
+        "homeLongitude":  -112.2372942,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876380",
+        "firstName":  "Jack",
+        "lastName":  "Kelly",
+        "team":  "BYU",
+        "weight":  242,
+        "height":  74,
+        "jersey":  17,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Kearns",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6597665,
+        "homeLongitude":  -111.9965997,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876381",
+        "firstName":  "Kaufusi",
+        "lastName":  "Pakofe",
+        "team":  "BYU",
+        "weight":  345,
+        "height":  75,
+        "jersey":  72,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Kahuku",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.679124,
+        "homeLongitude":  -157.94838,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878106",
+        "firstName":  "Max",
+        "lastName":  "Alford",
+        "team":  "BYU",
+        "weight":  230,
+        "height":  73,
+        "jersey":  30,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Park City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6460635,
+        "homeLongitude":  -111.4979741,
+        "homeCountyFIPS":  "49043",
+        "recruitIds":  [
+                           "115493"
+                       ]
+    },
+    {
+        "id":  "4879195",
+        "firstName":  "Garrison",
+        "lastName":  "Grimes",
+        "team":  "BYU",
+        "weight":  220,
+        "height":  74,
+        "jersey":  26,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "American Fork",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3768954,
+        "homeLongitude":  -111.7957645,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880198",
+        "firstName":  "Will",
+        "lastName":  "Ferrin",
+        "team":  "BYU",
+        "weight":  175,
+        "height":  75,
+        "jersey":  44,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Kaysville",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0349847,
+        "homeLongitude":  -111.9383931,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4888706",
+        "firstName":  "Parker",
+        "lastName":  "Kingston",
+        "team":  "BYU",
+        "weight":  185,
+        "height":  71,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Layton",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0751048,
+        "homeLongitude":  -111.9741925,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+                           "115437"
+                       ]
+    },
+    {
+        "id":  "4899346",
+        "firstName":  "Siale",
+        "lastName":  "Esera",
+        "team":  "BYU",
+        "weight":  245,
+        "height":  75,
+        "jersey":  54,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Provo",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2338438,
+        "homeLongitude":  -111.6585337,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "111697"
+                       ]
+    },
+    {
+        "id":  "4911863",
+        "firstName":  "Sam",
+        "lastName":  "Vander Haar",
+        "team":  "BYU",
+        "weight":  220,
+        "height":  72,
+        "jersey":  35,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115606"
+                       ]
+    },
+    {
+        "id":  "4912156",
+        "firstName":  "Andrew",
+        "lastName":  "Gentry",
+        "team":  "BYU",
+        "weight":  315,
+        "height":  80,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Littleton",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.613321,
+        "homeLongitude":  -105.0166498,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912270",
+        "firstName":  "Keanu",
+        "lastName":  "Tanuvasa",
+        "team":  "BYU",
+        "weight":  300,
+        "height":  76,
+        "jersey":  57,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917351",
+        "firstName":  "Evan",
+        "lastName":  "Johnson",
+        "team":  "BYU",
+        "weight":  185,
+        "height":  72,
+        "jersey":  0,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Monterey",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.600256,
+        "homeLongitude":  -121.8946388,
+        "homeCountyFIPS":  "06053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918126",
+        "firstName":  "LJ",
+        "lastName":  "Martin",
+        "team":  "BYU",
+        "weight":  220,
+        "height":  74,
+        "jersey":  4,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "El Paso",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7754152,
+        "homeLongitude":  -106.4646348,
+        "homeCountyFIPS":  "48141",
+        "recruitIds":  [
+                           "111738"
+                       ]
+    },
+    {
+        "id":  "4918421",
+        "firstName":  "Tiger",
+        "lastName":  "Bachmeier",
+        "team":  "BYU",
+        "weight":  190,
+        "height":  73,
+        "jersey":  19,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Murrieta",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.577752399999994,
+        "homeLongitude":  -117.18845420205307,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "111735"
+                       ]
+    },
+    {
+        "id":  "4923285",
+        "firstName":  "McCae",
+        "lastName":  "Hillstead",
+        "team":  "BYU",
+        "weight":  195,
+        "height":  70,
+        "jersey":  3,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "112843"
+                       ]
+    },
+    {
+        "id":  "5078822",
+        "firstName":  "Miles",
+        "lastName":  "Hall",
+        "team":  "BYU",
+        "weight":  230,
+        "height":  73,
+        "jersey":  21,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "St. George",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.104153,
+        "homeLongitude":  -113.5841313,
+        "homeCountyFIPS":  "49053",
+        "recruitIds":  [
+                           "112599"
+                       ]
+    },
+    {
+        "id":  "5080697",
+        "firstName":  "Isaiah",
+        "lastName":  "Glasker",
+        "team":  "BYU",
+        "weight":  240,
+        "height":  77,
+        "jersey":  16,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "South Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5621704,
+        "homeLongitude":  -111.929658,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "117349"
+                       ]
+    },
+    {
+        "id":  "5080701",
+        "firstName":  "Sonny",
+        "lastName":  "Makasini",
+        "team":  "BYU",
+        "weight":  315,
+        "height":  76,
+        "jersey":  51,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Provo",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2338438,
+        "homeLongitude":  -111.6585337,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5080702",
+        "firstName":  "Bruce",
+        "lastName":  "Mitchell",
+        "team":  "BYU",
+        "weight":  305,
+        "height":  76,
+        "jersey":  63,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Kamas",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6429578,
+        "homeLongitude":  -111.2805182,
+        "homeCountyFIPS":  "49043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085618",
+        "firstName":  "Keayen",
+        "lastName":  "Nead",
+        "team":  "BYU",
+        "weight":  265,
+        "height":  77,
+        "jersey":  45,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Sugar City",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.873014,
+        "homeLongitude":  -111.748,
+        "homeCountyFIPS":  "16065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086100",
+        "firstName":  "Tei",
+        "lastName":  "Nacua",
+        "team":  "BYU",
+        "weight":  185,
+        "height":  74,
+        "jersey":  0,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Provo",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2338438,
+        "homeLongitude":  -111.6585337,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "110213"
+                       ]
+    },
+    {
+        "id":  "5088941",
+        "firstName":  "Justin",
+        "lastName":  "Kirkland",
+        "team":  "BYU",
+        "weight":  340,
+        "height":  75,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "West Haven",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2049578,
+        "homeLongitude":  -112.0488985,
+        "homeCountyFIPS":  "49057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092196",
+        "firstName":  "Mory",
+        "lastName":  "Bamba",
+        "team":  "BYU",
+        "weight":  190,
+        "height":  75,
+        "jersey":  4,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Menomonee Falls",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1790768,
+        "homeLongitude":  -88.1170784,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092200",
+        "firstName":  "Preston",
+        "lastName":  "Rex",
+        "team":  "BYU",
+        "weight":  195,
+        "height":  72,
+        "jersey":  12,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "San Clemente",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4270275,
+        "homeLongitude":  -117.6124179,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092203",
+        "firstName":  "Bodie",
+        "lastName":  "Schoonover",
+        "team":  "BYU",
+        "weight":  265,
+        "height":  75,
+        "jersey":  48,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "American Fork",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3768954,
+        "homeLongitude":  -111.7957645,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092205",
+        "firstName":  "Anthony",
+        "lastName":  "Olsen",
+        "team":  "BYU",
+        "weight":  250,
+        "height":  76,
+        "jersey":  85,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093757",
+        "firstName":  "Anisi",
+        "lastName":  "Purcell",
+        "team":  "BYU",
+        "weight":  305,
+        "height":  75,
+        "jersey":  94,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "West Bountiful",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8938148,
+        "homeLongitude":  -111.9017866,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5123479",
+        "firstName":  "Jonathan",
+        "lastName":  "Kabeya",
+        "team":  "BYU",
+        "weight":  177,
+        "height":  70,
+        "jersey":  2,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Euless",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8457865,
+        "homeLongitude":  -97.0667142473263,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "110051"
+                       ]
+    },
+    {
+        "id":  "5126576",
+        "firstName":  "Ikinasio",
+        "lastName":  "Tupou",
+        "team":  "BYU",
+        "weight":  295,
+        "height":  78,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4443293,
+        "homeLongitude":  -122.1598465,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141367",
+        "firstName":  "Bear",
+        "lastName":  "Bachmeier",
+        "team":  "BYU",
+        "weight":  220,
+        "height":  74,
+        "jersey":  47,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Murrieta",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.577752399999994,
+        "homeLongitude":  -117.18845420205307,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141689",
+        "firstName":  "Lamason",
+        "lastName":  "Waller III",
+        "team":  "BYU",
+        "weight":  190,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hesperia",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4263886,
+        "homeLongitude":  -117.3008784,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147161",
+        "firstName":  "Therrian",
+        "lastName":  "Alexander III",
+        "team":  "BYU",
+        "weight":  175,
+        "height":  74,
+        "jersey":  1,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Ellenwood",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6101096,
+        "homeLongitude":  -84.287978,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147239",
+        "firstName":  "Faletau",
+        "lastName":  "Satuala",
+        "team":  "BYU",
+        "weight":  210,
+        "height":  76,
+        "jersey":  11,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Bountiful",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8894611,
+        "homeLongitude":  -111.8804817,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+                           "109043"
+                       ]
+    },
+    {
+        "id":  "5147386",
+        "firstName":  "Tommy",
+        "lastName":  "Prassas",
+        "team":  "BYU",
+        "weight":  195,
+        "height":  74,
+        "jersey":  22,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "110556"
+                       ]
+    },
+    {
+        "id":  "5150612",
+        "firstName":  "Cole",
+        "lastName":  "Hagen",
+        "team":  "BYU",
+        "weight":  190,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Draper",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5246711,
+        "homeLongitude":  -111.8638226,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "113907"
+                       ]
+    },
+    {
+        "id":  "5150613",
+        "firstName":  "Ace",
+        "lastName":  "Kaufusi",
+        "team":  "BYU",
+        "weight":  237,
+        "height":  76,
+        "jersey":  18,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Kahuku",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.679124,
+        "homeLongitude":  -157.94838,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150615",
+        "firstName":  "Marcus",
+        "lastName":  "McKenzie",
+        "team":  "BYU",
+        "weight":  185,
+        "height":  71,
+        "jersey":  32,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "St. George",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.104153,
+        "homeLongitude":  -113.5841313,
+        "homeCountyFIPS":  "49053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150616",
+        "firstName":  "Jayden",
+        "lastName":  "Dunlap",
+        "team":  "BYU",
+        "weight":  185,
+        "height":  72,
+        "jersey":  29,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Carson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8322043,
+        "homeLongitude":  -118.2517547,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "183313"
+                       ]
+    },
+    {
+        "id":  "5150619",
+        "firstName":  "Raider",
+        "lastName":  "Damuni",
+        "team":  "BYU",
+        "weight":  205,
+        "height":  73,
+        "jersey":  3,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Provo",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2338438,
+        "homeLongitude":  -111.6585337,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150620",
+        "firstName":  "Maika",
+        "lastName":  "Kaufusi",
+        "team":  "BYU",
+        "weight":  235,
+        "height":  75,
+        "jersey":  34,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Cottonwood Heights",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6196702,
+        "homeLongitude":  -111.8102104,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "115161"
+                       ]
+    },
+    {
+        "id":  "5150628",
+        "firstName":  "Lucky",
+        "lastName":  "Finau",
+        "team":  "BYU",
+        "weight":  230,
+        "height":  71,
+        "jersey":  41,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Sandy",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5664878,
+        "homeLongitude":  -111.838904,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150633",
+        "firstName":  "Jake",
+        "lastName":  "Griffin",
+        "team":  "BYU",
+        "weight":  305,
+        "height":  77,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Mesa",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4151117,
+        "homeLongitude":  -111.8314773,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150634",
+        "firstName":  "Kaden",
+        "lastName":  "Chidester",
+        "team":  "BYU",
+        "weight":  325,
+        "height":  80,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Richfield",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7724674,
+        "homeLongitude":  -112.0840943,
+        "homeCountyFIPS":  "49041",
+        "recruitIds":  [
+                           "115463"
+                       ]
+    },
+    {
+        "id":  "5150638",
+        "firstName":  "Matthias",
+        "lastName":  "Dunn",
+        "team":  "BYU",
+        "weight":  205,
+        "height":  72,
+        "jersey":  97,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Heber City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5065256,
+        "homeLongitude":  -111.4133091,
+        "homeCountyFIPS":  "49051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157075",
+        "firstName":  "Isaiah",
+        "lastName":  "Jatta",
+        "team":  "BYU",
+        "weight":  315,
+        "height":  78,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "183245"
+                       ]
+    },
+    {
+        "id":  "5160955",
+        "firstName":  "Jojo",
+        "lastName":  "Phillips",
+        "team":  "BYU",
+        "weight":  205,
+        "height":  77,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Lancaster",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6981064,
+        "homeLongitude":  -118.1366153,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160957",
+        "firstName":  "Kevin",
+        "lastName":  "Doe",
+        "team":  "BYU",
+        "weight":  205,
+        "height":  75,
+        "jersey":  31,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167712",
+        "firstName":  "Nusi",
+        "lastName":  "Taumoepeau",
+        "team":  "BYU",
+        "weight":  245,
+        "height":  75,
+        "jersey":  51,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Saratoga Springs",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3491173,
+        "homeLongitude":  -111.9046567,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5186445",
+        "firstName":  "Matthias",
+        "lastName":  "Leach",
+        "team":  "BYU",
+        "weight":  180,
+        "height":  75,
+        "jersey":  27,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "111140"
+                       ]
+    },
+    {
+        "id":  "5192397",
+        "firstName":  "Alvin",
+        "lastName":  "Puefua",
+        "team":  "BYU",
+        "weight":  310,
+        "height":  77,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "110256"
+                       ]
+    },
+    {
+        "id":  "5193471",
+        "firstName":  "Ephraim",
+        "lastName":  "Asiata",
+        "team":  "BYU",
+        "weight":  210,
+        "height":  75,
+        "jersey":  44,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "West Valley",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8361755,
+        "homeLongitude":  -79.4230981,
+        "homeCountyFIPS":  "42005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193692",
+        "firstName":  "Kinilau",
+        "lastName":  "Fonohema",
+        "team":  "BYU",
+        "weight":  240,
+        "height":  77,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Springville",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1668572,
+        "homeLongitude":  -111.6109221,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193706",
+        "firstName":  "Joe",
+        "lastName":  "Brown",
+        "team":  "BYU",
+        "weight":  305,
+        "height":  76,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cedar Hills",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4141174,
+        "homeLongitude":  -111.7585414,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "110338"
+                       ]
+    },
+    {
+        "id":  "5195783",
+        "firstName":  "Tyler",
+        "lastName":  "Payne",
+        "team":  "BYU",
+        "weight":  220,
+        "height":  73,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pleasant View",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3199145,
+        "homeLongitude":  -111.9939299,
+        "homeCountyFIPS":  "49057",
+        "recruitIds":  [
+                           "107583"
+                       ]
+    },
+    {
+        "id":  "5212630",
+        "firstName":  "Tucker",
+        "lastName":  "Kelleher",
+        "team":  "BYU",
+        "weight":  225,
+        "height":  78,
+        "jersey":  88,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "107789"
+                       ]
+    },
+    {
+        "id":  "5215372",
+        "firstName":  "Kendal",
+        "lastName":  "Wall",
+        "team":  "BYU",
+        "weight":  235,
+        "height":  76,
+        "jersey":  46,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Herriman",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5140894,
+        "homeLongitude":  -112.0328198,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "107792"
+                       ]
+    },
+    {
+        "id":  "5216565",
+        "firstName":  "Ulavai",
+        "lastName":  "Fetuli",
+        "team":  "BYU",
+        "weight":  275,
+        "height":  76,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Laie",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.647244399999998,
+        "homeLongitude":  -157.93069756074482,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "107174"
+                       ]
+    },
+    {
+        "id":  "5216834",
+        "firstName":  "Andrew",
+        "lastName":  "Williams",
+        "team":  "BYU",
+        "weight":  295,
+        "height":  80,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kirksville",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219114",
+        "firstName":  "Ty",
+        "lastName":  "Smith",
+        "team":  "BYU",
+        "weight":  195,
+        "height":  72,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219641",
+        "firstName":  "Cody",
+        "lastName":  "Hagen",
+        "team":  "BYU",
+        "weight":  185,
+        "height":  72,
+        "jersey":  5,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Draper",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5246711,
+        "homeLongitude":  -111.8638226,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219644",
+        "firstName":  "Jovesa",
+        "lastName":  "Damuni",
+        "team":  "BYU",
+        "weight":  190,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Providence",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7062379,
+        "homeLongitude":  -111.8177,
+        "homeCountyFIPS":  "49005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219645",
+        "firstName":  "Rowan",
+        "lastName":  "Reay",
+        "team":  "BYU",
+        "weight":  190,
+        "height":  76,
+        "jersey":  29,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Provo",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2338438,
+        "homeLongitude":  -111.6585337,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219646",
+        "firstName":  "Will",
+        "lastName":  "Zundel",
+        "team":  "BYU",
+        "weight":  240,
+        "height":  77,
+        "jersey":  32,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Highland",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4190328,
+        "homeLongitude":  -111.7921626,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219648",
+        "firstName":  "Jarinn",
+        "lastName":  "Kalama",
+        "team":  "BYU",
+        "weight":  205,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219650",
+        "firstName":  "Payton",
+        "lastName":  "VanSteenkiste",
+        "team":  "BYU",
+        "weight":  195,
+        "height":  71,
+        "jersey":  24,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Rigby",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6751937,
+        "homeLongitude":  -111.918002,
+        "homeCountyFIPS":  "16051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219651",
+        "firstName":  "Viliami",
+        "lastName":  "Po\u0027uha",
+        "team":  "BYU",
+        "weight":  270,
+        "height":  75,
+        "jersey":  45,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "South Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5621704,
+        "homeLongitude":  -111.929658,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219654",
+        "firstName":  "Orion",
+        "lastName":  "Maile-Kaufusi",
+        "team":  "BYU",
+        "weight":  245,
+        "height":  75,
+        "jersey":  53,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219656",
+        "firstName":  "John",
+        "lastName":  "Taumoepeau",
+        "team":  "BYU",
+        "weight":  300,
+        "height":  74,
+        "jersey":  55,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Renton",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.4799078,
+        "homeLongitude":  -122.2034496,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219657",
+        "firstName":  "Sione",
+        "lastName":  "Hingano",
+        "team":  "BYU",
+        "weight":  300,
+        "height":  77,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219658",
+        "firstName":  "Trevor",
+        "lastName":  "Pay",
+        "team":  "BYU",
+        "weight":  295,
+        "height":  75,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Highland",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4190328,
+        "homeLongitude":  -111.7921626,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219659",
+        "firstName":  "Noah",
+        "lastName":  "Moeaki",
+        "team":  "BYU",
+        "weight":  245,
+        "height":  75,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "American Fork",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3768954,
+        "homeLongitude":  -111.7957645,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219662",
+        "firstName":  "Dominique",
+        "lastName":  "McKenzie",
+        "team":  "BYU",
+        "weight":  180,
+        "height":  71,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "St. George",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.104153,
+        "homeLongitude":  -113.5841313,
+        "homeCountyFIPS":  "49053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219665",
+        "firstName":  "Sani",
+        "lastName":  "Tuala",
+        "team":  "BYU",
+        "weight":  270,
+        "height":  77,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Sydney",
+        "homeState":  "NSW",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183095"
+                       ]
+    },
+    {
+        "id":  "5219689",
+        "firstName":  "Sione",
+        "lastName":  "Moa",
+        "team":  "BYU",
+        "weight":  215,
+        "height":  70,
+        "jersey":  30,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Provo",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2338438,
+        "homeLongitude":  -111.6585337,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220787",
+        "firstName":  "Ethan",
+        "lastName":  "Wood",
+        "team":  "BYU",
+        "weight":  250,
+        "height":  77,
+        "jersey":  24,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Heber City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5065256,
+        "homeLongitude":  -111.4133091,
+        "homeCountyFIPS":  "49051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5237159",
+        "firstName":  "Charles",
+        "lastName":  "Miska",
+        "team":  "BYU",
+        "weight":  215,
+        "height":  71,
+        "jersey":  34,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238342",
+        "firstName":  "Vincent",
+        "lastName":  "Tautua",
+        "team":  "BYU",
+        "weight":  260,
+        "height":  75,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Ewa Beach",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.315603,
+        "homeLongitude":  -158.008804,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "107878"
+                       ]
+    },
+    {
+        "id":  "5260419",
+        "firstName":  "Jacob",
+        "lastName":  "Nye",
+        "team":  "BYU",
+        "weight":  235,
+        "height":  77,
+        "jersey":  80,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Melissa",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2860549,
+        "homeLongitude":  -96.5725952,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "107864"
+                       ]
+    },
+    {
+        "id":  "5261392",
+        "firstName":  "Hunter",
+        "lastName":  "Clegg",
+        "team":  "BYU",
+        "weight":  248,
+        "height":  76,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "American Fork",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3768954,
+        "homeLongitude":  -111.7957645,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5264726",
+        "firstName":  "Jordyn",
+        "lastName":  "Criss",
+        "team":  "BYU",
+        "weight":  165,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296268",
+        "firstName":  "Emerson",
+        "lastName":  "Geilman",
+        "team":  "BYU",
+        "weight":  200,
+        "height":  75,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Bountiful",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8894611,
+        "homeLongitude":  -111.8804817,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296269",
+        "firstName":  "Reggie",
+        "lastName":  "Frischknecht",
+        "team":  "BYU",
+        "weight":  200,
+        "height":  76,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Ephraim",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3596842,
+        "homeLongitude":  -111.5863052,
+        "homeCountyFIPS":  "49039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296270",
+        "firstName":  "Cannon",
+        "lastName":  "DeVries",
+        "team":  "BYU",
+        "weight":  185,
+        "height":  72,
+        "jersey":  20,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Ogden",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2230048,
+        "homeLongitude":  -111.9738429,
+        "homeCountyFIPS":  "49057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296271",
+        "firstName":  "Trey",
+        "lastName":  "Roberts",
+        "team":  "BYU",
+        "weight":  185,
+        "height":  73,
+        "jersey":  22,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "American Fork",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3768954,
+        "homeLongitude":  -111.7957645,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296272",
+        "firstName":  "Pierson",
+        "lastName":  "Watson",
+        "team":  "BYU",
+        "weight":  230,
+        "height":  75,
+        "jersey":  23,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Flagstaff",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1987522,
+        "homeLongitude":  -111.6518229,
+        "homeCountyFIPS":  "04005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296273",
+        "firstName":  "Fuller",
+        "lastName":  "Shurtz",
+        "team":  "BYU",
+        "weight":  180,
+        "height":  71,
+        "jersey":  31,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296274",
+        "firstName":  "Joseph",
+        "lastName":  "Douglas",
+        "team":  "BYU",
+        "weight":  205,
+        "height":  74,
+        "jersey":  37,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Stansbury Park",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.640429,
+        "homeLongitude":  -112.30212957757347,
+        "homeCountyFIPS":  "49045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296275",
+        "firstName":  "Logan",
+        "lastName":  "Payne",
+        "team":  "BYU",
+        "weight":  215,
+        "height":  70,
+        "jersey":  38,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Pleasant View",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3199145,
+        "homeLongitude":  -111.9939299,
+        "homeCountyFIPS":  "49057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296276",
+        "firstName":  "Crew",
+        "lastName":  "Clark",
+        "team":  "BYU",
+        "weight":  195,
+        "height":  73,
+        "jersey":  39,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Sugar City",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.873014,
+        "homeLongitude":  -111.748,
+        "homeCountyFIPS":  "16065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296277",
+        "firstName":  "Naki",
+        "lastName":  "Tuakoi",
+        "team":  "BYU",
+        "weight":  220,
+        "height":  75,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296279",
+        "firstName":  "Berkley",
+        "lastName":  "Alfrey",
+        "team":  "BYU",
+        "weight":  230,
+        "height":  72,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Auburn",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.3075369,
+        "homeLongitude":  -122.2301808,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296280",
+        "firstName":  "Maverick",
+        "lastName":  "McManus",
+        "team":  "BYU",
+        "weight":  270,
+        "height":  77,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Saratoga Springs",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0821793,
+        "homeLongitude":  -73.7853915,
+        "homeCountyFIPS":  "36091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296281",
+        "firstName":  "Siosefa",
+        "lastName":  "Brown",
+        "team":  "BYU",
+        "weight":  230,
+        "height":  76,
+        "jersey":  59,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296282",
+        "firstName":  "Siosiua",
+        "lastName":  "Latu-Finau",
+        "team":  "BYU",
+        "weight":  310,
+        "height":  77,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296283",
+        "firstName":  "Brigham",
+        "lastName":  "Alexander",
+        "team":  "BYU",
+        "weight":  320,
+        "height":  80,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "San Tan Valley",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1775233,
+        "homeLongitude":  -111.5478925,
+        "homeCountyFIPS":  "04021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296285",
+        "firstName":  "Jeff",
+        "lastName":  "Lewis",
+        "team":  "BYU",
+        "weight":  295,
+        "height":  78,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Orem",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2971825,
+        "homeLongitude":  -111.694943,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296286",
+        "firstName":  "Ethan",
+        "lastName":  "Thomason",
+        "team":  "BYU",
+        "weight":  305,
+        "height":  80,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fort Collins",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5508527,
+        "homeLongitude":  -105.0668085,
+        "homeCountyFIPS":  "08069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296287",
+        "firstName":  "Kila",
+        "lastName":  "Keone",
+        "team":  "BYU",
+        "weight":  175,
+        "height":  76,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pacific Palisades",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296288",
+        "firstName":  "Cole",
+        "lastName":  "Clement",
+        "team":  "BYU",
+        "weight":  240,
+        "height":  76,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Springville",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1668572,
+        "homeLongitude":  -111.6109221,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296289",
+        "firstName":  "Kelepi",
+        "lastName":  "Latu-Finau",
+        "team":  "BYU",
+        "weight":  280,
+        "height":  77,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,8 @@
+﻿{
+  "league": "cfb",
+  "slate_date": "2025-10-04",
+  "offers": [
+    {"player":"Player A","team":"AF","opponent":"NAVY","kickoff_et":"2025-10-04T12:00:00-04:00","prop":"Rushing Yards","stat":"rush_yds","threshold":78.5,"side_labels":["MORE","LESS"]},
+    {"player":"Player B","team":"ARMY","opponent":"UAB","kickoff_et":"2025-10-04T15:30:00-04:00","prop":"Receiving Yards","stat":"rec_yds","threshold":62.5,"side_labels":["MORE","LESS"]}
+  ]
+}

@@ -1,0 +1,2322 @@
+﻿[
+    {
+        "id":  "4608608",
+        "firstName":  "Caleb",
+        "lastName":  "Robinson",
+        "team":  "Wyoming",
+        "weight":  295,
+        "height":  74,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "121703"
+                       ]
+    },
+    {
+        "id":  "4688596",
+        "firstName":  "Jack",
+        "lastName":  "Walsh",
+        "team":  "Wyoming",
+        "weight":  315,
+        "height":  75,
+        "jersey":  79,
+        "year":  4,
+        "position":  "C",
+        "homeCity":  "Palatine",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1105779,
+        "homeLongitude":  -88.0336888,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "118103"
+                       ]
+    },
+    {
+        "id":  "4694700",
+        "firstName":  "Evan",
+        "lastName":  "Eller",
+        "team":  "Wyoming",
+        "weight":  230,
+        "height":  72,
+        "jersey":  6,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Roanoke",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.270973,
+        "homeLongitude":  -79.9414313,
+        "homeCountyFIPS":  "51770",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4697142",
+        "firstName":  "Brayden",
+        "lastName":  "Wilson",
+        "team":  "Wyoming",
+        "weight":  260,
+        "height":  77,
+        "jersey":  5,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Kaysville",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0349847,
+        "homeLongitude":  -111.9383931,
+        "homeCountyFIPS":  "49011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698180",
+        "firstName":  "Andrew",
+        "lastName":  "Johnson",
+        "team":  "Wyoming",
+        "weight":  202,
+        "height":  73,
+        "jersey":  3,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Cheyenne",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.139981,
+        "homeLongitude":  -104.820246,
+        "homeCountyFIPS":  "56021",
+        "recruitIds":  [
+                           "117730"
+                       ]
+    },
+    {
+        "id":  "4700138",
+        "firstName":  "Sam",
+        "lastName":  "Scott",
+        "team":  "Wyoming",
+        "weight":  230,
+        "height":  74,
+        "jersey":  22,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "117741"
+                       ]
+    },
+    {
+        "id":  "4702578",
+        "firstName":  "Dainsus",
+        "lastName":  "Miller",
+        "team":  "Wyoming",
+        "weight":  180,
+        "height":  70,
+        "jersey":  20,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Fairburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5670562,
+        "homeLongitude":  -84.5810418,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4705934",
+        "firstName":  "Jaylen",
+        "lastName":  "Sargent",
+        "team":  "Wyoming",
+        "weight":  186,
+        "height":  74,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Logan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7313447,
+        "homeLongitude":  -111.8348631,
+        "homeCountyFIPS":  "49005",
+        "recruitIds":  [
+                           "118139"
+                       ]
+    },
+    {
+        "id":  "4708490",
+        "firstName":  "John Michael",
+        "lastName":  "Gyllenborg",
+        "team":  "Wyoming",
+        "weight":  250,
+        "height":  77,
+        "jersey":  84,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Leawood",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.966673,
+        "homeLongitude":  -94.6169012,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "117719"
+                       ]
+    },
+    {
+        "id":  "4709800",
+        "firstName":  "Michael",
+        "lastName":  "Fitzgerald",
+        "team":  "Wyoming",
+        "weight":  210,
+        "height":  78,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "117607"
+                       ]
+    },
+    {
+        "id":  "4709972",
+        "firstName":  "Tyce",
+        "lastName":  "Westland",
+        "team":  "Wyoming",
+        "weight":  245,
+        "height":  77,
+        "jersey":  40,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Pleasanton",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6624312,
+        "homeLongitude":  -121.8746789,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+                           "117771"
+                       ]
+    },
+    {
+        "id":  "4709983",
+        "firstName":  "Caden",
+        "lastName":  "Barnett",
+        "team":  "Wyoming",
+        "weight":  320,
+        "height":  77,
+        "jersey":  72,
+        "year":  4,
+        "position":  "G",
+        "homeCity":  "Justin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0848442,
+        "homeLongitude":  -97.2961286,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "117802"
+                       ]
+    },
+    {
+        "id":  "4710634",
+        "firstName":  "Clay",
+        "lastName":  "Nanke",
+        "team":  "Wyoming",
+        "weight":  235,
+        "height":  78,
+        "jersey":  85,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Denver",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7392364,
+        "homeLongitude":  -104.9848623,
+        "homeCountyFIPS":  "08031",
+        "recruitIds":  [
+                           "117842"
+                       ]
+    },
+    {
+        "id":  "4826528",
+        "firstName":  "Caleb",
+        "lastName":  "Merritt",
+        "team":  "Wyoming",
+        "weight":  193,
+        "height":  71,
+        "jersey":  2,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873475",
+        "firstName":  "Max",
+        "lastName":  "White",
+        "team":  "Wyoming",
+        "weight":  207,
+        "height":  70,
+        "jersey":  24,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Cedar Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9758872,
+        "homeLongitude":  -91.6704053,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876637",
+        "firstName":  "Aneesh",
+        "lastName":  "Vyas",
+        "team":  "Wyoming",
+        "weight":  305,
+        "height":  74,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "West Chester",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3303357,
+        "homeLongitude":  -84.408275,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879259",
+        "firstName":  "Enock",
+        "lastName":  "Sibomana",
+        "team":  "Wyoming",
+        "weight":  206,
+        "height":  71,
+        "jersey":  21,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Fargo",
+        "homeState":  "ND",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.877229,
+        "homeLongitude":  -96.789821,
+        "homeCountyFIPS":  "38017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879455",
+        "firstName":  "Damashja",
+        "lastName":  "Harris",
+        "team":  "Wyoming",
+        "weight":  224,
+        "height":  74,
+        "jersey":  4,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Tallahassee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4380832,
+        "homeLongitude":  -84.2809332,
+        "homeCountyFIPS":  "12073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879876",
+        "firstName":  "Isaac",
+        "lastName":  "Schoenfeld",
+        "team":  "Wyoming",
+        "weight":  258,
+        "height":  77,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Rock Springs",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5869225,
+        "homeLongitude":  -109.2047867,
+        "homeCountyFIPS":  "56037",
+        "recruitIds":  [
+                           "115695"
+                       ]
+    },
+    {
+        "id":  "4879881",
+        "firstName":  "Malique",
+        "lastName":  "Singleton",
+        "team":  "Wyoming",
+        "weight":  193,
+        "height":  72,
+        "jersey":  19,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Anchorage",
+        "homeState":  "AK",
+        "homeCountry":  "USA",
+        "homeLatitude":  61.2163129,
+        "homeLongitude":  -149.8948523,
+        "homeCountyFIPS":  "02020",
+        "recruitIds":  [
+                           "115710"
+                       ]
+    },
+    {
+        "id":  "4880964",
+        "firstName":  "Terron",
+        "lastName":  "Kellman",
+        "team":  "Wyoming",
+        "weight":  210,
+        "height":  68,
+        "jersey":  5,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Clinton",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7651145,
+        "homeLongitude":  -76.8983059,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "114939"
+                       ]
+    },
+    {
+        "id":  "4887545",
+        "firstName":  "Ben",
+        "lastName":  "Florentine",
+        "team":  "Wyoming",
+        "weight":  280,
+        "height":  73,
+        "jersey":  94,
+        "year":  4,
+        "position":  "NT",
+        "homeCity":  "Anaheim",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8347516,
+        "homeLongitude":  -117.911732,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899468",
+        "firstName":  "Kaden",
+        "lastName":  "Anderson",
+        "team":  "Wyoming",
+        "weight":  230,
+        "height":  76,
+        "jersey":  12,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Southlake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9412363,
+        "homeLongitude":  -97.1341783,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912280",
+        "firstName":  "Charlie",
+        "lastName":  "Coenen",
+        "team":  "Wyoming",
+        "weight":  194,
+        "height":  72,
+        "jersey":  19,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Chanhassen",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8618403,
+        "homeLongitude":  -93.5307207,
+        "homeCountyFIPS":  "27019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912288",
+        "firstName":  "Rex",
+        "lastName":  "Johnsen",
+        "team":  "Wyoming",
+        "weight":  307,
+        "height":  77,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Logan",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6430459,
+        "homeLongitude":  -95.7888975,
+        "homeCountyFIPS":  "19085",
+        "recruitIds":  [
+                           "115464"
+                       ]
+    },
+    {
+        "id":  "4912292",
+        "firstName":  "Kevin",
+        "lastName":  "Sjogren",
+        "team":  "Wyoming",
+        "weight":  245,
+        "height":  77,
+        "jersey":  55,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Palisade",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1102587,
+        "homeLongitude":  -108.3509194,
+        "homeCountyFIPS":  "08077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912915",
+        "firstName":  "Wes",
+        "lastName":  "King",
+        "team":  "Wyoming",
+        "weight":  310,
+        "height":  77,
+        "jersey":  78,
+        "year":  3,
+        "position":  "G",
+        "homeCity":  "Appleton",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.2611337,
+        "homeLongitude":  -88.4067604,
+        "homeCountyFIPS":  "55087",
+        "recruitIds":  [
+                           "115402"
+                       ]
+    },
+    {
+        "id":  "4916982",
+        "firstName":  "Luke",
+        "lastName":  "Sandy",
+        "team":  "Wyoming",
+        "weight":  299,
+        "height":  74,
+        "jersey":  57,
+        "year":  3,
+        "position":  "C",
+        "homeCity":  "Elizabeth",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3602863,
+        "homeLongitude":  -104.59687,
+        "homeCountyFIPS":  "08039",
+        "recruitIds":  [
+                           "115520"
+                       ]
+    },
+    {
+        "id":  "4917339",
+        "firstName":  "Carson",
+        "lastName":  "York",
+        "team":  "Wyoming",
+        "weight":  219,
+        "height":  73,
+        "jersey":  52,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Mckinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4997574",
+        "firstName":  "Jaden",
+        "lastName":  "DaCosta",
+        "team":  "Wyoming",
+        "weight":  202,
+        "height":  72,
+        "jersey":  22,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "113343"
+                       ]
+    },
+    {
+        "id":  "5069279",
+        "firstName":  "Justin",
+        "lastName":  "Taylor",
+        "team":  "Wyoming",
+        "weight":  200,
+        "height":  72,
+        "jersey":  4,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "112178"
+                       ]
+    },
+    {
+        "id":  "5078816",
+        "firstName":  "Jackson",
+        "lastName":  "Holman",
+        "team":  "Wyoming",
+        "weight":  206,
+        "height":  75,
+        "jersey":  9,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Irvine",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6856969,
+        "homeLongitude":  -117.8259819,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082633",
+        "firstName":  "Evan",
+        "lastName":  "Svoboda",
+        "team":  "Wyoming",
+        "weight":  250,
+        "height":  77,
+        "jersey":  86,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Mesa",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4151117,
+        "homeLongitude":  -111.8314773,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082635",
+        "firstName":  "Isaac",
+        "lastName":  "Sell",
+        "team":  "Wyoming",
+        "weight":  200,
+        "height":  70,
+        "jersey":  29,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Laramie",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.311367,
+        "homeLongitude":  -105.591101,
+        "homeCountyFIPS":  "56001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084702",
+        "firstName":  "Brooklyn",
+        "lastName":  "Cheek",
+        "team":  "Wyoming",
+        "weight":  199,
+        "height":  73,
+        "jersey":  25,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Oakdale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.787351349999994,
+        "homeLongitude":  -120.81972543130206,
+        "homeCountyFIPS":  "06099",
+        "recruitIds":  [
+                           "109494"
+                       ]
+    },
+    {
+        "id":  "5085116",
+        "firstName":  "Peter",
+        "lastName":  "Eyabi",
+        "team":  "Wyoming",
+        "weight":  240,
+        "height":  74,
+        "jersey":  18,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086141",
+        "firstName":  "Desman",
+        "lastName":  "Hearns",
+        "team":  "Wyoming",
+        "weight":  194,
+        "height":  72,
+        "jersey":  12,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Clearwater",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9658533,
+        "homeLongitude":  -82.8001026,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092274",
+        "firstName":  "Jake",
+        "lastName":  "Davies",
+        "team":  "Wyoming",
+        "weight":  295,
+        "height":  79,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OT",
+        "homeCity":  "Yorkville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6411409,
+        "homeLongitude":  -88.4472948,
+        "homeCountyFIPS":  "06045",
+        "recruitIds":  [
+                           "113516"
+                       ]
+    },
+    {
+        "id":  "5092276",
+        "firstName":  "Dante",
+        "lastName":  "Drake",
+        "team":  "Wyoming",
+        "weight":  292,
+        "height":  75,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Robinson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4676687,
+        "homeLongitude":  -97.1147226,
+        "homeCountyFIPS":  "48309",
+        "recruitIds":  [
+                           "113404"
+                       ]
+    },
+    {
+        "id":  "5092277",
+        "firstName":  "Quinn",
+        "lastName":  "Grovesteen-Matchey",
+        "team":  "Wyoming",
+        "weight":  310,
+        "height":  78,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OT",
+        "homeCity":  "Evansville",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113526"
+                       ]
+    },
+    {
+        "id":  "5092280",
+        "firstName":  "Tell",
+        "lastName":  "Wade",
+        "team":  "Wyoming",
+        "weight":  245,
+        "height":  75,
+        "jersey":  88,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Wray",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0758231,
+        "homeLongitude":  -102.2232494,
+        "homeCountyFIPS":  "08125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121690",
+        "firstName":  "Ian",
+        "lastName":  "Bell",
+        "team":  "Wyoming",
+        "weight":  194,
+        "height":  73,
+        "jersey":  13,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "La Verne",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1008426,
+        "homeLongitude":  -117.7678355,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "113442"
+                       ]
+    },
+    {
+        "id":  "5121693",
+        "firstName":  "Bricen",
+        "lastName":  "Brantley",
+        "team":  "Wyoming",
+        "weight":  181,
+        "height":  75,
+        "jersey":  82,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121725",
+        "firstName":  "Lucas",
+        "lastName":  "Samsula",
+        "team":  "Wyoming",
+        "weight":  305,
+        "height":  76,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "113305"
+                       ]
+    },
+    {
+        "id":  "5122083",
+        "firstName":  "Jayden",
+        "lastName":  "Williams",
+        "team":  "Wyoming",
+        "weight":  302,
+        "height":  75,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Bryan",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6743643,
+        "homeLongitude":  -96.3699632,
+        "homeCountyFIPS":  "48041",
+        "recruitIds":  [
+                           "115643"
+                       ]
+    },
+    {
+        "id":  "5125779",
+        "firstName":  "Nathan",
+        "lastName":  "Geiger",
+        "team":  "Wyoming",
+        "weight":  295,
+        "height":  77,
+        "jersey":  65,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Highlands Ranch",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5538771,
+        "homeLongitude":  -104.9694264,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125781",
+        "firstName":  "Jones",
+        "lastName":  "Thomas",
+        "team":  "Wyoming",
+        "weight":  202,
+        "height":  74,
+        "jersey":  23,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Fort Collins",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5508527,
+        "homeLongitude":  -105.0668085,
+        "homeCountyFIPS":  "08069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125783",
+        "firstName":  "Brandt",
+        "lastName":  "Rice",
+        "team":  "Wyoming",
+        "weight":  300,
+        "height":  77,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Wausau",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9596017,
+        "homeLongitude":  -89.6298239,
+        "homeCountyFIPS":  "55073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125785",
+        "firstName":  "Cooper",
+        "lastName":  "Mailand",
+        "team":  "Wyoming",
+        "weight":  225,
+        "height":  74,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125790",
+        "firstName":  "Cody",
+        "lastName":  "Crawford",
+        "team":  "Wyoming",
+        "weight":  294,
+        "height":  73,
+        "jersey":  68,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Casper",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.866632,
+        "homeLongitude":  -106.313081,
+        "homeCountyFIPS":  "56025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125804",
+        "firstName":  "Jordan",
+        "lastName":  "Turnbull",
+        "team":  "Wyoming",
+        "weight":  249,
+        "height":  77,
+        "jersey":  58,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Evergreen",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6361637,
+        "homeLongitude":  -105.32145797867402,
+        "homeCountyFIPS":  "08059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125806",
+        "firstName":  "Wyatt",
+        "lastName":  "Walters",
+        "team":  "Wyoming",
+        "weight":  296,
+        "height":  76,
+        "jersey":  60,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141406",
+        "firstName":  "Deion",
+        "lastName":  "DeBlanc",
+        "team":  "Wyoming",
+        "weight":  186,
+        "height":  70,
+        "jersey":  3,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152196",
+        "firstName":  "Gage",
+        "lastName":  "Brook",
+        "team":  "Wyoming",
+        "weight":  237,
+        "height":  76,
+        "jersey":  15,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Fort Collins",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5508527,
+        "homeLongitude":  -105.0668085,
+        "homeCountyFIPS":  "08069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152197",
+        "firstName":  "Jevon",
+        "lastName":  "Davis",
+        "team":  "Wyoming",
+        "weight":  209,
+        "height":  72,
+        "jersey":  32,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Casper",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.866632,
+        "homeLongitude":  -106.313081,
+        "homeCountyFIPS":  "56025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163379",
+        "firstName":  "Erik",
+        "lastName":  "Sandvik",
+        "team":  "Wyoming",
+        "weight":  200,
+        "height":  73,
+        "jersey":  47,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Steamboat Springs",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4848003,
+        "homeLongitude":  -106.8317359,
+        "homeCountyFIPS":  "08107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163380",
+        "firstName":  "Justin",
+        "lastName":  "Erb",
+        "team":  "Wyoming",
+        "weight":  245,
+        "height":  74,
+        "jersey":  80,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Wakefield",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163381",
+        "firstName":  "Lafai",
+        "lastName":  "Purcell",
+        "team":  "Wyoming",
+        "weight":  182,
+        "height":  71,
+        "jersey":  20,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Frederick",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163382",
+        "firstName":  "Nikos",
+        "lastName":  "Varelas",
+        "team":  "Wyoming",
+        "weight":  193,
+        "height":  70,
+        "jersey":  35,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165071",
+        "firstName":  "Ethan",
+        "lastName":  "Stuhlsatz",
+        "team":  "Wyoming",
+        "weight":  241,
+        "height":  76,
+        "jersey":  42,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193291",
+        "firstName":  "Dash",
+        "lastName":  "Bauman",
+        "team":  "Wyoming",
+        "weight":  240,
+        "height":  74,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+                           "110359"
+                       ]
+    },
+    {
+        "id":  "5193294",
+        "firstName":  "Bleyne",
+        "lastName":  "Bryant",
+        "team":  "Wyoming",
+        "weight":  206,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Bowling Green",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193298",
+        "firstName":  "Chris",
+        "lastName":  "Durr Jr.",
+        "team":  "Wyoming",
+        "weight":  173,
+        "height":  70,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "110825"
+                       ]
+    },
+    {
+        "id":  "5193301",
+        "firstName":  "Braylon",
+        "lastName":  "Jenkins",
+        "team":  "Wyoming",
+        "weight":  308,
+        "height":  76,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "West Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5645337,
+        "homeLongitude":  -93.7595281,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "110882"
+                       ]
+    },
+    {
+        "id":  "5193309",
+        "firstName":  "Tyler",
+        "lastName":  "Nystrom",
+        "team":  "Wyoming",
+        "weight":  195,
+        "height":  74,
+        "jersey":  23,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Arden Hills",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111106"
+                       ]
+    },
+    {
+        "id":  "5193310",
+        "firstName":  "Giovanni",
+        "lastName":  "Panozzo",
+        "team":  "Wyoming",
+        "weight":  301,
+        "height":  77,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Arvada",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8211225,
+        "homeLongitude":  -105.22074299044587,
+        "homeCountyFIPS":  "08059",
+        "recruitIds":  [
+                           "111134"
+                       ]
+    },
+    {
+        "id":  "5193325",
+        "firstName":  "Jake",
+        "lastName":  "Wilson",
+        "team":  "Wyoming",
+        "weight":  245,
+        "height":  77,
+        "jersey":  89,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Montgomery",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3882613,
+        "homeLongitude":  -95.6963355,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "110515"
+                       ]
+    },
+    {
+        "id":  "5195688",
+        "firstName":  "Landon",
+        "lastName":  "Pace",
+        "team":  "Wyoming",
+        "weight":  240,
+        "height":  75,
+        "jersey":  88,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "107643"
+                       ]
+    },
+    {
+        "id":  "5196870",
+        "firstName":  "Drew",
+        "lastName":  "Jackson",
+        "team":  "Wyoming",
+        "weight":  182,
+        "height":  71,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Cheyenne",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.139981,
+        "homeLongitude":  -104.820246,
+        "homeCountyFIPS":  "56021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196871",
+        "firstName":  "Eltoum",
+        "lastName":  "Murgus",
+        "team":  "Wyoming",
+        "weight":  220,
+        "height":  75,
+        "jersey":  39,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "110231"
+                       ]
+    },
+    {
+        "id":  "5196928",
+        "firstName":  "Nico",
+        "lastName":  "Hamilton",
+        "team":  "Wyoming",
+        "weight":  214,
+        "height":  70,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214402",
+        "firstName":  "Mason",
+        "lastName":  "Drube",
+        "team":  "Wyoming",
+        "weight":  218,
+        "height":  75,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Gillette",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.290635,
+        "homeLongitude":  -105.501876,
+        "homeCountyFIPS":  "56005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215395",
+        "firstName":  "Kyle",
+        "lastName":  "Frendt",
+        "team":  "Wyoming",
+        "weight":  220,
+        "height":  77,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Woodbury",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.92317,
+        "homeLongitude":  -92.9588282,
+        "homeCountyFIPS":  "27163",
+        "recruitIds":  [
+                           "108321"
+                       ]
+    },
+    {
+        "id":  "5219669",
+        "firstName":  "Chisom",
+        "lastName":  "Ifeanyi",
+        "team":  "Wyoming",
+        "weight":  250,
+        "height":  76,
+        "jersey":  52,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Langhorne",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1745538,
+        "homeLongitude":  -74.9226665,
+        "homeCountyFIPS":  "42017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220376",
+        "firstName":  "Bart",
+        "lastName":  "Edmiston",
+        "team":  "Wyoming",
+        "weight":  190,
+        "height":  72,
+        "jersey":  18,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Ocean Springs",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4112904,
+        "homeLongitude":  -88.8279165,
+        "homeCountyFIPS":  "28059",
+        "recruitIds":  [
+                           "183171"
+                       ]
+    },
+    {
+        "id":  "5220540",
+        "firstName":  "Markie",
+        "lastName":  "Grant",
+        "team":  "Wyoming",
+        "weight":  176,
+        "height":  71,
+        "jersey":  7,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220541",
+        "firstName":  "Tyrese",
+        "lastName":  "Boss",
+        "team":  "Wyoming",
+        "weight":  195,
+        "height":  71,
+        "jersey":  8,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Chino Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9926803,
+        "homeLongitude":  -117.760056,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "111205"
+                       ]
+    },
+    {
+        "id":  "5220542",
+        "firstName":  "Dontae",
+        "lastName":  "Burch",
+        "team":  "Wyoming",
+        "weight":  189,
+        "height":  67,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220543",
+        "firstName":  "Gary",
+        "lastName":  "Rutherford",
+        "team":  "Wyoming",
+        "weight":  231,
+        "height":  73,
+        "jersey":  26,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Peoria",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6938609,
+        "homeLongitude":  -89.5891008,
+        "homeCountyFIPS":  "17143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220544",
+        "firstName":  "Joaquin",
+        "lastName":  "Sandoval",
+        "team":  "Wyoming",
+        "weight":  186,
+        "height":  70,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Glenwood Springs",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5507448,
+        "homeLongitude":  -107.3255001,
+        "homeCountyFIPS":  "08045",
+        "recruitIds":  [
+                           "111242"
+                       ]
+    },
+    {
+        "id":  "5220546",
+        "firstName":  "Gavyn",
+        "lastName":  "Helm",
+        "team":  "Wyoming",
+        "weight":  210,
+        "height":  75,
+        "jersey":  43,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Windsor",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4774818,
+        "homeLongitude":  -104.9013617,
+        "homeCountyFIPS":  "08123",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220548",
+        "firstName":  "Tegen",
+        "lastName":  "Seeds",
+        "team":  "Wyoming",
+        "weight":  307,
+        "height":  72,
+        "jersey":  53,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Douglas",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220549",
+        "firstName":  "Spencer",
+        "lastName":  "Rathbun",
+        "team":  "Wyoming",
+        "weight":  265,
+        "height":  76,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Denver",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7392364,
+        "homeLongitude":  -104.9848623,
+        "homeCountyFIPS":  "08031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220550",
+        "firstName":  "Alex",
+        "lastName":  "Haswell",
+        "team":  "Wyoming",
+        "weight":  281,
+        "height":  77,
+        "jersey":  78,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Sheridan",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.797194,
+        "homeLongitude":  -106.956179,
+        "homeCountyFIPS":  "56033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220551",
+        "firstName":  "Caleb",
+        "lastName":  "Hall",
+        "team":  "Wyoming",
+        "weight":  286,
+        "height":  77,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Carmichael",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.62709845,
+        "homeLongitude":  -121.32224222755409,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220552",
+        "firstName":  "Jaylan",
+        "lastName":  "Bean",
+        "team":  "Wyoming",
+        "weight":  205,
+        "height":  76,
+        "jersey":  6,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220553",
+        "firstName":  "Keelan",
+        "lastName":  "Anderson",
+        "team":  "Wyoming",
+        "weight":  168,
+        "height":  70,
+        "jersey":  99,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Cheyenne",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.139981,
+        "homeLongitude":  -104.820246,
+        "homeCountyFIPS":  "56021",
+        "recruitIds":  [
+                           "112791"
+                       ]
+    },
+    {
+        "id":  "5220555",
+        "firstName":  "David",
+        "lastName":  "Leonard",
+        "team":  "Wyoming",
+        "weight":  180,
+        "height":  71,
+        "jersey":  15,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222639",
+        "firstName":  "Tariq",
+        "lastName":  "Miller",
+        "team":  "Wyoming",
+        "weight":  290,
+        "height":  75,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Leon",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7403444,
+        "homeLongitude":  -93.7464099,
+        "homeCountyFIPS":  "19053",
+        "recruitIds":  [
+                           "108463"
+                       ]
+    },
+    {
+        "id":  "5222640",
+        "firstName":  "Parker",
+        "lastName":  "Moore",
+        "team":  "Wyoming",
+        "weight":  225,
+        "height":  74,
+        "jersey":  33,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lawrence",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9719384,
+        "homeLongitude":  -95.2359496,
+        "homeCountyFIPS":  "20045",
+        "recruitIds":  [
+                           "108607"
+                       ]
+    },
+    {
+        "id":  "5222646",
+        "firstName":  "Henry",
+        "lastName":  "Rehberg",
+        "team":  "Wyoming",
+        "weight":  255,
+        "height":  74,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "108557"
+                       ]
+    },
+    {
+        "id":  "5223800",
+        "firstName":  "Jaden",
+        "lastName":  "Lawrence",
+        "team":  "Wyoming",
+        "weight":  185,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Parker",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5184514,
+        "homeLongitude":  -104.7612638,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+                           "108612"
+                       ]
+    },
+    {
+        "id":  "5228539",
+        "firstName":  "Axel",
+        "lastName":  "Ramazani",
+        "team":  "Wyoming",
+        "weight":  220,
+        "height":  74,
+        "jersey":  44,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5910641,
+        "homeLongitude":  -93.6037149,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "108163"
+                       ]
+    },
+    {
+        "id":  "5231021",
+        "firstName":  "Tyler",
+        "lastName":  "Hampton",
+        "team":  "Wyoming",
+        "weight":  250,
+        "height":  76,
+        "jersey":  44,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238270",
+        "firstName":  "Kaiden",
+        "lastName":  "Kimble-Turner",
+        "team":  "Wyoming",
+        "weight":  185,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Kuna",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.4918307,
+        "homeLongitude":  -116.4201223,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+                           "108119"
+                       ]
+    },
+    {
+        "id":  "5257845",
+        "firstName":  "Steven",
+        "lastName":  "Perez",
+        "team":  "Wyoming",
+        "weight":  205,
+        "height":  73,
+        "jersey":  34,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Wilmington",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7800164,
+        "homeLongitude":  -118.2625095,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "108359"
+                       ]
+    },
+    {
+        "id":  "5257978",
+        "firstName":  "Cade",
+        "lastName":  "Brook",
+        "team":  "Wyoming",
+        "weight":  230,
+        "height":  75,
+        "jersey":  80,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+                           "108694"
+                       ]
+    },
+    {
+        "id":  "5258056",
+        "firstName":  "Samuel",
+        "lastName":  "Harris",
+        "team":  "Wyoming",
+        "weight":  170,
+        "height":  71,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Cibolo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5707831,
+        "homeLongitude":  -98.2330927,
+        "homeCountyFIPS":  "48187",
+        "recruitIds":  [
+                           "108022"
+                       ]
+    },
+    {
+        "id":  "5258130",
+        "firstName":  "Elvin",
+        "lastName":  "Ampofo",
+        "team":  "Wyoming",
+        "weight":  155,
+        "height":  72,
+        "jersey":  30,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258131",
+        "firstName":  "Johnathan",
+        "lastName":  "Bush",
+        "team":  "Wyoming",
+        "weight":  290,
+        "height":  74,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Whitehouse",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2268666,
+        "homeLongitude":  -95.2259279,
+        "homeCountyFIPS":  "48423",
+        "recruitIds":  [
+                           "108162"
+                       ]
+    },
+    {
+        "id":  "5258133",
+        "firstName":  "BJ",
+        "lastName":  "Inmon",
+        "team":  "Wyoming",
+        "weight":  182,
+        "height":  71,
+        "jersey":  14,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258134",
+        "firstName":  "Pierre",
+        "lastName":  "Jackson",
+        "team":  "Wyoming",
+        "weight":  160,
+        "height":  71,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "108618"
+                       ]
+    },
+    {
+        "id":  "5258136",
+        "firstName":  "Cooper",
+        "lastName":  "Lawson",
+        "team":  "Wyoming",
+        "weight":  260,
+        "height":  76,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Afton",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7252774,
+        "homeLongitude":  -110.9334028,
+        "homeCountyFIPS":  "56023",
+        "recruitIds":  [
+                           "108004"
+                       ]
+    },
+    {
+        "id":  "5258137",
+        "firstName":  "Ke\u0027Lyn",
+        "lastName":  "Washom",
+        "team":  "Wyoming",
+        "weight":  195,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "108264"
+                       ]
+    },
+    {
+        "id":  "5258492",
+        "firstName":  "Tyson",
+        "lastName":  "Deen",
+        "team":  "Wyoming",
+        "weight":  170,
+        "height":  70,
+        "jersey":  31,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265449",
+        "firstName":  "Jason",
+        "lastName":  "Handy",
+        "team":  "Wyoming",
+        "weight":  220,
+        "height":  76,
+        "jersey":  47,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Cedar Park",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5217116,
+        "homeLongitude":  -97.827833,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265482",
+        "firstName":  "Charlie",
+        "lastName":  "Houston",
+        "team":  "Wyoming",
+        "weight":  195,
+        "height":  70,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Rowlett",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9029017,
+        "homeLongitude":  -96.56388,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265485",
+        "firstName":  "Gabriel",
+        "lastName":  "Ikechukwu",
+        "team":  "Wyoming",
+        "weight":  260,
+        "height":  74,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296622",
+        "firstName":  "Eric",
+        "lastName":  "Richardson",
+        "team":  "Wyoming",
+        "weight":  193,
+        "height":  71,
+        "jersey":  2,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Saint Robert",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296623",
+        "firstName":  "Brayden",
+        "lastName":  "Johnson",
+        "team":  "Wyoming",
+        "weight":  245,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Ringling",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1784265,
+        "homeLongitude":  -97.5925265,
+        "homeCountyFIPS":  "40067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296624",
+        "firstName":  "Esaia",
+        "lastName":  "Bogar",
+        "team":  "Wyoming",
+        "weight":  238,
+        "height":  74,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Rancho Cucamonga",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1033192,
+        "homeLongitude":  -117.5751735,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296625",
+        "firstName":  "Landon",
+        "lastName":  "Sims",
+        "team":  "Wyoming",
+        "weight":  210,
+        "height":  75,
+        "jersey":  14,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Evergreen",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4334994,
+        "homeLongitude":  -86.9569176,
+        "homeCountyFIPS":  "01035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296627",
+        "firstName":  "Patrick",
+        "lastName":  "Broadway II",
+        "team":  "Wyoming",
+        "weight":  200,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296628",
+        "firstName":  "Kalvin",
+        "lastName":  "Janssen",
+        "team":  "Wyoming",
+        "weight":  290,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gretna",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1469269,
+        "homeLongitude":  -96.2390053,
+        "homeCountyFIPS":  "31153",
+        "recruitIds":  [
+                           "108003"
+                       ]
+    },
+    {
+        "id":  "5296629",
+        "firstName":  "Josiah",
+        "lastName":  "Petaia",
+        "team":  "Wyoming",
+        "weight":  296,
+        "height":  75,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5305892",
+        "firstName":  "Kaiden",
+        "lastName":  "Kimble Turner",
+        "team":  "Wyoming",
+        "weight":  200,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

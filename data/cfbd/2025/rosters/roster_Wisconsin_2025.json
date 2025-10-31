@@ -1,0 +1,2322 @@
+﻿[
+    {
+        "id":  "4429250",
+        "firstName":  "Ben",
+        "lastName":  "Barten",
+        "team":  "Wisconsin",
+        "weight":  323,
+        "height":  77,
+        "jersey":  68,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Stratford",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8010763,
+        "homeLongitude":  -90.0792975,
+        "homeCountyFIPS":  "55073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431136",
+        "firstName":  "Aaron",
+        "lastName":  "Witt",
+        "team":  "Wisconsin",
+        "weight":  245,
+        "height":  78,
+        "jersey":  59,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Winona",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0500054,
+        "homeLongitude":  -91.6392294,
+        "homeCountyFIPS":  "27169",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431152",
+        "firstName":  "Jackson",
+        "lastName":  "Acker",
+        "team":  "Wisconsin",
+        "weight":  250,
+        "height":  73,
+        "jersey":  34,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Madison",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.074761,
+        "homeLongitude":  -89.3837613,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+                           "116305"
+                       ]
+    },
+    {
+        "id":  "4431448",
+        "firstName":  "Riley",
+        "lastName":  "Mahlman",
+        "team":  "Wisconsin",
+        "weight":  320,
+        "height":  80,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lakeville",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.650051,
+        "homeLongitude":  -93.2432791,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+                           "115883"
+                       ]
+    },
+    {
+        "id":  "4431498",
+        "firstName":  "Jayden",
+        "lastName":  "Ballard",
+        "team":  "Wisconsin",
+        "weight":  205,
+        "height":  74,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "115840"
+                       ]
+    },
+    {
+        "id":  "4431525",
+        "firstName":  "Dekel",
+        "lastName":  "Crowdus",
+        "team":  "Wisconsin",
+        "weight":  170,
+        "height":  null,
+        "jersey":  20,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "116048"
+                       ]
+    },
+    {
+        "id":  "4568124",
+        "firstName":  "JP",
+        "lastName":  "Benzschawel",
+        "team":  "Wisconsin",
+        "weight":  320,
+        "height":  78,
+        "jersey":  67,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Grafton",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.3197265,
+        "homeLongitude":  -87.9534226,
+        "homeCountyFIPS":  "55089",
+        "recruitIds":  [
+                           "115872"
+                       ]
+    },
+    {
+        "id":  "4575844",
+        "firstName":  "Jake",
+        "lastName":  "Renfro",
+        "team":  "Wisconsin",
+        "weight":  313,
+        "height":  76,
+        "jersey":  57,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Mokena",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5261437,
+        "homeLongitude":  -87.8892189,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "120443"
+                       ]
+    },
+    {
+        "id":  "4592532",
+        "firstName":  "Billy",
+        "lastName":  "Edwards Jr.",
+        "team":  "Wisconsin",
+        "weight":  228,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Springfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7890522,
+        "homeLongitude":  -77.1870368,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+                           "117283"
+                       ]
+    },
+    {
+        "id":  "4598574",
+        "firstName":  "Darryl",
+        "lastName":  "Peterson",
+        "team":  "Wisconsin",
+        "weight":  260,
+        "height":  73,
+        "jersey":  17,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "116126"
+                       ]
+    },
+    {
+        "id":  "4605838",
+        "firstName":  "Preston",
+        "lastName":  "Zachman",
+        "team":  "Wisconsin",
+        "weight":  212,
+        "height":  73,
+        "jersey":  14,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Elysburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8645306,
+        "homeLongitude":  -76.5524555,
+        "homeCountyFIPS":  "42097",
+        "recruitIds":  [
+                           "119707"
+                       ]
+    },
+    {
+        "id":  "4682503",
+        "firstName":  "Ricardo",
+        "lastName":  "Hallman",
+        "team":  "Wisconsin",
+        "weight":  190,
+        "height":  70,
+        "jersey":  2,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685276",
+        "firstName":  "Joe",
+        "lastName":  "Brunner",
+        "team":  "Wisconsin",
+        "weight":  318,
+        "height":  77,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Whitefish Bay",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1133445,
+        "homeLongitude":  -87.9000856,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+                           "113628"
+                       ]
+    },
+    {
+        "id":  "4685314",
+        "firstName":  "Sebastian",
+        "lastName":  "Cheeks",
+        "team":  "Wisconsin",
+        "weight":  230,
+        "height":  75,
+        "jersey":  15,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Skokie",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0333694,
+        "homeLongitude":  -87.7333972,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "113691"
+                       ]
+    },
+    {
+        "id":  "4691903",
+        "firstName":  "Mason",
+        "lastName":  "Reiger",
+        "team":  "Wisconsin",
+        "weight":  250,
+        "height":  77,
+        "jersey":  22,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Hoffman Estates",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0706558,
+        "homeLongitude":  -88.2293978,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4693367",
+        "firstName":  "Kerry",
+        "lastName":  "Kodanko",
+        "team":  "Wisconsin",
+        "weight":  314,
+        "height":  76,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Green Bay",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.5126379,
+        "homeLongitude":  -88.0125794,
+        "homeCountyFIPS":  "55009",
+        "recruitIds":  [
+                           "122190"
+                       ]
+    },
+    {
+        "id":  "4700147",
+        "firstName":  "Joseph",
+        "lastName":  "Griffin Jr.",
+        "team":  "Wisconsin",
+        "weight":  208,
+        "height":  76,
+        "jersey":  12,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Springfield",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1014831,
+        "homeLongitude":  -72.589811,
+        "homeCountyFIPS":  "25013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4705474",
+        "firstName":  "Tyreese",
+        "lastName":  "Fearbry",
+        "team":  "Wisconsin",
+        "weight":  249,
+        "height":  76,
+        "jersey":  7,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "113728"
+                       ]
+    },
+    {
+        "id":  "4710767",
+        "firstName":  "Corey",
+        "lastName":  "Walker",
+        "team":  "Wisconsin",
+        "weight":  297,
+        "height":  77,
+        "jersey":  92,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Normal",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5117699,
+        "homeLongitude":  -88.9944815,
+        "homeCountyFIPS":  "17113",
+        "recruitIds":  [
+                           "117390"
+                       ]
+    },
+    {
+        "id":  "4714046",
+        "firstName":  "Tyrell",
+        "lastName":  "Henry",
+        "team":  "Wisconsin",
+        "weight":  178,
+        "height":  72,
+        "jersey":  14,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Roseville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4972583,
+        "homeLongitude":  -82.9371409,
+        "homeCountyFIPS":  "26099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4714773",
+        "firstName":  "Joey",
+        "lastName":  "Okla",
+        "team":  "Wisconsin",
+        "weight":  317,
+        "height":  74,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Hartland",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.105008,
+        "homeLongitude":  -88.3420398,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+                           "114420"
+                       ]
+    },
+    {
+        "id":  "4808745",
+        "firstName":  "Leyton",
+        "lastName":  "Nelson",
+        "team":  "Wisconsin",
+        "weight":  308,
+        "height":  78,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4827042",
+        "firstName":  "Austin",
+        "lastName":  "Brown",
+        "team":  "Wisconsin",
+        "weight":  213,
+        "height":  73,
+        "jersey":  9,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Johnston City",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8206053,
+        "homeLongitude":  -88.9275695,
+        "homeCountyFIPS":  "17199",
+        "recruitIds":  [
+                           "114005"
+                       ]
+    },
+    {
+        "id":  "4837211",
+        "firstName":  "D\u0027Yoni",
+        "lastName":  "Hill",
+        "team":  "Wisconsin",
+        "weight":  180,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+                           "115124"
+                       ]
+    },
+    {
+        "id":  "4869243",
+        "firstName":  "Barrett",
+        "lastName":  "Nelson",
+        "team":  "Wisconsin",
+        "weight":  308,
+        "height":  78,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Stoughton",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9167389,
+        "homeLongitude":  -89.2178997,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869322",
+        "firstName":  "JT",
+        "lastName":  "Seagreaves",
+        "team":  "Wisconsin",
+        "weight":  254,
+        "height":  78,
+        "jersey":  41,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Monroe",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114807"
+                       ]
+    },
+    {
+        "id":  "4869341",
+        "firstName":  "Cade",
+        "lastName":  "Yacamelli",
+        "team":  "Wisconsin",
+        "weight":  215,
+        "height":  72,
+        "jersey":  25,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Trafford",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.835385,
+        "homeLongitude":  -86.76579058265801,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869816",
+        "firstName":  "Vinny",
+        "lastName":  "Anthony II",
+        "team":  "Wisconsin",
+        "weight":  190,
+        "height":  72,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870659",
+        "firstName":  "Tackett",
+        "lastName":  "Curtis",
+        "team":  "Wisconsin",
+        "weight":  235,
+        "height":  74,
+        "jersey":  4,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Many",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5687848,
+        "homeLongitude":  -93.4840645,
+        "homeCountyFIPS":  "22085",
+        "recruitIds":  [
+                           "111356"
+                       ]
+    },
+    {
+        "id":  "4875684",
+        "firstName":  "Davis",
+        "lastName":  "Heinzen",
+        "team":  "Wisconsin",
+        "weight":  310,
+        "height":  null,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Manitowoc",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0886059,
+        "homeLongitude":  -87.6575841,
+        "homeCountyFIPS":  "55071",
+        "recruitIds":  [
+                           "120440"
+                       ]
+    },
+    {
+        "id":  "4875848",
+        "firstName":  "Parker",
+        "lastName":  "Petersen",
+        "team":  "Wisconsin",
+        "weight":  315,
+        "height":  76,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "117365"
+                       ]
+    },
+    {
+        "id":  "4878483",
+        "firstName":  "Owen",
+        "lastName":  "Arnett",
+        "team":  "Wisconsin",
+        "weight":  215,
+        "height":  71,
+        "jersey":  18,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Delafield",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0610275,
+        "homeLongitude":  -88.4040692,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878484",
+        "firstName":  "Grover",
+        "lastName":  "Bortolotti",
+        "team":  "Wisconsin",
+        "weight":  204,
+        "height":  69,
+        "jersey":  43,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Whitefish Bay",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1133445,
+        "homeLongitude":  -87.9000856,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878486",
+        "firstName":  "Garrison",
+        "lastName":  "Solliday",
+        "team":  "Wisconsin",
+        "weight":  236,
+        "height":  71,
+        "jersey":  45,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Eagan",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.818173,
+        "homeLongitude":  -93.1659179,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878912",
+        "firstName":  "Hunter",
+        "lastName":  "Simmons",
+        "team":  "Wisconsin",
+        "weight":  215,
+        "height":  null,
+        "jersey":  15,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Marion",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912197",
+        "firstName":  "Nathanial",
+        "lastName":  "Vakos",
+        "team":  "Wisconsin",
+        "weight":  208,
+        "height":  73,
+        "jersey":  90,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Avon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4516512,
+        "homeLongitude":  -82.0350598,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4915376",
+        "firstName":  "Jackson",
+        "lastName":  "McGohan",
+        "team":  "Wisconsin",
+        "weight":  226,
+        "height":  75,
+        "jersey":  87,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Miamisburg",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6428362,
+        "homeLongitude":  -84.2866083,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4916838",
+        "firstName":  "Tyler",
+        "lastName":  "Jansey",
+        "team":  "Wisconsin",
+        "weight":  234,
+        "height":  72,
+        "jersey":  42,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Batavia",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8500284,
+        "homeLongitude":  -88.3125738,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+                           "112103"
+                       ]
+    },
+    {
+        "id":  "4917172",
+        "firstName":  "Chris",
+        "lastName":  "Brooks Jr.",
+        "team":  "Wisconsin",
+        "weight":  222,
+        "height":  74,
+        "jersey":  84,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "115119"
+                       ]
+    },
+    {
+        "id":  "5032961",
+        "firstName":  "Tucker",
+        "lastName":  "Ashcraft",
+        "team":  "Wisconsin",
+        "weight":  260,
+        "height":  77,
+        "jersey":  11,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+                           "112718"
+                       ]
+    },
+    {
+        "id":  "5077266",
+        "firstName":  "Trech",
+        "lastName":  "Kekahuna",
+        "team":  "Wisconsin",
+        "weight":  185,
+        "height":  70,
+        "jersey":  2,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "111737"
+                       ]
+    },
+    {
+        "id":  "5079295",
+        "firstName":  "Omillio",
+        "lastName":  "Agard",
+        "team":  "Wisconsin",
+        "weight":  183,
+        "height":  71,
+        "jersey":  11,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "109119"
+                       ]
+    },
+    {
+        "id":  "5079355",
+        "firstName":  "Colin",
+        "lastName":  "Cubberly",
+        "team":  "Wisconsin",
+        "weight":  317,
+        "height":  78,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "LaGrange",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4487049,
+        "homeLongitude":  -74.2854289,
+        "homeCountyFIPS":  "36071",
+        "recruitIds":  [
+                           "109357"
+                       ]
+    },
+    {
+        "id":  "5079378",
+        "firstName":  "Darrion",
+        "lastName":  "Dupree",
+        "team":  "Wisconsin",
+        "weight":  212,
+        "height":  70,
+        "jersey":  6,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "109090"
+                       ]
+    },
+    {
+        "id":  "5079482",
+        "firstName":  "Dilin",
+        "lastName":  "Jones",
+        "team":  "Wisconsin",
+        "weight":  205,
+        "height":  72,
+        "jersey":  7,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Laurel",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0992752,
+        "homeLongitude":  -76.8483061,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "108844"
+                       ]
+    },
+    {
+        "id":  "5079705",
+        "firstName":  "Grant",
+        "lastName":  "Stec",
+        "team":  "Wisconsin",
+        "weight":  255,
+        "height":  78,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Sleepy Hollow",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108989"
+                       ]
+    },
+    {
+        "id":  "5079770",
+        "firstName":  "Ernest",
+        "lastName":  "Willor Jr.",
+        "team":  "Wisconsin",
+        "weight":  245,
+        "height":  76,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083260",
+        "firstName":  "Nick",
+        "lastName":  "Levy",
+        "team":  "Wisconsin",
+        "weight":  230,
+        "height":  null,
+        "jersey":  46,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085935",
+        "firstName":  "Charles",
+        "lastName":  "Perkins",
+        "team":  "Wisconsin",
+        "weight":  316,
+        "height":  74,
+        "jersey":  30,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089186",
+        "firstName":  "John",
+        "lastName":  "Clifford",
+        "team":  "Wisconsin",
+        "weight":  306,
+        "height":  77,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Watertown",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1948481,
+        "homeLongitude":  -88.7286352,
+        "homeCountyFIPS":  "55055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089192",
+        "firstName":  "Charlie",
+        "lastName":  "Jarvis",
+        "team":  "Wisconsin",
+        "weight":  212,
+        "height":  73,
+        "jersey":  34,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Hartland",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.105008,
+        "homeLongitude":  -88.3420398,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089194",
+        "firstName":  "Gavin",
+        "lastName":  "Lahm",
+        "team":  "Wisconsin",
+        "weight":  217,
+        "height":  72,
+        "jersey":  97,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Kaukauna",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.2780432,
+        "homeLongitude":  -88.2720503,
+        "homeCountyFIPS":  "55087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089561",
+        "firstName":  "Antarron",
+        "lastName":  "Turner",
+        "team":  "Wisconsin",
+        "weight":  244,
+        "height":  73,
+        "jersey":  28,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091814",
+        "firstName":  "Brandon",
+        "lastName":  "Lane",
+        "team":  "Wisconsin",
+        "weight":  320,
+        "height":  75,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115659"
+                       ]
+    },
+    {
+        "id":  "5097854",
+        "firstName":  "Lance",
+        "lastName":  "Mason",
+        "team":  "Wisconsin",
+        "weight":  240,
+        "height":  null,
+        "jersey":  86,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Rockwall",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9312336,
+        "homeLongitude":  -96.4597089,
+        "homeCountyFIPS":  "48397",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110459",
+        "firstName":  "Kevin",
+        "lastName":  "Heywood",
+        "team":  "Wisconsin",
+        "weight":  325,
+        "height":  80,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Limerick",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108784"
+                       ]
+    },
+    {
+        "id":  "5120968",
+        "firstName":  "Christian",
+        "lastName":  "Alliegro",
+        "team":  "Wisconsin",
+        "weight":  245,
+        "height":  76,
+        "jersey":  0,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Darien",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0787079,
+        "homeLongitude":  -73.4692873,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+                           "112509"
+                       ]
+    },
+    {
+        "id":  "5126474",
+        "firstName":  "Danny",
+        "lastName":  "O\u0027Neil",
+        "team":  "Wisconsin",
+        "weight":  196,
+        "height":  72,
+        "jersey":  18,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "109374"
+                       ]
+    },
+    {
+        "id":  "5126510",
+        "firstName":  "Gideon",
+        "lastName":  "Ituka",
+        "team":  "Wisconsin",
+        "weight":  227,
+        "height":  69,
+        "jersey":  10,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Gaithersburg",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1434406,
+        "homeLongitude":  -77.2013705,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5140697",
+        "firstName":  "Thomas",
+        "lastName":  "Heiberger",
+        "team":  "Wisconsin",
+        "weight":  233,
+        "height":  76,
+        "jersey":  19,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Sioux Falls",
+        "homeState":  "SD",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.5499749,
+        "homeLongitude":  -96.700327,
+        "homeCountyFIPS":  "46099",
+        "recruitIds":  [
+                           "109161"
+                       ]
+    },
+    {
+        "id":  "5141505",
+        "firstName":  "Eugene",
+        "lastName":  "Hilton Jr.",
+        "team":  "Wisconsin",
+        "weight":  201,
+        "height":  72,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Zionsville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.950724,
+        "homeLongitude":  -86.2616968,
+        "homeCountyFIPS":  "18011",
+        "recruitIds":  [
+                           "106698"
+                       ]
+    },
+    {
+        "id":  "5141641",
+        "firstName":  "Logan",
+        "lastName":  "Powell",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  null,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "106584"
+                       ]
+    },
+    {
+        "id":  "5141687",
+        "firstName":  "Carter",
+        "lastName":  "Smith",
+        "team":  "Wisconsin",
+        "weight":  197,
+        "height":  75,
+        "jersey":  3,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+                           "106477"
+                       ]
+    },
+    {
+        "id":  "5141727",
+        "firstName":  "Xavier",
+        "lastName":  "Ukponu",
+        "team":  "Wisconsin",
+        "weight":  305,
+        "height":  74,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "107418"
+                       ]
+    },
+    {
+        "id":  "5141760",
+        "firstName":  "Jaylen",
+        "lastName":  "Williams",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  null,
+        "jersey":  97,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "106454"
+                       ]
+    },
+    {
+        "id":  "5141952",
+        "firstName":  "Landon",
+        "lastName":  "Gauthier",
+        "team":  "Wisconsin",
+        "weight":  235,
+        "height":  75,
+        "jersey":  23,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Green Bay",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.5126379,
+        "homeLongitude":  -88.0125794,
+        "homeCountyFIPS":  "55009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142319",
+        "firstName":  "Kyan",
+        "lastName":  "Berry-Johnson",
+        "team":  "Wisconsin",
+        "weight":  186,
+        "height":  70,
+        "jersey":  22,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bolingbrook",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7003302,
+        "homeLongitude":  -88.0717708,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "109456"
+                       ]
+    },
+    {
+        "id":  "5145223",
+        "firstName":  "Dillan",
+        "lastName":  "Johnson",
+        "team":  "Wisconsin",
+        "weight":  293,
+        "height":  74,
+        "jersey":  76,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Plainfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6086711,
+        "homeLongitude":  -88.2054345,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "109169"
+                       ]
+    },
+    {
+        "id":  "5146771",
+        "firstName":  "Emerson",
+        "lastName":  "Mandell",
+        "team":  "Wisconsin",
+        "weight":  318,
+        "height":  77,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mounds View",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108889"
+                       ]
+    },
+    {
+        "id":  "5147051",
+        "firstName":  "Raphael",
+        "lastName":  "Dunn",
+        "team":  "Wisconsin",
+        "weight":  215,
+        "height":  76,
+        "jersey":  27,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.300987649999996,
+        "homeLongitude":  -74.73737283395636,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+                           "109469"
+                       ]
+    },
+    {
+        "id":  "5148608",
+        "firstName":  "Michael",
+        "lastName":  "Roeske",
+        "team":  "Wisconsin",
+        "weight":  308,
+        "height":  80,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Wautoma",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0746995,
+        "homeLongitude":  -89.287897,
+        "homeCountyFIPS":  "55137",
+        "recruitIds":  [
+                           "106735"
+                       ]
+    },
+    {
+        "id":  "5148631",
+        "firstName":  "Jai\u0027Mier",
+        "lastName":  "Scott",
+        "team":  "Wisconsin",
+        "weight":  189,
+        "height":  73,
+        "jersey":  24,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149005",
+        "firstName":  "Hardy",
+        "lastName":  "Watts",
+        "team":  "Wisconsin",
+        "weight":  295,
+        "height":  77,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Boston",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3602534,
+        "homeLongitude":  -71.0582912,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+                           "106556"
+                       ]
+    },
+    {
+        "id":  "5150822",
+        "firstName":  "Angel",
+        "lastName":  "Toombs",
+        "team":  "Wisconsin",
+        "weight":  254,
+        "height":  77,
+        "jersey":  36,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Milwaukee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0349931,
+        "homeLongitude":  -87.922497,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150901",
+        "firstName":  "Geimere",
+        "lastName":  "Latimer",
+        "team":  "Wisconsin",
+        "weight":  191,
+        "height":  70,
+        "jersey":  21,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Fairburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5670562,
+        "homeLongitude":  -84.5810418,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153979",
+        "firstName":  "Matthew",
+        "lastName":  "Traynor",
+        "team":  "Wisconsin",
+        "weight":  215,
+        "height":  73,
+        "jersey":  13,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156101",
+        "firstName":  "Remington",
+        "lastName":  "Moss",
+        "team":  "Wisconsin",
+        "weight":  190,
+        "height":  73,
+        "jersey":  32,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Dumfries",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5676202,
+        "homeLongitude":  -77.3280382,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156352",
+        "firstName":  "Stone",
+        "lastName":  "Anderson",
+        "team":  "Wisconsin",
+        "weight":  189,
+        "height":  74,
+        "jersey":  92,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Deerfield",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5195925,
+        "homeLongitude":  -72.6103994,
+        "homeCountyFIPS":  "25011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157461",
+        "firstName":  "Andrew",
+        "lastName":  "Goodman",
+        "team":  "Wisconsin",
+        "weight":  230,
+        "height":  null,
+        "jersey":  48,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158842",
+        "firstName":  "Micheal",
+        "lastName":  "Garner",
+        "team":  "Wisconsin",
+        "weight":  300,
+        "height":  78,
+        "jersey":  51,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Chicago Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5062834,
+        "homeLongitude":  -87.6357079,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160648",
+        "firstName":  "Nyzier",
+        "lastName":  "Fourqurean",
+        "team":  "Wisconsin",
+        "weight":  188,
+        "height":  73,
+        "jersey":  3,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Mentor",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6661573,
+        "homeLongitude":  -81.339552,
+        "homeCountyFIPS":  "39085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160649",
+        "firstName":  "Davion",
+        "lastName":  "Thomas-Kumpula",
+        "team":  "Wisconsin",
+        "weight":  183,
+        "height":  71,
+        "jersey":  23,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Racine",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7260523,
+        "homeLongitude":  -87.7825242,
+        "homeCountyFIPS":  "55101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160650",
+        "firstName":  "Evan",
+        "lastName":  "Van Dyn Hoven",
+        "team":  "Wisconsin",
+        "weight":  229,
+        "height":  75,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Menasha",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.2022293,
+        "homeLongitude":  -88.4465361,
+        "homeCountyFIPS":  "55139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160651",
+        "firstName":  "Atticus",
+        "lastName":  "Bertrams",
+        "team":  "Wisconsin",
+        "weight":  237,
+        "height":  75,
+        "jersey":  49,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Sydney",
+        "homeState":  "NSW",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160653",
+        "firstName":  "Peyton",
+        "lastName":  "Lange",
+        "team":  "Wisconsin",
+        "weight":  372,
+        "height":  81,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Minneapolis",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9772995,
+        "homeLongitude":  -93.2654692,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160654",
+        "firstName":  "Will",
+        "lastName":  "McDonald",
+        "team":  "Wisconsin",
+        "weight":  283,
+        "height":  76,
+        "jersey":  77,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Houlton",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.0605226,
+        "homeLongitude":  -92.791318,
+        "homeCountyFIPS":  "55109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160655",
+        "firstName":  "Nolan",
+        "lastName":  "Vils",
+        "team":  "Wisconsin",
+        "weight":  295,
+        "height":  74,
+        "jersey":  85,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Prairie Du Sac",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160656",
+        "firstName":  "Jamel",
+        "lastName":  "Howard",
+        "team":  "Wisconsin",
+        "weight":  313,
+        "height":  74,
+        "jersey":  91,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167173",
+        "firstName":  "Cooper",
+        "lastName":  "Catalano",
+        "team":  "Wisconsin",
+        "weight":  223,
+        "height":  73,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Richfield",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.256116,
+        "homeLongitude":  -88.1939819,
+        "homeCountyFIPS":  "55131",
+        "recruitIds":  [
+                           "107050"
+                       ]
+    },
+    {
+        "id":  "5195298",
+        "firstName":  "Mason",
+        "lastName":  "Posa",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  null,
+        "jersey":  8,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Albuquerque",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0841034,
+        "homeLongitude":  -106.6509851,
+        "homeCountyFIPS":  "35001",
+        "recruitIds":  [
+                           "106412"
+                       ]
+    },
+    {
+        "id":  "5198303",
+        "firstName":  "Nicolas",
+        "lastName":  "Clayton",
+        "team":  "Wisconsin",
+        "weight":  223,
+        "height":  77,
+        "jersey":  12,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+                           "106417"
+                       ]
+    },
+    {
+        "id":  "5203533",
+        "firstName":  "Sam",
+        "lastName":  "Lateju",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  null,
+        "jersey":  50,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lagos",
+        "homeState":  "",
+        "homeCountry":  "Nigeria",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5204396",
+        "firstName":  "Torin",
+        "lastName":  "Pettaway",
+        "team":  "Wisconsin",
+        "weight":  273,
+        "height":  77,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Middleton",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0962919,
+        "homeLongitude":  -89.5119565,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210002",
+        "firstName":  "Grant",
+        "lastName":  "Dean",
+        "team":  "Wisconsin",
+        "weight":  196,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Neenah",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.1858193,
+        "homeLongitude":  -88.462609,
+        "homeCountyFIPS":  "55139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210558",
+        "firstName":  "Cam",
+        "lastName":  "Clark",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  null,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Dexter",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3386044,
+        "homeLongitude":  -83.8891514,
+        "homeCountyFIPS":  "27099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211164",
+        "firstName":  "Luke",
+        "lastName":  "Emmerich",
+        "team":  "Wisconsin",
+        "weight":  195,
+        "height":  73,
+        "jersey":  20,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Monticello",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3053901,
+        "homeLongitude":  -93.7939996,
+        "homeCountyFIPS":  "27171",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212589",
+        "firstName":  "Emmett",
+        "lastName":  "Bork",
+        "team":  "Wisconsin",
+        "weight":  249,
+        "height":  77,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Oconomowoc",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1116731,
+        "homeLongitude":  -88.4992659,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+                           "107549"
+                       ]
+    },
+    {
+        "id":  "5213029",
+        "firstName":  "Jay\u0027viar",
+        "lastName":  "Suggs",
+        "team":  "Wisconsin",
+        "weight":  299,
+        "height":  75,
+        "jersey":  31,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Flint",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0161693,
+        "homeLongitude":  -83.6900211,
+        "homeCountyFIPS":  "26049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214442",
+        "firstName":  "Nizyi",
+        "lastName":  "Davis",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  null,
+        "jersey":  17,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "107060"
+                       ]
+    },
+    {
+        "id":  "5214464",
+        "firstName":  "Nolan",
+        "lastName":  "Davenport",
+        "team":  "Wisconsin",
+        "weight":  293,
+        "height":  78,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214520",
+        "firstName":  "Jahmare",
+        "lastName":  "Washington",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  null,
+        "jersey":  10,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "106821"
+                       ]
+    },
+    {
+        "id":  "5220776",
+        "firstName":  "Ryan",
+        "lastName":  "Cory",
+        "team":  "Wisconsin",
+        "weight":  308,
+        "height":  76,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gibsonia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6300671,
+        "homeLongitude":  -79.9695004,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "109369"
+                       ]
+    },
+    {
+        "id":  "5221275",
+        "firstName":  "Cody",
+        "lastName":  "Raymond",
+        "team":  "Wisconsin",
+        "weight":  237,
+        "height":  76,
+        "jersey":  56,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Shelby",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221276",
+        "firstName":  "Drew",
+        "lastName":  "Braam",
+        "team":  "Wisconsin",
+        "weight":  222,
+        "height":  73,
+        "jersey":  55,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Oak Creek",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8858503,
+        "homeLongitude":  -87.8631362,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221277",
+        "firstName":  "Langdon",
+        "lastName":  "Nordgaard",
+        "team":  "Wisconsin",
+        "weight":  212,
+        "height":  75,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "De Pere",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.4487476,
+        "homeLongitude":  -88.0601086,
+        "homeCountyFIPS":  "55009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221278",
+        "firstName":  "Mason",
+        "lastName":  "Lane",
+        "team":  "Wisconsin",
+        "weight":  209,
+        "height":  73,
+        "jersey":  38,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Lodi",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.313878,
+        "homeLongitude":  -89.5265093,
+        "homeCountyFIPS":  "55021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221279",
+        "firstName":  "Milos",
+        "lastName":  "Spasojevic",
+        "team":  "Wisconsin",
+        "weight":  236,
+        "height":  76,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Minnetonka",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9127229,
+        "homeLongitude":  -93.499059,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221280",
+        "firstName":  "Sean",
+        "lastName":  "West",
+        "team":  "Wisconsin",
+        "weight":  195,
+        "height":  74,
+        "jersey":  91,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Mequon",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.2219088,
+        "homeLongitude":  -87.9822969,
+        "homeCountyFIPS":  "55089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221326",
+        "firstName":  "Deed",
+        "lastName":  "Capper",
+        "team":  "Wisconsin",
+        "weight":  220,
+        "height":  74,
+        "jersey":  54,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Mequon",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.2219088,
+        "homeLongitude":  -87.9822969,
+        "homeCountyFIPS":  "55089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222610",
+        "firstName":  "Cairo",
+        "lastName":  "Skanes",
+        "team":  "Wisconsin",
+        "weight":  190,
+        "height":  74,
+        "jersey":  25,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Asheville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6009498,
+        "homeLongitude":  -82.5540161,
+        "homeCountyFIPS":  "37021",
+        "recruitIds":  [
+                           "108176"
+                       ]
+    },
+    {
+        "id":  "5224462",
+        "firstName":  "Evan",
+        "lastName":  "Brown",
+        "team":  "Wisconsin",
+        "weight":  298,
+        "height":  74,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Tallahassee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4380832,
+        "homeLongitude":  -84.2809332,
+        "homeCountyFIPS":  "12073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5260561",
+        "firstName":  "Matthew",
+        "lastName":  "Jung",
+        "team":  "Wisconsin",
+        "weight":  225,
+        "height":  75,
+        "jersey":  29,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Neenah",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.1858193,
+        "homeLongitude":  -88.462609,
+        "homeCountyFIPS":  "55139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294111",
+        "firstName":  "Harrison",
+        "lastName":  "Bortolotti",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  null,
+        "jersey":  32,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Whitefish Bay",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1133445,
+        "homeLongitude":  -87.9000856,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294112",
+        "firstName":  "Mason",
+        "lastName":  "Kelley",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  null,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Mukwonago",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8666803,
+        "homeLongitude":  -88.3334274,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294113",
+        "firstName":  "Ben",
+        "lastName":  "Lemirand",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  null,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Green Bay",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.5126379,
+        "homeLongitude":  -88.0125794,
+        "homeCountyFIPS":  "55009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306007",
+        "firstName":  "Hayden",
+        "lastName":  "Metzger",
+        "team":  "Wisconsin",
+        "weight":  null,
+        "height":  76,
+        "jersey":  90,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Pewaukee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0805651,
+        "homeLongitude":  -88.2612045,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    }
+]

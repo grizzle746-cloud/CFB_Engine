@@ -1,0 +1,2342 @@
+﻿[
+    {
+        "id":  "4429446",
+        "firstName":  "Armondous",
+        "lastName":  "Cooley",
+        "team":  "Tulane",
+        "weight":  305,
+        "height":  75,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Shubuta",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.8601554,
+        "homeLongitude":  -88.6994851,
+        "homeCountyFIPS":  "28023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429804",
+        "firstName":  "Jimmy",
+        "lastName":  "Calloway",
+        "team":  "Tulane",
+        "weight":  190,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Morrow",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5831662,
+        "homeLongitude":  -84.3393683,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+                           "118598"
+                       ]
+    },
+    {
+        "id":  "4431336",
+        "firstName":  "Jack",
+        "lastName":  "Hollifield",
+        "team":  "Tulane",
+        "weight":  300,
+        "height":  76,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Shelby",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2919489,
+        "homeLongitude":  -81.5402112,
+        "homeCountyFIPS":  "37045",
+        "recruitIds":  [
+                           "116323"
+                       ]
+    },
+    {
+        "id":  "4432774",
+        "firstName":  "Ty",
+        "lastName":  "Thompson",
+        "team":  "Tulane",
+        "weight":  224,
+        "height":  76,
+        "jersey":  13,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "115781"
+                       ]
+    },
+    {
+        "id":  "4571793",
+        "firstName":  "Jordan",
+        "lastName":  "Hall",
+        "team":  "Tulane",
+        "weight":  345,
+        "height":  76,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Brooklyn",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6501038,
+        "homeLongitude":  -73.9495823,
+        "homeCountyFIPS":  "36047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4600410",
+        "firstName":  "Tre",
+        "lastName":  "Shackelford",
+        "team":  "Tulane",
+        "weight":  187,
+        "height":  73,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Decatur",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6060203,
+        "homeLongitude":  -86.9838165,
+        "homeCountyFIPS":  "01103",
+        "recruitIds":  [
+                           "117529"
+                       ]
+    },
+    {
+        "id":  "4649323",
+        "firstName":  "LeRon",
+        "lastName":  "Husbands",
+        "team":  "Tulane",
+        "weight":  231,
+        "height":  76,
+        "jersey":  9,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Seat Pleasant",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8962231,
+        "homeLongitude":  -76.9066399,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683058",
+        "firstName":  "Brendan",
+        "lastName":  "Sullivan",
+        "team":  "Tulane",
+        "weight":  220,
+        "height":  76,
+        "jersey":  6,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Davison",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0346872,
+        "homeLongitude":  -83.5180155,
+        "homeCountyFIPS":  "26049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683627",
+        "firstName":  "Bailey",
+        "lastName":  "Despanie",
+        "team":  "Tulane",
+        "weight":  204,
+        "height":  73,
+        "jersey":  32,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+                           "117686"
+                       ]
+    },
+    {
+        "id":  "4683665",
+        "firstName":  "Zuberi",
+        "lastName":  "Mobley",
+        "team":  "Tulane",
+        "weight":  196,
+        "height":  70,
+        "jersey":  2,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "117925"
+                       ]
+    },
+    {
+        "id":  "4685516",
+        "firstName":  "Shazz",
+        "lastName":  "Preston",
+        "team":  "Tulane",
+        "weight":  206,
+        "height":  72,
+        "jersey":  7,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Saint James",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9828,
+        "homeLongitude":  -90.8309,
+        "homeCountyFIPS":  "36103",
+        "recruitIds":  [
+                           "113599"
+                       ]
+    },
+    {
+        "id":  "4689779",
+        "firstName":  "Sam",
+        "lastName":  "Howard",
+        "team":  "Tulane",
+        "weight":  220,
+        "height":  74,
+        "jersey":  15,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694364",
+        "firstName":  "Isaiah",
+        "lastName":  "Wadsworth",
+        "team":  "Tulane",
+        "weight":  190,
+        "height":  72,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Hampton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3870578,
+        "homeLongitude":  -84.2829784,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698156",
+        "firstName":  "Zach",
+        "lastName":  "Billings",
+        "team":  "Tulane",
+        "weight":  200,
+        "height":  71,
+        "jersey":  53,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698572",
+        "firstName":  "Derrick",
+        "lastName":  "Shepard Jr.",
+        "team":  "Tulane",
+        "weight":  310,
+        "height":  75,
+        "jersey":  94,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "113930"
+                       ]
+    },
+    {
+        "id":  "4698710",
+        "firstName":  "Santana",
+        "lastName":  "Hopper",
+        "team":  "Tulane",
+        "weight":  265,
+        "height":  74,
+        "jersey":  29,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Shelby",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2919489,
+        "homeLongitude":  -81.5402112,
+        "homeCountyFIPS":  "37045",
+        "recruitIds":  [
+                           "114076"
+                       ]
+    },
+    {
+        "id":  "4705595",
+        "firstName":  "Bryce",
+        "lastName":  "Bohanon",
+        "team":  "Tulane",
+        "weight":  185,
+        "height":  69,
+        "jersey":  83,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Conway",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0886963,
+        "homeLongitude":  -92.4421011,
+        "homeCountyFIPS":  "05045",
+        "recruitIds":  [
+                           "117479"
+                       ]
+    },
+    {
+        "id":  "4710743",
+        "firstName":  "Elijah",
+        "lastName":  "Champaigne",
+        "team":  "Tulane",
+        "weight":  290,
+        "height":  74,
+        "jersey":  93,
+        "year":  4,
+        "position":  "NT",
+        "homeCity":  "Tomball",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0971621,
+        "homeLongitude":  -95.6160549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "120274"
+                       ]
+    },
+    {
+        "id":  "4769880",
+        "firstName":  "KC",
+        "lastName":  "Eziomume",
+        "team":  "Tulane",
+        "weight":  198,
+        "height":  73,
+        "jersey":  12,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Acworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0659329,
+        "homeLongitude":  -84.6768796,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4790965",
+        "firstName":  "Donovan",
+        "lastName":  "Leary",
+        "team":  "Tulane",
+        "weight":  215,
+        "height":  74,
+        "jersey":  10,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Sicklerville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7173375,
+        "homeLongitude":  -74.9693329,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "114760"
+                       ]
+    },
+    {
+        "id":  "4816082",
+        "firstName":  "Tre\u0027Von",
+        "lastName":  "McAlpine",
+        "team":  "Tulane",
+        "weight":  305,
+        "height":  75,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Saraland",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.820742,
+        "homeLongitude":  -88.0705556,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837269",
+        "firstName":  "Omari",
+        "lastName":  "Hayes",
+        "team":  "Tulane",
+        "weight":  170,
+        "height":  69,
+        "jersey":  1,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837391",
+        "firstName":  "Maurice",
+        "lastName":  "Turner",
+        "team":  "Tulane",
+        "weight":  190,
+        "height":  70,
+        "jersey":  0,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Nicholls",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870635",
+        "firstName":  "Anthony",
+        "lastName":  "Brown-Stephens",
+        "team":  "Tulane",
+        "weight":  170,
+        "height":  70,
+        "jersey":  5,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Springfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9242266,
+        "homeLongitude":  -83.8088172,
+        "homeCountyFIPS":  "39023",
+        "recruitIds":  [
+                           "111698"
+                       ]
+    },
+    {
+        "id":  "4873485",
+        "firstName":  "Johnny",
+        "lastName":  "Pascuzzi",
+        "team":  "Tulane",
+        "weight":  241,
+        "height":  76,
+        "jersey":  82,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Olathe",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8838856,
+        "homeLongitude":  -94.81887,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875836",
+        "firstName":  "Rodrek",
+        "lastName":  "Williams II",
+        "team":  "Tulane",
+        "weight":  167,
+        "height":  69,
+        "jersey":  33,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4901373",
+        "firstName":  "Harvey",
+        "lastName":  "Dyson",
+        "team":  "Tulane",
+        "weight":  250,
+        "height":  75,
+        "jersey":  5,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Cedar Hill",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5888072,
+        "homeLongitude":  -96.9553675,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "114764"
+                       ]
+    },
+    {
+        "id":  "4912184",
+        "firstName":  "Kameron",
+        "lastName":  "Hamilton",
+        "team":  "Tulane",
+        "weight":  292,
+        "height":  76,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Zachary",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6485191,
+        "homeLongitude":  -91.1564961,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "115014"
+                       ]
+    },
+    {
+        "id":  "4912221",
+        "firstName":  "John",
+        "lastName":  "Bock II",
+        "team":  "Tulane",
+        "weight":  288,
+        "height":  75,
+        "jersey":  51,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "115411"
+                       ]
+    },
+    {
+        "id":  "4917302",
+        "firstName":  "Shadre",
+        "lastName":  "Hurst",
+        "team":  "Tulane",
+        "weight":  293,
+        "height":  74,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Cartersville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1650972,
+        "homeLongitude":  -84.7999383,
+        "homeCountyFIPS":  "13015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918433",
+        "firstName":  "Jean Claude",
+        "lastName":  "Joseph III",
+        "team":  "Tulane",
+        "weight":  224,
+        "height":  72,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+                           "112747"
+                       ]
+    },
+    {
+        "id":  "4920129",
+        "firstName":  "Jack",
+        "lastName":  "Tchienchou",
+        "team":  "Tulane",
+        "weight":  181,
+        "height":  70,
+        "jersey":  1,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5075531",
+        "firstName":  "Chris",
+        "lastName":  "Rodgers",
+        "team":  "Tulane",
+        "weight":  223,
+        "height":  74,
+        "jersey":  4,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Corinth",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9343599,
+        "homeLongitude":  -88.5223353,
+        "homeCountyFIPS":  "28003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077877",
+        "firstName":  "Justyn",
+        "lastName":  "Reid",
+        "team":  "Tulane",
+        "weight":  255,
+        "height":  77,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Newnan",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3806716,
+        "homeLongitude":  -84.7996573,
+        "homeCountyFIPS":  "13077",
+        "recruitIds":  [
+                           "113059"
+                       ]
+    },
+    {
+        "id":  "5077965",
+        "firstName":  "Joshua",
+        "lastName":  "Moore",
+        "team":  "Tulane",
+        "weight":  202,
+        "height":  74,
+        "jersey":  30,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "League City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5074538,
+        "homeLongitude":  -95.0949303,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+                           "113301"
+                       ]
+    },
+    {
+        "id":  "5079365",
+        "firstName":  "Armani",
+        "lastName":  "Cargo",
+        "team":  "Tulane",
+        "weight":  170,
+        "height":  70,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Marrero",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8993723,
+        "homeLongitude":  -90.1003506,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079501",
+        "firstName":  "Zycarl",
+        "lastName":  "Lewis Jr.",
+        "team":  "Tulane",
+        "weight":  160,
+        "height":  70,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Venice",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.0999188,
+        "homeLongitude":  -82.4543597,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079570",
+        "firstName":  "Jayden",
+        "lastName":  "Lewis",
+        "team":  "Tulane",
+        "weight":  181,
+        "height":  71,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Anniston",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.695381,
+        "homeLongitude":  -85.83984227882328,
+        "homeCountyFIPS":  "01015",
+        "recruitIds":  [
+                           "109152"
+                       ]
+    },
+    {
+        "id":  "5080925",
+        "firstName":  "Jah\u0027rie",
+        "lastName":  "Garner",
+        "team":  "Tulane",
+        "weight":  228,
+        "height":  75,
+        "jersey":  48,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "112901"
+                       ]
+    },
+    {
+        "id":  "5082288",
+        "firstName":  "Mo",
+        "lastName":  "Westmoreland",
+        "team":  "Tulane",
+        "weight":  250,
+        "height":  74,
+        "jersey":  0,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084261",
+        "firstName":  "Robbie",
+        "lastName":  "Pizzolato",
+        "team":  "Tulane",
+        "weight":  320,
+        "height":  76,
+        "jersey":  68,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Metairie",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.001852,
+        "homeLongitude":  -90.1767149159888,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085346",
+        "firstName":  "Darion",
+        "lastName":  "Reed",
+        "team":  "Tulane",
+        "weight":  318,
+        "height":  79,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "112842"
+                       ]
+    },
+    {
+        "id":  "5085391",
+        "firstName":  "LJ",
+        "lastName":  "Green",
+        "team":  "Tulane",
+        "weight":  170,
+        "height":  70,
+        "jersey":  22,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085879",
+        "firstName":  "Makai",
+        "lastName":  "Williams",
+        "team":  "Tulane",
+        "weight":  225,
+        "height":  73,
+        "jersey":  42,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Cibolo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5707831,
+        "homeLongitude":  -98.2330927,
+        "homeCountyFIPS":  "48187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091744",
+        "firstName":  "Garrett",
+        "lastName":  "Mmahat",
+        "team":  "Tulane",
+        "weight":  190,
+        "height":  72,
+        "jersey":  16,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091817",
+        "firstName":  "Dickson",
+        "lastName":  "Agu",
+        "team":  "Tulane",
+        "weight":  222,
+        "height":  74,
+        "jersey":  2,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Geismar",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2043633,
+        "homeLongitude":  -91.0226013,
+        "homeCountyFIPS":  "22005",
+        "recruitIds":  [
+                           "112913"
+                       ]
+    },
+    {
+        "id":  "5091890",
+        "firstName":  "Kadin",
+        "lastName":  "Semonza",
+        "team":  "Tulane",
+        "weight":  196,
+        "height":  71,
+        "jersey":  3,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "112989"
+                       ]
+    },
+    {
+        "id":  "5092397",
+        "firstName":  "Landry",
+        "lastName":  "Cannon",
+        "team":  "Tulane",
+        "weight":  304,
+        "height":  76,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Destrehan",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.960933,
+        "homeLongitude":  -90.3705407077716,
+        "homeCountyFIPS":  "22089",
+        "recruitIds":  [
+                           "113006"
+                       ]
+    },
+    {
+        "id":  "5093012",
+        "firstName":  "Gerrod",
+        "lastName":  "Henderson",
+        "team":  "Tulane",
+        "weight":  285,
+        "height":  74,
+        "jersey":  10,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "115120"
+                       ]
+    },
+    {
+        "id":  "5110516",
+        "firstName":  "Arnold",
+        "lastName":  "Barnes III",
+        "team":  "Tulane",
+        "weight":  216,
+        "height":  70,
+        "jersey":  20,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110569",
+        "firstName":  "Anthony",
+        "lastName":  "Miller",
+        "team":  "Tulane",
+        "weight":  265,
+        "height":  77,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Duluth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0028569,
+        "homeLongitude":  -84.1441046,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "112028"
+                       ]
+    },
+    {
+        "id":  "5121987",
+        "firstName":  "Kevin",
+        "lastName":  "Adams III",
+        "team":  "Tulane",
+        "weight":  185,
+        "height":  70,
+        "jersey":  7,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Destrehan",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.960933,
+        "homeLongitude":  -90.3705407077716,
+        "homeCountyFIPS":  "22089",
+        "recruitIds":  [
+                           "112819"
+                       ]
+    },
+    {
+        "id":  "5121992",
+        "firstName":  "Jahiem",
+        "lastName":  "Johnson",
+        "team":  "Tulane",
+        "weight":  189,
+        "height":  72,
+        "jersey":  20,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Hammond",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5043583,
+        "homeLongitude":  -90.4611995,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122104",
+        "firstName":  "Jordan",
+        "lastName":  "Norman",
+        "team":  "Tulane",
+        "weight":  249,
+        "height":  76,
+        "jersey":  9,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "113145"
+                       ]
+    },
+    {
+        "id":  "5122153",
+        "firstName":  "Eliyt",
+        "lastName":  "Nairne",
+        "team":  "Tulane",
+        "weight":  305,
+        "height":  73,
+        "jersey":  90,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125849",
+        "firstName":  "Dorion",
+        "lastName":  "Jackson",
+        "team":  "Tulane",
+        "weight":  195,
+        "height":  74,
+        "jersey":  26,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Wetumpka",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5437448,
+        "homeLongitude":  -86.2119127,
+        "homeCountyFIPS":  "01051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141514",
+        "firstName":  "Michael",
+        "lastName":  "Igbinoghene",
+        "team":  "Tulane",
+        "weight":  180,
+        "height":  70,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Trussville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.626629,
+        "homeLongitude":  -86.5549335251678,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146872",
+        "firstName":  "Jayce",
+        "lastName":  "Mitchell",
+        "team":  "Tulane",
+        "weight":  275,
+        "height":  75,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Destrehan",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.960933,
+        "homeLongitude":  -90.3705407077716,
+        "homeCountyFIPS":  "22089",
+        "recruitIds":  [
+                           "110113"
+                       ]
+    },
+    {
+        "id":  "5147197",
+        "firstName":  "E\u0027zaiah",
+        "lastName":  "Shine",
+        "team":  "Tulane",
+        "weight":  185,
+        "height":  73,
+        "jersey":  11,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Daytona Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.2108147,
+        "homeLongitude":  -81.0228331,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147226",
+        "firstName":  "Chase",
+        "lastName":  "Green",
+        "team":  "Tulane",
+        "weight":  185,
+        "height":  70,
+        "jersey":  27,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Largo",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9094665,
+        "homeLongitude":  -82.7873244,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "110175"
+                       ]
+    },
+    {
+        "id":  "5147842",
+        "firstName":  "Geordan",
+        "lastName":  "Guidry",
+        "team":  "Tulane",
+        "weight":  255,
+        "height":  74,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Ruston",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5232053,
+        "homeLongitude":  -92.637927,
+        "homeCountyFIPS":  "22061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148410",
+        "firstName":  "Elijah",
+        "lastName":  "Baker",
+        "team":  "Tulane",
+        "weight":  280,
+        "height":  75,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+                           "110822"
+                       ]
+    },
+    {
+        "id":  "5148838",
+        "firstName":  "Jamauri",
+        "lastName":  "McClure",
+        "team":  "Tulane",
+        "weight":  190,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Goshen",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7229352,
+        "homeLongitude":  -86.1182882,
+        "homeCountyFIPS":  "01109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148848",
+        "firstName":  "Javion",
+        "lastName":  "White",
+        "team":  "Tulane",
+        "weight":  180,
+        "height":  72,
+        "jersey":  3,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Winnsboro",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1632079,
+        "homeLongitude":  -91.720681,
+        "homeCountyFIPS":  "48499",
+        "recruitIds":  [
+                           "110320"
+                       ]
+    },
+    {
+        "id":  "5150611",
+        "firstName":  "Jake",
+        "lastName":  "Retzlaff",
+        "team":  "Tulane",
+        "weight":  205,
+        "height":  73,
+        "jersey":  12,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Corona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8752945,
+        "homeLongitude":  -117.5664449,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "183295"
+                       ]
+    },
+    {
+        "id":  "5151005",
+        "firstName":  "Jakson",
+        "lastName":  "Judge",
+        "team":  "Tulane",
+        "weight":  198,
+        "height":  73,
+        "jersey":  21,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154283",
+        "firstName":  "Dallas",
+        "lastName":  "Winner-Johnson",
+        "team":  "Tulane",
+        "weight":  230,
+        "height":  77,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156409",
+        "firstName":  "Mitch",
+        "lastName":  "Hodnett",
+        "team":  "Tulane",
+        "weight":  295,
+        "height":  77,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5093109,
+        "homeLongitude":  -92.1193012,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157059",
+        "firstName":  "Kellen",
+        "lastName":  "Tasby",
+        "team":  "Tulane",
+        "weight":  215,
+        "height":  78,
+        "jersey":  8,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "110009"
+                       ]
+    },
+    {
+        "id":  "5160454",
+        "firstName":  "Harold",
+        "lastName":  "Lawson",
+        "team":  "Tulane",
+        "weight":  226,
+        "height":  71,
+        "jersey":  37,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160460",
+        "firstName":  "William",
+        "lastName":  "Hudlow",
+        "team":  "Tulane",
+        "weight":  217,
+        "height":  71,
+        "jersey":  34,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5172403",
+        "firstName":  "Alec",
+        "lastName":  "Clark",
+        "team":  "Tulane",
+        "weight":  184,
+        "height":  73,
+        "jersey":  38,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Swan View",
+        "homeState":  "",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193655",
+        "firstName":  "Tristen",
+        "lastName":  "Fortenberry",
+        "team":  "Tulane",
+        "weight":  275,
+        "height":  78,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Pascagoula",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3646795,
+        "homeLongitude":  -88.5585995,
+        "homeCountyFIPS":  "28059",
+        "recruitIds":  [
+                           "110266"
+                       ]
+    },
+    {
+        "id":  "5193661",
+        "firstName":  "Shaun",
+        "lastName":  "Nicholas",
+        "team":  "Tulane",
+        "weight":  185,
+        "height":  76,
+        "jersey":  19,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Harvey",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9035387,
+        "homeLongitude":  -90.0772944,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "110695"
+                       ]
+    },
+    {
+        "id":  "5196493",
+        "firstName":  "Derrick",
+        "lastName":  "Graham",
+        "team":  "Tulane",
+        "weight":  314,
+        "height":  76,
+        "jersey":  76,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lake Minneola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.574159,
+        "homeLongitude":  -81.76767074806016,
+        "homeCountyFIPS":  "12069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5197051",
+        "firstName":  "Reese",
+        "lastName":  "Baker",
+        "team":  "Tulane",
+        "weight":  275,
+        "height":  77,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Madison",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6928726,
+        "homeLongitude":  -86.7511427,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+                           "109978"
+                       ]
+    },
+    {
+        "id":  "5203612",
+        "firstName":  "Antwaun",
+        "lastName":  "Parham",
+        "team":  "Tulane",
+        "weight":  198,
+        "height":  76,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pompano Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.2378597,
+        "homeLongitude":  -80.1247667,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5203726",
+        "firstName":  "Cameron",
+        "lastName":  "Roberts",
+        "team":  "Tulane",
+        "weight":  221,
+        "height":  77,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Opa Locka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.896733849999997,
+        "homeLongitude":  -80.25949640850294,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "107825"
+                       ]
+    },
+    {
+        "id":  "5207929",
+        "firstName":  "Landon",
+        "lastName":  "Hammond",
+        "team":  "Tulane",
+        "weight":  161,
+        "height":  73,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Opelousas",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5335302,
+        "homeLongitude":  -92.081509,
+        "homeCountyFIPS":  "22097",
+        "recruitIds":  [
+                           "107567"
+                       ]
+    },
+    {
+        "id":  "5209746",
+        "firstName":  "PaLanding",
+        "lastName":  "Drammeh",
+        "team":  "Tulane",
+        "weight":  300,
+        "height":  74,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "107841"
+                       ]
+    },
+    {
+        "id":  "5210048",
+        "firstName":  "Joshua",
+        "lastName":  "Sims",
+        "team":  "Tulane",
+        "weight":  170,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215501",
+        "firstName":  "Oliver",
+        "lastName":  "Mitchell Jr.",
+        "team":  "Tulane",
+        "weight":  175,
+        "height":  73,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "108185"
+                       ]
+    },
+    {
+        "id":  "5219709",
+        "firstName":  "Dagan",
+        "lastName":  "Bruno",
+        "team":  "Tulane",
+        "weight":  185,
+        "height":  74,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219710",
+        "firstName":  "Walker",
+        "lastName":  "Davis",
+        "team":  "Tulane",
+        "weight":  185,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219711",
+        "firstName":  "Seth",
+        "lastName":  "Gale",
+        "team":  "Tulane",
+        "weight":  160,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219712",
+        "firstName":  "Carson",
+        "lastName":  "Klein",
+        "team":  "Tulane",
+        "weight":  190,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Avon",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8098209,
+        "homeLongitude":  -72.8306541,
+        "homeCountyFIPS":  "09003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219714",
+        "firstName":  "Michael",
+        "lastName":  "Guruli",
+        "team":  "Tulane",
+        "weight":  220,
+        "height":  71,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219715",
+        "firstName":  "Jack",
+        "lastName":  "Stivers",
+        "team":  "Tulane",
+        "weight":  275,
+        "height":  75,
+        "jersey":  53,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219716",
+        "firstName":  "Dominic",
+        "lastName":  "Steward",
+        "team":  "Tulane",
+        "weight":  270,
+        "height":  77,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219718",
+        "firstName":  "Jaxon",
+        "lastName":  "Ducre",
+        "team":  "Tulane",
+        "weight":  275,
+        "height":  75,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219719",
+        "firstName":  "Leo",
+        "lastName":  "Wulffraat",
+        "team":  "Tulane",
+        "weight":  235,
+        "height":  74,
+        "jersey":  61,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219721",
+        "firstName":  "Colin",
+        "lastName":  "O\u0027Carroll",
+        "team":  "Tulane",
+        "weight":  280,
+        "height":  74,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219722",
+        "firstName":  "Erik",
+        "lastName":  "Urbaniak",
+        "team":  "Tulane",
+        "weight":  195,
+        "height":  74,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Princeton",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3492744,
+        "homeLongitude":  -74.6592958,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219723",
+        "firstName":  "DJ",
+        "lastName":  "Cicero",
+        "team":  "Tulane",
+        "weight":  235,
+        "height":  75,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Palos Verdes Estates",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7872386,
+        "homeLongitude":  -118.401813,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219724",
+        "firstName":  "Zach",
+        "lastName":  "Marini",
+        "team":  "Tulane",
+        "weight":  170,
+        "height":  71,
+        "jersey":  46,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219725",
+        "firstName":  "Patrick",
+        "lastName":  "Durkin",
+        "team":  "Tulane",
+        "weight":  175,
+        "height":  70,
+        "jersey":  91,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Plainfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6086711,
+        "homeLongitude":  -88.2054345,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222148",
+        "firstName":  "Nik",
+        "lastName":  "Alston",
+        "team":  "Tulane",
+        "weight":  260,
+        "height":  75,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222149",
+        "firstName":  "Juelz",
+        "lastName":  "Baptiste",
+        "team":  "Tulane",
+        "weight":  295,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "107134"
+                       ]
+    },
+    {
+        "id":  "5222150",
+        "firstName":  "Josh",
+        "lastName":  "Brantley",
+        "team":  "Tulane",
+        "weight":  220,
+        "height":  76,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Ruston",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5232053,
+        "homeLongitude":  -92.637927,
+        "homeCountyFIPS":  "22061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222151",
+        "firstName":  "Gresham",
+        "lastName":  "Perry",
+        "team":  "Tulane",
+        "weight":  316,
+        "height":  76,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+                           "107987"
+                       ]
+    },
+    {
+        "id":  "5239552",
+        "firstName":  "Gabe",
+        "lastName":  "Lovorn",
+        "team":  "Tulane",
+        "weight":  230,
+        "height":  76,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Medina",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8028453,
+        "homeLongitude":  -88.7747808,
+        "homeCountyFIPS":  "47053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5257395",
+        "firstName":  "Cooper",
+        "lastName":  "Helmke",
+        "team":  "Tulane",
+        "weight":  165,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Metairie",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.001852,
+        "homeLongitude":  -90.1767149159888,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294289",
+        "firstName":  "Jason",
+        "lastName":  "Arredondo",
+        "team":  "Tulane",
+        "weight":  240,
+        "height":  70,
+        "jersey":  57,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "108695"
+                       ]
+    },
+    {
+        "id":  "5294290",
+        "firstName":  "John Avery",
+        "lastName":  "Barton",
+        "team":  "Tulane",
+        "weight":  190,
+        "height":  71,
+        "jersey":  39,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294291",
+        "firstName":  "Jay",
+        "lastName":  "Beamon",
+        "team":  "Tulane",
+        "weight":  220,
+        "height":  76,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Cleveland",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7440023,
+        "homeLongitude":  -90.7248187,
+        "homeCountyFIPS":  "28011",
+        "recruitIds":  [
+                           "107904"
+                       ]
+    },
+    {
+        "id":  "5294292",
+        "firstName":  "Phoenix",
+        "lastName":  "Derichsweiler",
+        "team":  "Tulane",
+        "weight":  240,
+        "height":  74,
+        "jersey":  59,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294293",
+        "firstName":  "Javin",
+        "lastName":  "Gordon",
+        "team":  "Tulane",
+        "weight":  200,
+        "height":  70,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Toccoa",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5774368,
+        "homeLongitude":  -83.332881,
+        "homeCountyFIPS":  "13257",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294294",
+        "firstName":  "Ananias",
+        "lastName":  "Harris",
+        "team":  "Tulane",
+        "weight":  335,
+        "height":  78,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294295",
+        "firstName":  "Josh",
+        "lastName":  "Lewis",
+        "team":  "Tulane",
+        "weight":  250,
+        "height":  77,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Gonzales",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2385294,
+        "homeLongitude":  -90.9200987,
+        "homeCountyFIPS":  "48177",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294296",
+        "firstName":  "Grayson",
+        "lastName":  "McPherson",
+        "team":  "Tulane",
+        "weight":  221,
+        "height":  75,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294297",
+        "firstName":  "Gabe",
+        "lastName":  "Mocek",
+        "team":  "Tulane",
+        "weight":  217,
+        "height":  72,
+        "jersey":  43,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294298",
+        "firstName":  "Aidan",
+        "lastName":  "Parker",
+        "team":  "Tulane",
+        "weight":  170,
+        "height":  73,
+        "jersey":  62,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Sterlington",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6944321,
+        "homeLongitude":  -92.0760295,
+        "homeCountyFIPS":  "36087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294299",
+        "firstName":  "Warren",
+        "lastName":  "Roberts Jr.",
+        "team":  "Tulane",
+        "weight":  230,
+        "height":  74,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294300",
+        "firstName":  "Cade",
+        "lastName":  "Scott",
+        "team":  "Tulane",
+        "weight":  200,
+        "height":  77,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Brandenburg",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9989592,
+        "homeLongitude":  -86.1694143,
+        "homeCountyFIPS":  "21163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294301",
+        "firstName":  "Cash",
+        "lastName":  "Semonza",
+        "team":  "Tulane",
+        "weight":  145,
+        "height":  70,
+        "jersey":  37,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294302",
+        "firstName":  "Miles",
+        "lastName":  "Smith",
+        "team":  "Tulane",
+        "weight":  222,
+        "height":  73,
+        "jersey":  89,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294303",
+        "firstName":  "Tavare",
+        "lastName":  "Smith",
+        "team":  "Tulane",
+        "weight":  175,
+        "height":  70,
+        "jersey":  13,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    }
+]

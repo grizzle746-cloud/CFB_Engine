@@ -1,0 +1,2282 @@
+﻿[
+    {
+        "id":  "4426847",
+        "firstName":  "Zach",
+        "lastName":  "Calzada",
+        "team":  "Kentucky",
+        "weight":  230,
+        "height":  76,
+        "jersey":  5,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429103",
+        "firstName":  "J.J.",
+        "lastName":  "Hester",
+        "team":  "Kentucky",
+        "weight":  203,
+        "height":  77,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "118749"
+                       ]
+    },
+    {
+        "id":  "4429177",
+        "firstName":  "Joshua",
+        "lastName":  "Braun",
+        "team":  "Kentucky",
+        "weight":  342,
+        "height":  78,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Live Oak",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2949457,
+        "homeLongitude":  -82.98402,
+        "homeCountyFIPS":  "12121",
+        "recruitIds":  [
+                           "118687"
+                       ]
+    },
+    {
+        "id":  "4429209",
+        "firstName":  "Beau",
+        "lastName":  "Allen",
+        "team":  "Kentucky",
+        "weight":  211,
+        "height":  74,
+        "jersey":  11,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "118884"
+                       ]
+    },
+    {
+        "id":  "4430270",
+        "firstName":  "Ja\u0027Mori",
+        "lastName":  "Maclin",
+        "team":  "Kentucky",
+        "weight":  191,
+        "height":  71,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Kirkwood",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5800713,
+        "homeLongitude":  -90.4069177,
+        "homeCountyFIPS":  "29189",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430670",
+        "firstName":  "Daveren",
+        "lastName":  "Rayner",
+        "team":  "Kentucky",
+        "weight":  217,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "120400"
+                       ]
+    },
+    {
+        "id":  "4430892",
+        "firstName":  "Josaih",
+        "lastName":  "Hayes",
+        "team":  "Kentucky",
+        "weight":  322,
+        "height":  75,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Horn Lake",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9553719,
+        "homeLongitude":  -90.0348139,
+        "homeCountyFIPS":  "28033",
+        "recruitIds":  [
+                           "118662"
+                       ]
+    },
+    {
+        "id":  "4431608",
+        "firstName":  "Landyn",
+        "lastName":  "Watson",
+        "team":  "Kentucky",
+        "weight":  242,
+        "height":  73,
+        "jersey":  9,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "116223"
+                       ]
+    },
+    {
+        "id":  "4433930",
+        "firstName":  "Alex",
+        "lastName":  "Wollschlaeger",
+        "team":  "Kentucky",
+        "weight":  311,
+        "height":  79,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Aurora",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7571701,
+        "homeLongitude":  -88.3147539,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+                           "121896"
+                       ]
+    },
+    {
+        "id":  "4569661",
+        "firstName":  "Jager",
+        "lastName":  "Burton",
+        "team":  "Kentucky",
+        "weight":  323,
+        "height":  76,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "115880"
+                       ]
+    },
+    {
+        "id":  "4587722",
+        "firstName":  "Troy",
+        "lastName":  "Stellato",
+        "team":  "Kentucky",
+        "weight":  184,
+        "height":  73,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "115919"
+                       ]
+    },
+    {
+        "id":  "4592550",
+        "firstName":  "Jantzen",
+        "lastName":  "Dunn",
+        "team":  "Kentucky",
+        "weight":  185,
+        "height":  72,
+        "jersey":  10,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Bowling Green",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9903199,
+        "homeLongitude":  -86.4436018,
+        "homeCountyFIPS":  "21227",
+        "recruitIds":  [
+                           "115913"
+                       ]
+    },
+    {
+        "id":  "4599150",
+        "firstName":  "Kahlil",
+        "lastName":  "Saunders",
+        "team":  "Kentucky",
+        "weight":  293,
+        "height":  77,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Huntsville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.729847,
+        "homeLongitude":  -86.5859011,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4602934",
+        "firstName":  "David",
+        "lastName":  "Gusta",
+        "team":  "Kentucky",
+        "weight":  317,
+        "height":  75,
+        "jersey":  60,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "San Bernardino",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1083449,
+        "homeLongitude":  -117.2897652,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683458",
+        "firstName":  "Jordan",
+        "lastName":  "Lovett",
+        "team":  "Kentucky",
+        "weight":  208,
+        "height":  74,
+        "jersey":  25,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Radcliff",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8403456,
+        "homeLongitude":  -85.9491298,
+        "homeCountyFIPS":  "21093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683967",
+        "firstName":  "Wilson",
+        "lastName":  "Berry",
+        "team":  "Kentucky",
+        "weight":  214,
+        "height":  76,
+        "jersey":  93,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "118091"
+                       ]
+    },
+    {
+        "id":  "4685441",
+        "firstName":  "Kendrick",
+        "lastName":  "Law",
+        "team":  "Kentucky",
+        "weight":  205,
+        "height":  72,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+                           "113629"
+                       ]
+    },
+    {
+        "id":  "4686468",
+        "firstName":  "Seth",
+        "lastName":  "McGowan",
+        "team":  "Kentucky",
+        "weight":  215,
+        "height":  73,
+        "jersey":  3,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Mesquite",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7666103,
+        "homeLongitude":  -96.599472,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "118541"
+                       ]
+    },
+    {
+        "id":  "4702558",
+        "firstName":  "Jonquis",
+        "lastName":  "Hardaway",
+        "team":  "Kentucky",
+        "weight":  193,
+        "height":  75,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+                           "113883"
+                       ]
+    },
+    {
+        "id":  "4714290",
+        "firstName":  "Fred",
+        "lastName":  "Farrier II",
+        "team":  "Kentucky",
+        "weight":  188,
+        "height":  73,
+        "jersey":  13,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Frankfort",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2009055,
+        "homeLongitude":  -84.8732836,
+        "homeCountyFIPS":  "21073",
+        "recruitIds":  [
+                           "117439"
+                       ]
+    },
+    {
+        "id":  "4715474",
+        "firstName":  "Elijah",
+        "lastName":  "Brown",
+        "team":  "Kentucky",
+        "weight":  258,
+        "height":  78,
+        "jersey":  85,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "113843"
+                       ]
+    },
+    {
+        "id":  "4819215",
+        "firstName":  "Josh",
+        "lastName":  "Kattus",
+        "team":  "Kentucky",
+        "weight":  247,
+        "height":  76,
+        "jersey":  84,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4819224",
+        "firstName":  "Alex",
+        "lastName":  "Afari Jr.",
+        "team":  "Kentucky",
+        "weight":  227,
+        "height":  74,
+        "jersey":  3,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "113815"
+                       ]
+    },
+    {
+        "id":  "4826637",
+        "firstName":  "Henry",
+        "lastName":  "Boyer",
+        "team":  "Kentucky",
+        "weight":  265,
+        "height":  78,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "114871"
+                       ]
+    },
+    {
+        "id":  "4838270",
+        "firstName":  "Jalen",
+        "lastName":  "Farmer",
+        "team":  "Kentucky",
+        "weight":  318,
+        "height":  77,
+        "jersey":  52,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869695",
+        "firstName":  "Evan",
+        "lastName":  "Wibberley",
+        "team":  "Kentucky",
+        "weight":  304,
+        "height":  77,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Edgewood",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0186719,
+        "homeLongitude":  -84.581888,
+        "homeCountyFIPS":  "21117",
+        "recruitIds":  [
+                           "115480"
+                       ]
+    },
+    {
+        "id":  "4870763",
+        "firstName":  "Grant",
+        "lastName":  "Godfrey",
+        "team":  "Kentucky",
+        "weight":  234,
+        "height":  75,
+        "jersey":  22,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "111579"
+                       ]
+    },
+    {
+        "id":  "4871073",
+        "firstName":  "Kevis",
+        "lastName":  "Thomas",
+        "team":  "Kentucky",
+        "weight":  181,
+        "height":  72,
+        "jersey":  19,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Perry",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1174351,
+        "homeLongitude":  -83.5818147,
+        "homeCountyFIPS":  "12123",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873707",
+        "firstName":  "Alex",
+        "lastName":  "McLaughlin",
+        "team":  "Kentucky",
+        "weight":  228,
+        "height":  70,
+        "jersey":  42,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Matthews",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1170873,
+        "homeLongitude":  -80.723718,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880106",
+        "firstName":  "Shiyazh",
+        "lastName":  "Pete",
+        "team":  "Kentucky",
+        "weight":  322,
+        "height":  80,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Navajo",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890264",
+        "firstName":  "Aidan",
+        "lastName":  "Laros",
+        "team":  "Kentucky",
+        "weight":  218,
+        "height":  74,
+        "jersey":  48,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Chapel Hill",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9131542,
+        "homeLongitude":  -79.05578,
+        "homeCountyFIPS":  "37135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4896319",
+        "firstName":  "Nasir",
+        "lastName":  "Addison",
+        "team":  "Kentucky",
+        "weight":  204,
+        "height":  72,
+        "jersey":  21,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Irvington",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7323235,
+        "homeLongitude":  -74.2348684,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4911913",
+        "firstName":  "Kam",
+        "lastName":  "Olds",
+        "team":  "Kentucky",
+        "weight":  252,
+        "height":  76,
+        "jersey":  1,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "115367"
+                       ]
+    },
+    {
+        "id":  "4912293",
+        "firstName":  "Jaden",
+        "lastName":  "Williams",
+        "team":  "Kentucky",
+        "weight":  295,
+        "height":  76,
+        "jersey":  91,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Inglewood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562003,
+        "homeLongitude":  -118.353132,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918112",
+        "firstName":  "Austin",
+        "lastName":  "Ramsey",
+        "team":  "Kentucky",
+        "weight":  303,
+        "height":  76,
+        "jersey":  76,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921405",
+        "firstName":  "Rob",
+        "lastName":  "Fogler",
+        "team":  "Kentucky",
+        "weight":  308,
+        "height":  79,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "113409"
+                       ]
+    },
+    {
+        "id":  "4921460",
+        "firstName":  "Malachi",
+        "lastName":  "Wood",
+        "team":  "Kentucky",
+        "weight":  328,
+        "height":  80,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Richmond",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7478572,
+        "homeLongitude":  -84.2946539,
+        "homeCountyFIPS":  "21151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923252",
+        "firstName":  "Dante",
+        "lastName":  "Dowdell",
+        "team":  "Kentucky",
+        "weight":  227,
+        "height":  74,
+        "jersey":  2,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Picayune",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5254692,
+        "homeLongitude":  -89.6795084,
+        "homeCountyFIPS":  "28109",
+        "recruitIds":  [
+                           "111369"
+                       ]
+    },
+    {
+        "id":  "4954506",
+        "firstName":  "Jamarion",
+        "lastName":  "Wilcox",
+        "team":  "Kentucky",
+        "weight":  191,
+        "height":  70,
+        "jersey":  10,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Douglasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7514966,
+        "homeLongitude":  -84.7477136,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4966262",
+        "firstName":  "Ty",
+        "lastName":  "Bryant",
+        "team":  "Kentucky",
+        "weight":  198,
+        "height":  72,
+        "jersey":  14,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5065596",
+        "firstName":  "Tavion",
+        "lastName":  "Gadson",
+        "team":  "Kentucky",
+        "weight":  298,
+        "height":  77,
+        "jersey":  94,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079543",
+        "firstName":  "Terhyon",
+        "lastName":  "Nichols",
+        "team":  "Kentucky",
+        "weight":  198,
+        "height":  71,
+        "jersey":  20,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "108880"
+                       ]
+    },
+    {
+        "id":  "5079622",
+        "firstName":  "Tovani",
+        "lastName":  "Mizell",
+        "team":  "Kentucky",
+        "weight":  217,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "109301"
+                       ]
+    },
+    {
+        "id":  "5079694",
+        "firstName":  "Brian",
+        "lastName":  "Robinson",
+        "team":  "Kentucky",
+        "weight":  265,
+        "height":  77,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+                           "108797"
+                       ]
+    },
+    {
+        "id":  "5079695",
+        "firstName":  "Jacob",
+        "lastName":  "Smith",
+        "team":  "Kentucky",
+        "weight":  242,
+        "height":  76,
+        "jersey":  16,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Corbin",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9486986,
+        "homeLongitude":  -84.0968761,
+        "homeCountyFIPS":  "21235",
+        "recruitIds":  [
+                           "108919"
+                       ]
+    },
+    {
+        "id":  "5079697",
+        "firstName":  "Jerod",
+        "lastName":  "Smith II",
+        "team":  "Kentucky",
+        "weight":  275,
+        "height":  76,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Corbin",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9486986,
+        "homeLongitude":  -84.0968761,
+        "homeCountyFIPS":  "21235",
+        "recruitIds":  [
+                           "108893"
+                       ]
+    },
+    {
+        "id":  "5079701",
+        "firstName":  "Steven",
+        "lastName":  "Soles Jr.",
+        "team":  "Kentucky",
+        "weight":  235,
+        "height":  74,
+        "jersey":  35,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Powell",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0317472,
+        "homeLongitude":  -84.0279677,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079758",
+        "firstName":  "David",
+        "lastName":  "Washington Jr.",
+        "team":  "Kentucky",
+        "weight":  204,
+        "height":  71,
+        "jersey":  82,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081083",
+        "firstName":  "Jackson",
+        "lastName":  "Schulz",
+        "team":  "Kentucky",
+        "weight":  210,
+        "height":  74,
+        "jersey":  29,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081087",
+        "firstName":  "Cole",
+        "lastName":  "Lanter",
+        "team":  "Kentucky",
+        "weight":  195,
+        "height":  71,
+        "jersey":  86,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Danville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6456488,
+        "homeLongitude":  -84.7721823,
+        "homeCountyFIPS":  "21021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081088",
+        "firstName":  "Jack",
+        "lastName":  "Monday",
+        "team":  "Kentucky",
+        "weight":  229,
+        "height":  73,
+        "jersey":  83,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083881",
+        "firstName":  "David",
+        "lastName":  "LaGanga",
+        "team":  "Kentucky",
+        "weight":  212,
+        "height":  72,
+        "jersey":  59,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Staten Island",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.564209,
+        "homeLongitude":  -74.12530461995391,
+        "homeCountyFIPS":  "36085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088438",
+        "firstName":  "Mi\u0027Quise",
+        "lastName":  "Humphrey-Grace",
+        "team":  "Kentucky",
+        "weight":  255,
+        "height":  76,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092262",
+        "firstName":  "DJ",
+        "lastName":  "Waller Jr.",
+        "team":  "Kentucky",
+        "weight":  203,
+        "height":  75,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+                           "111950"
+                       ]
+    },
+    {
+        "id":  "5101117",
+        "firstName":  "Sam",
+        "lastName":  "Greene",
+        "team":  "Kentucky",
+        "weight":  248,
+        "height":  74,
+        "jersey":  2,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+                           "111733"
+                       ]
+    },
+    {
+        "id":  "5123048",
+        "firstName":  "Jason",
+        "lastName":  "Patterson",
+        "team":  "Kentucky",
+        "weight":  209,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Sneads",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "109199"
+                       ]
+    },
+    {
+        "id":  "5125304",
+        "firstName":  "Hayes",
+        "lastName":  "Johnson",
+        "team":  "Kentucky",
+        "weight":  300,
+        "height":  76,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Campbellsville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3433974,
+        "homeLongitude":  -85.3419069,
+        "homeCountyFIPS":  "21217",
+        "recruitIds":  [
+                           "109795"
+                       ]
+    },
+    {
+        "id":  "5125969",
+        "firstName":  "Aba",
+        "lastName":  "Selm",
+        "team":  "Kentucky",
+        "weight":  323,
+        "height":  76,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Independence",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9431183,
+        "homeLongitude":  -84.544109,
+        "homeCountyFIPS":  "21117",
+        "recruitIds":  [
+                           "109242"
+                       ]
+    },
+    {
+        "id":  "5136838",
+        "firstName":  "Willie",
+        "lastName":  "Rodriguez",
+        "team":  "Kentucky",
+        "weight":  252,
+        "height":  76,
+        "jersey":  81,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Taylor Mill",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141378",
+        "firstName":  "Cutter",
+        "lastName":  "Boley",
+        "team":  "Kentucky",
+        "weight":  220,
+        "height":  77,
+        "jersey":  8,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Hodgenville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5737494,
+        "homeLongitude":  -85.7403731,
+        "homeCountyFIPS":  "21123",
+        "recruitIds":  [
+                           "109042"
+                       ]
+    },
+    {
+        "id":  "5141388",
+        "firstName":  "Martels",
+        "lastName":  "Carter Jr.",
+        "team":  "Kentucky",
+        "weight":  200,
+        "height":  72,
+        "jersey":  4,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+                           "106450"
+                       ]
+    },
+    {
+        "id":  "5141440",
+        "firstName":  "Kalen",
+        "lastName":  "Edwards",
+        "team":  "Kentucky",
+        "weight":  328,
+        "height":  76,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Dyersburg",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0345159,
+        "homeLongitude":  -89.3856281,
+        "homeCountyFIPS":  "47045",
+        "recruitIds":  [
+                           "106633"
+                       ]
+    },
+    {
+        "id":  "5141471",
+        "firstName":  "Hardley",
+        "lastName":  "Gilmore IV",
+        "team":  "Kentucky",
+        "weight":  183,
+        "height":  73,
+        "jersey":  17,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Belle Glade",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.6845104,
+        "homeLongitude":  -80.6675577,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "109015"
+                       ]
+    },
+    {
+        "id":  "5141555",
+        "firstName":  "Cameron",
+        "lastName":  "Miller",
+        "team":  "Kentucky",
+        "weight":  167,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "106704"
+                       ]
+    },
+    {
+        "id":  "5141664",
+        "firstName":  "Stone",
+        "lastName":  "Saunders",
+        "team":  "Kentucky",
+        "weight":  222,
+        "height":  73,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146878",
+        "firstName":  "Lorenzo",
+        "lastName":  "Cowan",
+        "team":  "Kentucky",
+        "weight":  247,
+        "height":  75,
+        "jersey":  34,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147047",
+        "firstName":  "Antwan",
+        "lastName":  "Smith",
+        "team":  "Kentucky",
+        "weight":  215,
+        "height":  75,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147089",
+        "firstName":  "Jaden",
+        "lastName":  "Smith",
+        "team":  "Kentucky",
+        "weight":  208,
+        "height":  75,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "108983"
+                       ]
+    },
+    {
+        "id":  "5147155",
+        "firstName":  "Devin",
+        "lastName":  "Smith",
+        "team":  "Kentucky",
+        "weight":  223,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Brunswick",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1499528,
+        "homeLongitude":  -81.4914894,
+        "homeCountyFIPS":  "13127",
+        "recruitIds":  [
+                           "109381"
+                       ]
+    },
+    {
+        "id":  "5147946",
+        "firstName":  "Jacob",
+        "lastName":  "Kauwe",
+        "team":  "Kentucky",
+        "weight":  212,
+        "height":  73,
+        "jersey":  91,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Billings",
+        "homeState":  "MT",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.7874957,
+        "homeLongitude":  -108.49607,
+        "homeCountyFIPS":  "30111",
+        "recruitIds":  [
+                           "111003"
+                       ]
+    },
+    {
+        "id":  "5148597",
+        "firstName":  "Jermiel",
+        "lastName":  "Atkins",
+        "team":  "Kentucky",
+        "weight":  329,
+        "height":  80,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Trotwood",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7972788,
+        "homeLongitude":  -84.3113334,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148609",
+        "firstName":  "Quintin",
+        "lastName":  "Simmons Jr.",
+        "team":  "Kentucky",
+        "weight":  171,
+        "height":  73,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "106734"
+                       ]
+    },
+    {
+        "id":  "5149513",
+        "firstName":  "Cam",
+        "lastName":  "Dooley",
+        "team":  "Kentucky",
+        "weight":  208,
+        "height":  74,
+        "jersey":  18,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Valley",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8187406,
+        "homeLongitude":  -85.1793852,
+        "homeCountyFIPS":  "01017",
+        "recruitIds":  [
+                           "109020"
+                       ]
+    },
+    {
+        "id":  "5149824",
+        "firstName":  "Quay\u0027sheed",
+        "lastName":  "Scott",
+        "team":  "Kentucky",
+        "weight":  196,
+        "height":  72,
+        "jersey":  12,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Marion",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5583739,
+        "homeLongitude":  -85.6591442,
+        "homeCountyFIPS":  "18053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151434",
+        "firstName":  "Cameron",
+        "lastName":  "Jones",
+        "team":  "Kentucky",
+        "weight":  341,
+        "height":  78,
+        "jersey":  78,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Weirton",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4189566,
+        "homeLongitude":  -80.5895167,
+        "homeCountyFIPS":  "54029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152819",
+        "firstName":  "Zach",
+        "lastName":  "Schreiner",
+        "team":  "Kentucky",
+        "weight":  181,
+        "height":  72,
+        "jersey":  97,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Rocklin",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7907339,
+        "homeLongitude":  -121.2357828,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152823",
+        "firstName":  "Devon",
+        "lastName":  "Gusta",
+        "team":  "Kentucky",
+        "weight":  186,
+        "height":  72,
+        "jersey":  38,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "San Bernardino",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1083449,
+        "homeLongitude":  -117.2897652,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156389",
+        "firstName":  "Grant",
+        "lastName":  "Grayton",
+        "team":  "Kentucky",
+        "weight":  205,
+        "height":  75,
+        "jersey":  30,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Laurel",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0992752,
+        "homeLongitude":  -76.8483061,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "107430"
+                       ]
+    },
+    {
+        "id":  "5158460",
+        "firstName":  "Ashton",
+        "lastName":  "Cozart",
+        "team":  "Kentucky",
+        "weight":  197,
+        "height":  75,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Flower Mound",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0283854,
+        "homeLongitude":  -97.0867203,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "111460"
+                       ]
+    },
+    {
+        "id":  "5160192",
+        "firstName":  "Chy",
+        "lastName":  "Rivers",
+        "team":  "Kentucky",
+        "weight":  179,
+        "height":  68,
+        "jersey":  36,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160193",
+        "firstName":  "Spencer",
+        "lastName":  "Leadbetter",
+        "team":  "Kentucky",
+        "weight":  199,
+        "height":  75,
+        "jersey":  37,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Glenview",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0700662,
+        "homeLongitude":  -87.8114044,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160198",
+        "firstName":  "Hayden",
+        "lastName":  "Dawahare",
+        "team":  "Kentucky",
+        "weight":  241,
+        "height":  75,
+        "jersey":  53,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160204",
+        "firstName":  "Jackson",
+        "lastName":  "Bunn",
+        "team":  "Kentucky",
+        "weight":  305,
+        "height":  74,
+        "jersey":  64,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Oxford",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5853695,
+        "homeLongitude":  -85.91428175037092,
+        "homeCountyFIPS":  "01121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160205",
+        "firstName":  "Tino",
+        "lastName":  "Merlo",
+        "team":  "Kentucky",
+        "weight":  292,
+        "height":  74,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164333",
+        "firstName":  "Brennen",
+        "lastName":  "Ward",
+        "team":  "Kentucky",
+        "weight":  222,
+        "height":  76,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Gahanna",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0195625,
+        "homeLongitude":  -82.8791363,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "107234"
+                       ]
+    },
+    {
+        "id":  "5164636",
+        "firstName":  "Jayden",
+        "lastName":  "Clark",
+        "team":  "Kentucky",
+        "weight":  325,
+        "height":  76,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "107154"
+                       ]
+    },
+    {
+        "id":  "5164691",
+        "firstName":  "Montavin",
+        "lastName":  "Quisenberry",
+        "team":  "Kentucky",
+        "weight":  170,
+        "height":  70,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Danville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6456488,
+        "homeLongitude":  -84.7721823,
+        "homeCountyFIPS":  "21021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167714",
+        "firstName":  "Cedric",
+        "lastName":  "Works",
+        "team":  "Kentucky",
+        "weight":  254,
+        "height":  77,
+        "jersey":  15,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "106539"
+                       ]
+    },
+    {
+        "id":  "5196862",
+        "firstName":  "Quintavion",
+        "lastName":  "Norman",
+        "team":  "Kentucky",
+        "weight":  224,
+        "height":  75,
+        "jersey":  31,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+                           "109817"
+                       ]
+    },
+    {
+        "id":  "5203711",
+        "firstName":  "Bryan",
+        "lastName":  "Auguste",
+        "team":  "Kentucky",
+        "weight":  298,
+        "height":  76,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Boynton Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.5256179,
+        "homeLongitude":  -80.0666026,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207314",
+        "firstName":  "Demarcus",
+        "lastName":  "Gardner",
+        "team":  "Kentucky",
+        "weight":  178,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Cedartown",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0124425,
+        "homeLongitude":  -85.2559398,
+        "homeCountyFIPS":  "13233",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211691",
+        "firstName":  "Preston",
+        "lastName":  "Bowman",
+        "team":  "Kentucky",
+        "weight":  204,
+        "height":  71,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212635",
+        "firstName":  "Mikkel",
+        "lastName":  "Skinner",
+        "team":  "Kentucky",
+        "weight":  231,
+        "height":  76,
+        "jersey":  18,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Greer",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9381361,
+        "homeLongitude":  -82.2272119,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "106406"
+                       ]
+    },
+    {
+        "id":  "5214399",
+        "firstName":  "Javeon",
+        "lastName":  "Campbell",
+        "team":  "Kentucky",
+        "weight":  246,
+        "height":  77,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Frankfort",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2009055,
+        "homeLongitude":  -84.8732836,
+        "homeCountyFIPS":  "21073",
+        "recruitIds":  [
+                           "106467"
+                       ]
+    },
+    {
+        "id":  "5214453",
+        "firstName":  "Darrin",
+        "lastName":  "Strey",
+        "team":  "Kentucky",
+        "weight":  322,
+        "height":  79,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Paw Paw",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2178171,
+        "homeLongitude":  -85.8911246,
+        "homeCountyFIPS":  "26159",
+        "recruitIds":  [
+                           "106639"
+                       ]
+    },
+    {
+        "id":  "5214522",
+        "firstName":  "Dyllon",
+        "lastName":  "Williams",
+        "team":  "Kentucky",
+        "weight":  187,
+        "height":  74,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Demopolis",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5178284,
+        "homeLongitude":  -87.8368201,
+        "homeCountyFIPS":  "01091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214534",
+        "firstName":  "Andrew",
+        "lastName":  "Purcell",
+        "team":  "Kentucky",
+        "weight":  193,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Enterprise",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3151708,
+        "homeLongitude":  -85.8552161,
+        "homeCountyFIPS":  "01031",
+        "recruitIds":  [
+                           "106491"
+                       ]
+    },
+    {
+        "id":  "5219042",
+        "firstName":  "Rico",
+        "lastName":  "Crowder",
+        "team":  "Kentucky",
+        "weight":  191,
+        "height":  76,
+        "jersey":  33,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Glasgow",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9958841,
+        "homeLongitude":  -85.9119215,
+        "homeCountyFIPS":  "21009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219043",
+        "firstName":  "Justin",
+        "lastName":  "Kattus",
+        "team":  "Kentucky",
+        "weight":  213,
+        "height":  73,
+        "jersey":  44,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219045",
+        "firstName":  "Kyle",
+        "lastName":  "Mixon",
+        "team":  "Kentucky",
+        "weight":  326,
+        "height":  77,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229431",
+        "firstName":  "Andrew",
+        "lastName":  "Weber",
+        "team":  "Kentucky",
+        "weight":  177,
+        "height":  72,
+        "jersey":  36,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229434",
+        "firstName":  "Rushaune",
+        "lastName":  "Vilane",
+        "team":  "Kentucky",
+        "weight":  237,
+        "height":  74,
+        "jersey":  46,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Woonsocket",
+        "homeState":  "RI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0028761,
+        "homeLongitude":  -71.5147839,
+        "homeCountyFIPS":  "44007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229438",
+        "firstName":  "Kenyatta",
+        "lastName":  "Hardge II",
+        "team":  "Kentucky",
+        "weight":  305,
+        "height":  72,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265064",
+        "firstName":  "Jason",
+        "lastName":  "Ekperuoh",
+        "team":  "Kentucky",
+        "weight":  335,
+        "height":  78,
+        "jersey":  61,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294137",
+        "firstName":  "DJ",
+        "lastName":  "Miller",
+        "team":  "Kentucky",
+        "weight":  204,
+        "height":  75,
+        "jersey":  7,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "106686"
+                       ]
+    },
+    {
+        "id":  "5294138",
+        "firstName":  "Kris",
+        "lastName":  "Thompson",
+        "team":  "Kentucky",
+        "weight":  215,
+        "height":  72,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294139",
+        "firstName":  "Nic",
+        "lastName":  "Smith",
+        "team":  "Kentucky",
+        "weight":  290,
+        "height":  77,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Loganville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8389977,
+        "homeLongitude":  -83.9007382,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+                           "107467"
+                       ]
+    },
+    {
+        "id":  "5306220",
+        "firstName":  "Jr. Martels",
+        "lastName":  "Carter",
+        "team":  "Kentucky",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "DB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306327",
+        "firstName":  "James",
+        "lastName":  "Dalrymple",
+        "team":  "Kentucky",
+        "weight":  190,
+        "height":  70,
+        "jersey":  35,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Clarksville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5277607,
+        "homeLongitude":  -87.3588703,
+        "homeCountyFIPS":  "47125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306328",
+        "firstName":  "Alexander",
+        "lastName":  "DiMartino",
+        "team":  "Kentucky",
+        "weight":  275,
+        "height":  76,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306330",
+        "firstName":  "Aumad",
+        "lastName":  "Edwards",
+        "team":  "Kentucky",
+        "weight":  168,
+        "height":  69,
+        "jersey":  40,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Villa Hills",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306331",
+        "firstName":  "Saxton",
+        "lastName":  "Howard",
+        "team":  "Kentucky",
+        "weight":  175,
+        "height":  72,
+        "jersey":  39,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306332",
+        "firstName":  "Wyatt",
+        "lastName":  "Phyle",
+        "team":  "Kentucky",
+        "weight":  210,
+        "height":  74,
+        "jersey":  49,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Clarkston",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.735863,
+        "homeLongitude":  -83.4188304,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306333",
+        "firstName":  "Brady",
+        "lastName":  "Pullins",
+        "team":  "Kentucky",
+        "weight":  295,
+        "height":  75,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    }
+]

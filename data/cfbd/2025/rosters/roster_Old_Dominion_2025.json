@@ -1,0 +1,2262 @@
+﻿[
+    {
+        "id":  "4430556",
+        "firstName":  "Seth",
+        "lastName":  "Naotala",
+        "team":  "Old Dominion",
+        "weight":  225,
+        "height":  72,
+        "jersey":  38,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Newport News",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9786449,
+        "homeLongitude":  -76.4321089,
+        "homeCountyFIPS":  "51700",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4580161",
+        "firstName":  "Ryan",
+        "lastName":  "Joyce",
+        "team":  "Old Dominion",
+        "weight":  304,
+        "height":  76,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Stockton",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4682762",
+        "firstName":  "Ke\u0027Travion",
+        "lastName":  "Hargrove",
+        "team":  "Old Dominion",
+        "weight":  201,
+        "height":  72,
+        "jersey":  18,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Ruston",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5232053,
+        "homeLongitude":  -92.637927,
+        "homeCountyFIPS":  "22061",
+        "recruitIds":  [
+                           "116051"
+                       ]
+    },
+    {
+        "id":  "4682763",
+        "firstName":  "Cole",
+        "lastName":  "Daniels",
+        "team":  "Old Dominion",
+        "weight":  300,
+        "height":  72,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Sumrall",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4173935,
+        "homeLongitude":  -89.5422909,
+        "homeCountyFIPS":  "28073",
+        "recruitIds":  [
+                           "183335"
+                       ]
+    },
+    {
+        "id":  "4684533",
+        "firstName":  "Zach",
+        "lastName":  "Barlev",
+        "team":  "Old Dominion",
+        "weight":  318,
+        "height":  76,
+        "jersey":  64,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Bolingbrook",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7003302,
+        "homeLongitude":  -88.0717708,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "117466"
+                       ]
+    },
+    {
+        "id":  "4687414",
+        "firstName":  "Stephon",
+        "lastName":  "Dubose-Bourne",
+        "team":  "Old Dominion",
+        "weight":  315,
+        "height":  76,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+                           "117912"
+                       ]
+    },
+    {
+        "id":  "4709661",
+        "firstName":  "Jason",
+        "lastName":  "Henderson",
+        "team":  "Old Dominion",
+        "weight":  225,
+        "height":  73,
+        "jersey":  42,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Dingmans Ferry",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2200946,
+        "homeLongitude":  -74.8712799,
+        "homeCountyFIPS":  "42103",
+        "recruitIds":  [
+                           "117641"
+                       ]
+    },
+    {
+        "id":  "4709975",
+        "firstName":  "Langston",
+        "lastName":  "Williams",
+        "team":  "Old Dominion",
+        "weight":  178,
+        "height":  70,
+        "jersey":  20,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710779",
+        "firstName":  "Skyler",
+        "lastName":  "Grant",
+        "team":  "Old Dominion",
+        "weight":  310,
+        "height":  75,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fredericksburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3031837,
+        "homeLongitude":  -77.4605399,
+        "homeCountyFIPS":  "51630",
+        "recruitIds":  [
+                           "118078"
+                       ]
+    },
+    {
+        "id":  "4710795",
+        "firstName":  "Kris",
+        "lastName":  "Trinidad",
+        "team":  "Old Dominion",
+        "weight":  272,
+        "height":  77,
+        "jersey":  43,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832923",
+        "firstName":  "Maarten",
+        "lastName":  "Woudsma",
+        "team":  "Old Dominion",
+        "weight":  315,
+        "height":  77,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Amersfoort",
+        "homeState":  null,
+        "homeCountry":  "Netherlands",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115592"
+                       ]
+    },
+    {
+        "id":  "4879884",
+        "firstName":  "Mario",
+        "lastName":  "Easterly",
+        "team":  "Old Dominion",
+        "weight":  195,
+        "height":  72,
+        "jersey":  3,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+                           "115277"
+                       ]
+    },
+    {
+        "id":  "4880270",
+        "firstName":  "Griffin",
+        "lastName":  "Duggan",
+        "team":  "Old Dominion",
+        "weight":  292,
+        "height":  77,
+        "jersey":  68,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Suffolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7282096,
+        "homeLongitude":  -76.5835703,
+        "homeCountyFIPS":  "51800",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4885644",
+        "firstName":  "Billy",
+        "lastName":  "Gough",
+        "team":  "Old Dominion",
+        "weight":  300,
+        "height":  73,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Glen Allen",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6659781,
+        "homeLongitude":  -77.506374,
+        "homeCountyFIPS":  "51087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4889950",
+        "firstName":  "Jonathan",
+        "lastName":  "Bacigalupi",
+        "team":  "Old Dominion",
+        "weight":  255,
+        "height":  73,
+        "jersey":  52,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Purcellville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1367717,
+        "homeLongitude":  -77.7147153,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4895236",
+        "firstName":  "Elijah",
+        "lastName":  "Hoskin",
+        "team":  "Old Dominion",
+        "weight":  298,
+        "height":  75,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Culpeper",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4733823,
+        "homeLongitude":  -77.9961275,
+        "homeCountyFIPS":  "51047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912111",
+        "firstName":  "Sidney",
+        "lastName":  "Mbanasor",
+        "team":  "Old Dominion",
+        "weight":  216,
+        "height":  77,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Pflugerville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4393696,
+        "homeLongitude":  -97.6200043,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912355",
+        "firstName":  "Christopher",
+        "lastName":  "Spencer",
+        "team":  "Old Dominion",
+        "weight":  275,
+        "height":  77,
+        "jersey":  98,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Burgaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115616"
+                       ]
+    },
+    {
+        "id":  "4922993",
+        "firstName":  "Devin",
+        "lastName":  "Roche",
+        "team":  "Old Dominion",
+        "weight":  172,
+        "height":  67,
+        "jersey":  3,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "113040"
+                       ]
+    },
+    {
+        "id":  "5078105",
+        "firstName":  "TJ",
+        "lastName":  "Lott",
+        "team":  "Old Dominion",
+        "weight":  170,
+        "height":  71,
+        "jersey":  0,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Pahokee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8200607,
+        "homeLongitude":  -80.6653351,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "112669"
+                       ]
+    },
+    {
+        "id":  "5081918",
+        "firstName":  "Nickendre",
+        "lastName":  "Stiger",
+        "team":  "Old Dominion",
+        "weight":  194,
+        "height":  71,
+        "jersey":  2,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082654",
+        "firstName":  "Jeremy",
+        "lastName":  "Mack Jr.",
+        "team":  "Old Dominion",
+        "weight":  200,
+        "height":  70,
+        "jersey":  4,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Clinton",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3415342,
+        "homeLongitude":  -90.3217585,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+                           "183466"
+                       ]
+    },
+    {
+        "id":  "5083523",
+        "firstName":  "Brendan",
+        "lastName":  "Durkin",
+        "team":  "Old Dominion",
+        "weight":  195,
+        "height":  73,
+        "jersey":  30,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Florida",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084502",
+        "firstName":  "Riley",
+        "lastName":  "Callaghan",
+        "team":  "Old Dominion",
+        "weight":  200,
+        "height":  76,
+        "jersey":  94,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089036",
+        "firstName":  "Nathanial",
+        "lastName":  "Eichner",
+        "team":  "Old Dominion",
+        "weight":  160,
+        "height":  69,
+        "jersey":  93,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Trinity",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092324",
+        "firstName":  "Koa",
+        "lastName":  "Naotala",
+        "team":  "Old Dominion",
+        "weight":  222,
+        "height":  71,
+        "jersey":  10,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Newport News",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9786449,
+        "homeLongitude":  -76.4321089,
+        "homeCountyFIPS":  "51700",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092328",
+        "firstName":  "Jahleel",
+        "lastName":  "Culbreath",
+        "team":  "Old Dominion",
+        "weight":  222,
+        "height":  76,
+        "jersey":  34,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121762",
+        "firstName":  "Mario",
+        "lastName":  "Thompson",
+        "team":  "Old Dominion",
+        "weight":  210,
+        "height":  72,
+        "jersey":  0,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "113402"
+                       ]
+    },
+    {
+        "id":  "5122091",
+        "firstName":  "Zion",
+        "lastName":  "Frink",
+        "team":  "Old Dominion",
+        "weight":  190,
+        "height":  72,
+        "jersey":  6,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122095",
+        "firstName":  "Connor",
+        "lastName":  "Drake",
+        "team":  "Old Dominion",
+        "weight":  325,
+        "height":  78,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125715",
+        "firstName":  "Colton",
+        "lastName":  "Joseph",
+        "team":  "Old Dominion",
+        "weight":  200,
+        "height":  74,
+        "jersey":  1,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Newport Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6170092,
+        "homeLongitude":  -117.9294401,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "113092"
+                       ]
+    },
+    {
+        "id":  "5125798",
+        "firstName":  "DeAndre",
+        "lastName":  "Lynch",
+        "team":  "Old Dominion",
+        "weight":  290,
+        "height":  75,
+        "jersey":  9,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Rocky Mount",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9423833,
+        "homeLongitude":  -77.7956949,
+        "homeCountyFIPS":  "37127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125802",
+        "firstName":  "Ryan",
+        "lastName":  "Ramey",
+        "team":  "Old Dominion",
+        "weight":  190,
+        "height":  70,
+        "jersey":  7,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148877",
+        "firstName":  "Chris",
+        "lastName":  "Forbes",
+        "team":  "Old Dominion",
+        "weight":  290,
+        "height":  73,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "110757"
+                       ]
+    },
+    {
+        "id":  "5150864",
+        "firstName":  "Botros",
+        "lastName":  "Alisandro",
+        "team":  "Old Dominion",
+        "weight":  188,
+        "height":  73,
+        "jersey":  8,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Manchester",
+        "homeState":  "NH",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9956397,
+        "homeLongitude":  -71.4547891,
+        "homeCountyFIPS":  "33011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151138",
+        "firstName":  "Ricardo",
+        "lastName":  "Williams Jr.",
+        "team":  "Old Dominion",
+        "weight":  292,
+        "height":  74,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151966",
+        "firstName":  "Jailen",
+        "lastName":  "Butler",
+        "team":  "Old Dominion",
+        "weight":  245,
+        "height":  76,
+        "jersey":  9,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "183353"
+                       ]
+    },
+    {
+        "id":  "5151971",
+        "firstName":  "Trey",
+        "lastName":  "Lancaster",
+        "team":  "Old Dominion",
+        "weight":  238,
+        "height":  75,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151978",
+        "firstName":  "Jack",
+        "lastName":  "Scala",
+        "team":  "Old Dominion",
+        "weight":  307,
+        "height":  77,
+        "jersey":  61,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157802",
+        "firstName":  "Ahmaad",
+        "lastName":  "Foster",
+        "team":  "Old Dominion",
+        "weight":  280,
+        "height":  76,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Chester",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.849557,
+        "homeLongitude":  -75.3557458,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+                           "110922"
+                       ]
+    },
+    {
+        "id":  "5159963",
+        "firstName":  "Gage",
+        "lastName":  "Sawyers",
+        "team":  "Old Dominion",
+        "weight":  190,
+        "height":  72,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Bluefield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2526133,
+        "homeLongitude":  -81.2713436,
+        "homeCountyFIPS":  "51185",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159964",
+        "firstName":  "Jordan",
+        "lastName":  "Saunders",
+        "team":  "Old Dominion",
+        "weight":  185,
+        "height":  70,
+        "jersey":  27,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Montross",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159966",
+        "firstName":  "Kainan",
+        "lastName":  "Miller",
+        "team":  "Old Dominion",
+        "weight":  310,
+        "height":  76,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Crozet",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0695816,
+        "homeLongitude":  -78.7005751,
+        "homeCountyFIPS":  "51003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159969",
+        "firstName":  "Ian",
+        "lastName":  "Brandt",
+        "team":  "Old Dominion",
+        "weight":  194,
+        "height":  74,
+        "jersey":  96,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "State College",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7944504,
+        "homeLongitude":  -77.8616386,
+        "homeCountyFIPS":  "42027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5175693",
+        "firstName":  "Lorenzo",
+        "lastName":  "McFadden-Pressley",
+        "team":  "Old Dominion",
+        "weight":  305,
+        "height":  72,
+        "jersey":  75,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lake City",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1896756,
+        "homeLongitude":  -82.6392899,
+        "homeCountyFIPS":  "12023",
+        "recruitIds":  [
+                           "111156"
+                       ]
+    },
+    {
+        "id":  "5189753",
+        "firstName":  "Theo",
+        "lastName":  "Bachelder",
+        "team":  "Old Dominion",
+        "weight":  305,
+        "height":  78,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Marblehead",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.500096,
+        "homeLongitude":  -70.8578253,
+        "homeCountyFIPS":  "25009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193047",
+        "firstName":  "Chris",
+        "lastName":  "Boykins",
+        "team":  "Old Dominion",
+        "weight":  177,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Fresno",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5388465,
+        "homeLongitude":  -95.4474414,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "111226"
+                       ]
+    },
+    {
+        "id":  "5193174",
+        "firstName":  "Daevon",
+        "lastName":  "Iles",
+        "team":  "Old Dominion",
+        "weight":  184,
+        "height":  71,
+        "jersey":  33,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Port Arthur",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8988618,
+        "homeLongitude":  -93.9288723,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+                           "110683"
+                       ]
+    },
+    {
+        "id":  "5193330",
+        "firstName":  "Brandon",
+        "lastName":  "Crutchfield",
+        "team":  "Old Dominion",
+        "weight":  175,
+        "height":  70,
+        "jersey":  5,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Wake Forest",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9803138,
+        "homeLongitude":  -78.5103731,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "111155"
+                       ]
+    },
+    {
+        "id":  "5193346",
+        "firstName":  "Quinn",
+        "lastName":  "Henicle",
+        "team":  "Old Dominion",
+        "weight":  211,
+        "height":  74,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Downingtown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0064958,
+        "homeLongitude":  -75.7032742,
+        "homeCountyFIPS":  "42029",
+        "recruitIds":  [
+                           "110994"
+                       ]
+    },
+    {
+        "id":  "5193349",
+        "firstName":  "Maurki",
+        "lastName":  "James",
+        "team":  "Old Dominion",
+        "weight":  206,
+        "height":  73,
+        "jersey":  5,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Lincoln",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193356",
+        "firstName":  "Josh",
+        "lastName":  "Schuetzmann",
+        "team":  "Old Dominion",
+        "weight":  304,
+        "height":  79,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111162"
+                       ]
+    },
+    {
+        "id":  "5194795",
+        "firstName":  "Na\u0027eem",
+        "lastName":  "Abdul-Rahim Gladding",
+        "team":  "Old Dominion",
+        "weight":  198,
+        "height":  72,
+        "jersey":  7,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Brooklyn",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6501038,
+        "homeLongitude":  -73.9495823,
+        "homeCountyFIPS":  "36047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194801",
+        "firstName":  "Dirrick",
+        "lastName":  "Goodman",
+        "team":  "Old Dominion",
+        "weight":  205,
+        "height":  72,
+        "jersey":  24,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Florence",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1984435,
+        "homeLongitude":  -79.7671658,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194806",
+        "firstName":  "Jerome",
+        "lastName":  "Carter",
+        "team":  "Old Dominion",
+        "weight":  190,
+        "height":  73,
+        "jersey":  12,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Lake City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1896756,
+        "homeLongitude":  -82.6392899,
+        "homeCountyFIPS":  "12023",
+        "recruitIds":  [
+                           "111138"
+                       ]
+    },
+    {
+        "id":  "5194812",
+        "firstName":  "Jed",
+        "lastName":  "Olotu-Judah",
+        "team":  "Old Dominion",
+        "weight":  215,
+        "height":  73,
+        "jersey":  13,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "111203"
+                       ]
+    },
+    {
+        "id":  "5216691",
+        "firstName":  "Tavares",
+        "lastName":  "Murray Jr.",
+        "team":  "Old Dominion",
+        "weight":  175,
+        "height":  70,
+        "jersey":  29,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Bartow",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.885186599999997,
+        "homeLongitude":  -81.81408775862916,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219395",
+        "firstName":  "Logan",
+        "lastName":  "Cox",
+        "team":  "Old Dominion",
+        "weight":  328,
+        "height":  76,
+        "jersey":  69,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Topeka",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.049011,
+        "homeLongitude":  -95.677556,
+        "homeCountyFIPS":  "20177",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221512",
+        "firstName":  "Jack",
+        "lastName":  "Sheehan",
+        "team":  "Old Dominion",
+        "weight":  310,
+        "height":  78,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fuquay-Varina",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5843849,
+        "homeLongitude":  -78.7998691,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "108367"
+                       ]
+    },
+    {
+        "id":  "5222239",
+        "firstName":  "Dawson",
+        "lastName":  "Johnson",
+        "team":  "Old Dominion",
+        "weight":  230,
+        "height":  75,
+        "jersey":  19,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Denver",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7392364,
+        "homeLongitude":  -104.9848623,
+        "homeCountyFIPS":  "08031",
+        "recruitIds":  [
+                           "111353"
+                       ]
+    },
+    {
+        "id":  "5222666",
+        "firstName":  "Cameron",
+        "lastName":  "Hill",
+        "team":  "Old Dominion",
+        "weight":  310,
+        "height":  73,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7494749,
+        "homeLongitude":  -77.4208221,
+        "homeCountyFIPS":  "37133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222705",
+        "firstName":  "Hunter",
+        "lastName":  "Malecki",
+        "team":  "Old Dominion",
+        "weight":  255,
+        "height":  75,
+        "jersey":  40,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lorton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7043397,
+        "homeLongitude":  -77.220343,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+                           "108375"
+                       ]
+    },
+    {
+        "id":  "5222708",
+        "firstName":  "LeDarrion",
+        "lastName":  "Menter",
+        "team":  "Old Dominion",
+        "weight":  260,
+        "height":  74,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "108141"
+                       ]
+    },
+    {
+        "id":  "5222709",
+        "firstName":  "Zay",
+        "lastName":  "Prince",
+        "team":  "Old Dominion",
+        "weight":  180,
+        "height":  69,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Seat Pleasant",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8962231,
+        "homeLongitude":  -76.9066399,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228030",
+        "firstName":  "Holden",
+        "lastName":  "Brown",
+        "team":  "Old Dominion",
+        "weight":  200,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Greenwich",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0264862,
+        "homeLongitude":  -73.6284598,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228033",
+        "firstName":  "Caleb",
+        "lastName":  "Bishop",
+        "team":  "Old Dominion",
+        "weight":  172,
+        "height":  70,
+        "jersey":  21,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231044",
+        "firstName":  "Troy",
+        "lastName":  "Marquez",
+        "team":  "Old Dominion",
+        "weight":  194,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Hampton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0520315,
+        "homeLongitude":  -76.2856365,
+        "homeCountyFIPS":  "51650",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231045",
+        "firstName":  "AJ",
+        "lastName":  "Ashworth",
+        "team":  "Old Dominion",
+        "weight":  225,
+        "height":  72,
+        "jersey":  22,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Galax",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.6612387,
+        "homeLongitude":  -80.9239671,
+        "homeCountyFIPS":  "51640",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231046",
+        "firstName":  "Idrissa",
+        "lastName":  "Kamara",
+        "team":  "Old Dominion",
+        "weight":  245,
+        "height":  72,
+        "jersey":  53,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Alexandria",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8051095,
+        "homeLongitude":  -77.0470229,
+        "homeCountyFIPS":  "51510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231051",
+        "firstName":  "Nathan",
+        "lastName":  "Hartman",
+        "team":  "Old Dominion",
+        "weight":  250,
+        "height":  77,
+        "jersey":  89,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5256233",
+        "firstName":  "Braden",
+        "lastName":  "Ellis",
+        "team":  "Old Dominion",
+        "weight":  300,
+        "height":  77,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5256234",
+        "firstName":  "Andy",
+        "lastName":  "Silverthorn",
+        "team":  "Old Dominion",
+        "weight":  270,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Toronto",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4642335,
+        "homeLongitude":  -80.6009058,
+        "homeCountyFIPS":  "39081",
+        "recruitIds":  [
+                           "108488"
+                       ]
+    },
+    {
+        "id":  "5258047",
+        "firstName":  "Jackson",
+        "lastName":  "Forrest",
+        "team":  "Old Dominion",
+        "weight":  225,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Concord",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4093772,
+        "homeLongitude":  -80.5797416,
+        "homeCountyFIPS":  "37025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258363",
+        "firstName":  "Justin",
+        "lastName":  "Kalitsnik",
+        "team":  "Old Dominion",
+        "weight":  220,
+        "height":  72,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Milford",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.322316,
+        "homeLongitude":  -74.8023882,
+        "homeCountyFIPS":  "42103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258365",
+        "firstName":  "Je\u0027Hahj",
+        "lastName":  "Sherrill",
+        "team":  "Old Dominion",
+        "weight":  165,
+        "height":  72,
+        "jersey":  15,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Statesville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7826363,
+        "homeLongitude":  -80.8872959,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295917",
+        "firstName":  "Keshawn",
+        "lastName":  "Thomas",
+        "team":  "Old Dominion",
+        "weight":  230,
+        "height":  73,
+        "jersey":  1,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Ocean Springs",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4112904,
+        "homeLongitude":  -88.8279165,
+        "homeCountyFIPS":  "28059",
+        "recruitIds":  [
+                           "182986"
+                       ]
+    },
+    {
+        "id":  "5295918",
+        "firstName":  "Tre\u0027",
+        "lastName":  "Brown III",
+        "team":  "Old Dominion",
+        "weight":  180,
+        "height":  74,
+        "jersey":  2,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295919",
+        "firstName":  "Ryan",
+        "lastName":  "Huff",
+        "team":  "Old Dominion",
+        "weight":  215,
+        "height":  75,
+        "jersey":  4,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Gulf Breeze",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3612885,
+        "homeLongitude":  -87.1683428131116,
+        "homeCountyFIPS":  "12113",
+        "recruitIds":  [
+                           "108179"
+                       ]
+    },
+    {
+        "id":  "5295920",
+        "firstName":  "Ja\u0027Cory",
+        "lastName":  "Thomas",
+        "team":  "Old Dominion",
+        "weight":  210,
+        "height":  75,
+        "jersey":  6,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Walker",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4879678,
+        "homeLongitude":  -90.8614878,
+        "homeCountyFIPS":  "27021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295921",
+        "firstName":  "Josh",
+        "lastName":  "Rodriguez",
+        "team":  "Old Dominion",
+        "weight":  190,
+        "height":  72,
+        "jersey":  8,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Somerville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5742696,
+        "homeLongitude":  -74.60988,
+        "homeCountyFIPS":  "34035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295923",
+        "firstName":  "TJ",
+        "lastName":  "Johnson",
+        "team":  "Old Dominion",
+        "weight":  180,
+        "height":  75,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Alexandria",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.311248,
+        "homeLongitude":  -92.4449087,
+        "homeCountyFIPS":  "27041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295924",
+        "firstName":  "Kollin",
+        "lastName":  "Collier",
+        "team":  "Old Dominion",
+        "weight":  190,
+        "height":  72,
+        "jersey":  11,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295925",
+        "firstName":  "Titus",
+        "lastName":  "Myers",
+        "team":  "Old Dominion",
+        "weight":  175,
+        "height":  73,
+        "jersey":  12,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Statesville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7826363,
+        "homeLongitude":  -80.8872959,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+                           "182987"
+                       ]
+    },
+    {
+        "id":  "5295926",
+        "firstName":  "Marco",
+        "lastName":  "Tyson",
+        "team":  "Old Dominion",
+        "weight":  188,
+        "height":  71,
+        "jersey":  14,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295927",
+        "firstName":  "Trey",
+        "lastName":  "Caver",
+        "team":  "Old Dominion",
+        "weight":  182,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295928",
+        "firstName":  "CJ",
+        "lastName":  "Floyd",
+        "team":  "Old Dominion",
+        "weight":  192,
+        "height":  71,
+        "jersey":  17,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Pensacola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.421309,
+        "homeLongitude":  -87.2169149,
+        "homeCountyFIPS":  "12033",
+        "recruitIds":  [
+                           "108427"
+                       ]
+    },
+    {
+        "id":  "5295929",
+        "firstName":  "Lucas",
+        "lastName":  "Struck",
+        "team":  "Old Dominion",
+        "weight":  200,
+        "height":  72,
+        "jersey":  19,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Waukee",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6118485,
+        "homeLongitude":  -93.8845129,
+        "homeCountyFIPS":  "19049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295930",
+        "firstName":  "Trequan",
+        "lastName":  "Jones",
+        "team":  "Old Dominion",
+        "weight":  183,
+        "height":  69,
+        "jersey":  20,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Bartow",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.885186599999997,
+        "homeLongitude":  -81.81408775862916,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295931",
+        "firstName":  "Jorian",
+        "lastName":  "Haynes",
+        "team":  "Old Dominion",
+        "weight":  180,
+        "height":  69,
+        "jersey":  23,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Rockmart",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0026005,
+        "homeLongitude":  -85.0416133,
+        "homeCountyFIPS":  "13233",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295932",
+        "firstName":  "Zach",
+        "lastName":  "Hobson",
+        "team":  "Old Dominion",
+        "weight":  193,
+        "height":  75,
+        "jersey":  25,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295933",
+        "firstName":  "Justin",
+        "lastName":  "Watts",
+        "team":  "Old Dominion",
+        "weight":  170,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295934",
+        "firstName":  "Fred",
+        "lastName":  "Giles",
+        "team":  "Old Dominion",
+        "weight":  245,
+        "height":  75,
+        "jersey":  30,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Jonesboro",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8428646,
+        "homeLongitude":  -90.7034522,
+        "homeCountyFIPS":  "05031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295935",
+        "firstName":  "Jayden",
+        "lastName":  "Sheppard",
+        "team":  "Old Dominion",
+        "weight":  205,
+        "height":  74,
+        "jersey":  31,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Niceville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5168639,
+        "homeLongitude":  -86.482172,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295936",
+        "firstName":  "Javen",
+        "lastName":  "Gibson",
+        "team":  "Old Dominion",
+        "weight":  240,
+        "height":  74,
+        "jersey":  36,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Church Point",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4029776,
+        "homeLongitude":  -92.2151256,
+        "homeCountyFIPS":  "22001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295937",
+        "firstName":  "Ashten",
+        "lastName":  "Dunman",
+        "team":  "Old Dominion",
+        "weight":  200,
+        "height":  69,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Moneta",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295938",
+        "firstName":  "Carson",
+        "lastName":  "Bradley",
+        "team":  "Old Dominion",
+        "weight":  315,
+        "height":  78,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Quincy",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5871948,
+        "homeLongitude":  -84.5832619,
+        "homeCountyFIPS":  "12039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295939",
+        "firstName":  "Chris",
+        "lastName":  "Warren",
+        "team":  "Old Dominion",
+        "weight":  220,
+        "height":  74,
+        "jersey":  80,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "108475"
+                       ]
+    },
+    {
+        "id":  "5295940",
+        "firstName":  "Karl",
+        "lastName":  "Peterson",
+        "team":  "Old Dominion",
+        "weight":  232,
+        "height":  75,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Tallin",
+        "homeState":  "",
+        "homeCountry":  "Estonia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295941",
+        "firstName":  "Josh",
+        "lastName":  "Hamel",
+        "team":  "Old Dominion",
+        "weight":  200,
+        "height":  73,
+        "jersey":  92,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "New Hartford",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297784",
+        "firstName":  "Gabe",
+        "lastName":  "Dombek",
+        "team":  "Old Dominion",
+        "weight":  175,
+        "height":  72,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Stafford",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4222681,
+        "homeLongitude":  -77.4084067,
+        "homeCountyFIPS":  "51179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297785",
+        "firstName":  "Damon",
+        "lastName":  "Duke",
+        "team":  "Old Dominion",
+        "weight":  190,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Moyock",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297786",
+        "firstName":  "Owen",
+        "lastName":  "Barry-Wilson",
+        "team":  "Old Dominion",
+        "weight":  202,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297787",
+        "firstName":  "LaDarius",
+        "lastName":  "Adams II",
+        "team":  "Old Dominion",
+        "weight":  225,
+        "height":  73,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Newport News",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9786449,
+        "homeLongitude":  -76.4321089,
+        "homeCountyFIPS":  "51700",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297788",
+        "firstName":  "Jonathan",
+        "lastName":  "Edison",
+        "team":  "Old Dominion",
+        "weight":  180,
+        "height":  69,
+        "jersey":  37,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Northville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4310806,
+        "homeLongitude":  -83.4832262,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297789",
+        "firstName":  "Jonathan",
+        "lastName":  "Newton",
+        "team":  "Old Dominion",
+        "weight":  180,
+        "height":  70,
+        "jersey":  39,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Charlottesville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.029306,
+        "homeLongitude":  -78.4766781,
+        "homeCountyFIPS":  "51540",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297790",
+        "firstName":  "Martrez",
+        "lastName":  "Chavious-Fenner",
+        "team":  "Old Dominion",
+        "weight":  187,
+        "height":  71,
+        "jersey":  39,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297791",
+        "firstName":  "Mason",
+        "lastName":  "Forte",
+        "team":  "Old Dominion",
+        "weight":  175,
+        "height":  70,
+        "jersey":  48,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Margate City",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.327894,
+        "homeLongitude":  -74.5034858,
+        "homeCountyFIPS":  "34001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297792",
+        "firstName":  "Leroy",
+        "lastName":  "Lewis",
+        "team":  "Old Dominion",
+        "weight":  170,
+        "height":  72,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Glen Allen",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6659781,
+        "homeLongitude":  -77.506374,
+        "homeCountyFIPS":  "51087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297793",
+        "firstName":  "Jay",
+        "lastName":  "Grant",
+        "team":  "Old Dominion",
+        "weight":  205,
+        "height":  72,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297794",
+        "firstName":  "Ryan",
+        "lastName":  "Thomas",
+        "team":  "Old Dominion",
+        "weight":  175,
+        "height":  73,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297795",
+        "firstName":  "Gavin",
+        "lastName":  "Harrison",
+        "team":  "Old Dominion",
+        "weight":  225,
+        "height":  76,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297796",
+        "firstName":  "Lucas",
+        "lastName":  "Banks",
+        "team":  "Old Dominion",
+        "weight":  242,
+        "height":  73,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Brunswick",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3131621,
+        "homeLongitude":  -77.6281858,
+        "homeCountyFIPS":  "24021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297797",
+        "firstName":  "Mikhail",
+        "lastName":  "Iakovlev",
+        "team":  "Old Dominion",
+        "weight":  190,
+        "height":  71,
+        "jersey":  97,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Great Falls",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9981653,
+        "homeLongitude":  -77.2883157,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    }
+]

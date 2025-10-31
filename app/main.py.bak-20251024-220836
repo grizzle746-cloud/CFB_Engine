@@ -1,0 +1,539 @@
+# file: app/main.py
+import os
+import json
+import hashlib
+from datetime import datetime, timezone
+from typing import Any, Dict, Iterable, List, Optional, Tuple, Set
+from collections import defaultdict
+
+from fastapi import FastAPI, Request, Header, HTTPException, Query, Depends
+from fastapi.responses import JSONResponse, HTMLResponse
+from pydantic import BaseModel, Field, ValidationError, validator
+
+from sqlalchemy import create_engine, text, event
+from sqlalchemy.engine import Engine
+
+# Correlation: schema + job runner
+from cfb_engine.corr_schema import ensure_corr_schema
+from cfb_engine.jobs.cfbd_corr import run as run_corr_job
+
+# Pick6 sink (schema + upsert)
+from cfb_engine.pick6_sink import ensure_sink_schema, upsert_pick6_rows
+
+# ---------- HELPERS ----------
+def canonical_offer_id(league: str, player_name: str, prop: str, threshold: float) -> str:
+    """Stable ID for a market; **excludes** the line value so line moves UPDATE same row."""
+    return f"{(league or '').strip().lower()}:" \
+           f"{(player_name or '').strip().lower()}:" \
+           f"{(prop or '').strip().lower()}"
+
+def now_iso() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+
+# ---------- ENV & ENGINE ----------
+DB_PATH = os.getenv("DB_PATH", "./data/pick6.db")
+os.makedirs(os.path.dirname(DB_PATH) or ".", exist_ok=True)
+API_TOKEN = (os.getenv("API_TOKEN", "") or "").strip()
+
+
+def _connect_pragmas(dbapi_conn, _):
+    cur = dbapi_conn.cursor()
+    cur.execute("PRAGMA journal_mode=WAL;")
+    cur.execute("PRAGMA synchronous=NORMAL;")
+    cur.execute("PRAGMA busy_timeout=5000;")
+    cur.execute("PRAGMA foreign_keys=ON;")
+    cur.close()
+
+
+en
+gine = create_engine(
+    f"sqlite:///{DB_PATH}",
+    connect_args={"check_same_thread": False, "timeout": 15},
+    future=True,
+)
+event.listen(engine, "connect", _connect_pragmas)
+
+# ---------- BOOTSTRAP / OFFERS TABLE UTIL (unchanged) ----------
+CREATE_TABLE_SQL = """
+CREATE TABLE IF NOT EXISTS offers (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  raw_id TEXT,
+  offer_id TEXT,
+  league TEXT NOT NULL,
+  market TEXT NOT NULL,
+  stat_name TEXT NOT NULL,
+  player_id TEXT,
+  player_name TEXT NOT NULL,
+  team TEXT,
+  opponent TEXT,
+  threshold REAL NOT NULL,
+  line_type TEXT,
+  created_at TEXT NOT NULL
+);
+"""
+
+CANON_SQL = """
+UPDATE offers
+SET offer_id = player_name || ':' || market || ':' ||
+  CASE WHEN threshold = CAST(threshold AS INTEGER)
+       THEN CAST(CAST(threshold AS INTEGER) AS TEXT)
+       ELSE RTRIM(RTRIM(CAST(threshold AS TEXT),'0'),'.')
+  END
+WHERE offer_id IS NULL
+   OR offer_id != player_name || ':' || market || ':' ||
+      CASE WHEN threshold = CAST(threshold AS INTEGER)
+           THEN CAST(CAST(threshold AS INTEGER) AS TEXT)
+           ELSE RTRIM(RTRIM(CAST(threshold AS TEXT),'0'),'.')
+      END;
+"""
+
+WINDOW_DEDUPE_SQL = """
+DELETE FROM offers
+WHERE rowid IN (
+  SELECT rid FROM (
+    SELECT rowid AS rid,
+           ROW_NUMBER() OVER (
+             PARTITION BY league, market, player_name, threshold
+             ORDER BY datetime(created_at) DESC, id DESC, rowid DESC
+           ) AS rn
+    FROM offers
+  )
+  WHERE rn > 1
+);
+"""
+
+FALLBACK_DEDUPE_SQLS = [
+    "DROP TABLE IF EXISTS _dedupe;",
+    """
+    CREATE TEMP TABLE _dedupe AS
+      SELECT MIN(id) AS keep_id
+      FROM offers
+      GROUP BY league, market, player_name, threshold;
+    """,
+    "DELETE FROM offers WHERE id NOT IN (SELECT keep_id FROM _dedupe);",
+    "DROP TABLE IF EXISTS _dedupe;",
+]
+
+INDEX_SQL = """
+CREATE UNIQUE INDEX IF NOT EXISTS uq_offer4
+ON offers (league, market, player_name, threshold);
+"""
+
+COUNT_DUPES_SQL = """
+SELECT COUNT(*) AS dups
+FROM (
+  SELECT 1
+  FROM offers
+  GROUP BY league, market, player_name, threshold
+  HAVING COUNT(*) > 1
+);
+"""
+
+INDEX_EXISTS_SQL = """
+SELECT 1
+FROM pragma_index_list('offers')
+WHERE name = 'uq_offer4'
+LIMIT 1;
+"""
+
+
+def _index_exists(conn) -> bool:
+    return bool(conn.execute(text(INDEX_EXISTS_SQL)).mappings().first())
+
+
+def ensure_unique_index(engine: Engine) -> Dict[str, int | bool]:
+    rows_canon = 0
+    rows_dedup = 0
+    with engine.begin() as conn:
+        conn.exec_driver_sql(CREATE_TABLE_SQL)
+        conn.exec_driver_sql(CANON_SQL)
+        rows_canon = conn.execute(text("SELECT changes() AS n")).mappings().one()["n"]
+        try:
+            conn.exec_driver_sql(WINDOW_DEDUPE_SQL)
+        except Exception:
+            for sql in FALLBACK_DEDUPE_SQLS:
+                try:
+                    conn.exec_driver_sql(sql)
+                except Exception:
+                    pass
+        rows_dedup = conn.execute(text("SELECT changes() AS n")).mappings().one()["n"]
+        try:
+            conn.exec_driver_sql(INDEX_SQL)
+        except Exception:
+            pass
+        present = _index_exists(conn)
+        dupes = conn.execute(text(COUNT_DUPES_SQL)).mappings().one()["dups"]
+    return {
+        "index_present": bool(present),
+        "rows_canonicalized": int(rows_canon),
+        "rows_deduped": int(rows_dedup),
+        "final_dupes": int(dupes),
+    }
+
+# first-run attempts
+_boot = ensure_unique_index(engine)
+_corr_boot = ensure_corr_schema(engine)     # ensure corr tables
+
+# ---------- MODELS ----------
+class OfferIn(BaseModel):
+    player_name: str = Field(..., min_length=1)
+    team: Optional[str] = ""
+    opponent: Optional[str] = ""
+    stat_name: str = Field(..., min_length=1)
+    threshold: float
+    prop: str = Field(..., min_length=1)
+    league: Optional[str] = None
+    kickoff_et: Optional[str] = None
+    line_type: Optional[str] = "more_less"
+    player_id: Optional[str] = None
+
+    @validator("league", pre=True, always=True)
+    def _league_norm(cls, v):
+        return (v or "").strip().lower() or None
+
+    @validator("line_type", pre=True, always=True)
+    def _line_type_norm(cls, v):
+        v = (v or "more_less").strip().lower()
+        return v if v in {"more_less", "over_under"} else "more_less"
+
+    @validator("player_name", "stat_name", "prop", pre=True)
+    def _strip(cls, v):
+        return str(v).strip()
+
+
+class Pick6RowIn(BaseModel):
+    player_name: str = Field(..., description="Display name from DK (e.g., 'Caleb Williams')")
+    prop: str = Field(..., description="Human label (e.g., 'Passing Yards')")
+    stat_name: str = Field(..., description="Canonical stat key (e.g., 'pass_yds')")
+    threshold: float = Field(..., description="Line value (e.g., 275.5)")
+    league: Optional[str] = Field(None, description="cfb | nfl | ... (fallbacks to X-League header or 'cfb')")
+    team: Optional[str] = ""          # optional
+    opponent: Optional[str] = ""      # optional
+    kickoff_et: Optional[str] = ""    # optional, string passthrough
+    source: Optional[str] = None       # default assigned server-side
+
+
+class Pick6RowOut(BaseModel):
+    league: str
+    offer_id: str
+    player_name: str
+    prop: str
+    stat_name: str
+    threshold: float
+    team: str
+    opponent: str
+    kickoff_et: str
+    source: str
+    last_updated: str
+    created_at: str
+
+
+class HealthOut(BaseModel):
+    ok: bool
+    db: str
+    requires_token: bool
+    index_ok: bool
+
+
+# ----- Correlation read API (unchanged) -----
+class CorrRow(BaseModel):
+    season: int
+    week: int
+    team: str
+    opponent: str
+    market: str
+    corr_score: float
+    last_updated: str
+    feature_json: Optional[str] = None
+
+
+class CorrRowSmoothed(BaseModel):
+    season: int
+    week: int
+    team: str
+    opponent: str
+    market: str
+    corr_score_raw: Optional[float] = None
+    corr_score_smooth: float
+    method: str
+    window: int
+    alpha: Optional[float] = None
+    last_updated: str
+
+
+# ---------- APP ----------
+app = FastAPI(title="CFB Engine Collector", version="0.8.0")
+
+
+# ----- Token guard -----
+def require_token(x_token: Optional[str] = Header(None, alias="X-Token")) -> None:
+    if os.getenv("API_TOKEN", "").strip() and (not x_token or x_token.strip() != os.getenv("API_TOKEN", "").strip()):
+        raise HTTPException(status_code=401, detail="Unauthorized (bad X-Token)")
+
+
+# ----- Aliases (DK -> CFBD) -----
+_REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), os.pardir))
+_ALIASES_PATH = os.path.join(_REPO_ROOT, "cfg", "dk_aliases.json")
+_ALIAS_MAP: Dict[str, str] = {}
+
+
+def _load_aliases() -> Dict[str, str]:
+    try:
+        with open(_ALIASES_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        # store lowercase keys for case-insensitive match
+        return {str(k).strip().lower(): str(v).strip() for k, v in dict(data or {}).items() if v}
+    except Exception:
+        return {}
+
+
+def _norm_team(label: Optional[str]) -> str:
+    if not label:
+        return ""
+    s = str(label).strip()
+    if not s:
+        return ""
+    return _ALIAS_MAP.get(s.lower(), s)
+
+
+# ----- Startup -----
+@app.on_event("startup")
+def _startup() -> None:
+    global _ALIAS_MAP
+    ensure_sink_schema()     # create pick6_rows if missing
+    _ALIAS_MAP = _load_aliases()
+
+
+@app.post("/admin/reload-aliases")
+def admin_reload_aliases(_: None = Depends(require_token)):
+    global _ALIAS_MAP
+    _ALIAS_MAP = _load_aliases()
+    return {"ok": 1, "loaded": len(_ALIAS_MAP)}
+
+
+@app.get("/health", response_model=HealthOut)
+def health() -> HealthOut:
+    with engine.begin() as conn:
+        index_ok = _index_exists(conn)
+    return HealthOut(ok=True, db=DB_PATH, requires_token=bool(API_TOKEN), index_ok=index_ok)
+
+
+@app.post("/admin/ensure-index")
+def admin_ensure_index(_: None = Depends(require_token)):
+    return ensure_unique_index(engine)
+
+
+@app.get("/admin/db-info")
+def admin_db_info(_: None = Depends(require_token)):
+    with engine.begin() as conn:
+        ver = conn.exec_driver_sql("select sqlite_version() as v").mappings().one()["v"]
+        idx = conn.exec_driver_sql("PRAGMA index_list('offers')").mappings().all()
+    return {"sqlite_version": ver, "indexes": [dict(r) for r in idx], "boot": _boot}
+
+
+# ----- Corr endpoints (existing) -----
+@app.get("/corr/summary", response_model=List[CorrRow])
+def corr_summary(
+    team: str,
+    season: Optional[int] = Query(None),
+    week: Optional[int] = Query(None),
+    include_features: int = Query(0, ge=0, le=1),
+):
+    cols = "season, week, team, opponent, market, corr_score, last_updated"
+    if include_features:
+        cols += ", feature_json"
+    where = ["team = :team"]
+    params: Dict[str, Any] = {"team": team}
+    if season is not None:
+        where.append("season = :season")
+        params["season"] = int(season)
+    if week is not None:
+        where.append("week = :week")
+        params["week"] = int(week)
+    sql = f"SELECT {cols} FROM corr_factors WHERE {' AND '.join(where)} ORDER BY season DESC, week DESC, market"
+    with engine.begin() as conn:
+        rows = conn.execute(text(sql), params).mappings().all()
+    return [CorrRow(**dict(r)) for r in rows]
+
+
+@app.get("/corr/summary_smooth", response_model=List[CorrRowSmoothed])
+def corr_summary_smooth(
+    team: str,
+    season: Optional[int] = Query(None),
+    week: Optional[int] = Query(None),
+    method: str = Query("ewma", regex="^(ewma|mean)$"),
+    window: int = Query(4, ge=1, le=12),
+    alpha: float = Query(0.6, ge=0.05, le=0.95),
+):
+    with engine.begin() as conn:
+        if season is None:
+            row = conn.execute(text("SELECT MAX(season) AS s FROM corr_factors WHERE team = :team"), {"team": team}).mappings().one()
+            if not row or row["s"] is None:
+                return []
+            season = int(row["s"]) 
+        if week is None:
+            row = conn.execute(text("SELECT MAX(week) AS w FROM corr_factors WHERE team = :team AND season = :season"), {"team": team, "season": season}).mappings().one()
+            if not row or row["w"] is None:
+                return []
+            week = int(row["w"]) 
+        hist = conn.execute(text("""
+            SELECT week, market, corr_score, opponent, last_updated
+            FROM corr_factors
+            WHERE team = :team AND season = :season AND week <= :week
+            ORDER BY week ASC
+        """), {"team": team, "season": season, "week": week}).mappings().all()
+    if not hist:
+        return []
+    by_market: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    for r in hist:
+        by_market[r["market"]].append(dict(r))
+    out: List[CorrRowSmoothed] = []
+    def _ewma(scores: List[float], a: float) -> float:
+        if not scores:
+            return 0.0
+        s = scores[0]
+        for x in scores[1:]:
+            s = a * x + (1.0 - a) * s
+        return s
+    def _sma(scores: List[float]) -> float:
+        return float(sum(scores) / len(scores)) if scores else 0.0
+    for market, rows in by_market.items():
+        rows_win = rows[-window:]
+        scores = [float(r["corr_score"]) for r in rows_win if r["corr_score"] is not None]
+        if not scores:
+            continue
+        smooth = _ewma(scores, alpha) if method == "ewma" else _sma(scores)
+        raw_row = next((r for r in rows if int(r["week"]) == int(week)), None)
+        corr_raw = float(raw_row["corr_score"]) if raw_row and raw_row["corr_score"] is not None else None
+        opponent = (raw_row or rows[-1])["opponent"] or ""
+        last_updated = (raw_row or rows[-1])["last_updated"]
+        out.append(CorrRowSmoothed(
+            season=int(season), week=int(week), team=team, opponent=opponent,
+            market=market, corr_score_raw=corr_raw, corr_score_smooth=float(smooth),
+            method=method, window=int(window), alpha=(float(alpha) if method == "ewma" else None),
+            last_updated=last_updated,
+        ))
+    out.sort(key=lambda r: (r.market, -float(r.corr_score_smooth)))
+    return out
+
+
+# ----- Pick6 sink endpoint (with alias normalization) -----
+@app.post("/pick6")
+def pick6_sink(
+    rows: List[Pick6RowIn],
+    request: Request,
+    x_league: Optional[str] = Header(default=None, alias="X-League"),
+):
+    if not rows:
+        return {"received": 0, "written": 0}
+    to_write: List[Dict[str, Any]] = []
+    for r in rows:
+        league = (r.league or x_league or "cfb").strip().lower()
+        source = (r.source or "pick6_net").strip().lower()
+        team = _norm_team(r.team)
+        opponent = _norm_team(r.opponent)
+        rec: Dict[str, Any] = {
+            "league": league,
+            "player_name": r.player_name.strip(),
+            "prop": r.prop.strip(),
+            "stat_name": r.stat_name.strip().lower(),
+            "threshold": float(r.threshold),
+            "team": team,
+            "opponent": opponent,
+            "kickoff_et": (r.kickoff_et or "").strip(),
+            "source": source,
+        }
+        rec["offer_id"] = canonical_offer_id(league, rec["player_name"], rec["prop"], rec["threshold"])  # threshold ignored inside
+        to_write.append(rec)
+    written = upsert_pick6_rows(to_write)
+    return {"received": len(rows), "written": int(written)}
+
+
+# ----- Read endpoints -----
+@app.get("/pick6/latest", response_model=List[Pick6RowOut])
+def pick6_latest(
+    league: str = Query(..., description="cfb | nfl | ..."),
+    player_name: Optional[str] = Query(None, description="substring match"),
+    prop: Optional[str] = Query(None, description="exact match"),
+    stat_name: Optional[str] = Query(None, description="exact match"),
+    limit: int = Query(200, ge=1, le=1000),
+):
+    where = ["league = :league"]
+    params: Dict[str, Any] = {"league": league.strip().lower()}
+    if player_name:
+        where.append("player_name LIKE :player")
+        params["player"] = f"%{player_name.strip()}%"
+    if prop:
+        where.append("prop = :prop")
+        params["prop"] = prop.strip()
+    if stat_name:
+        where.append("stat_name = :stat")
+        params["stat"] = stat_name.strip().lower()
+    sql = f"""
+        SELECT league, offer_id, player_name, prop, stat_name, threshold,
+               team, opponent, kickoff_et, source, last_updated, created_at
+        FROM pick6_rows
+        WHERE {' AND '.join(where)}
+        ORDER BY datetime(last_updated) DESC
+        LIMIT :limit
+    """
+    params["limit"] = int(limit)
+    with engine.begin() as conn:
+        rows = conn.execute(text(sql), params).mappings().all()
+    return [Pick6RowOut(**dict(r)) for r in rows]
+
+
+@app.get("/offers", response_class=HTMLResponse)
+def offers_view(
+    league: str = Query(..., description="cfb | nfl | ..."),
+    limit: int = Query(200, ge=1, le=2000),
+):
+    sql = text(
+        """
+        SELECT league, offer_id, player_name, prop, stat_name, threshold,
+               team, opponent, kickoff_et, source, last_updated
+        FROM pick6_rows
+        WHERE league = :league
+        ORDER BY datetime(last_updated) DESC
+        LIMIT :limit
+        """
+    )
+    with engine.begin() as conn:
+        rows = [dict(r) for r in conn.execute(sql, {"league": league.strip().lower(), "limit": int(limit)}).mappings().all()]
+    # Simple HTML table for quick eyeballing
+    def esc(s: Any) -> str:
+        return (str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;") if s is not None else "")
+    head = """
+    <style>
+      body{font-family: system-ui, sans-serif; padding:16px}
+      table{border-collapse:collapse; width:100%}
+      th,td{border:1px solid #ddd; padding:6px; font-size:14px}
+      th{background:#fafafa; text-align:left}
+      tr:nth-child(even){background:#fbfbfb}
+      code{font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+    </style>
+    <h2>Pick6 Offers – Latest (league: {league})</h2>
+    """.format(league=esc(league))
+    if not rows:
+        return HTMLResponse(head + "<p>No rows.</p>")
+    cols = ["player_name","prop","stat_name","threshold","team","opponent","kickoff_et","source","last_updated","offer_id"]
+    html = head + "<table><thead><tr>" + "".join(f"<th>{esc(c)}</th>" for c in cols) + "</tr></thead><tbody>"
+    for r in rows:
+        html += "<tr>" + "".join(f"<td><code>{esc(r.get(c,''))}</code></td>" for c in cols) + "</tr>"
+    html += "</tbody></table>"
+    return HTMLResponse(html)
+
+
+@app.get("/")
+def root():
+    return {"hint": "POST /pick6 (array of rows), GET /pick6/latest?league=cfb", "health": "/health"}
+
+
+# ----- Admin: rebuild corr -----
+@app.post("/admin/rebuild-corr")
+def admin_rebuild_corr(
+    season: Optional[int] = Query(None),
+    week: Optional[int] = Query(None),
+    _: None = Depends(require_token),
+):
+    return run_corr_job(season=season, week=week, log=True)

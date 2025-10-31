@@ -1,0 +1,2342 @@
+﻿[
+    {
+        "id":  "4429921",
+        "firstName":  "Avery",
+        "lastName":  "Helm",
+        "team":  "TCU",
+        "weight":  185,
+        "height":  73,
+        "jersey":  24,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "118742"
+                       ]
+    },
+    {
+        "id":  "4430262",
+        "firstName":  "Bud",
+        "lastName":  "Clark",
+        "team":  "TCU",
+        "weight":  185,
+        "height":  74,
+        "jersey":  21,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Alexandria",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.311248,
+        "homeLongitude":  -92.4449087,
+        "homeCountyFIPS":  "27041",
+        "recruitIds":  [
+                           "118724"
+                       ]
+    },
+    {
+        "id":  "4431375",
+        "firstName":  "Ken",
+        "lastName":  "Seals",
+        "team":  "TCU",
+        "weight":  220,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Azle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8975875,
+        "homeLongitude":  -97.5437799,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "118910"
+                       ]
+    },
+    {
+        "id":  "4575923",
+        "firstName":  "Elijah",
+        "lastName":  "Jackson",
+        "team":  "TCU",
+        "weight":  193,
+        "height":  73,
+        "jersey":  25,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Carson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8322043,
+        "homeLongitude":  -118.2517547,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4590298",
+        "firstName":  "Remington",
+        "lastName":  "Strickland",
+        "team":  "TCU",
+        "weight":  305,
+        "height":  76,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Sugar Land",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6196787,
+        "homeLongitude":  -95.6349463,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "116155"
+                       ]
+    },
+    {
+        "id":  "4594321",
+        "firstName":  "Kaleb",
+        "lastName":  "Elarms-Orr",
+        "team":  "TCU",
+        "weight":  235,
+        "height":  74,
+        "jersey":  3,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Hayward",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6688205,
+        "homeLongitude":  -122.0807964,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+                           "116145"
+                       ]
+    },
+    {
+        "id":  "4602185",
+        "firstName":  "Eric",
+        "lastName":  "McAlister",
+        "team":  "TCU",
+        "weight":  205,
+        "height":  75,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Azle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8975875,
+        "homeLongitude":  -97.5437799,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4602783",
+        "firstName":  "Trent",
+        "lastName":  "Battle",
+        "team":  "TCU",
+        "weight":  200,
+        "height":  73,
+        "jersey":  6,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Daphne",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6035255,
+        "homeLongitude":  -87.9036047,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683227",
+        "firstName":  "Joseph",
+        "lastName":  "Manjack IV",
+        "team":  "TCU",
+        "weight":  205,
+        "height":  75,
+        "jersey":  14,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Tomball",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0971621,
+        "homeLongitude":  -95.6160549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683278",
+        "firstName":  "Carson",
+        "lastName":  "Bruno",
+        "team":  "TCU",
+        "weight":  305,
+        "height":  76,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+                           "117590"
+                       ]
+    },
+    {
+        "id":  "4685401",
+        "firstName":  "Josh",
+        "lastName":  "Hoover",
+        "team":  "TCU",
+        "weight":  200,
+        "height":  74,
+        "jersey":  10,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Rockwall",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9312336,
+        "homeLongitude":  -96.4597089,
+        "homeCountyFIPS":  "48397",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685410",
+        "firstName":  "Austin",
+        "lastName":  "Jordan",
+        "team":  "TCU",
+        "weight":  200,
+        "height":  72,
+        "jersey":  1,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "113799"
+                       ]
+    },
+    {
+        "id":  "4688595",
+        "firstName":  "Kevorian",
+        "lastName":  "Barnes",
+        "team":  "TCU",
+        "weight":  210,
+        "height":  69,
+        "jersey":  2,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "San Augustine",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5299029,
+        "homeLongitude":  -94.1060282,
+        "homeCountyFIPS":  "48405",
+        "recruitIds":  [
+                           "117429"
+                       ]
+    },
+    {
+        "id":  "4688779",
+        "firstName":  "Channing",
+        "lastName":  "Canada",
+        "team":  "TCU",
+        "weight":  185,
+        "height":  73,
+        "jersey":  7,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Boutte",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8951685,
+        "homeLongitude":  -90.38943007298417,
+        "homeCountyFIPS":  "22089",
+        "recruitIds":  [
+                           "183222"
+                       ]
+    },
+    {
+        "id":  "4689265",
+        "firstName":  "Devean",
+        "lastName":  "Deal",
+        "team":  "TCU",
+        "weight":  250,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "EDGE",
+        "homeCity":  "Garland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.912624,
+        "homeLongitude":  -96.6388833,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "111378"
+                       ]
+    },
+    {
+        "id":  "4692559",
+        "firstName":  "Cade",
+        "lastName":  "Bennett",
+        "team":  "TCU",
+        "weight":  305,
+        "height":  76,
+        "jersey":  60,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "119224"
+                       ]
+    },
+    {
+        "id":  "4695223",
+        "firstName":  "Chase",
+        "lastName":  "Curtis",
+        "team":  "TCU",
+        "weight":  240,
+        "height":  77,
+        "jersey":  81,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Pittsburg",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4108841,
+        "homeLongitude":  -94.70496,
+        "homeCountyFIPS":  "20037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710711",
+        "firstName":  "DJ",
+        "lastName":  "Rogers",
+        "team":  "TCU",
+        "weight":  250,
+        "height":  76,
+        "jersey":  0,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Sammamish",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6088445,
+        "homeLongitude":  -122.0423067,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4764902",
+        "firstName":  "Coltin",
+        "lastName":  "Deery",
+        "team":  "TCU",
+        "weight":  325,
+        "height":  76,
+        "jersey":  51,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Glen Mills",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.919698,
+        "homeLongitude":  -75.4904323,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832593",
+        "firstName":  "Paul",
+        "lastName":  "Oyewale",
+        "team":  "TCU",
+        "weight":  260,
+        "height":  76,
+        "jersey":  97,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "114424"
+                       ]
+    },
+    {
+        "id":  "4832792",
+        "firstName":  "Major",
+        "lastName":  "Everhart",
+        "team":  "TCU",
+        "weight":  175,
+        "height":  71,
+        "jersey":  3,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Amarillo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2072185,
+        "homeLongitude":  -101.8338246,
+        "homeCountyFIPS":  "48375",
+        "recruitIds":  [
+                           "114042"
+                       ]
+    },
+    {
+        "id":  "4832804",
+        "firstName":  "Jordan",
+        "lastName":  "Dwyer",
+        "team":  "TCU",
+        "weight":  195,
+        "height":  72,
+        "jersey":  7,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Puyallup",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.1849009,
+        "homeLongitude":  -122.2921406,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4868792",
+        "firstName":  "Quinton",
+        "lastName":  "Harris",
+        "team":  "TCU",
+        "weight":  315,
+        "height":  80,
+        "jersey":  54,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "115142"
+                       ]
+    },
+    {
+        "id":  "4869989",
+        "firstName":  "Micheal",
+        "lastName":  "Ibukun-Okeyode",
+        "team":  "TCU",
+        "weight":  250,
+        "height":  77,
+        "jersey":  6,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "Rowlett",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9029017,
+        "homeLongitude":  -96.56388,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "113925"
+                       ]
+    },
+    {
+        "id":  "4870592",
+        "firstName":  "Jordyn",
+        "lastName":  "Bailey",
+        "team":  "TCU",
+        "weight":  180,
+        "height":  70,
+        "jersey":  4,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870670",
+        "firstName":  "Markis",
+        "lastName":  "Deal",
+        "team":  "TCU",
+        "weight":  325,
+        "height":  77,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Garland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.912624,
+        "homeLongitude":  -96.6388833,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870705",
+        "firstName":  "Vernon",
+        "lastName":  "Glover",
+        "team":  "TCU",
+        "weight":  205,
+        "height":  73,
+        "jersey":  26,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Dickinson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4607876,
+        "homeLongitude":  -95.0513173,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+                           "112154"
+                       ]
+    },
+    {
+        "id":  "4870804",
+        "firstName":  "Kylin",
+        "lastName":  "Jackson",
+        "team":  "TCU",
+        "weight":  200,
+        "height":  75,
+        "jersey":  19,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Clinton",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8657,
+        "homeLongitude":  -91.0157,
+        "homeCountyFIPS":  "36065",
+        "recruitIds":  [
+                           "111456"
+                       ]
+    },
+    {
+        "id":  "4870809",
+        "firstName":  "Braylon",
+        "lastName":  "James",
+        "team":  "TCU",
+        "weight":  190,
+        "height":  74,
+        "jersey":  16,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Round Rock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.508235,
+        "homeLongitude":  -97.6788934,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+                           "111388"
+                       ]
+    },
+    {
+        "id":  "4870854",
+        "firstName":  "Jamel",
+        "lastName":  "Johnson",
+        "team":  "TCU",
+        "weight":  200,
+        "height":  73,
+        "jersey":  2,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4871066",
+        "firstName":  "Ryan",
+        "lastName":  "Yaites",
+        "team":  "TCU",
+        "weight":  195,
+        "height":  73,
+        "jersey":  13,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "111485"
+                       ]
+    },
+    {
+        "id":  "4880322",
+        "firstName":  "Franklin",
+        "lastName":  "Estrada II",
+        "team":  "TCU",
+        "weight":  200,
+        "height":  71,
+        "jersey":  40,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Carrollton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9537349,
+        "homeLongitude":  -96.8902816,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880323",
+        "firstName":  "Luke",
+        "lastName":  "Lingard",
+        "team":  "TCU",
+        "weight":  220,
+        "height":  73,
+        "jersey":  51,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Colleyville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8809603,
+        "homeLongitude":  -97.155012,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880324",
+        "firstName":  "Blake",
+        "lastName":  "Baldwin",
+        "team":  "TCU",
+        "weight":  220,
+        "height":  72,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Clovis",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8252277,
+        "homeLongitude":  -119.7029194,
+        "homeCountyFIPS":  "06019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917132",
+        "firstName":  "Connor",
+        "lastName":  "Lingren",
+        "team":  "TCU",
+        "weight":  305,
+        "height":  77,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "College Station",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5955289,
+        "homeLongitude":  -96.3071042,
+        "homeCountyFIPS":  "48041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918123",
+        "firstName":  "Max",
+        "lastName":  "Carroll",
+        "team":  "TCU",
+        "weight":  225,
+        "height":  75,
+        "jersey":  33,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+                           "111766"
+                       ]
+    },
+    {
+        "id":  "4918413",
+        "firstName":  "Zach",
+        "lastName":  "Chapman",
+        "team":  "TCU",
+        "weight":  255,
+        "height":  77,
+        "jersey":  0,
+        "year":  2,
+        "position":  "EDGE",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "111605"
+                       ]
+    },
+    {
+        "id":  "4918419",
+        "firstName":  "Lafayette",
+        "lastName":  "Kaiuway",
+        "team":  "TCU",
+        "weight":  250,
+        "height":  78,
+        "jersey":  12,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921426",
+        "firstName":  "Jonathan",
+        "lastName":  "Bax",
+        "team":  "TCU",
+        "weight":  235,
+        "height":  75,
+        "jersey":  10,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "111725"
+                       ]
+    },
+    {
+        "id":  "5075961",
+        "firstName":  "Cooper",
+        "lastName":  "Powers",
+        "team":  "TCU",
+        "weight":  310,
+        "height":  77,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Concord",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9768525,
+        "homeLongitude":  -122.0335624,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077209",
+        "firstName":  "Jordan",
+        "lastName":  "Lester",
+        "team":  "TCU",
+        "weight":  180,
+        "height":  74,
+        "jersey":  22,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Mesquite",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7666103,
+        "homeLongitude":  -96.599472,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "112279"
+                       ]
+    },
+    {
+        "id":  "5079552",
+        "firstName":  "Nate",
+        "lastName":  "Palmer",
+        "team":  "TCU",
+        "weight":  190,
+        "height":  72,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Decatur",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2342834,
+        "homeLongitude":  -97.5861393,
+        "homeCountyFIPS":  "48497",
+        "recruitIds":  [
+                           "109203"
+                       ]
+    },
+    {
+        "id":  "5079663",
+        "firstName":  "Jeremy",
+        "lastName":  "Payne",
+        "team":  "TCU",
+        "weight":  180,
+        "height":  70,
+        "jersey":  26,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "109102"
+                       ]
+    },
+    {
+        "id":  "5083561",
+        "firstName":  "Dylan",
+        "lastName":  "Kinney",
+        "team":  "TCU",
+        "weight":  310,
+        "height":  75,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Richmond",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5821811,
+        "homeLongitude":  -95.7607832,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084293",
+        "firstName":  "Ka\u0027Morreun",
+        "lastName":  "Pimpton",
+        "team":  "TCU",
+        "weight":  242,
+        "height":  78,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "111396"
+                       ]
+    },
+    {
+        "id":  "5084893",
+        "firstName":  "Dozie",
+        "lastName":  "Ezukanma",
+        "team":  "TCU",
+        "weight":  185,
+        "height":  75,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "109333"
+                       ]
+    },
+    {
+        "id":  "5085407",
+        "firstName":  "Namdi",
+        "lastName":  "Obiazor",
+        "team":  "TCU",
+        "weight":  220,
+        "height":  75,
+        "jersey":  4,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Eden Prairie",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8546856,
+        "homeLongitude":  -93.470786,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+                           "183460"
+                       ]
+    },
+    {
+        "id":  "5085413",
+        "firstName":  "Keagan",
+        "lastName":  "Cunningham",
+        "team":  "TCU",
+        "weight":  180,
+        "height":  74,
+        "jersey":  83,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086711",
+        "firstName":  "Caleb",
+        "lastName":  "Cortez",
+        "team":  "TCU",
+        "weight":  215,
+        "height":  72,
+        "jersey":  41,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Celina",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3238976,
+        "homeLongitude":  -96.785342,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092962",
+        "firstName":  "Jacob",
+        "lastName":  "Porter",
+        "team":  "TCU",
+        "weight":  170,
+        "height":  74,
+        "jersey":  19,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092965",
+        "firstName":  "Parker",
+        "lastName":  "Clark",
+        "team":  "TCU",
+        "weight":  190,
+        "height":  73,
+        "jersey":  85,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092971",
+        "firstName":  "Gannon",
+        "lastName":  "Gaubert",
+        "team":  "TCU",
+        "weight":  315,
+        "height":  73,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092972",
+        "firstName":  "Easton",
+        "lastName":  "Black",
+        "team":  "TCU",
+        "weight":  210,
+        "height":  75,
+        "jersey":  97,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Peoria",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5806115,
+        "homeLongitude":  -112.2372942,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5101112",
+        "firstName":  "Ansel",
+        "lastName":  "Din-Mbuh",
+        "team":  "TCU",
+        "weight":  291,
+        "height":  75,
+        "jersey":  92,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Aledo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.69900905,
+        "homeLongitude":  -97.60396629774493,
+        "homeCountyFIPS":  "48367",
+        "recruitIds":  [
+                           "113065"
+                       ]
+    },
+    {
+        "id":  "5110461",
+        "firstName":  "Gekyle",
+        "lastName":  "Baker",
+        "team":  "TCU",
+        "weight":  175,
+        "height":  75,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Brownsboro",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3023706,
+        "homeLongitude":  -95.6135715,
+        "homeCountyFIPS":  "48213",
+        "recruitIds":  [
+                           "108860"
+                       ]
+    },
+    {
+        "id":  "5141581",
+        "firstName":  "Jared",
+        "lastName":  "Martin",
+        "team":  "TCU",
+        "weight":  225,
+        "height":  75,
+        "jersey":  94,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "El Centro",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.792,
+        "homeLongitude":  -115.5630514,
+        "homeCountyFIPS":  "06025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141643",
+        "firstName":  "Adam",
+        "lastName":  "Schobel",
+        "team":  "TCU",
+        "weight":  200,
+        "height":  77,
+        "jersey":  11,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Columbus",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7066181,
+        "homeLongitude":  -96.539699,
+        "homeCountyFIPS":  "48089",
+        "recruitIds":  [
+                           "106403"
+                       ]
+    },
+    {
+        "id":  "5141646",
+        "firstName":  "Logan",
+        "lastName":  "Schram",
+        "team":  "TCU",
+        "weight":  320,
+        "height":  78,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Boerne",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7946641,
+        "homeLongitude":  -98.7319703,
+        "homeCountyFIPS":  "48259",
+        "recruitIds":  [
+                           "106677"
+                       ]
+    },
+    {
+        "id":  "5141665",
+        "firstName":  "Micah",
+        "lastName":  "Strickland",
+        "team":  "TCU",
+        "weight":  185,
+        "height":  73,
+        "jersey":  28,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Brownsboro",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3023706,
+        "homeLongitude":  -95.6135715,
+        "homeCountyFIPS":  "48213",
+        "recruitIds":  [
+                           "106500"
+                       ]
+    },
+    {
+        "id":  "5141752",
+        "firstName":  "Anthony",
+        "lastName":  "Williams",
+        "team":  "TCU",
+        "weight":  200,
+        "height":  75,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142225",
+        "firstName":  "Ryan",
+        "lastName":  "Hughes",
+        "team":  "TCU",
+        "weight":  290,
+        "height":  78,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "The Woodlands",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1734194,
+        "homeLongitude":  -95.504686,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "109810"
+                       ]
+    },
+    {
+        "id":  "5142741",
+        "firstName":  "Travis",
+        "lastName":  "Jackson",
+        "team":  "TCU",
+        "weight":  250,
+        "height":  76,
+        "jersey":  12,
+        "year":  2,
+        "position":  "EDGE",
+        "homeCity":  "Tyler",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3512601,
+        "homeLongitude":  -95.3010624,
+        "homeCountyFIPS":  "48423",
+        "recruitIds":  [
+                           "109132"
+                       ]
+    },
+    {
+        "id":  "5144963",
+        "firstName":  "Tobias",
+        "lastName":  "Steppes",
+        "team":  "TCU",
+        "weight":  300,
+        "height":  78,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lancaster",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5920798,
+        "homeLongitude":  -96.7561083,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "109137"
+                       ]
+    },
+    {
+        "id":  "5146791",
+        "firstName":  "Samir",
+        "lastName":  "Camacho",
+        "team":  "TCU",
+        "weight":  295,
+        "height":  76,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "109812"
+                       ]
+    },
+    {
+        "id":  "5147184",
+        "firstName":  "Devondre",
+        "lastName":  "McGee",
+        "team":  "TCU",
+        "weight":  180,
+        "height":  74,
+        "jersey":  17,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147233",
+        "firstName":  "Kaden",
+        "lastName":  "McFadden",
+        "team":  "TCU",
+        "weight":  190,
+        "height":  71,
+        "jersey":  18,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Texarkana",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.44628645,
+        "homeLongitude":  -94.07638067493534,
+        "homeCountyFIPS":  "48037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147339",
+        "firstName":  "Keylan",
+        "lastName":  "Abrams",
+        "team":  "TCU",
+        "weight":  205,
+        "height":  74,
+        "jersey":  23,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149118",
+        "firstName":  "Kyle",
+        "lastName":  "Lemmermann",
+        "team":  "TCU",
+        "weight":  205,
+        "height":  74,
+        "jersey":  34,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Southlake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9412363,
+        "homeLongitude":  -97.1341783,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "110875"
+                       ]
+    },
+    {
+        "id":  "5150137",
+        "firstName":  "Tristan",
+        "lastName":  "Johnson",
+        "team":  "TCU",
+        "weight":  275,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Hurst",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8234621,
+        "homeLongitude":  -97.1705678,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "110277"
+                       ]
+    },
+    {
+        "id":  "5151163",
+        "firstName":  "Derrick",
+        "lastName":  "Carroll",
+        "team":  "TCU",
+        "weight":  215,
+        "height":  73,
+        "jersey":  23,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151166",
+        "firstName":  "Hudson",
+        "lastName":  "Hooper",
+        "team":  "TCU",
+        "weight":  235,
+        "height":  74,
+        "jersey":  37,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151167",
+        "firstName":  "Ben",
+        "lastName":  "Taylor-Whitfield",
+        "team":  "TCU",
+        "weight":  315,
+        "height":  78,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Duncanville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6518004,
+        "homeLongitude":  -96.9083366,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151170",
+        "firstName":  "Nate",
+        "lastName":  "McCashland",
+        "team":  "TCU",
+        "weight":  170,
+        "height":  70,
+        "jersey":  99,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152524",
+        "firstName":  "Sterlin",
+        "lastName":  "Brooks",
+        "team":  "TCU",
+        "weight":  335,
+        "height":  75,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "110176"
+                       ]
+    },
+    {
+        "id":  "5153732",
+        "firstName":  "Jevon",
+        "lastName":  "McIver Jr.",
+        "team":  "TCU",
+        "weight":  185,
+        "height":  73,
+        "jersey":  20,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154286",
+        "firstName":  "Michael",
+        "lastName":  "Teason",
+        "team":  "TCU",
+        "weight":  215,
+        "height":  74,
+        "jersey":  27,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156033",
+        "firstName":  "Wesley",
+        "lastName":  "Harvey",
+        "team":  "TCU",
+        "weight":  300,
+        "height":  80,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Muskogee",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7478769,
+        "homeLongitude":  -95.3696909,
+        "homeCountyFIPS":  "40101",
+        "recruitIds":  [
+                           "109467"
+                       ]
+    },
+    {
+        "id":  "5156232",
+        "firstName":  "Rasheed",
+        "lastName":  "Jackson",
+        "team":  "TCU",
+        "weight":  320,
+        "height":  79,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157061",
+        "firstName":  "Joseph",
+        "lastName":  "Albright",
+        "team":  "TCU",
+        "weight":  175,
+        "height":  71,
+        "jersey":  36,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164358",
+        "firstName":  "Dane",
+        "lastName":  "Jones",
+        "team":  "TCU",
+        "weight":  180,
+        "height":  72,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164650",
+        "firstName":  "Jackson",
+        "lastName":  "Jones",
+        "team":  "TCU",
+        "weight":  300,
+        "height":  79,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Franklinton",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8471283,
+        "homeLongitude":  -90.153141,
+        "homeCountyFIPS":  "22117",
+        "recruitIds":  [
+                           "107734"
+                       ]
+    },
+    {
+        "id":  "5167178",
+        "firstName":  "Sam",
+        "lastName":  "Haley",
+        "team":  "TCU",
+        "weight":  225,
+        "height":  75,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167937",
+        "firstName":  "Devyn",
+        "lastName":  "Hidrogo",
+        "team":  "TCU",
+        "weight":  210,
+        "height":  72,
+        "jersey":  15,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Franklin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.0260194,
+        "homeLongitude":  -96.4852445,
+        "homeCountyFIPS":  "48395",
+        "recruitIds":  [
+                           "109473"
+                       ]
+    },
+    {
+        "id":  "5200482",
+        "firstName":  "Ed",
+        "lastName":  "Small",
+        "team":  "TCU",
+        "weight":  205,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "106654"
+                       ]
+    },
+    {
+        "id":  "5204686",
+        "firstName":  "Witten",
+        "lastName":  "Van Hoy",
+        "team":  "TCU",
+        "weight":  300,
+        "height":  78,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Benton",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.308087,
+        "homeLongitude":  -86.8175307683269,
+        "homeCountyFIPS":  "01085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207601",
+        "firstName":  "Dillon",
+        "lastName":  "Arkansas",
+        "team":  "TCU",
+        "weight":  190,
+        "height":  73,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "107292"
+                       ]
+    },
+    {
+        "id":  "5207653",
+        "firstName":  "Rohon",
+        "lastName":  "Kazadi",
+        "team":  "TCU",
+        "weight":  185,
+        "height":  74,
+        "jersey":  29,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207801",
+        "firstName":  "Mason",
+        "lastName":  "Peterson",
+        "team":  "TCU",
+        "weight":  225,
+        "height":  76,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Dickinson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4607876,
+        "homeLongitude":  -95.0513173,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+                           "107425"
+                       ]
+    },
+    {
+        "id":  "5207849",
+        "firstName":  "Gil",
+        "lastName":  "Jackson",
+        "team":  "TCU",
+        "weight":  185,
+        "height":  75,
+        "jersey":  38,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "107472"
+                       ]
+    },
+    {
+        "id":  "5208009",
+        "firstName":  "Floyd",
+        "lastName":  "Guidry",
+        "team":  "TCU",
+        "weight":  295,
+        "height":  74,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5213361",
+        "firstName":  "John",
+        "lastName":  "Schobel",
+        "team":  "TCU",
+        "weight":  225,
+        "height":  77,
+        "jersey":  14,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Columbus",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7066181,
+        "homeLongitude":  -96.539699,
+        "homeCountyFIPS":  "48089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214401",
+        "firstName":  "Jon",
+        "lastName":  "Denman",
+        "team":  "TCU",
+        "weight":  195,
+        "height":  70,
+        "jersey":  13,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Palestine",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7621153,
+        "homeLongitude":  -95.6307891,
+        "homeCountyFIPS":  "48001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214547",
+        "firstName":  "Cam",
+        "lastName":  "Jamerson",
+        "team":  "TCU",
+        "weight":  170,
+        "height":  73,
+        "jersey":  39,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "107518"
+                       ]
+    },
+    {
+        "id":  "5215582",
+        "firstName":  "Julius",
+        "lastName":  "Simms",
+        "team":  "TCU",
+        "weight":  195,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Whitehouse",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2268666,
+        "homeLongitude":  -95.2259279,
+        "homeCountyFIPS":  "48423",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216050",
+        "firstName":  "Terry",
+        "lastName":  "Shelton",
+        "team":  "TCU",
+        "weight":  205,
+        "height":  76,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Carrollton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9537349,
+        "homeLongitude":  -96.8902816,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "106415"
+                       ]
+    },
+    {
+        "id":  "5216693",
+        "firstName":  "Blake",
+        "lastName":  "Robinett",
+        "team":  "TCU",
+        "weight":  270,
+        "height":  76,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "108153"
+                       ]
+    },
+    {
+        "id":  "5216799",
+        "firstName":  "Kilian",
+        "lastName":  "Registe",
+        "team":  "TCU",
+        "weight":  300,
+        "height":  78,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Keller",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9299655,
+        "homeLongitude":  -97.2271249,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "106651"
+                       ]
+    },
+    {
+        "id":  "5219564",
+        "firstName":  "Ethan",
+        "lastName":  "Craw",
+        "team":  "TCU",
+        "weight":  220,
+        "height":  75,
+        "jersey":  31,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Burnie",
+        "homeState":  "TAS",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111225"
+                       ]
+    },
+    {
+        "id":  "5219566",
+        "firstName":  "Sebastian",
+        "lastName":  "Peterson",
+        "team":  "TCU",
+        "weight":  180,
+        "height":  72,
+        "jersey":  42,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Anaheim",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8347516,
+        "homeLongitude":  -117.911732,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219567",
+        "firstName":  "Fletcher",
+        "lastName":  "Fierro",
+        "team":  "TCU",
+        "weight":  185,
+        "height":  73,
+        "jersey":  22,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Rockwall",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9312336,
+        "homeLongitude":  -96.4597089,
+        "homeCountyFIPS":  "48397",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219570",
+        "firstName":  "Rhett",
+        "lastName":  "Steppe",
+        "team":  "TCU",
+        "weight":  225,
+        "height":  74,
+        "jersey":  46,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219571",
+        "firstName":  "Joe",
+        "lastName":  "Pitchford",
+        "team":  "TCU",
+        "weight":  220,
+        "height":  74,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Liberty Hill",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6649119,
+        "homeLongitude":  -97.9225161,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219573",
+        "firstName":  "Sutton",
+        "lastName":  "Lee",
+        "team":  "TCU",
+        "weight":  175,
+        "height":  70,
+        "jersey":  86,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219574",
+        "firstName":  "Caleb",
+        "lastName":  "Sempebwa",
+        "team":  "TCU",
+        "weight":  180,
+        "height":  73,
+        "jersey":  95,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219575",
+        "firstName":  "Cal",
+        "lastName":  "Keeler",
+        "team":  "TCU",
+        "weight":  190,
+        "height":  74,
+        "jersey":  96,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221285",
+        "firstName":  "Jacobe",
+        "lastName":  "Hayes",
+        "team":  "TCU",
+        "weight":  175,
+        "height":  70,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "107872"
+                       ]
+    },
+    {
+        "id":  "5222215",
+        "firstName":  "Brody",
+        "lastName":  "Whatley",
+        "team":  "TCU",
+        "weight":  260,
+        "height":  74,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5093109,
+        "homeLongitude":  -92.1193012,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+                           "107670"
+                       ]
+    },
+    {
+        "id":  "5296124",
+        "firstName":  "Chad",
+        "lastName":  "Woodfork",
+        "team":  "TCU",
+        "weight":  225,
+        "height":  76,
+        "jersey":  9,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Humble",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9988312,
+        "homeLongitude":  -95.2621553,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "106292"
+                       ]
+    },
+    {
+        "id":  "5296125",
+        "firstName":  "David",
+        "lastName":  "Potter",
+        "team":  "TCU",
+        "weight":  220,
+        "height":  76,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Texarkana",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.44628645,
+        "homeLongitude":  -94.07638067493534,
+        "homeCountyFIPS":  "48037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296126",
+        "firstName":  "Jonah",
+        "lastName":  "Martinez",
+        "team":  "TCU",
+        "weight":  180,
+        "height":  72,
+        "jersey":  16,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Mission Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.687584,
+        "homeLongitude":  -120.43901754304565,
+        "homeCountyFIPS":  "06083",
+        "recruitIds":  [
+                           "182972"
+                       ]
+    },
+    {
+        "id":  "5296127",
+        "firstName":  "Perry",
+        "lastName":  "Cole Jr.",
+        "team":  "TCU",
+        "weight":  300,
+        "height":  75,
+        "jersey":  34,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Palestine",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7621153,
+        "homeLongitude":  -95.6307891,
+        "homeCountyFIPS":  "48001",
+        "recruitIds":  [
+                           "182930"
+                       ]
+    },
+    {
+        "id":  "5296128",
+        "firstName":  "Deon",
+        "lastName":  "Mays",
+        "team":  "TCU",
+        "weight":  175,
+        "height":  73,
+        "jersey":  40,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296129",
+        "firstName":  "Sam",
+        "lastName":  "Bisesi",
+        "team":  "TCU",
+        "weight":  190,
+        "height":  73,
+        "jersey":  41,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "New Canaan",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.146763,
+        "homeLongitude":  -73.4948446,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296130",
+        "firstName":  "Aaron",
+        "lastName":  "Bowers",
+        "team":  "TCU",
+        "weight":  225,
+        "height":  75,
+        "jersey":  47,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Hurst",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8234621,
+        "homeLongitude":  -97.1705678,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296131",
+        "firstName":  "Thomas",
+        "lastName":  "Coppinger",
+        "team":  "TCU",
+        "weight":  225,
+        "height":  75,
+        "jersey":  47,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296132",
+        "firstName":  "Creece",
+        "lastName":  "Brister",
+        "team":  "TCU",
+        "weight":  310,
+        "height":  77,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Stephenville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2191836,
+        "homeLongitude":  -98.2130634,
+        "homeCountyFIPS":  "48143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296133",
+        "firstName":  "Kelten",
+        "lastName":  "Mickell",
+        "team":  "TCU",
+        "weight":  300,
+        "height":  74,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Ellisville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.6047734,
+        "homeLongitude":  -89.195641,
+        "homeCountyFIPS":  "28067",
+        "recruitIds":  [
+                           "182925"
+                       ]
+    }
+]

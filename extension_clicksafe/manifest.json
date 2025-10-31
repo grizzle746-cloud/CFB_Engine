@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Pick6 Capturer (ClickSafe)",
+  "version": "0.5.2",
+  "description": "Capture DraftKings Pick6 props (CFB/NFL). Safe clicker (tabs + player names only) + network hook.",
+  "action": {
+    "default_title": "Pick6",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "bg.js"
+  },
+  "permissions": [
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "https://pick6.draftkings.com/*",
+    "https://*.draftkings.com/*",
+    "https://*.dkngs.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://pick6.draftkings.com/*",
+        "https://*.draftkings.com/*pick6*",
+        "https://*.dkngs.com/*pick6*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "page.js"
+      ],
+      "matches": [
+        "https://pick6.draftkings.com/*",
+        "https://*.draftkings.com/*",
+        "https://*.dkngs.com/*"
+      ]
+    }
+  ],
+  "options_page": "options.html"
+}

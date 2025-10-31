@@ -1,0 +1,3582 @@
+﻿[
+    {
+        "id":  "4879929",
+        "firstName":  "Jarel",
+        "lastName":  "Dickson",
+        "team":  "Army",
+        "weight":  214,
+        "height":  71,
+        "jersey":  5,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Trenton",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9807252,
+        "homeLongitude":  -88.9416829,
+        "homeCountyFIPS":  "47053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879940",
+        "firstName":  "Will",
+        "lastName":  "Jeffcoat",
+        "team":  "Army",
+        "weight":  305,
+        "height":  74,
+        "jersey":  59,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Pelion",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7625708,
+        "homeLongitude":  -81.2445502,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923279",
+        "firstName":  "Jaxon",
+        "lastName":  "Hammond",
+        "team":  "Army",
+        "weight":  175,
+        "height":  70,
+        "jersey":  17,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+                           "112789"
+                       ]
+    },
+    {
+        "id":  "5082118",
+        "firstName":  "Zach",
+        "lastName":  "Mundell",
+        "team":  "Army",
+        "weight":  185,
+        "height":  69,
+        "jersey":  1,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "118294"
+                       ]
+    },
+    {
+        "id":  "5082119",
+        "firstName":  "Anderson",
+        "lastName":  "Britton",
+        "team":  "Army",
+        "weight":  180,
+        "height":  69,
+        "jersey":  1,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Ringgold",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.91591,
+        "homeLongitude":  -85.1091173,
+        "homeCountyFIPS":  "13047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082120",
+        "firstName":  "Jabril",
+        "lastName":  "Williams",
+        "team":  "Army",
+        "weight":  190,
+        "height":  70,
+        "jersey":  6,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Joliet",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5263603,
+        "homeLongitude":  -88.0840212,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "118406"
+                       ]
+    },
+    {
+        "id":  "5082125",
+        "firstName":  "Dewayne",
+        "lastName":  "Coleman",
+        "team":  "Army",
+        "weight":  200,
+        "height":  70,
+        "jersey":  10,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Selma",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082128",
+        "firstName":  "Jaydan",
+        "lastName":  "Mayes",
+        "team":  "Army",
+        "weight":  188,
+        "height":  70,
+        "jersey":  7,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Fairfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3458953,
+        "homeLongitude":  -84.5605031,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+                           "118030"
+                       ]
+    },
+    {
+        "id":  "5082131",
+        "firstName":  "Sabastian",
+        "lastName":  "Shannon",
+        "team":  "Army",
+        "weight":  195,
+        "height":  71,
+        "jersey":  19,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082134",
+        "firstName":  "Casey",
+        "lastName":  "Larkin",
+        "team":  "Army",
+        "weight":  195,
+        "height":  72,
+        "jersey":  20,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Brielle",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1078931,
+        "homeLongitude":  -74.0565263,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082138",
+        "firstName":  "Gavin",
+        "lastName":  "Shields",
+        "team":  "Army",
+        "weight":  205,
+        "height":  74,
+        "jersey":  14,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Pitman",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082140",
+        "firstName":  "Liam",
+        "lastName":  "Fortner",
+        "team":  "Army",
+        "weight":  210,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Knoxville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9603948,
+        "homeLongitude":  -83.9210261,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+                           "118334"
+                       ]
+    },
+    {
+        "id":  "5082142",
+        "firstName":  "Noah",
+        "lastName":  "Short",
+        "team":  "Army",
+        "weight":  195,
+        "height":  72,
+        "jersey":  15,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "118309"
+                       ]
+    },
+    {
+        "id":  "5082144",
+        "firstName":  "Hayden",
+        "lastName":  "Reed",
+        "team":  "Army",
+        "weight":  220,
+        "height":  72,
+        "jersey":  8,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "117847"
+                       ]
+    },
+    {
+        "id":  "5082148",
+        "firstName":  "Eric",
+        "lastName":  "Ford",
+        "team":  "Army",
+        "weight":  235,
+        "height":  75,
+        "jersey":  40,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Laurel",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0992752,
+        "homeLongitude":  -76.8483061,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "118032"
+                       ]
+    },
+    {
+        "id":  "5082153",
+        "firstName":  "Braden",
+        "lastName":  "Bartosh",
+        "team":  "Army",
+        "weight":  305,
+        "height":  74,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Riverside",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1775032,
+        "homeLongitude":  -94.6130121,
+        "homeCountyFIPS":  "29165",
+        "recruitIds":  [
+                           "118259"
+                       ]
+    },
+    {
+        "id":  "5082154",
+        "firstName":  "Kalib",
+        "lastName":  "Fortner",
+        "team":  "Army",
+        "weight":  220,
+        "height":  73,
+        "jersey":  53,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Knoxville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9603948,
+        "homeLongitude":  -83.9210261,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+                           "118393"
+                       ]
+    },
+    {
+        "id":  "5082155",
+        "firstName":  "Tanner",
+        "lastName":  "Bivins",
+        "team":  "Army",
+        "weight":  300,
+        "height":  73,
+        "jersey":  54,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082158",
+        "firstName":  "Deshontez",
+        "lastName":  "Gray",
+        "team":  "Army",
+        "weight":  265,
+        "height":  75,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Gaston",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3940657,
+        "homeLongitude":  -120.7416059,
+        "homeCountyFIPS":  "06057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082162",
+        "firstName":  "Ned",
+        "lastName":  "Brady",
+        "team":  "Army",
+        "weight":  300,
+        "height":  76,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "New Canaan",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.146763,
+        "homeLongitude":  -73.4948446,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082167",
+        "firstName":  "Cooper",
+        "lastName":  "Allan",
+        "team":  "Army",
+        "weight":  217,
+        "height":  73,
+        "jersey":  38,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082174",
+        "firstName":  "Jacob",
+        "lastName":  "Tuioti",
+        "team":  "Army",
+        "weight":  302,
+        "height":  73,
+        "jersey":  62,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082178",
+        "firstName":  "Jack",
+        "lastName":  "Latore",
+        "team":  "Army",
+        "weight":  290,
+        "height":  77,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Middletown",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3942754,
+        "homeLongitude":  -74.117086,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082180",
+        "firstName":  "Collin",
+        "lastName":  "Matteson",
+        "team":  "Army",
+        "weight":  195,
+        "height":  72,
+        "jersey":  30,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Edmond",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6571367,
+        "homeLongitude":  -97.4649038,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082189",
+        "firstName":  "Andon",
+        "lastName":  "Thomas",
+        "team":  "Army",
+        "weight":  230,
+        "height":  72,
+        "jersey":  51,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Liberty Hill",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6649119,
+        "homeLongitude":  -97.9225161,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082191",
+        "firstName":  "Justin",
+        "lastName":  "Weaver",
+        "team":  "Army",
+        "weight":  190,
+        "height":  71,
+        "jersey":  5,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Decatur",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7737582,
+        "homeLongitude":  -84.296069,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+                           "118204"
+                       ]
+    },
+    {
+        "id":  "5086232",
+        "firstName":  "Kyle",
+        "lastName":  "Kloska",
+        "team":  "Army",
+        "weight":  305,
+        "height":  75,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Grand Rapids",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9632405,
+        "homeLongitude":  -85.6678639,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150297",
+        "firstName":  "Cale",
+        "lastName":  "Hellums",
+        "team":  "Army",
+        "weight":  205,
+        "height":  70,
+        "jersey":  3,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Tomball",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0971621,
+        "homeLongitude":  -95.6160549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150298",
+        "firstName":  "Stephen",
+        "lastName":  "Nnadozie",
+        "team":  "Army",
+        "weight":  190,
+        "height":  71,
+        "jersey":  3,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150302",
+        "firstName":  "James",
+        "lastName":  "Wagenseller",
+        "team":  "Army",
+        "weight":  225,
+        "height":  75,
+        "jersey":  46,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Poway",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9628234,
+        "homeLongitude":  -117.0358646,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150311",
+        "firstName":  "Lloyd",
+        "lastName":  "Benson III",
+        "team":  "Army",
+        "weight":  195,
+        "height":  68,
+        "jersey":  23,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150312",
+        "firstName":  "David",
+        "lastName":  "Clerk",
+        "team":  "Army",
+        "weight":  175,
+        "height":  69,
+        "jersey":  26,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Burleson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5420821,
+        "homeLongitude":  -97.3208492,
+        "homeCountyFIPS":  "48251",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150316",
+        "firstName":  "Samari",
+        "lastName":  "Howard",
+        "team":  "Army",
+        "weight":  190,
+        "height":  67,
+        "jersey":  27,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Temple",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.098207,
+        "homeLongitude":  -97.3427847,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150317",
+        "firstName":  "Christian",
+        "lastName":  "Yousefzadeh",
+        "team":  "Army",
+        "weight":  240,
+        "height":  75,
+        "jersey":  49,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150319",
+        "firstName":  "Christopher",
+        "lastName":  "Williams",
+        "team":  "Army",
+        "weight":  205,
+        "height":  69,
+        "jersey":  32,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150324",
+        "firstName":  "Caden",
+        "lastName":  "Brungard",
+        "team":  "Army",
+        "weight":  210,
+        "height":  72,
+        "jersey":  31,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Scranton",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4086874,
+        "homeLongitude":  -75.6621294,
+        "homeCountyFIPS":  "42069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150326",
+        "firstName":  "Carson",
+        "lastName":  "Smith",
+        "team":  "Army",
+        "weight":  240,
+        "height":  72,
+        "jersey":  34,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Middletown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4437567,
+        "homeLongitude":  -77.5454038,
+        "homeCountyFIPS":  "24021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150327",
+        "firstName":  "Jake",
+        "lastName":  "Lindsey",
+        "team":  "Army",
+        "weight":  215,
+        "height":  71,
+        "jersey":  44,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Saint Marys",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7305142,
+        "homeLongitude":  -81.5464928,
+        "homeCountyFIPS":  "13039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150328",
+        "firstName":  "Brady",
+        "lastName":  "Mott",
+        "team":  "Army",
+        "weight":  220,
+        "height":  73,
+        "jersey":  18,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Vacaville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3565773,
+        "homeLongitude":  -121.9877444,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150329",
+        "firstName":  "Jake",
+        "lastName":  "Rendina",
+        "team":  "Army",
+        "weight":  240,
+        "height":  71,
+        "jersey":  33,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Kalispell",
+        "homeState":  "MT",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.2022563,
+        "homeLongitude":  -114.3167117,
+        "homeCountyFIPS":  "30029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150331",
+        "firstName":  "Baylor",
+        "lastName":  "Newsom",
+        "team":  "Army",
+        "weight":  220,
+        "height":  73,
+        "jersey":  21,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150332",
+        "firstName":  "Kurt",
+        "lastName":  "Thompson",
+        "team":  "Army",
+        "weight":  200,
+        "height":  75,
+        "jersey":  83,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150333",
+        "firstName":  "Parker",
+        "lastName":  "Poloskey",
+        "team":  "Army",
+        "weight":  250,
+        "height":  76,
+        "jersey":  44,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Boca Raton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.3586885,
+        "homeLongitude":  -80.0830984,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150334",
+        "firstName":  "CJ",
+        "lastName":  "Bowens",
+        "team":  "Army",
+        "weight":  232,
+        "height":  74,
+        "jersey":  59,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Port Saint Lucie",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.2939333,
+        "homeLongitude":  -80.3503283,
+        "homeCountyFIPS":  "12111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150338",
+        "firstName":  "Brian",
+        "lastName":  "Dyer",
+        "team":  "Army",
+        "weight":  245,
+        "height":  76,
+        "jersey":  80,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150339",
+        "firstName":  "Noah",
+        "lastName":  "Nixon",
+        "team":  "Army",
+        "weight":  227,
+        "height":  74,
+        "jersey":  47,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150340",
+        "firstName":  "Isaiah",
+        "lastName":  "Birl",
+        "team":  "Army",
+        "weight":  220,
+        "height":  72,
+        "jersey":  36,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "112799"
+                       ]
+    },
+    {
+        "id":  "5150342",
+        "firstName":  "Drew",
+        "lastName":  "Prieto",
+        "team":  "Army",
+        "weight":  200,
+        "height":  71,
+        "jersey":  66,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150344",
+        "firstName":  "Brady",
+        "lastName":  "Small",
+        "team":  "Army",
+        "weight":  315,
+        "height":  72,
+        "jersey":  51,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Mount Ephraim",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150347",
+        "firstName":  "Owen",
+        "lastName":  "Walter",
+        "team":  "Army",
+        "weight":  225,
+        "height":  72,
+        "jersey":  55,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Arlington Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0811563,
+        "homeLongitude":  -87.9802164,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150349",
+        "firstName":  "Tyler",
+        "lastName":  "Lee",
+        "team":  "Army",
+        "weight":  315,
+        "height":  73,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Tomball",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0971621,
+        "homeLongitude":  -95.6160549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150351",
+        "firstName":  "Nick",
+        "lastName":  "Moore",
+        "team":  "Army",
+        "weight":  290,
+        "height":  75,
+        "jersey":  57,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150352",
+        "firstName":  "Henry",
+        "lastName":  "Appleton",
+        "team":  "Army",
+        "weight":  300,
+        "height":  74,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150355",
+        "firstName":  "Brandon",
+        "lastName":  "Wraalstad",
+        "team":  "Army",
+        "weight":  290,
+        "height":  75,
+        "jersey":  64,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Oconomowoc",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1116731,
+        "homeLongitude":  -88.4992659,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150360",
+        "firstName":  "Paolo",
+        "lastName":  "Gennarelli",
+        "team":  "Army",
+        "weight":  300,
+        "height":  73,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Kane",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150362",
+        "firstName":  "Lane",
+        "lastName":  "Parks",
+        "team":  "Army",
+        "weight":  305,
+        "height":  75,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Yukon",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5067259,
+        "homeLongitude":  -97.7625386,
+        "homeCountyFIPS":  "40017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150364",
+        "firstName":  "Kody",
+        "lastName":  "Harris-Miller",
+        "team":  "Army",
+        "weight":  310,
+        "height":  73,
+        "jersey":  52,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Middletown",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4496857,
+        "homeLongitude":  -75.7166811,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150365",
+        "firstName":  "Jonah",
+        "lastName":  "Zimmerman",
+        "team":  "Army",
+        "weight":  300,
+        "height":  75,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Oceanside",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1958696,
+        "homeLongitude":  -117.3794834,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150368",
+        "firstName":  "Kavon",
+        "lastName":  "Pointer",
+        "team":  "Army",
+        "weight":  215,
+        "height":  74,
+        "jersey":  89,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Jonesboro",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8428646,
+        "homeLongitude":  -90.7034522,
+        "homeCountyFIPS":  "05031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150369",
+        "firstName":  "Dillon",
+        "lastName":  "Stowers",
+        "team":  "Army",
+        "weight":  270,
+        "height":  74,
+        "jersey":  96,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Lynchburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4137536,
+        "homeLongitude":  -79.1422464,
+        "homeCountyFIPS":  "51680",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150370",
+        "firstName":  "Teddy",
+        "lastName":  "Williams",
+        "team":  "Army",
+        "weight":  300,
+        "height":  76,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Grand Ledge",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7533685,
+        "homeLongitude":  -84.7463757,
+        "homeCountyFIPS":  "26045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150372",
+        "firstName":  "Amir",
+        "lastName":  "Ali",
+        "team":  "Army",
+        "weight":  276,
+        "height":  73,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150373",
+        "firstName":  "Tobi",
+        "lastName":  "Olawole",
+        "team":  "Army",
+        "weight":  200,
+        "height":  73,
+        "jersey":  11,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150374",
+        "firstName":  "Jack",
+        "lastName":  "Bousum",
+        "team":  "Army",
+        "weight":  268,
+        "height":  76,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Annapolis",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9786401,
+        "homeLongitude":  -76.492786,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150375",
+        "firstName":  "Donovan",
+        "lastName":  "Poe",
+        "team":  "Army",
+        "weight":  266,
+        "height":  72,
+        "jersey":  88,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5169547",
+        "firstName":  "AJ",
+        "lastName":  "Barbat",
+        "team":  "Army",
+        "weight":  225,
+        "height":  72,
+        "jersey":  39,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211750",
+        "firstName":  "Stratton",
+        "lastName":  "Fuller",
+        "team":  "Army",
+        "weight":  188,
+        "height":  71,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Columbia City",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.156928,
+        "homeLongitude":  -85.4884616,
+        "homeCountyFIPS":  "18183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214412",
+        "firstName":  "Seth",
+        "lastName":  "Shigg",
+        "team":  "Army",
+        "weight":  182,
+        "height":  70,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "108358"
+                       ]
+    },
+    {
+        "id":  "5219405",
+        "firstName":  "Aden",
+        "lastName":  "Self",
+        "team":  "Army",
+        "weight":  220,
+        "height":  71,
+        "jersey":  2,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219406",
+        "firstName":  "Briggs",
+        "lastName":  "Bartosh",
+        "team":  "Army",
+        "weight":  213,
+        "height":  70,
+        "jersey":  29,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Riverside",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1775032,
+        "homeLongitude":  -94.6130121,
+        "homeCountyFIPS":  "29165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219407",
+        "firstName":  "Rob",
+        "lastName":  "Houston",
+        "team":  "Army",
+        "weight":  180,
+        "height":  70,
+        "jersey":  9,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219408",
+        "firstName":  "Ethan",
+        "lastName":  "Washington",
+        "team":  "Army",
+        "weight":  205,
+        "height":  73,
+        "jersey":  9,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219409",
+        "firstName":  "Cole",
+        "lastName":  "Searight",
+        "team":  "Army",
+        "weight":  195,
+        "height":  70,
+        "jersey":  10,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219412",
+        "firstName":  "Caleb",
+        "lastName":  "Williams",
+        "team":  "Army",
+        "weight":  195,
+        "height":  70,
+        "jersey":  13,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Canton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3076547,
+        "homeLongitude":  -83.4868961,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+                           "110723"
+                       ]
+    },
+    {
+        "id":  "5219413",
+        "firstName":  "Trey",
+        "lastName":  "Tremba",
+        "team":  "Army",
+        "weight":  200,
+        "height":  70,
+        "jersey":  16,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Slatington",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7484285,
+        "homeLongitude":  -75.6118529,
+        "homeCountyFIPS":  "42077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219415",
+        "firstName":  "CJ",
+        "lastName":  "Martin",
+        "team":  "Army",
+        "weight":  190,
+        "height":  73,
+        "jersey":  33,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Ironton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5367471,
+        "homeLongitude":  -82.6829406,
+        "homeCountyFIPS":  "39087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219417",
+        "firstName":  "Tim",
+        "lastName":  "Kloska",
+        "team":  "Army",
+        "weight":  220,
+        "height":  71,
+        "jersey":  20,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Grand Rapids",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9632405,
+        "homeLongitude":  -85.6678639,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219418",
+        "firstName":  "Larry",
+        "lastName":  "Pickett Jr.",
+        "team":  "Army",
+        "weight":  195,
+        "height":  73,
+        "jersey":  22,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219419",
+        "firstName":  "Ish",
+        "lastName":  "Taylor",
+        "team":  "Army",
+        "weight":  185,
+        "height":  69,
+        "jersey":  25,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219421",
+        "firstName":  "Elijah",
+        "lastName":  "Walton",
+        "team":  "Army",
+        "weight":  220,
+        "height":  72,
+        "jersey":  42,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219422",
+        "firstName":  "Devan",
+        "lastName":  "Moss",
+        "team":  "Army",
+        "weight":  177,
+        "height":  68,
+        "jersey":  18,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219423",
+        "firstName":  "Jayden",
+        "lastName":  "Walker",
+        "team":  "Army",
+        "weight":  180,
+        "height":  69,
+        "jersey":  28,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219426",
+        "firstName":  "Brennan",
+        "lastName":  "Fisher",
+        "team":  "Army",
+        "weight":  230,
+        "height":  71,
+        "jersey":  38,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Perkasie",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.372048,
+        "homeLongitude":  -75.292676,
+        "homeCountyFIPS":  "42017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219429",
+        "firstName":  "Daniel",
+        "lastName":  "Ogordi",
+        "team":  "Army",
+        "weight":  200,
+        "height":  71,
+        "jersey":  37,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Laurel",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0992752,
+        "homeLongitude":  -76.8483061,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219430",
+        "firstName":  "Sam",
+        "lastName":  "Zagame",
+        "team":  "Army",
+        "weight":  260,
+        "height":  74,
+        "jersey":  57,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Clermont",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5494447,
+        "homeLongitude":  -81.7728543,
+        "homeCountyFIPS":  "12069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219433",
+        "firstName":  "Khaled",
+        "lastName":  "Waliagha",
+        "team":  "Army",
+        "weight":  215,
+        "height":  70,
+        "jersey":  43,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Angie",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9665729,
+        "homeLongitude":  -89.8095208,
+        "homeCountyFIPS":  "22117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219435",
+        "firstName":  "Campbell",
+        "lastName":  "Sager",
+        "team":  "Army",
+        "weight":  255,
+        "height":  76,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219436",
+        "firstName":  "Brady",
+        "lastName":  "Anderson",
+        "team":  "Army",
+        "weight":  210,
+        "height":  73,
+        "jersey":  84,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Edina",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8897027,
+        "homeLongitude":  -93.3501222,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219438",
+        "firstName":  "Cael",
+        "lastName":  "Newton",
+        "team":  "Army",
+        "weight":  265,
+        "height":  77,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Punta Gorda",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.9297836,
+        "homeLongitude":  -82.0453664,
+        "homeCountyFIPS":  "12015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219441",
+        "firstName":  "Matt",
+        "lastName":  "Gemma",
+        "team":  "Army",
+        "weight":  290,
+        "height":  73,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Flemington",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5130953,
+        "homeLongitude":  -74.8591333,
+        "homeCountyFIPS":  "34019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219442",
+        "firstName":  "Everett",
+        "lastName":  "Champlin",
+        "team":  "Army",
+        "weight":  295,
+        "height":  77,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219443",
+        "firstName":  "Nick",
+        "lastName":  "Buchys",
+        "team":  "Army",
+        "weight":  275,
+        "height":  74,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Langhorne",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1745538,
+        "homeLongitude":  -74.9226665,
+        "homeCountyFIPS":  "42017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219444",
+        "firstName":  "Sam",
+        "lastName":  "Waters",
+        "team":  "Army",
+        "weight":  295,
+        "height":  75,
+        "jersey":  60,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Boerne",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7946641,
+        "homeLongitude":  -98.7319703,
+        "homeCountyFIPS":  "48259",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219446",
+        "firstName":  "Ben",
+        "lastName":  "Britton",
+        "team":  "Army",
+        "weight":  310,
+        "height":  75,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Mount Pleasant",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7940651,
+        "homeLongitude":  -79.8625851,
+        "homeCountyFIPS":  "45019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219447",
+        "firstName":  "Chuck",
+        "lastName":  "Johnson",
+        "team":  "Army",
+        "weight":  295,
+        "height":  75,
+        "jersey":  66,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219448",
+        "firstName":  "Wes",
+        "lastName":  "Shaw",
+        "team":  "Army",
+        "weight":  305,
+        "height":  75,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219449",
+        "firstName":  "Ryan",
+        "lastName":  "Snipes",
+        "team":  "Army",
+        "weight":  225,
+        "height":  76,
+        "jersey":  67,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219450",
+        "firstName":  "Josh",
+        "lastName":  "Manecke",
+        "team":  "Army",
+        "weight":  310,
+        "height":  79,
+        "jersey":  68,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Downers Grove",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7938195,
+        "homeLongitude":  -88.010376,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219452",
+        "firstName":  "Braeden",
+        "lastName":  "Helmkamp",
+        "team":  "Army",
+        "weight":  300,
+        "height":  77,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Washington",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.17396,
+        "homeLongitude":  -80.2461714,
+        "homeCountyFIPS":  "42125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219455",
+        "firstName":  "Xavier",
+        "lastName":  "Archawski",
+        "team":  "Army",
+        "weight":  310,
+        "height":  77,
+        "jersey":  78,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Ardmore",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0067786,
+        "homeLongitude":  -75.2854622,
+        "homeCountyFIPS":  "42091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219456",
+        "firstName":  "Sean",
+        "lastName":  "Donovan",
+        "team":  "Army",
+        "weight":  280,
+        "height":  73,
+        "jersey":  91,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Danbury",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.394817,
+        "homeLongitude":  -73.4540111,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219462",
+        "firstName":  "Mack",
+        "lastName":  "O\u0027Halloran",
+        "team":  "Army",
+        "weight":  285,
+        "height":  75,
+        "jersey":  52,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Downers Grove",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7938195,
+        "homeLongitude":  -88.010376,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219463",
+        "firstName":  "Bryson",
+        "lastName":  "Hosea",
+        "team":  "Army",
+        "weight":  185,
+        "height":  71,
+        "jersey":  90,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219464",
+        "firstName":  "James",
+        "lastName":  "Rothstein",
+        "team":  "Army",
+        "weight":  260,
+        "height":  77,
+        "jersey":  87,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Pleasanton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6624312,
+        "homeLongitude":  -121.8746789,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219465",
+        "firstName":  "Max",
+        "lastName":  "Stober",
+        "team":  "Army",
+        "weight":  280,
+        "height":  78,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Redondo Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8455911,
+        "homeLongitude":  -118.3886766,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219467",
+        "firstName":  "Grayson",
+        "lastName":  "Baker",
+        "team":  "Army",
+        "weight":  275,
+        "height":  79,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Worcester",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2625932,
+        "homeLongitude":  -71.8022934,
+        "homeCountyFIPS":  "25027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219468",
+        "firstName":  "Tex",
+        "lastName":  "Brannan",
+        "team":  "Army",
+        "weight":  245,
+        "height":  77,
+        "jersey":  86,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Whitesboro",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6564674,
+        "homeLongitude":  -96.9059847,
+        "homeCountyFIPS":  "48181",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219469",
+        "firstName":  "Javon",
+        "lastName":  "Smith",
+        "team":  "Army",
+        "weight":  265,
+        "height":  74,
+        "jersey":  94,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219470",
+        "firstName":  "Dawson",
+        "lastName":  "Jones",
+        "team":  "Army",
+        "weight":  190,
+        "height":  71,
+        "jersey":  95,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219471",
+        "firstName":  "Noah",
+        "lastName":  "Prior",
+        "team":  "Army",
+        "weight":  255,
+        "height":  76,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Bishop",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8192864,
+        "homeLongitude":  -83.4387722,
+        "homeCountyFIPS":  "13219",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219473",
+        "firstName":  "Jake",
+        "lastName":  "Hulstein",
+        "team":  "Army",
+        "weight":  240,
+        "height":  73,
+        "jersey":  97,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Cedar Falls",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5274123,
+        "homeLongitude":  -92.4453179,
+        "homeCountyFIPS":  "19013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219474",
+        "firstName":  "Matthew",
+        "lastName":  "Faulk",
+        "team":  "Army",
+        "weight":  190,
+        "height":  72,
+        "jersey":  98,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Mill Creek",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.8577455,
+        "homeLongitude":  -122.2210628,
+        "homeCountyFIPS":  "53061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219475",
+        "firstName":  "Chace",
+        "lastName":  "Knox",
+        "team":  "Army",
+        "weight":  170,
+        "height":  69,
+        "jersey":  14,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Wilmington",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7459468,
+        "homeLongitude":  -75.546589,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238236",
+        "firstName":  "JD",
+        "lastName":  "Sparks",
+        "team":  "Army",
+        "weight":  197,
+        "height":  70,
+        "jersey":  32,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Southlake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9412363,
+        "homeLongitude":  -97.1341783,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293681",
+        "firstName":  "Harrison",
+        "lastName":  "Mass",
+        "team":  "Army",
+        "weight":  182,
+        "height":  71,
+        "jersey":  1,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293682",
+        "firstName":  "Julian",
+        "lastName":  "Porter",
+        "team":  "Army",
+        "weight":  197,
+        "height":  72,
+        "jersey":  2,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Saint Johns",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293683",
+        "firstName":  "Nathan",
+        "lastName":  "Adejokun",
+        "team":  "Army",
+        "weight":  199,
+        "height":  71,
+        "jersey":  4,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Melissa",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2860549,
+        "homeLongitude":  -96.5725952,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293684",
+        "firstName":  "Bryson",
+        "lastName":  "Luter",
+        "team":  "Army",
+        "weight":  206,
+        "height":  71,
+        "jersey":  6,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293685",
+        "firstName":  "Godspower",
+        "lastName":  "Nwawuihe",
+        "team":  "Army",
+        "weight":  211,
+        "height":  70,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Garland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.912624,
+        "homeLongitude":  -96.6388833,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293686",
+        "firstName":  "Jaylen",
+        "lastName":  "Jones",
+        "team":  "Army",
+        "weight":  209,
+        "height":  71,
+        "jersey":  8,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "San Tan Valley",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1775233,
+        "homeLongitude":  -111.5478925,
+        "homeCountyFIPS":  "04021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293687",
+        "firstName":  "David",
+        "lastName":  "Thom-Rogers",
+        "team":  "Army",
+        "weight":  192,
+        "height":  74,
+        "jersey":  11,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Montclair",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8164458,
+        "homeLongitude":  -74.2210643,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293688",
+        "firstName":  "Blake",
+        "lastName":  "Owen",
+        "team":  "Army",
+        "weight":  231,
+        "height":  73,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Cookeville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1623886,
+        "homeLongitude":  -85.4997057,
+        "homeCountyFIPS":  "47141",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293689",
+        "firstName":  "Zane",
+        "lastName":  "Tallman",
+        "team":  "Army",
+        "weight":  214,
+        "height":  75,
+        "jersey":  15,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Peoria",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5806115,
+        "homeLongitude":  -112.2372942,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293690",
+        "firstName":  "Landin",
+        "lastName":  "Hoeppner",
+        "team":  "Army",
+        "weight":  195,
+        "height":  71,
+        "jersey":  16,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Leo",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8334972,
+        "homeLongitude":  -79.6150625,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293691",
+        "firstName":  "Jaquavious",
+        "lastName":  "Moss",
+        "team":  "Army",
+        "weight":  246,
+        "height":  72,
+        "jersey":  19,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Eufaula",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.905459999999998,
+        "homeLongitude":  -85.15893958513422,
+        "homeCountyFIPS":  "01005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293692",
+        "firstName":  "BJ",
+        "lastName":  "Alleyne",
+        "team":  "Army",
+        "weight":  190,
+        "height":  68,
+        "jersey":  22,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Wilmington",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7459468,
+        "homeLongitude":  -75.546589,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293693",
+        "firstName":  "Max",
+        "lastName":  "Phenicie",
+        "team":  "Army",
+        "weight":  213,
+        "height":  73,
+        "jersey":  23,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Zionsville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.950724,
+        "homeLongitude":  -86.2616968,
+        "homeCountyFIPS":  "18011",
+        "recruitIds":  [
+                           "108061"
+                       ]
+    },
+    {
+        "id":  "5293694",
+        "firstName":  "Elijah",
+        "lastName":  "Easley",
+        "team":  "Army",
+        "weight":  231,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Ypsilanti",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.24253,
+        "homeLongitude":  -83.6171426940706,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293695",
+        "firstName":  "JT",
+        "lastName":  "Poynton",
+        "team":  "Army",
+        "weight":  192,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Frankfort",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4958665,
+        "homeLongitude":  -87.8486613,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293696",
+        "firstName":  "Brian",
+        "lastName":  "Barton",
+        "team":  "Army",
+        "weight":  194,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293697",
+        "firstName":  "Kai",
+        "lastName":  "Woolfolk",
+        "team":  "Army",
+        "weight":  224,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Mason",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3600586,
+        "homeLongitude":  -84.309939,
+        "homeCountyFIPS":  "39165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293698",
+        "firstName":  "Stroman",
+        "lastName":  "Bridges",
+        "team":  "Army",
+        "weight":  216,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Midland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9973662,
+        "homeLongitude":  -102.0779482,
+        "homeCountyFIPS":  "48329",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293699",
+        "firstName":  "Kayvion",
+        "lastName":  "Freeman",
+        "team":  "Army",
+        "weight":  225,
+        "height":  75,
+        "jersey":  33,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Pearl",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2745912,
+        "homeLongitude":  -90.1320311,
+        "homeCountyFIPS":  "28121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293700",
+        "firstName":  "Victor",
+        "lastName":  "Afolabi",
+        "team":  "Army",
+        "weight":  229,
+        "height":  77,
+        "jersey":  34,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Chesterfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3770935,
+        "homeLongitude":  -77.5058196,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293701",
+        "firstName":  "Demani",
+        "lastName":  "Stewart",
+        "team":  "Army",
+        "weight":  238,
+        "height":  70,
+        "jersey":  36,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Leander",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5586046,
+        "homeLongitude":  -97.8444364,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293702",
+        "firstName":  "Ian",
+        "lastName":  "Cline",
+        "team":  "Army",
+        "weight":  214,
+        "height":  69,
+        "jersey":  37,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Lewisburg",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8017879,
+        "homeLongitude":  -80.4456303,
+        "homeCountyFIPS":  "54025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293703",
+        "firstName":  "Nolan",
+        "lastName":  "Johnson",
+        "team":  "Army",
+        "weight":  222,
+        "height":  73,
+        "jersey":  38,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Jackson",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0520169,
+        "homeLongitude":  -82.6365537,
+        "homeCountyFIPS":  "39079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293704",
+        "firstName":  "Harrison",
+        "lastName":  "Orr",
+        "team":  "Army",
+        "weight":  216,
+        "height":  73,
+        "jersey":  39,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Destin",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3935337,
+        "homeLongitude":  -86.4957834,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293705",
+        "firstName":  "Tucker",
+        "lastName":  "James",
+        "team":  "Army",
+        "weight":  190,
+        "height":  70,
+        "jersey":  40,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Roanoke",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0040126,
+        "homeLongitude":  -97.2258483,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293706",
+        "firstName":  "Jaden",
+        "lastName":  "Pydyn",
+        "team":  "Army",
+        "weight":  204,
+        "height":  73,
+        "jersey":  42,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Northville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4310806,
+        "homeLongitude":  -83.4832262,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293707",
+        "firstName":  "Adam",
+        "lastName":  "Buffington",
+        "team":  "Army",
+        "weight":  192,
+        "height":  72,
+        "jersey":  45,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Friendswood",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5293998,
+        "homeLongitude":  -95.2010447,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293708",
+        "firstName":  "Nick",
+        "lastName":  "McGlynn",
+        "team":  "Army",
+        "weight":  235,
+        "height":  73,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293709",
+        "firstName":  "Mason",
+        "lastName":  "Smith",
+        "team":  "Army",
+        "weight":  199,
+        "height":  76,
+        "jersey":  46,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Edmond",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6571367,
+        "homeLongitude":  -97.4649038,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293710",
+        "firstName":  "Bryson",
+        "lastName":  "Banks",
+        "team":  "Army",
+        "weight":  248,
+        "height":  68,
+        "jersey":  48,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293711",
+        "firstName":  "Jackson",
+        "lastName":  "Weingart",
+        "team":  "Army",
+        "weight":  234,
+        "height":  74,
+        "jersey":  50,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293712",
+        "firstName":  "James",
+        "lastName":  "Bland",
+        "team":  "Army",
+        "weight":  325,
+        "height":  74,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Midlothian",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5062673,
+        "homeLongitude":  -77.649268,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293713",
+        "firstName":  "JB",
+        "lastName":  "Cook",
+        "team":  "Army",
+        "weight":  216,
+        "height":  74,
+        "jersey":  53,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Mountain Brook",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.481719,
+        "homeLongitude":  -86.74500120798592,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293714",
+        "firstName":  "Carson",
+        "lastName":  "Daniell",
+        "team":  "Army",
+        "weight":  226,
+        "height":  72,
+        "jersey":  54,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.300987649999996,
+        "homeLongitude":  -74.73737283395636,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293715",
+        "firstName":  "Jacob",
+        "lastName":  "Mainord",
+        "team":  "Army",
+        "weight":  229,
+        "height":  73,
+        "jersey":  55,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293716",
+        "firstName":  "Dominic",
+        "lastName":  "Bruce",
+        "team":  "Army",
+        "weight":  261,
+        "height":  77,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Blue Springs",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.017316,
+        "homeLongitude":  -94.282265,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293717",
+        "firstName":  "Jacob",
+        "lastName":  "Hinton",
+        "team":  "Army",
+        "weight":  216,
+        "height":  76,
+        "jersey":  58,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Greenfield",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7855096,
+        "homeLongitude":  -85.7681979,
+        "homeCountyFIPS":  "18059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293718",
+        "firstName":  "Xavier",
+        "lastName":  "Ryan",
+        "team":  "Army",
+        "weight":  221,
+        "height":  72,
+        "jersey":  59,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293719",
+        "firstName":  "Will",
+        "lastName":  "Mack",
+        "team":  "Army",
+        "weight":  309,
+        "height":  77,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "New Braunfels",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7028266,
+        "homeLongitude":  -98.1257348,
+        "homeCountyFIPS":  "48091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293720",
+        "firstName":  "Christopher",
+        "lastName":  "Broberg",
+        "team":  "Army",
+        "weight":  318,
+        "height":  79,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Clifton Park",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8656325,
+        "homeLongitude":  -73.7709535,
+        "homeCountyFIPS":  "36091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293721",
+        "firstName":  "Zach",
+        "lastName":  "Tomosovich",
+        "team":  "Army",
+        "weight":  327,
+        "height":  77,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Trafford",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.835385,
+        "homeLongitude":  -86.76579058265801,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293722",
+        "firstName":  "Kieran",
+        "lastName":  "Garris",
+        "team":  "Army",
+        "weight":  325,
+        "height":  73,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Boerne",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7946641,
+        "homeLongitude":  -98.7319703,
+        "homeCountyFIPS":  "48259",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293723",
+        "firstName":  "Miles",
+        "lastName":  "Hagan",
+        "team":  "Army",
+        "weight":  270,
+        "height":  74,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293724",
+        "firstName":  "Gregory",
+        "lastName":  "Meidl",
+        "team":  "Army",
+        "weight":  280,
+        "height":  76,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mankato",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.1634663,
+        "homeLongitude":  -93.9993505,
+        "homeCountyFIPS":  "27013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293725",
+        "firstName":  "Ben",
+        "lastName":  "Konopka",
+        "team":  "Army",
+        "weight":  271,
+        "height":  74,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Huntley",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1722503,
+        "homeLongitude":  -88.42692,
+        "homeCountyFIPS":  "17111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293726",
+        "firstName":  "Tim",
+        "lastName":  "Savchuk",
+        "team":  "Army",
+        "weight":  315,
+        "height":  75,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Oswego",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6789932,
+        "homeLongitude":  -88.3550216,
+        "homeCountyFIPS":  "17093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293727",
+        "firstName":  "Kyle",
+        "lastName":  "Baltazar",
+        "team":  "Army",
+        "weight":  267,
+        "height":  74,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Park Ridge",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0112329,
+        "homeLongitude":  -87.8406031,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293728",
+        "firstName":  "Jack",
+        "lastName":  "Manning",
+        "team":  "Army",
+        "weight":  284,
+        "height":  74,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Parkville",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1896268,
+        "homeLongitude":  -94.6826891,
+        "homeCountyFIPS":  "29165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293729",
+        "firstName":  "Kofi",
+        "lastName":  "Eduful",
+        "team":  "Army",
+        "weight":  214,
+        "height":  72,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Forney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.747893,
+        "homeLongitude":  -96.4719289,
+        "homeCountyFIPS":  "48257",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293730",
+        "firstName":  "Brian",
+        "lastName":  "Ray III",
+        "team":  "Army",
+        "weight":  207,
+        "height":  72,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Folsom",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6779591,
+        "homeLongitude":  -121.1760583,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293731",
+        "firstName":  "William",
+        "lastName":  "Brockmeier",
+        "team":  "Army",
+        "weight":  258,
+        "height":  75,
+        "jersey":  83,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293732",
+        "firstName":  "Xander",
+        "lastName":  "Walker",
+        "team":  "Army",
+        "weight":  244,
+        "height":  76,
+        "jersey":  85,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293733",
+        "firstName":  "Jacob",
+        "lastName":  "Cotterill",
+        "team":  "Army",
+        "weight":  280,
+        "height":  76,
+        "jersey":  86,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Summerville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0206179,
+        "homeLongitude":  -80.1747537,
+        "homeCountyFIPS":  "45035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293734",
+        "firstName":  "Jadon",
+        "lastName":  "Bumbaugh",
+        "team":  "Army",
+        "weight":  275,
+        "height":  74,
+        "jersey":  87,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Rockville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0840054,
+        "homeLongitude":  -77.1527573,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293735",
+        "firstName":  "Jakiel",
+        "lastName":  "Kendricks",
+        "team":  "Army",
+        "weight":  190,
+        "height":  74,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293736",
+        "firstName":  "Dean",
+        "lastName":  "Gee Jr.",
+        "team":  "Army",
+        "weight":  225,
+        "height":  71,
+        "jersey":  89,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Ruskin",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7208575,
+        "homeLongitude":  -82.4331528,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293737",
+        "firstName":  "Josh",
+        "lastName":  "Greer",
+        "team":  "Army",
+        "weight":  240,
+        "height":  75,
+        "jersey":  90,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Uniontown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1306251,
+        "homeLongitude":  -80.9917631,
+        "homeCountyFIPS":  "39013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293738",
+        "firstName":  "Charles",
+        "lastName":  "Daly",
+        "team":  "Army",
+        "weight":  225,
+        "height":  73,
+        "jersey":  91,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293739",
+        "firstName":  "Joey",
+        "lastName":  "Scardina",
+        "team":  "Army",
+        "weight":  192,
+        "height":  71,
+        "jersey":  91,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Columbia",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.951883,
+        "homeLongitude":  -92.3337366,
+        "homeCountyFIPS":  "29019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293740",
+        "firstName":  "Abram",
+        "lastName":  "Edwards",
+        "team":  "Army",
+        "weight":  227,
+        "height":  77,
+        "jersey":  92,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Winfield",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293741",
+        "firstName":  "Andrew",
+        "lastName":  "Astone",
+        "team":  "Army",
+        "weight":  195,
+        "height":  73,
+        "jersey":  93,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Littleton",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.613321,
+        "homeLongitude":  -105.0166498,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293742",
+        "firstName":  "Luca",
+        "lastName":  "Guerra",
+        "team":  "Army",
+        "weight":  188,
+        "height":  71,
+        "jersey":  96,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Miami Springs",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.82184795,
+        "homeLongitude":  -80.2927081391561,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306147",
+        "firstName":  "Charlie",
+        "lastName":  "Barnett",
+        "team":  "Army",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306151",
+        "firstName":  "Cj",
+        "lastName":  "Bowens",
+        "team":  "Army",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306152",
+        "firstName":  "Dean",
+        "lastName":  "Gee. Jr",
+        "team":  "Army",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

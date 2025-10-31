@@ -1,0 +1,2262 @@
+﻿[
+    {
+        "id":  "4427977",
+        "firstName":  "Pat",
+        "lastName":  "McMurtrie",
+        "team":  "James Madison",
+        "weight":  305,
+        "height":  77,
+        "jersey":  76,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Verona",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.829822,
+        "homeLongitude":  -74.2401466,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430183",
+        "firstName":  "Logan",
+        "lastName":  "Kyle",
+        "team":  "James Madison",
+        "weight":  234,
+        "height":  75,
+        "jersey":  18,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "119349"
+                       ]
+    },
+    {
+        "id":  "4572261",
+        "firstName":  "Elijah",
+        "lastName":  "Culp",
+        "team":  "James Madison",
+        "weight":  187,
+        "height":  71,
+        "jersey":  2,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4576322",
+        "firstName":  "Immanuel",
+        "lastName":  "Bush",
+        "team":  "James Madison",
+        "weight":  348,
+        "height":  73,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Lancaster",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7204257,
+        "homeLongitude":  -80.7709015,
+        "homeCountyFIPS":  "45057",
+        "recruitIds":  [
+                           "120709"
+                       ]
+    },
+    {
+        "id":  "4577880",
+        "firstName":  "Jobi",
+        "lastName":  "Malary",
+        "team":  "James Madison",
+        "weight":  236,
+        "height":  71,
+        "jersey":  28,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Gresham",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.4997475,
+        "homeLongitude":  -122.4309766,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4605492",
+        "firstName":  "James",
+        "lastName":  "Pogorelc",
+        "team":  "James Madison",
+        "weight":  301,
+        "height":  80,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Centreville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8403909,
+        "homeLongitude":  -77.4288769,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4682676",
+        "firstName":  "Terry",
+        "lastName":  "Lockett Jr.",
+        "team":  "James Madison",
+        "weight":  281,
+        "height":  74,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Springfield",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1014831,
+        "homeLongitude":  -72.589811,
+        "homeCountyFIPS":  "25013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685494",
+        "firstName":  "George",
+        "lastName":  "Pettaway",
+        "team":  "James Madison",
+        "weight":  196,
+        "height":  70,
+        "jersey":  6,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Suffolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7282096,
+        "homeLongitude":  -76.5835703,
+        "homeCountyFIPS":  "51800",
+        "recruitIds":  [
+                           "113642"
+                       ]
+    },
+    {
+        "id":  "4689855",
+        "firstName":  "Isaiah",
+        "lastName":  "Alston",
+        "team":  "James Madison",
+        "weight":  199,
+        "height":  76,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Carteret",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5773266,
+        "homeLongitude":  -74.2282005,
+        "homeCountyFIPS":  "34023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4691984",
+        "firstName":  "Morgan",
+        "lastName":  "Suarez",
+        "team":  "James Madison",
+        "weight":  174,
+        "height":  69,
+        "jersey":  5,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Wellington",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.63799875,
+        "homeLongitude":  -80.25590780868578,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4692796",
+        "firstName":  "Nick",
+        "lastName":  "DeGennaro",
+        "team":  "James Madison",
+        "weight":  196,
+        "height":  73,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Old Bridge",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.414071,
+        "homeLongitude":  -74.3042101,
+        "homeCountyFIPS":  "34023",
+        "recruitIds":  [
+                           "119828"
+                       ]
+    },
+    {
+        "id":  "4695904",
+        "firstName":  "Matthew",
+        "lastName":  "Sluka",
+        "team":  "James Madison",
+        "weight":  211,
+        "height":  74,
+        "jersey":  9,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Locust Valley",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8791587,
+        "homeLongitude":  -73.59404852326708,
+        "homeCountyFIPS":  "36059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4703026",
+        "firstName":  "Aiden",
+        "lastName":  "Gobaira",
+        "team":  "James Madison",
+        "weight":  255,
+        "height":  77,
+        "jersey":  97,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Fairfax",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8462236,
+        "homeLongitude":  -77.3063733,
+        "homeCountyFIPS":  "51600",
+        "recruitIds":  [
+                           "113711"
+                       ]
+    },
+    {
+        "id":  "4837194",
+        "firstName":  "Jaylan",
+        "lastName":  "Sanchez",
+        "team":  "James Madison",
+        "weight":  195,
+        "height":  72,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "North Bergen",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8042674,
+        "homeLongitude":  -74.012084,
+        "homeCountyFIPS":  "34017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869310",
+        "firstName":  "Ken",
+        "lastName":  "Willis",
+        "team":  "James Madison",
+        "weight":  185,
+        "height":  71,
+        "jersey":  23,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "114802"
+                       ]
+    },
+    {
+        "id":  "4875861",
+        "firstName":  "Ayo",
+        "lastName":  "Adeyi",
+        "team":  "James Madison",
+        "weight":  200,
+        "height":  68,
+        "jersey":  5,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876677",
+        "firstName":  "Andrew",
+        "lastName":  "Taddeo",
+        "team":  "James Madison",
+        "weight":  291,
+        "height":  72,
+        "jersey":  33,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Basking Ridge",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7064088,
+        "homeLongitude":  -74.5492725,
+        "homeCountyFIPS":  "34035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877818",
+        "firstName":  "Kye",
+        "lastName":  "Holmes",
+        "team":  "James Madison",
+        "weight":  192,
+        "height":  71,
+        "jersey":  12,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Bowie",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9429659,
+        "homeLongitude":  -76.731234,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "118116"
+                       ]
+    },
+    {
+        "id":  "4877826",
+        "firstName":  "Brandon",
+        "lastName":  "Fique",
+        "team":  "James Madison",
+        "weight":  227,
+        "height":  72,
+        "jersey":  54,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Hampstead",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6046795,
+        "homeLongitude":  -76.8499869,
+        "homeCountyFIPS":  "24013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877829",
+        "firstName":  "Brett",
+        "lastName":  "Davis",
+        "team":  "James Madison",
+        "weight":  299,
+        "height":  76,
+        "jersey":  70,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877831",
+        "firstName":  "Josh",
+        "lastName":  "Toner",
+        "team":  "James Madison",
+        "weight":  323,
+        "height":  75,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Marlton",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8912248,
+        "homeLongitude":  -74.9218325,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+                           "117886"
+                       ]
+    },
+    {
+        "id":  "4877877",
+        "firstName":  "Xavier",
+        "lastName":  "Holmes",
+        "team":  "James Madison",
+        "weight":  238,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Clarksburg",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2387164,
+        "homeLongitude":  -77.2794288,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878786",
+        "firstName":  "Chantz",
+        "lastName":  "Harley",
+        "team":  "James Madison",
+        "weight":  194,
+        "height":  73,
+        "jersey":  6,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879060",
+        "firstName":  "Jordan",
+        "lastName":  "Fuller",
+        "team":  "James Madison",
+        "weight":  229,
+        "height":  71,
+        "jersey":  23,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "North Hampton",
+        "homeState":  "NH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879061",
+        "firstName":  "Curtis",
+        "lastName":  "Harris-Lopez",
+        "team":  "James Madison",
+        "weight":  208,
+        "height":  73,
+        "jersey":  21,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Nashua",
+        "homeState":  "NH",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7653662,
+        "homeLongitude":  -71.467566,
+        "homeCountyFIPS":  "33011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879072",
+        "firstName":  "Cam",
+        "lastName":  "McNair",
+        "team":  "James Madison",
+        "weight":  335,
+        "height":  77,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Toms River",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9537359,
+        "homeLongitude":  -74.1979576,
+        "homeCountyFIPS":  "34029",
+        "recruitIds":  [
+                           "118100"
+                       ]
+    },
+    {
+        "id":  "4891192",
+        "firstName":  "Kells",
+        "lastName":  "Bush",
+        "team":  "James Madison",
+        "weight":  311,
+        "height":  75,
+        "jersey":  88,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4910848",
+        "firstName":  "Carter",
+        "lastName":  "Sweazie",
+        "team":  "James Madison",
+        "weight":  328,
+        "height":  74,
+        "jersey":  52,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4911929",
+        "firstName":  "Alonza",
+        "lastName":  "Barnett III",
+        "team":  "James Madison",
+        "weight":  217,
+        "height":  72,
+        "jersey":  14,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Whitsett",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0712466,
+        "homeLongitude":  -79.5644686,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4911930",
+        "firstName":  "Trent",
+        "lastName":  "Hendrick",
+        "team":  "James Madison",
+        "weight":  234,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912337",
+        "firstName":  "Justin",
+        "lastName":  "Eaglin",
+        "team":  "James Madison",
+        "weight":  175,
+        "height":  73,
+        "jersey":  30,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Spring Lake",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1679396,
+        "homeLongitude":  -78.9728056,
+        "homeCountyFIPS":  "37051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912342",
+        "firstName":  "Wayne",
+        "lastName":  "Knight",
+        "team":  "James Madison",
+        "weight":  190,
+        "height":  67,
+        "jersey":  3,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Smyrna",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2998339,
+        "homeLongitude":  -75.6046494,
+        "homeCountyFIPS":  "10001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912346",
+        "firstName":  "Jayden",
+        "lastName":  "Mines",
+        "team":  "James Madison",
+        "weight":  181,
+        "height":  70,
+        "jersey":  2,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Ashland",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7594012,
+        "homeLongitude":  -77.4806603,
+        "homeCountyFIPS":  "51085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912354",
+        "firstName":  "Joseph",
+        "lastName":  "Simmons",
+        "team":  "James Madison",
+        "weight":  323,
+        "height":  78,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Dover",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.158168,
+        "homeLongitude":  -75.5243682,
+        "homeCountyFIPS":  "10001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912356",
+        "firstName":  "Amar",
+        "lastName":  "Thomas",
+        "team":  "James Madison",
+        "weight":  241,
+        "height":  73,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078227",
+        "firstName":  "Braeden",
+        "lastName":  "Wisloski",
+        "team":  "James Madison",
+        "weight":  186,
+        "height":  70,
+        "jersey":  10,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Elysburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8645306,
+        "homeLongitude":  -76.5524555,
+        "homeCountyFIPS":  "42097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079055",
+        "firstName":  "DJ",
+        "lastName":  "Barksdale",
+        "team":  "James Madison",
+        "weight":  181,
+        "height":  69,
+        "jersey":  32,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Rock Hill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9248667,
+        "homeLongitude":  -81.0250784,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082053",
+        "firstName":  "Patrick",
+        "lastName":  "Rea",
+        "team":  "James Madison",
+        "weight":  201,
+        "height":  75,
+        "jersey":  11,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082396",
+        "firstName":  "Blake",
+        "lastName":  "Kendall",
+        "team":  "James Madison",
+        "weight":  209,
+        "height":  73,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Wellington",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.63799875,
+        "homeLongitude":  -80.25590780868578,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082397",
+        "firstName":  "Jacob",
+        "lastName":  "Thomas",
+        "team":  "James Madison",
+        "weight":  212,
+        "height":  73,
+        "jersey":  7,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082402",
+        "firstName":  "Greyson",
+        "lastName":  "Cadd",
+        "team":  "James Madison",
+        "weight":  245,
+        "height":  74,
+        "jersey":  48,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084910",
+        "firstName":  "Josh",
+        "lastName":  "Phifer",
+        "team":  "James Madison",
+        "weight":  259,
+        "height":  78,
+        "jersey":  89,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Peachtree City",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3967829,
+        "homeLongitude":  -84.5957629,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+                           "113051"
+                       ]
+    },
+    {
+        "id":  "5084933",
+        "firstName":  "Chase",
+        "lastName":  "Miller",
+        "team":  "James Madison",
+        "weight":  192,
+        "height":  73,
+        "jersey":  83,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092420",
+        "firstName":  "Riley",
+        "lastName":  "Robell",
+        "team":  "James Madison",
+        "weight":  291,
+        "height":  75,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093968",
+        "firstName":  "Josiah",
+        "lastName":  "Kennard",
+        "team":  "James Madison",
+        "weight":  228,
+        "height":  74,
+        "jersey":  47,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Manvel",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4664706,
+        "homeLongitude":  -95.355714,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5094088",
+        "firstName":  "Cristiano",
+        "lastName":  "Rosa",
+        "team":  "James Madison",
+        "weight":  207,
+        "height":  72,
+        "jersey":  95,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Shelton",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3164856,
+        "homeLongitude":  -73.0931641,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5109287",
+        "firstName":  "Milt",
+        "lastName":  "Ferguson",
+        "team":  "James Madison",
+        "weight":  172,
+        "height":  70,
+        "jersey":  36,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "109982"
+                       ]
+    },
+    {
+        "id":  "5121754",
+        "firstName":  "Mychal",
+        "lastName":  "McMullin",
+        "team":  "James Madison",
+        "weight":  291,
+        "height":  73,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Newport News",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9786449,
+        "homeLongitude":  -76.4321089,
+        "homeCountyFIPS":  "51700",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121998",
+        "firstName":  "Lacota",
+        "lastName":  "Dippre",
+        "team":  "James Madison",
+        "weight":  253,
+        "height":  76,
+        "jersey":  15,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Scott Township",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5134270",
+        "firstName":  "Trashon",
+        "lastName":  "Dye",
+        "team":  "James Madison",
+        "weight":  227,
+        "height":  72,
+        "jersey":  11,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Passaic",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8567663,
+        "homeLongitude":  -74.1284764,
+        "homeCountyFIPS":  "34031",
+        "recruitIds":  [
+                           "110018"
+                       ]
+    },
+    {
+        "id":  "5147168",
+        "firstName":  "KJ",
+        "lastName":  "Flowe",
+        "team":  "James Madison",
+        "weight":  178,
+        "height":  70,
+        "jersey":  14,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "110141"
+                       ]
+    },
+    {
+        "id":  "5148317",
+        "firstName":  "Deacon",
+        "lastName":  "Rawls",
+        "team":  "James Madison",
+        "weight":  310,
+        "height":  77,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Elizabeth City",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.2956836,
+        "homeLongitude":  -76.2247697,
+        "homeCountyFIPS":  "37139",
+        "recruitIds":  [
+                           "110796"
+                       ]
+    },
+    {
+        "id":  "5148636",
+        "firstName":  "Chase",
+        "lastName":  "Regan",
+        "team":  "James Madison",
+        "weight":  195,
+        "height":  72,
+        "jersey":  22,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Dillsburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1111911,
+        "homeLongitude":  -77.036342,
+        "homeCountyFIPS":  "42133",
+        "recruitIds":  [
+                           "110914"
+                       ]
+    },
+    {
+        "id":  "5151423",
+        "firstName":  "Gannon",
+        "lastName":  "Weathersby",
+        "team":  "James Madison",
+        "weight":  222,
+        "height":  70,
+        "jersey":  3,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151424",
+        "firstName":  "Jamaree",
+        "lastName":  "Seldon",
+        "team":  "James Madison",
+        "weight":  182,
+        "height":  69,
+        "jersey":  20,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Williamsburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2708788,
+        "homeLongitude":  -76.7074042,
+        "homeCountyFIPS":  "51830",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151425",
+        "firstName":  "Stephen",
+        "lastName":  "Hollander",
+        "team":  "James Madison",
+        "weight":  193,
+        "height":  69,
+        "jersey":  38,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Phoenixville",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1303822,
+        "homeLongitude":  -75.5149128,
+        "homeCountyFIPS":  "42029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151428",
+        "firstName":  "Jackson",
+        "lastName":  "Snyder",
+        "team":  "James Madison",
+        "weight":  223,
+        "height":  75,
+        "jersey":  40,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Leesburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1154496,
+        "homeLongitude":  -77.5645446,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151431",
+        "firstName":  "Griffin",
+        "lastName":  "Hart",
+        "team":  "James Madison",
+        "weight":  317,
+        "height":  78,
+        "jersey":  58,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Leesburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1154496,
+        "homeLongitude":  -77.5645446,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153036",
+        "firstName":  "Dylan",
+        "lastName":  "Williams",
+        "team":  "James Madison",
+        "weight":  206,
+        "height":  73,
+        "jersey":  88,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153978",
+        "firstName":  "Camden",
+        "lastName":  "Coleman",
+        "team":  "James Madison",
+        "weight":  223,
+        "height":  75,
+        "jersey":  7,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Winston-Salem",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0998131,
+        "homeLongitude":  -80.2440518,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153994",
+        "firstName":  "Landon",
+        "lastName":  "Ellis",
+        "team":  "James Madison",
+        "weight":  213,
+        "height":  74,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Orange",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2454106,
+        "homeLongitude":  -78.1108342,
+        "homeCountyFIPS":  "51137",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154021",
+        "firstName":  "TJ",
+        "lastName":  "McGill",
+        "team":  "James Madison",
+        "weight":  198,
+        "height":  70,
+        "jersey":  16,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157400",
+        "firstName":  "Drew",
+        "lastName":  "Spinogatti",
+        "team":  "James Madison",
+        "weight":  229,
+        "height":  73,
+        "jersey":  56,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Winter Garden",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5656649,
+        "homeLongitude":  -81.5856742,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161773",
+        "firstName":  "DJ",
+        "lastName":  "Cotton Jr.",
+        "team":  "James Madison",
+        "weight":  284,
+        "height":  73,
+        "jersey":  44,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Reston",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9583737,
+        "homeLongitude":  -77.3579805,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164326",
+        "firstName":  "Tre",
+        "lastName":  "Leonard",
+        "team":  "James Madison",
+        "weight":  189,
+        "height":  70,
+        "jersey":  29,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Florence",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1984435,
+        "homeLongitude":  -79.7671658,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+                           "108077"
+                       ]
+    },
+    {
+        "id":  "5165174",
+        "firstName":  "Za\u0027Ron",
+        "lastName":  "Collins",
+        "team":  "James Madison",
+        "weight":  181,
+        "height":  74,
+        "jersey":  12,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5172036",
+        "firstName":  "JC",
+        "lastName":  "Evans",
+        "team":  "James Madison",
+        "weight":  223,
+        "height":  77,
+        "jersey":  1,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "110432"
+                       ]
+    },
+    {
+        "id":  "5193099",
+        "firstName":  "Tyler",
+        "lastName":  "Brown",
+        "team":  "James Madison",
+        "weight":  194,
+        "height":  71,
+        "jersey":  13,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Annapolis",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9786401,
+        "homeLongitude":  -76.492786,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+                           "111119"
+                       ]
+    },
+    {
+        "id":  "5193169",
+        "firstName":  "Evan",
+        "lastName":  "Bushong",
+        "team":  "James Madison",
+        "weight":  325,
+        "height":  76,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+                           "111015"
+                       ]
+    },
+    {
+        "id":  "5193212",
+        "firstName":  "JaKobe",
+        "lastName":  "Campbell",
+        "team":  "James Madison",
+        "weight":  282,
+        "height":  75,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193219",
+        "firstName":  "Immanuel",
+        "lastName":  "Ezeogu",
+        "team":  "James Madison",
+        "weight":  240,
+        "height":  74,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Suffolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7282096,
+        "homeLongitude":  -76.5835703,
+        "homeCountyFIPS":  "51800",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193221",
+        "firstName":  "Phillip",
+        "lastName":  "Harris",
+        "team":  "James Madison",
+        "weight":  206,
+        "height":  73,
+        "jersey":  24,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "110838"
+                       ]
+    },
+    {
+        "id":  "5193317",
+        "firstName":  "Jayden",
+        "lastName":  "Studio",
+        "team":  "James Madison",
+        "weight":  229,
+        "height":  72,
+        "jersey":  26,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Perry",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.760326,
+        "homeLongitude":  -81.140932,
+        "homeCountyFIPS":  "39085",
+        "recruitIds":  [
+                           "110679"
+                       ]
+    },
+    {
+        "id":  "5197010",
+        "firstName":  "Zach",
+        "lastName":  "Greenberg",
+        "team":  "James Madison",
+        "weight":  295,
+        "height":  76,
+        "jersey":  60,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Livingston",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7959335,
+        "homeLongitude":  -74.3148713,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5197086",
+        "firstName":  "Sahir",
+        "lastName":  "West",
+        "team":  "James Madison",
+        "weight":  270,
+        "height":  76,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5199851",
+        "firstName":  "Kai",
+        "lastName":  "Callen",
+        "team":  "James Madison",
+        "weight":  178,
+        "height":  70,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Pocatello",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8688613,
+        "homeLongitude":  -112.4401098,
+        "homeCountyFIPS":  "16005",
+        "recruitIds":  [
+                           "108175"
+                       ]
+    },
+    {
+        "id":  "5203721",
+        "firstName":  "Jerald",
+        "lastName":  "James",
+        "team":  "James Madison",
+        "weight":  223,
+        "height":  74,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "107840"
+                       ]
+    },
+    {
+        "id":  "5211917",
+        "firstName":  "JD",
+        "lastName":  "Rayner",
+        "team":  "James Madison",
+        "weight":  278,
+        "height":  77,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Canton",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1584324,
+        "homeLongitude":  -71.1447732,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+                           "107495"
+                       ]
+    },
+    {
+        "id":  "5214955",
+        "firstName":  "Michael",
+        "lastName":  "Scott",
+        "team":  "James Madison",
+        "weight":  159,
+        "height":  69,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "York",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.962398,
+        "homeLongitude":  -76.727392,
+        "homeCountyFIPS":  "42133",
+        "recruitIds":  [
+                           "107777"
+                       ]
+    },
+    {
+        "id":  "5216571",
+        "firstName":  "Trent",
+        "lastName":  "Wilson",
+        "team":  "James Madison",
+        "weight":  299,
+        "height":  76,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Southlake",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9412363,
+        "homeLongitude":  -97.1341783,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "108186"
+                       ]
+    },
+    {
+        "id":  "5220356",
+        "firstName":  "Joshua",
+        "lastName":  "Prince",
+        "team":  "James Madison",
+        "weight":  190,
+        "height":  71,
+        "jersey":  35,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Sterling",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0016194,
+        "homeLongitude":  -77.4032011,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220357",
+        "firstName":  "Logan",
+        "lastName":  "Ketcham",
+        "team":  "James Madison",
+        "weight":  224,
+        "height":  72,
+        "jersey":  33,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Lafayette",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8857582,
+        "homeLongitude":  -122.1180201,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220358",
+        "firstName":  "George",
+        "lastName":  "Lovelace",
+        "team":  "James Madison",
+        "weight":  205,
+        "height":  75,
+        "jersey":  41,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220359",
+        "firstName":  "Kevin",
+        "lastName":  "Kabasele",
+        "team":  "James Madison",
+        "weight":  194,
+        "height":  72,
+        "jersey":  47,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Mclean",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9342888,
+        "homeLongitude":  -77.1776327,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220360",
+        "firstName":  "Ryder",
+        "lastName":  "Post",
+        "team":  "James Madison",
+        "weight":  249,
+        "height":  76,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Broadway",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6133035,
+        "homeLongitude":  -78.7993257,
+        "homeCountyFIPS":  "51165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220361",
+        "firstName":  "Danny",
+        "lastName":  "Reagan",
+        "team":  "James Madison",
+        "weight":  208,
+        "height":  72,
+        "jersey":  51,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220362",
+        "firstName":  "Jackson",
+        "lastName":  "Hamill",
+        "team":  "James Madison",
+        "weight":  209,
+        "height":  73,
+        "jersey":  25,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Stafford",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4222681,
+        "homeLongitude":  -77.4084067,
+        "homeCountyFIPS":  "51179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220363",
+        "firstName":  "Cole",
+        "lastName":  "Purdy",
+        "team":  "James Madison",
+        "weight":  270,
+        "height":  76,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Winchester",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1852184,
+        "homeLongitude":  -78.1652404,
+        "homeCountyFIPS":  "51840",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220365",
+        "firstName":  "Ibraheem",
+        "lastName":  "Ramadan",
+        "team":  "James Madison",
+        "weight":  237,
+        "height":  75,
+        "jersey":  62,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Chesterfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3770935,
+        "homeLongitude":  -77.5058196,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220366",
+        "firstName":  "Jacob",
+        "lastName":  "Hohenshelt",
+        "team":  "James Madison",
+        "weight":  294,
+        "height":  76,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "State College",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7944504,
+        "homeLongitude":  -77.8616386,
+        "homeCountyFIPS":  "42027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220367",
+        "firstName":  "Max",
+        "lastName":  "Lipinski",
+        "team":  "James Madison",
+        "weight":  206,
+        "height":  74,
+        "jersey":  19,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "King George",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2681837,
+        "homeLongitude":  -77.1844222,
+        "homeCountyFIPS":  "51099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220368",
+        "firstName":  "Andrew",
+        "lastName":  "VanSlyke",
+        "team":  "James Madison",
+        "weight":  210,
+        "height":  76,
+        "jersey":  96,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Powhatan",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5420237,
+        "homeLongitude":  -77.9190619,
+        "homeCountyFIPS":  "51145",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222247",
+        "firstName":  "Arrion",
+        "lastName":  "Concepcion",
+        "team":  "James Madison",
+        "weight":  171,
+        "height":  69,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222606",
+        "firstName":  "Parker",
+        "lastName":  "Cunningham",
+        "team":  "James Madison",
+        "weight":  320,
+        "height":  76,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "South Park",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.312149399999996,
+        "homeLongitude":  -80.00343121383315,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "108284"
+                       ]
+    },
+    {
+        "id":  "5222650",
+        "firstName":  "Cole",
+        "lastName":  "Webster",
+        "team":  "James Madison",
+        "weight":  290,
+        "height":  75,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+                           "108154"
+                       ]
+    },
+    {
+        "id":  "5227191",
+        "firstName":  "Turner",
+        "lastName":  "Schmidt",
+        "team":  "James Madison",
+        "weight":  244,
+        "height":  76,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Hilliard",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.033814,
+        "homeLongitude":  -83.1596108,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227277",
+        "firstName":  "Mekhi",
+        "lastName":  "Rodgers",
+        "team":  "James Madison",
+        "weight":  204,
+        "height":  74,
+        "jersey":  1,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5257958",
+        "firstName":  "Jackson",
+        "lastName":  "McCarter",
+        "team":  "James Madison",
+        "weight":  200,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Bristow",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7233263,
+        "homeLongitude":  -77.5365669,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258034",
+        "firstName":  "Grayson",
+        "lastName":  "Gilmore",
+        "team":  "James Madison",
+        "weight":  242,
+        "height":  75,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "108265"
+                       ]
+    },
+    {
+        "id":  "5258035",
+        "firstName":  "Ethan",
+        "lastName":  "Gurela",
+        "team":  "James Madison",
+        "weight":  233,
+        "height":  75,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "108260"
+                       ]
+    },
+    {
+        "id":  "5258036",
+        "firstName":  "Brian",
+        "lastName":  "Hnat",
+        "team":  "James Madison",
+        "weight":  233,
+        "height":  77,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Andover",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.65717,
+        "homeLongitude":  -71.1408776,
+        "homeCountyFIPS":  "25009",
+        "recruitIds":  [
+                           "107869"
+                       ]
+    },
+    {
+        "id":  "5258038",
+        "firstName":  "Roddrey",
+        "lastName":  "McWilliams",
+        "team":  "James Madison",
+        "weight":  186,
+        "height":  73,
+        "jersey":  31,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258040",
+        "firstName":  "Jamarcus",
+        "lastName":  "Smith Jr.",
+        "team":  "James Madison",
+        "weight":  194,
+        "height":  72,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Gaffney",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0717945,
+        "homeLongitude":  -81.6498195,
+        "homeCountyFIPS":  "45021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258337",
+        "firstName":  "Seth",
+        "lastName":  "Gathers",
+        "team":  "James Madison",
+        "weight":  196,
+        "height":  72,
+        "jersey":  37,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Waldorf",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6263882,
+        "homeLongitude":  -76.9106581,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5264761",
+        "firstName":  "Jacob",
+        "lastName":  "Bailey",
+        "team":  "James Madison",
+        "weight":  285,
+        "height":  76,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Schoolcraft",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265451",
+        "firstName":  "Lee",
+        "lastName":  "Johnson",
+        "team":  "James Madison",
+        "weight":  216,
+        "height":  74,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Richmond Hill",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9382652,
+        "homeLongitude":  -81.3034433,
+        "homeCountyFIPS":  "13029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265457",
+        "firstName":  "Jamal",
+        "lastName":  "Olford",
+        "team":  "James Madison",
+        "weight":  164,
+        "height":  70,
+        "jersey":  34,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Wylie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0151201,
+        "homeLongitude":  -96.5388789,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295794",
+        "firstName":  "JT",
+        "lastName":  "Kouame-Yao",
+        "team":  "James Madison",
+        "weight":  217,
+        "height":  72,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Centreville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8403909,
+        "homeLongitude":  -77.4288769,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295795",
+        "firstName":  "Zicri",
+        "lastName":  "Forest",
+        "team":  "James Madison",
+        "weight":  166,
+        "height":  72,
+        "jersey":  39,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Mays Landing",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4523326,
+        "homeLongitude":  -74.727661,
+        "homeCountyFIPS":  "34001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295796",
+        "firstName":  "Miles",
+        "lastName":  "Halbert",
+        "team":  "James Madison",
+        "weight":  191,
+        "height":  72,
+        "jersey":  43,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Owings",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7124923,
+        "homeLongitude":  -76.60497036490531,
+        "homeCountyFIPS":  "24009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295797",
+        "firstName":  "Sani",
+        "lastName":  "Reed",
+        "team":  "James Madison",
+        "weight":  286,
+        "height":  77,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Crozet",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0695816,
+        "homeLongitude":  -78.7005751,
+        "homeCountyFIPS":  "51003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295798",
+        "firstName":  "Wyatt",
+        "lastName":  "Maines",
+        "team":  "James Madison",
+        "weight":  285,
+        "height":  77,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hollidaysburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.430774,
+        "homeLongitude":  -78.3900826,
+        "homeCountyFIPS":  "42013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295799",
+        "firstName":  "Chase",
+        "lastName":  "Pensyl",
+        "team":  "James Madison",
+        "weight":  166,
+        "height":  68,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Shamokin",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,2282 @@
+﻿[
+    {
+        "id":  "4429101",
+        "firstName":  "Jordan",
+        "lastName":  "Botelho",
+        "team":  "Notre Dame",
+        "weight":  260,
+        "height":  75,
+        "jersey":  12,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "118527"
+                       ]
+    },
+    {
+        "id":  "4429174",
+        "firstName":  "Kevin",
+        "lastName":  "Bauman",
+        "team":  "Notre Dame",
+        "weight":  253,
+        "height":  77,
+        "jersey":  84,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Red Bank",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3470543,
+        "homeLongitude":  -74.0643065,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+                           "118647"
+                       ]
+    },
+    {
+        "id":  "4429531",
+        "firstName":  "Jared",
+        "lastName":  "Dawson",
+        "team":  "Notre Dame",
+        "weight":  288,
+        "height":  73,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Collierville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.042036,
+        "homeLongitude":  -89.6645266,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431513",
+        "firstName":  "Tyler",
+        "lastName":  "Buchner",
+        "team":  "Notre Dame",
+        "weight":  215,
+        "height":  73,
+        "jersey":  10,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "115812"
+                       ]
+    },
+    {
+        "id":  "4431533",
+        "firstName":  "Gabriel",
+        "lastName":  "Rubio",
+        "team":  "Notre Dame",
+        "weight":  322,
+        "height":  77,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "115858"
+                       ]
+    },
+    {
+        "id":  "4594449",
+        "firstName":  "DeVonta",
+        "lastName":  "Smith",
+        "team":  "Notre Dame",
+        "weight":  196,
+        "height":  71,
+        "jersey":  0,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "118463"
+                       ]
+    },
+    {
+        "id":  "4594985",
+        "firstName":  "Jason",
+        "lastName":  "Onye",
+        "team":  "Notre Dame",
+        "weight":  302,
+        "height":  77,
+        "jersey":  47,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "North Providence",
+        "homeState":  "RI",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8500997,
+        "homeLongitude":  -71.4661703,
+        "homeCountyFIPS":  "44007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4682648",
+        "firstName":  "Malachi",
+        "lastName":  "Fields",
+        "team":  "Notre Dame",
+        "weight":  223,
+        "height":  76,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Charlottesville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.029306,
+        "homeLongitude":  -78.4766781,
+        "homeCountyFIPS":  "51540",
+        "recruitIds":  [
+                           "117451"
+                       ]
+    },
+    {
+        "id":  "4683114",
+        "firstName":  "Will",
+        "lastName":  "Pauling",
+        "team":  "Notre Dame",
+        "weight":  190,
+        "height":  70,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683155",
+        "firstName":  "Jalen",
+        "lastName":  "Stroman",
+        "team":  "Notre Dame",
+        "weight":  199,
+        "height":  73,
+        "jersey":  7,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Bristow",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7233263,
+        "homeLongitude":  -77.5365669,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685299",
+        "firstName":  "Joshua",
+        "lastName":  "Burnham",
+        "team":  "Notre Dame",
+        "weight":  253,
+        "height":  76,
+        "jersey":  40,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Traverse City",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.7606441,
+        "homeLongitude":  -85.6165301,
+        "homeCountyFIPS":  "26055",
+        "recruitIds":  [
+                           "113652"
+                       ]
+    },
+    {
+        "id":  "4685509",
+        "firstName":  "Gi\u0027Bran",
+        "lastName":  "Payne",
+        "team":  "Notre Dame",
+        "weight":  205,
+        "height":  70,
+        "jersey":  3,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "113828"
+                       ]
+    },
+    {
+        "id":  "4685512",
+        "firstName":  "Jadarian",
+        "lastName":  "Price",
+        "team":  "Notre Dame",
+        "weight":  209,
+        "height":  71,
+        "jersey":  24,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Denison",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7556593,
+        "homeLongitude":  -96.536658,
+        "homeCountyFIPS":  "48181",
+        "recruitIds":  [
+                           "113744"
+                       ]
+    },
+    {
+        "id":  "4685527",
+        "firstName":  "Jaylen",
+        "lastName":  "Sneed",
+        "team":  "Notre Dame",
+        "weight":  228,
+        "height":  74,
+        "jersey":  3,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Hilton Head Island",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1618488,
+        "homeLongitude":  -80.7512616,
+        "homeCountyFIPS":  "45013",
+        "recruitIds":  [
+                           "113577"
+                       ]
+    },
+    {
+        "id":  "4685549",
+        "firstName":  "Billy",
+        "lastName":  "Schrauth",
+        "team":  "Notre Dame",
+        "weight":  305,
+        "height":  76,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Campbellsport",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113692"
+                       ]
+    },
+    {
+        "id":  "4685564",
+        "firstName":  "Aamil",
+        "lastName":  "Wagner",
+        "team":  "Notre Dame",
+        "weight":  296,
+        "height":  78,
+        "jersey":  59,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Yellow Springs",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113655"
+                       ]
+    },
+    {
+        "id":  "4686218",
+        "firstName":  "Chance",
+        "lastName":  "Tucker",
+        "team":  "Notre Dame",
+        "weight":  181,
+        "height":  72,
+        "jersey":  18,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Encino",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1591324,
+        "homeLongitude":  -118.5016166,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "116316"
+                       ]
+    },
+    {
+        "id":  "4688828",
+        "firstName":  "Noah",
+        "lastName":  "Burnette",
+        "team":  "Notre Dame",
+        "weight":  179,
+        "height":  70,
+        "jersey":  98,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4705623",
+        "firstName":  "Kahanu",
+        "lastName":  "Kia",
+        "team":  "Notre Dame",
+        "weight":  229,
+        "height":  74,
+        "jersey":  43,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Kaneohe",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.4055,
+        "homeLongitude":  -157.7960716072044,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "116337"
+                       ]
+    },
+    {
+        "id":  "4705639",
+        "firstName":  "Donovan",
+        "lastName":  "Hinish",
+        "team":  "Notre Dame",
+        "weight":  277,
+        "height":  74,
+        "jersey":  41,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "114044"
+                       ]
+    },
+    {
+        "id":  "4831959",
+        "firstName":  "Eli",
+        "lastName":  "Raridon",
+        "team":  "Notre Dame",
+        "weight":  251,
+        "height":  79,
+        "jersey":  9,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5910641,
+        "homeLongitude":  -93.6037149,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "113716"
+                       ]
+    },
+    {
+        "id":  "4831972",
+        "firstName":  "Ashton",
+        "lastName":  "Craig",
+        "team":  "Notre Dame",
+        "weight":  311,
+        "height":  77,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lawrenceburg",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.090891,
+        "homeLongitude":  -84.8499504,
+        "homeCountyFIPS":  "18029",
+        "recruitIds":  [
+                           "114063"
+                       ]
+    },
+    {
+        "id":  "4837392",
+        "firstName":  "Ty",
+        "lastName":  "Washington",
+        "team":  "Notre Dame",
+        "weight":  247,
+        "height":  76,
+        "jersey":  7,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Leesburg",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7324556,
+        "homeLongitude":  -84.1711966,
+        "homeCountyFIPS":  "13177",
+        "recruitIds":  [
+                           "114183"
+                       ]
+    },
+    {
+        "id":  "4870589",
+        "firstName":  "Jaiden",
+        "lastName":  "Ausberry",
+        "team":  "Notre Dame",
+        "weight":  228,
+        "height":  74,
+        "jersey":  4,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "111408"
+                       ]
+    },
+    {
+        "id":  "4870622",
+        "firstName":  "Drayk",
+        "lastName":  "Bowen",
+        "team":  "Notre Dame",
+        "weight":  235,
+        "height":  74,
+        "jersey":  34,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Saint John",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0792104,
+        "homeLongitude":  -87.4500133,
+        "homeCountyFIPS":  "18173",
+        "recruitIds":  [
+                           "111348"
+                       ]
+    },
+    {
+        "id":  "4870708",
+        "firstName":  "Christian",
+        "lastName":  "Gray",
+        "team":  "Notre Dame",
+        "weight":  188,
+        "height":  72,
+        "jersey":  6,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "111347"
+                       ]
+    },
+    {
+        "id":  "4870733",
+        "firstName":  "Cooper",
+        "lastName":  "Flanagan",
+        "team":  "Notre Dame",
+        "weight":  258,
+        "height":  78,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Pleasant Hill",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9479786,
+        "homeLongitude":  -122.0607963,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "111529"
+                       ]
+    },
+    {
+        "id":  "4870768",
+        "firstName":  "Jaden",
+        "lastName":  "Greathouse",
+        "team":  "Notre Dame",
+        "weight":  212,
+        "height":  73,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "111380"
+                       ]
+    },
+    {
+        "id":  "4870808",
+        "firstName":  "Jeremiyah",
+        "lastName":  "Love",
+        "team":  "Notre Dame",
+        "weight":  214,
+        "height":  72,
+        "jersey":  4,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "111325"
+                       ]
+    },
+    {
+        "id":  "4871079",
+        "firstName":  "Boubacar",
+        "lastName":  "Traore",
+        "team":  "Notre Dame",
+        "weight":  247,
+        "height":  76,
+        "jersey":  5,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Boston",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3602534,
+        "homeLongitude":  -71.0582912,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+                           "111473"
+                       ]
+    },
+    {
+        "id":  "4871082",
+        "firstName":  "Brenan",
+        "lastName":  "Vernon",
+        "team":  "Notre Dame",
+        "weight":  293,
+        "height":  78,
+        "jersey":  17,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Mentor",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6661573,
+        "homeLongitude":  -81.339552,
+        "homeCountyFIPS":  "39085",
+        "recruitIds":  [
+                           "111449"
+                       ]
+    },
+    {
+        "id":  "4871093",
+        "firstName":  "Preston",
+        "lastName":  "Zinter",
+        "team":  "Notre Dame",
+        "weight":  236,
+        "height":  74,
+        "jersey":  25,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "North Andover",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6839894,
+        "homeLongitude":  -71.1127065,
+        "homeCountyFIPS":  "25009",
+        "recruitIds":  [
+                           "111782"
+                       ]
+    },
+    {
+        "id":  "4875674",
+        "firstName":  "Jake",
+        "lastName":  "Tafelski",
+        "team":  "Notre Dame",
+        "weight":  203,
+        "height":  72,
+        "jersey":  26,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Dearborn",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3222599,
+        "homeLongitude":  -83.1763145,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880937",
+        "firstName":  "Adon",
+        "lastName":  "Shuler",
+        "team":  "Notre Dame",
+        "weight":  207,
+        "height":  72,
+        "jersey":  8,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Irvington",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7323235,
+        "homeLongitude":  -74.2348684,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "111564"
+                       ]
+    },
+    {
+        "id":  "4899359",
+        "firstName":  "Charles",
+        "lastName":  "Jagusah",
+        "team":  "Notre Dame",
+        "weight":  333,
+        "height":  79,
+        "jersey":  56,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Rock Island",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5094771,
+        "homeLongitude":  -90.5787477,
+        "homeCountyFIPS":  "17161",
+        "recruitIds":  [
+                           "111307"
+                       ]
+    },
+    {
+        "id":  "4917976",
+        "firstName":  "Sullivan",
+        "lastName":  "Absher",
+        "team":  "Notre Dame",
+        "weight":  328,
+        "height":  80,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Belmont",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2438272,
+        "homeLongitude":  -81.0377322,
+        "homeCountyFIPS":  "37071",
+        "recruitIds":  [
+                           "111531"
+                       ]
+    },
+    {
+        "id":  "4918099",
+        "firstName":  "Kenny",
+        "lastName":  "Minchey",
+        "team":  "Notre Dame",
+        "weight":  204,
+        "height":  74,
+        "jersey":  8,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Hendersonville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3049177,
+        "homeLongitude":  -86.621443,
+        "homeCountyFIPS":  "47165",
+        "recruitIds":  [
+                           "111416"
+                       ]
+    },
+    {
+        "id":  "4918125",
+        "firstName":  "Devan",
+        "lastName":  "Houstan",
+        "team":  "Notre Dame",
+        "weight":  304,
+        "height":  76,
+        "jersey":  52,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Mississauga",
+        "homeState":  "AB",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111480"
+                       ]
+    },
+    {
+        "id":  "4921264",
+        "firstName":  "Joe",
+        "lastName":  "Otting",
+        "team":  "Notre Dame",
+        "weight":  312,
+        "height":  76,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Topeka",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.049011,
+        "homeLongitude":  -95.677556,
+        "homeCountyFIPS":  "20177",
+        "recruitIds":  [
+                           "111618"
+                       ]
+    },
+    {
+        "id":  "4921455",
+        "firstName":  "Chris",
+        "lastName":  "Terek",
+        "team":  "Notre Dame",
+        "weight":  320,
+        "height":  78,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Glen Ellyn",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8775293,
+        "homeLongitude":  -88.0670118,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "111739"
+                       ]
+    },
+    {
+        "id":  "5078062",
+        "firstName":  "Armel",
+        "lastName":  "Mukam",
+        "team":  "Notre Dame",
+        "weight":  304,
+        "height":  75,
+        "jersey":  88,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Laprairie",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111759"
+                       ]
+    },
+    {
+        "id":  "5079369",
+        "firstName":  "CJ",
+        "lastName":  "Carr",
+        "team":  "Notre Dame",
+        "weight":  210,
+        "height":  75,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Saline",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1667072,
+        "homeLongitude":  -83.7816075,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+                           "108766"
+                       ]
+    },
+    {
+        "id":  "5079475",
+        "firstName":  "Micah",
+        "lastName":  "Gilbert",
+        "team":  "Notre Dame",
+        "weight":  201,
+        "height":  74,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "108943"
+                       ]
+    },
+    {
+        "id":  "5079526",
+        "firstName":  "Peter",
+        "lastName":  "Jones",
+        "team":  "Notre Dame",
+        "weight":  312,
+        "height":  77,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Coatesville",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9831616,
+        "homeLongitude":  -75.8238355,
+        "homeCountyFIPS":  "42029",
+        "recruitIds":  [
+                           "109149"
+                       ]
+    },
+    {
+        "id":  "5079559",
+        "firstName":  "Guerby",
+        "lastName":  "Lambert",
+        "team":  "Notre Dame",
+        "weight":  341,
+        "height":  79,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Boston",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3602534,
+        "homeLongitude":  -71.0582912,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+                           "108744"
+                       ]
+    },
+    {
+        "id":  "5079629",
+        "firstName":  "Leonard",
+        "lastName":  "Moore",
+        "team":  "Notre Dame",
+        "weight":  195,
+        "height":  74,
+        "jersey":  15,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Round Rock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.508235,
+        "homeLongitude":  -97.6788934,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+                           "109128"
+                       ]
+    },
+    {
+        "id":  "5079645",
+        "firstName":  "Cam",
+        "lastName":  "Williams",
+        "team":  "Notre Dame",
+        "weight":  198,
+        "height":  74,
+        "jersey":  5,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Glen Ellyn",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8775293,
+        "homeLongitude":  -88.0670118,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "108745"
+                       ]
+    },
+    {
+        "id":  "5079723",
+        "firstName":  "Loghan",
+        "lastName":  "Thomas",
+        "team":  "Notre Dame",
+        "weight":  218,
+        "height":  76,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "108914"
+                       ]
+    },
+    {
+        "id":  "5079742",
+        "firstName":  "Aneyas",
+        "lastName":  "Williams",
+        "team":  "Notre Dame",
+        "weight":  200,
+        "height":  70,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Hannibal",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7082498,
+        "homeLongitude":  -91.3587413,
+        "homeCountyFIPS":  "29127",
+        "recruitIds":  [
+                           "108949"
+                       ]
+    },
+    {
+        "id":  "5079748",
+        "firstName":  "Kyngstonn",
+        "lastName":  "Viliamu-Asa",
+        "team":  "Notre Dame",
+        "weight":  230,
+        "height":  75,
+        "jersey":  27,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Inland Empire",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108739"
+                       ]
+    },
+    {
+        "id":  "5081698",
+        "firstName":  "Justin",
+        "lastName":  "Fisher",
+        "team":  "Notre Dame",
+        "weight":  233,
+        "height":  75,
+        "jersey":  32,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Mishawaka",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6619927,
+        "homeLongitude":  -86.1586156,
+        "homeCountyFIPS":  "18141",
+        "recruitIds":  [
+                           "115796"
+                       ]
+    },
+    {
+        "id":  "5081702",
+        "firstName":  "Junior",
+        "lastName":  "Tuihalamaka",
+        "team":  "Notre Dame",
+        "weight":  260,
+        "height":  74,
+        "jersey":  44,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Granada Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2661558,
+        "homeLongitude":  -118.5174342,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "113702"
+                       ]
+    },
+    {
+        "id":  "5081704",
+        "firstName":  "Leo",
+        "lastName":  "Scheidler",
+        "team":  "Notre Dame",
+        "weight":  194,
+        "height":  73,
+        "jersey":  82,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lake Forest",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2586342,
+        "homeLongitude":  -87.840625,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083369",
+        "firstName":  "Taebron",
+        "lastName":  "Bennie-Powell",
+        "team":  "Notre Dame",
+        "weight":  178,
+        "height":  73,
+        "jersey":  31,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "109314"
+                       ]
+    },
+    {
+        "id":  "5085107",
+        "firstName":  "Karson",
+        "lastName":  "Hobbs",
+        "team":  "Notre Dame",
+        "weight":  188,
+        "height":  73,
+        "jersey":  21,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "109328"
+                       ]
+    },
+    {
+        "id":  "5086467",
+        "firstName":  "Ben",
+        "lastName":  "Minich",
+        "team":  "Notre Dame",
+        "weight":  191,
+        "height":  72,
+        "jersey":  13,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "West Chester",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3303357,
+        "homeLongitude":  -84.408275,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+                           "111561"
+                       ]
+    },
+    {
+        "id":  "5106301",
+        "firstName":  "Kedren",
+        "lastName":  "Young",
+        "team":  "Notre Dame",
+        "weight":  242,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Lufkin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3386242,
+        "homeLongitude":  -94.7288558,
+        "homeCountyFIPS":  "48005",
+        "recruitIds":  [
+                           "108817"
+                       ]
+    },
+    {
+        "id":  "5110497",
+        "firstName":  "Styles",
+        "lastName":  "Prescod",
+        "team":  "Notre Dame",
+        "weight":  292,
+        "height":  78,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+                           "109039"
+                       ]
+    },
+    {
+        "id":  "5112630",
+        "firstName":  "Bryce",
+        "lastName":  "Young",
+        "team":  "Notre Dame",
+        "weight":  273,
+        "height":  79,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "108771"
+                       ]
+    },
+    {
+        "id":  "5121775",
+        "firstName":  "Elijah",
+        "lastName":  "Hughes",
+        "team":  "Notre Dame",
+        "weight":  297,
+        "height":  75,
+        "jersey":  56,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Arlington",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8903961,
+        "homeLongitude":  -77.0841585,
+        "homeCountyFIPS":  "51013",
+        "recruitIds":  [
+                           "112164"
+                       ]
+    },
+    {
+        "id":  "5121819",
+        "firstName":  "Luke",
+        "lastName":  "Talich",
+        "team":  "Notre Dame",
+        "weight":  209,
+        "height":  76,
+        "jersey":  28,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Cody",
+        "homeState":  "WY",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.5263107,
+        "homeLongitude":  -109.0563923,
+        "homeCountyFIPS":  "56029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122405",
+        "firstName":  "Isaiah",
+        "lastName":  "Dunn",
+        "team":  "Notre Dame",
+        "weight":  176,
+        "height":  71,
+        "jersey":  32,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Santa Fe Springs",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9480787,
+        "homeLongitude":  -118.0691499,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122406",
+        "firstName":  "Kobi",
+        "lastName":  "Onyiuke",
+        "team":  "Notre Dame",
+        "weight":  261,
+        "height":  76,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5139001",
+        "firstName":  "Anthonie",
+        "lastName":  "Knapp",
+        "team":  "Notre Dame",
+        "weight":  296,
+        "height":  76,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "109030"
+                       ]
+    },
+    {
+        "id":  "5141398",
+        "firstName":  "Christopher",
+        "lastName":  "Burgess Jr.",
+        "team":  "Notre Dame",
+        "weight":  270,
+        "height":  76,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "106261"
+                       ]
+    },
+    {
+        "id":  "5141441",
+        "firstName":  "Madden",
+        "lastName":  "Faraimo",
+        "team":  "Notre Dame",
+        "weight":  235,
+        "height":  74,
+        "jersey":  19,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Oceanside",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1958696,
+        "homeLongitude":  -117.3794834,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "106257"
+                       ]
+    },
+    {
+        "id":  "5141465",
+        "firstName":  "Dallas",
+        "lastName":  "Golden",
+        "team":  "Notre Dame",
+        "weight":  185,
+        "height":  72,
+        "jersey":  14,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "106283"
+                       ]
+    },
+    {
+        "id":  "5141658",
+        "firstName":  "Anthony",
+        "lastName":  "Sacca",
+        "team":  "Notre Dame",
+        "weight":  244,
+        "height":  75,
+        "jersey":  39,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Delran",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0179845,
+        "homeLongitude":  -74.94348457116372,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+                           "106427"
+                       ]
+    },
+    {
+        "id":  "5141707",
+        "firstName":  "Owen",
+        "lastName":  "Strebig",
+        "team":  "Notre Dame",
+        "weight":  294,
+        "height":  80,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Brookfield",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0605671,
+        "homeLongitude":  -88.1064787,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+                           "106407"
+                       ]
+    },
+    {
+        "id":  "5141770",
+        "firstName":  "Mark",
+        "lastName":  "Zackery IV",
+        "team":  "Notre Dame",
+        "weight":  170,
+        "height":  71,
+        "jersey":  24,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "106372"
+                       ]
+    },
+    {
+        "id":  "5142596",
+        "firstName":  "James",
+        "lastName":  "Flanigan",
+        "team":  "Notre Dame",
+        "weight":  237,
+        "height":  78,
+        "jersey":  88,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Green Bay",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.5126379,
+        "homeLongitude":  -88.0125794,
+        "homeCountyFIPS":  "55009",
+        "recruitIds":  [
+                           "106318"
+                       ]
+    },
+    {
+        "id":  "5142767",
+        "firstName":  "Davion",
+        "lastName":  "Dixon",
+        "team":  "Notre Dame",
+        "weight":  322,
+        "height":  74,
+        "jersey":  60,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Homestead",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.4718946,
+        "homeLongitude":  -80.4759905,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142800",
+        "firstName":  "Cole",
+        "lastName":  "Mullins",
+        "team":  "Notre Dame",
+        "weight":  273,
+        "height":  77,
+        "jersey":  42,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Hoschton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.096496,
+        "homeLongitude":  -83.7612839,
+        "homeCountyFIPS":  "13157",
+        "recruitIds":  [
+                           "109386"
+                       ]
+    },
+    {
+        "id":  "5144799",
+        "firstName":  "Blake",
+        "lastName":  "Hebert",
+        "team":  "Notre Dame",
+        "weight":  225,
+        "height":  75,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Boxford",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.677746850000005,
+        "homeLongitude":  -71.00127464149776,
+        "homeCountyFIPS":  "25009",
+        "recruitIds":  [
+                           "106576"
+                       ]
+    },
+    {
+        "id":  "5144960",
+        "firstName":  "Teddy",
+        "lastName":  "Rezac",
+        "team":  "Notre Dame",
+        "weight":  222,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5145122",
+        "firstName":  "Bodie",
+        "lastName":  "Kahoun",
+        "team":  "Notre Dame",
+        "weight":  231,
+        "height":  74,
+        "jersey":  36,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Roanoke",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.270973,
+        "homeLongitude":  -79.9414313,
+        "homeCountyFIPS":  "51770",
+        "recruitIds":  [
+                           "109191"
+                       ]
+    },
+    {
+        "id":  "5146164",
+        "firstName":  "Logan",
+        "lastName":  "Saldate",
+        "team":  "Notre Dame",
+        "weight":  189,
+        "height":  72,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Gilroy",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0065078,
+        "homeLongitude":  -121.5631723,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "109107"
+                       ]
+    },
+    {
+        "id":  "5146165",
+        "firstName":  "Sean",
+        "lastName":  "Sevillano Jr.",
+        "team":  "Notre Dame",
+        "weight":  343,
+        "height":  74,
+        "jersey":  59,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Clearwater",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9658533,
+        "homeLongitude":  -82.8001026,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "109226"
+                       ]
+    },
+    {
+        "id":  "5148605",
+        "firstName":  "Joe",
+        "lastName":  "Reiff",
+        "team":  "Notre Dame",
+        "weight":  254,
+        "height":  77,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Elmhurst",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8994745,
+        "homeLongitude":  -87.9403418,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148610",
+        "firstName":  "Cree",
+        "lastName":  "Thomas",
+        "team":  "Notre Dame",
+        "weight":  187,
+        "height":  73,
+        "jersey":  20,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "106685"
+                       ]
+    },
+    {
+        "id":  "5148620",
+        "firstName":  "Jadon",
+        "lastName":  "Blair",
+        "team":  "Notre Dame",
+        "weight":  206,
+        "height":  77,
+        "jersey":  11,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Winston-Salem",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0998131,
+        "homeLongitude":  -80.2440518,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148627",
+        "firstName":  "Matty",
+        "lastName":  "Augustine",
+        "team":  "Notre Dame",
+        "weight":  295,
+        "height":  79,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Greenwich",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0264862,
+        "homeLongitude":  -73.6284598,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+                           "106640"
+                       ]
+    },
+    {
+        "id":  "5150418",
+        "firstName":  "KK",
+        "lastName":  "Smith",
+        "team":  "Notre Dame",
+        "weight":  177,
+        "height":  72,
+        "jersey":  11,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "111795"
+                       ]
+    },
+    {
+        "id":  "5150419",
+        "firstName":  "Dylan",
+        "lastName":  "Devezin",
+        "team":  "Notre Dame",
+        "weight":  216,
+        "height":  74,
+        "jersey":  25,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150420",
+        "firstName":  "Henry",
+        "lastName":  "Garrity",
+        "team":  "Notre Dame",
+        "weight":  225,
+        "height":  75,
+        "jersey":  42,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Bloomfield Hills",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.583645,
+        "homeLongitude":  -83.2454883,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150421",
+        "firstName":  "Jerry",
+        "lastName":  "Rullo",
+        "team":  "Notre Dame",
+        "weight":  233,
+        "height":  73,
+        "jersey":  46,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150422",
+        "firstName":  "Marcello",
+        "lastName":  "Diomede",
+        "team":  "Notre Dame",
+        "weight":  195,
+        "height":  73,
+        "jersey":  48,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Glen Ellyn",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8775293,
+        "homeLongitude":  -88.0670118,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150423",
+        "firstName":  "Andrew",
+        "lastName":  "Kros",
+        "team":  "Notre Dame",
+        "weight":  224,
+        "height":  76,
+        "jersey":  49,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150424",
+        "firstName":  "Jordan",
+        "lastName":  "Faison",
+        "team":  "Notre Dame",
+        "weight":  183,
+        "height":  70,
+        "jersey":  6,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150425",
+        "firstName":  "Alex",
+        "lastName":  "Whitman",
+        "team":  "Notre Dame",
+        "weight":  197,
+        "height":  75,
+        "jersey":  86,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Hightstown",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2695538,
+        "homeLongitude":  -74.5232089,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164349",
+        "firstName":  "Jerome",
+        "lastName":  "Bettis Jr.",
+        "team":  "Notre Dame",
+        "weight":  208,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164639",
+        "firstName":  "Cam",
+        "lastName":  "Herron",
+        "team":  "Notre Dame",
+        "weight":  277,
+        "height":  74,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "106513"
+                       ]
+    },
+    {
+        "id":  "5164640",
+        "firstName":  "Will",
+        "lastName":  "Black",
+        "team":  "Notre Dame",
+        "weight":  305,
+        "height":  79,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "London",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "106217"
+                       ]
+    },
+    {
+        "id":  "5164649",
+        "firstName":  "Dominik",
+        "lastName":  "Hulak",
+        "team":  "Notre Dame",
+        "weight":  241,
+        "height":  76,
+        "jersey":  30,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Glendale Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9103068,
+        "homeLongitude":  -88.0717353,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "106692"
+                       ]
+    },
+    {
+        "id":  "5167182",
+        "firstName":  "Ko\u0027o",
+        "lastName":  "Kia",
+        "team":  "Notre Dame",
+        "weight":  215,
+        "height":  74,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Kahalu\u0027u",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  19.580851,
+        "homeLongitude":  -155.9624817,
+        "homeCountyFIPS":  "15001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167183",
+        "firstName":  "Ethan",
+        "lastName":  "Long",
+        "team":  "Notre Dame",
+        "weight":  211,
+        "height":  75,
+        "jersey":  22,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Milford",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2222218,
+        "homeLongitude":  -73.0570603,
+        "homeCountyFIPS":  "09009",
+        "recruitIds":  [
+                           "106711"
+                       ]
+    },
+    {
+        "id":  "5189515",
+        "firstName":  "Nolan",
+        "lastName":  "James Jr.",
+        "team":  "Notre Dame",
+        "weight":  214,
+        "height":  70,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Westwood",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9912087,
+        "homeLongitude":  -74.0326395,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+                           "106493"
+                       ]
+    },
+    {
+        "id":  "5198104",
+        "firstName":  "Elijah",
+        "lastName":  "Burress",
+        "team":  "Notre Dame",
+        "weight":  184,
+        "height":  72,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Totowa",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9050988,
+        "homeLongitude":  -74.2098679,
+        "homeCountyFIPS":  "34031",
+        "recruitIds":  [
+                           "106622"
+                       ]
+    },
+    {
+        "id":  "5212980",
+        "firstName":  "Gordy",
+        "lastName":  "Sulfsted",
+        "team":  "Notre Dame",
+        "weight":  260,
+        "height":  77,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214506",
+        "firstName":  "Brandon",
+        "lastName":  "Logan",
+        "team":  "Notre Dame",
+        "weight":  197,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+                           "106824"
+                       ]
+    },
+    {
+        "id":  "5216792",
+        "firstName":  "Erik",
+        "lastName":  "Schmidt",
+        "team":  "Notre Dame",
+        "weight":  210,
+        "height":  74,
+        "jersey":  18,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Milwaukee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0349931,
+        "homeLongitude":  -87.922497,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+                           "108416"
+                       ]
+    },
+    {
+        "id":  "5218504",
+        "firstName":  "Anthony",
+        "lastName":  "Rezac",
+        "team":  "Notre Dame",
+        "weight":  202,
+        "height":  75,
+        "jersey":  16,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218505",
+        "firstName":  "James",
+        "lastName":  "Rendell",
+        "team":  "Notre Dame",
+        "weight":  223,
+        "height":  78,
+        "jersey":  16,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218506",
+        "firstName":  "Tae",
+        "lastName":  "Johnson",
+        "team":  "Notre Dame",
+        "weight":  193,
+        "height":  74,
+        "jersey":  9,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+                           "108896"
+                       ]
+    },
+    {
+        "id":  "5218507",
+        "firstName":  "Matt",
+        "lastName":  "Jeffery",
+        "team":  "Notre Dame",
+        "weight":  197,
+        "height":  71,
+        "jersey":  33,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Cheshire",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4989861,
+        "homeLongitude":  -72.900658,
+        "homeCountyFIPS":  "09009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218508",
+        "firstName":  "Tommy",
+        "lastName":  "Powlus",
+        "team":  "Notre Dame",
+        "weight":  210,
+        "height":  72,
+        "jersey":  38,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Granger",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7533819,
+        "homeLongitude":  -86.1108377,
+        "homeCountyFIPS":  "18141",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218509",
+        "firstName":  "Mickey",
+        "lastName":  "Brown",
+        "team":  "Notre Dame",
+        "weight":  188,
+        "height":  70,
+        "jersey":  48,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Southampton",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218510",
+        "firstName":  "Charles",
+        "lastName":  "Du",
+        "team":  "Notre Dame",
+        "weight":  187,
+        "height":  70,
+        "jersey":  49,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Beijing",
+        "homeState":  null,
+        "homeCountry":  "China",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218511",
+        "firstName":  "Max",
+        "lastName":  "Anderson",
+        "team":  "Notre Dame",
+        "weight":  301,
+        "height":  75,
+        "jersey":  60,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Saint Paul",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9504037,
+        "homeLongitude":  -93.1015026,
+        "homeCountyFIPS":  "27123",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218512",
+        "firstName":  "Robbie",
+        "lastName":  "Wollan",
+        "team":  "Notre Dame",
+        "weight":  289,
+        "height":  76,
+        "jersey":  61,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Saint Paul",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9504037,
+        "homeLongitude":  -93.1015026,
+        "homeCountyFIPS":  "27123",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218513",
+        "firstName":  "Xavier",
+        "lastName":  "Southall",
+        "team":  "Notre Dame",
+        "weight":  178,
+        "height":  72,
+        "jersey":  31,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Alexandria",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8051095,
+        "homeLongitude":  -77.0470229,
+        "homeCountyFIPS":  "51510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218514",
+        "firstName":  "Jack",
+        "lastName":  "Larsen",
+        "team":  "Notre Dame",
+        "weight":  250,
+        "height":  75,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "109179"
+                       ]
+    },
+    {
+        "id":  "5218516",
+        "firstName":  "Joseph",
+        "lastName":  "Vinci",
+        "team":  "Notre Dame",
+        "weight":  233,
+        "height":  76,
+        "jersey":  96,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Westwood",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2139873,
+        "homeLongitude":  -71.2244987,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293821",
+        "firstName":  "Scrap",
+        "lastName":  "Richardson",
+        "team":  "Notre Dame",
+        "weight":  185,
+        "height":  72,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Greenville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0287373,
+        "homeLongitude":  -84.7129848,
+        "homeCountyFIPS":  "13199",
+        "recruitIds":  [
+                           "106561"
+                       ]
+    }
+]

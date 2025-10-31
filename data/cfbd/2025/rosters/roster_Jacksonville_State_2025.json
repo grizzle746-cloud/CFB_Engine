@@ -1,0 +1,2422 @@
+﻿[
+    {
+        "id":  "4430974",
+        "firstName":  "Tyler",
+        "lastName":  "Bride",
+        "team":  "Jacksonville State",
+        "weight":  180,
+        "height":  70,
+        "jersey":  0,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "120160"
+                       ]
+    },
+    {
+        "id":  "4431179",
+        "firstName":  "Tee",
+        "lastName":  "Denson",
+        "team":  "Jacksonville State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  7,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431632",
+        "firstName":  "Caleb",
+        "lastName":  "Coombs",
+        "team":  "Jacksonville State",
+        "weight":  187,
+        "height":  71,
+        "jersey":  16,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Leesburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1154496,
+        "homeLongitude":  -77.5645446,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432323",
+        "firstName":  "Morven",
+        "lastName":  "Joseph",
+        "team":  "Jacksonville State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  2,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "118643"
+                       ]
+    },
+    {
+        "id":  "4432417",
+        "firstName":  "Corbet",
+        "lastName":  "Mims",
+        "team":  "Jacksonville State",
+        "weight":  252,
+        "height":  78,
+        "jersey":  47,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4592879",
+        "firstName":  "Tyrin",
+        "lastName":  "Taylor",
+        "team":  "Jacksonville State",
+        "weight":  185,
+        "height":  74,
+        "jersey":  5,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Huntersville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.410845,
+        "homeLongitude":  -80.8429094,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "117240"
+                       ]
+    },
+    {
+        "id":  "4595345",
+        "firstName":  "Isaac",
+        "lastName":  "Walker",
+        "team":  "Jacksonville State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  7,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+                           "118033"
+                       ]
+    },
+    {
+        "id":  "4685351",
+        "firstName":  "Tre\u0027Quon",
+        "lastName":  "Fegans",
+        "team":  "Jacksonville State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  3,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+                           "113660"
+                       ]
+    },
+    {
+        "id":  "4685505",
+        "firstName":  "Khurtiss",
+        "lastName":  "Perry",
+        "team":  "Jacksonville State",
+        "weight":  280,
+        "height":  74,
+        "jersey":  44,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "113608"
+                       ]
+    },
+    {
+        "id":  "4685773",
+        "firstName":  "Patrick",
+        "lastName":  "Taylor",
+        "team":  "Jacksonville State",
+        "weight":  179,
+        "height":  71,
+        "jersey":  9,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Johns Creek",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0181557,
+        "homeLongitude":  -84.190196,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686031",
+        "firstName":  "Gharin",
+        "lastName":  "Stansbury",
+        "team":  "Jacksonville State",
+        "weight":  275,
+        "height":  78,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Centerville",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2578221,
+        "homeLongitude":  -95.9785301,
+        "homeCountyFIPS":  "48289",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686786",
+        "firstName":  "Trevor",
+        "lastName":  "Woods",
+        "team":  "Jacksonville State",
+        "weight":  209,
+        "height":  74,
+        "jersey":  43,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690790",
+        "firstName":  "Collin",
+        "lastName":  "Westfelt",
+        "team":  "Jacksonville State",
+        "weight":  216,
+        "height":  73,
+        "jersey":  36,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Acworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0659329,
+        "homeLongitude":  -84.6768796,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694795",
+        "firstName":  "Jeremiah",
+        "lastName":  "Orr",
+        "team":  "Jacksonville State",
+        "weight":  325,
+        "height":  77,
+        "jersey":  70,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Pineland",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4712749",
+        "firstName":  "Harrison",
+        "lastName":  "Hamsley",
+        "team":  "Jacksonville State",
+        "weight":  230,
+        "height":  75,
+        "jersey":  7,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "117736"
+                       ]
+    },
+    {
+        "id":  "4736210",
+        "firstName":  "Michael",
+        "lastName":  "Pettway",
+        "team":  "Jacksonville State",
+        "weight":  175,
+        "height":  70,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4838544",
+        "firstName":  "Malcolm",
+        "lastName":  "Jones",
+        "team":  "Jacksonville State",
+        "weight":  206,
+        "height":  73,
+        "jersey":  12,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Leesburg",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7324556,
+        "homeLongitude":  -84.1711966,
+        "homeCountyFIPS":  "13177",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877733",
+        "firstName":  "Pearson",
+        "lastName":  "Baldwin",
+        "team":  "Jacksonville State",
+        "weight":  225,
+        "height":  74,
+        "jersey":  13,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Springville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7750997,
+        "homeLongitude":  -86.4716512,
+        "homeCountyFIPS":  "01115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877738",
+        "firstName":  "Brock",
+        "lastName":  "Rechsteiner",
+        "team":  "Jacksonville State",
+        "weight":  225,
+        "height":  74,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Woodstock",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1014112,
+        "homeLongitude":  -84.5192192,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880833",
+        "firstName":  "Cade",
+        "lastName":  "Cunningham",
+        "team":  "Jacksonville State",
+        "weight":  195,
+        "height":  76,
+        "jersey":  8,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Wake Forest",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9803138,
+        "homeLongitude":  -78.5103731,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4893657",
+        "firstName":  "Gavin",
+        "lastName":  "Wimsatt",
+        "team":  "Jacksonville State",
+        "weight":  227,
+        "height":  75,
+        "jersey":  2,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Owensboro",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7742152,
+        "homeLongitude":  -87.1133304,
+        "homeCountyFIPS":  "21059",
+        "recruitIds":  [
+                           "115946"
+                       ]
+    },
+    {
+        "id":  "4911491",
+        "firstName":  "Jacarvis",
+        "lastName":  "Alexandre",
+        "team":  "Jacksonville State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  0,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Miramar",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.975911449999998,
+        "homeLongitude":  -80.33472128115224,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4911914",
+        "firstName":  "Andrew",
+        "lastName":  "Paul",
+        "team":  "Jacksonville State",
+        "weight":  215,
+        "height":  71,
+        "jersey":  0,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "114070"
+                       ]
+    },
+    {
+        "id":  "4917303",
+        "firstName":  "Jumarion",
+        "lastName":  "Larry",
+        "team":  "Jacksonville State",
+        "weight":  260,
+        "height":  76,
+        "jersey":  94,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Hazlehurst",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.8604382,
+        "homeLongitude":  -90.3959255,
+        "homeCountyFIPS":  "28029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918103",
+        "firstName":  "Cam",
+        "lastName":  "Cook",
+        "team":  "Jacksonville State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  4,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Round Rock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.508235,
+        "homeLongitude":  -97.6788934,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+                           "111595"
+                       ]
+    },
+    {
+        "id":  "5069231",
+        "firstName":  "Deondre",
+        "lastName":  "Johnson",
+        "team":  "Jacksonville State",
+        "weight":  211,
+        "height":  80,
+        "jersey":  11,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Newburgh",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5034271,
+        "homeLongitude":  -74.0104179,
+        "homeCountyFIPS":  "36071",
+        "recruitIds":  [
+                           "113784"
+                       ]
+    },
+    {
+        "id":  "5081443",
+        "firstName":  "Caleb",
+        "lastName":  "Nix",
+        "team":  "Jacksonville State",
+        "weight":  202,
+        "height":  72,
+        "jersey":  1,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082030",
+        "firstName":  "Larry",
+        "lastName":  "Preston",
+        "team":  "Jacksonville State",
+        "weight":  175,
+        "height":  72,
+        "jersey":  8,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Apopka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6779683,
+        "homeLongitude":  -81.5115214,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085257",
+        "firstName":  "Carter",
+        "lastName":  "Lambert",
+        "team":  "Jacksonville State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  29,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Boaz",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2006503,
+        "homeLongitude":  -86.1663655,
+        "homeCountyFIPS":  "01095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085267",
+        "firstName":  "Cade",
+        "lastName":  "Backe",
+        "team":  "Jacksonville State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  29,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Crystal Lake",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2411344,
+        "homeLongitude":  -88.3161965,
+        "homeCountyFIPS":  "17111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085282",
+        "firstName":  "Cai",
+        "lastName":  "Mayowa",
+        "team":  "Jacksonville State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  17,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086474",
+        "firstName":  "Jacob",
+        "lastName":  "Cruz",
+        "team":  "Jacksonville State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  13,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Acworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0659329,
+        "homeLongitude":  -84.6768796,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "112173"
+                       ]
+    },
+    {
+        "id":  "5092250",
+        "firstName":  "Cole",
+        "lastName":  "Marszalek",
+        "team":  "Jacksonville State",
+        "weight":  205,
+        "height":  71,
+        "jersey":  50,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Goodyear",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4353672,
+        "homeLongitude":  -112.3576005,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5099561",
+        "firstName":  "Omarion",
+        "lastName":  "Foster",
+        "team":  "Jacksonville State",
+        "weight":  170,
+        "height":  74,
+        "jersey":  30,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Piedmont",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9245454,
+        "homeLongitude":  -85.6113501,
+        "homeCountyFIPS":  "01015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122157",
+        "firstName":  "Caden",
+        "lastName":  "Creel",
+        "team":  "Jacksonville State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Fairhope",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.507956,
+        "homeLongitude":  -87.89742922432941,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122165",
+        "firstName":  "Aidan",
+        "lastName":  "Thompson",
+        "team":  "Jacksonville State",
+        "weight":  240,
+        "height":  74,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Winder",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9919085,
+        "homeLongitude":  -83.7184368,
+        "homeCountyFIPS":  "13013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150286",
+        "firstName":  "Rod",
+        "lastName":  "Elston",
+        "team":  "Jacksonville State",
+        "weight":  187,
+        "height":  69,
+        "jersey":  6,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Anniston",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.695381,
+        "homeLongitude":  -85.83984227882328,
+        "homeCountyFIPS":  "01015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150905",
+        "firstName":  "Travis",
+        "lastName":  "Franklin Jr.",
+        "team":  "Jacksonville State",
+        "weight":  185,
+        "height":  71,
+        "jersey":  20,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Tyrone",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4713249,
+        "homeLongitude":  -84.5972005,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150909",
+        "firstName":  "Garrison",
+        "lastName":  "Rippa",
+        "team":  "Jacksonville State",
+        "weight":  200,
+        "height":  70,
+        "jersey":  37,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Locust Grove",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3459495,
+        "homeLongitude":  -84.109083,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150911",
+        "firstName":  "Nate",
+        "lastName":  "Zills",
+        "team":  "Jacksonville State",
+        "weight":  225,
+        "height":  77,
+        "jersey":  17,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cullman",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1748408,
+        "homeLongitude":  -86.8435802,
+        "homeCountyFIPS":  "01043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150912",
+        "firstName":  "Keith",
+        "lastName":  "Christein",
+        "team":  "Jacksonville State",
+        "weight":  170,
+        "height":  70,
+        "jersey":  39,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150914",
+        "firstName":  "Walker",
+        "lastName":  "O\u0027Steen",
+        "team":  "Jacksonville State",
+        "weight":  200,
+        "height":  75,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "White Plains",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150915",
+        "firstName":  "Shane",
+        "lastName":  "Payton Hodges",
+        "team":  "Jacksonville State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  4,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150919",
+        "firstName":  "Tae",
+        "lastName":  "Floyd",
+        "team":  "Jacksonville State",
+        "weight":  230,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150921",
+        "firstName":  "Cameron",
+        "lastName":  "Griffin",
+        "team":  "Jacksonville State",
+        "weight":  300,
+        "height":  76,
+        "jersey":  60,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Pinson",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.706205,
+        "homeLongitude":  -86.67007895992774,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150925",
+        "firstName":  "Colton",
+        "lastName":  "Pitchford",
+        "team":  "Jacksonville State",
+        "weight":  185,
+        "height":  71,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Columbus",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7066181,
+        "homeLongitude":  -96.539699,
+        "homeCountyFIPS":  "48089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150927",
+        "firstName":  "Aghogho",
+        "lastName":  "Eyafe",
+        "team":  "Jacksonville State",
+        "weight":  175,
+        "height":  71,
+        "jersey":  87,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Andover",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.2332985,
+        "homeLongitude":  -93.2913405,
+        "homeCountyFIPS":  "27003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150931",
+        "firstName":  "Jackson",
+        "lastName":  "Veasy",
+        "team":  "Jacksonville State",
+        "weight":  290,
+        "height":  72,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Gadsden",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.010929,
+        "homeLongitude":  -85.9989596,
+        "homeCountyFIPS":  "01055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151480",
+        "firstName":  "Jaheim",
+        "lastName":  "Jenkins",
+        "team":  "Jacksonville State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  22,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Bainbridge",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9038252,
+        "homeLongitude":  -84.5754768,
+        "homeCountyFIPS":  "13087",
+        "recruitIds":  [
+                           "183396"
+                       ]
+    },
+    {
+        "id":  "5153131",
+        "firstName":  "Darrell",
+        "lastName":  "Prater",
+        "team":  "Jacksonville State",
+        "weight":  300,
+        "height":  75,
+        "jersey":  96,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Fort Payne",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4442547,
+        "homeLongitude":  -85.7196893,
+        "homeCountyFIPS":  "01049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158908",
+        "firstName":  "Micah",
+        "lastName":  "McCarroll",
+        "team":  "Jacksonville State",
+        "weight":  160,
+        "height":  69,
+        "jersey":  32,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158909",
+        "firstName":  "Cole",
+        "lastName":  "Roberson",
+        "team":  "Jacksonville State",
+        "weight":  290,
+        "height":  76,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "River Forest",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8978091,
+        "homeLongitude":  -87.8139483,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158910",
+        "firstName":  "Nate",
+        "lastName":  "Smith",
+        "team":  "Jacksonville State",
+        "weight":  280,
+        "height":  77,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8137163,
+        "homeLongitude":  -85.7613476,
+        "homeCountyFIPS":  "01015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160356",
+        "firstName":  "Reggie",
+        "lastName":  "Jackson",
+        "team":  "Jacksonville State",
+        "weight":  260,
+        "height":  77,
+        "jersey":  77,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165225",
+        "firstName":  "Adrian",
+        "lastName":  "Gumm",
+        "team":  "Jacksonville State",
+        "weight":  320,
+        "height":  75,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Maryville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7564719,
+        "homeLongitude":  -83.9704593,
+        "homeCountyFIPS":  "47009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5176911",
+        "firstName":  "Justus",
+        "lastName":  "Savage",
+        "team":  "Jacksonville State",
+        "weight":  205,
+        "height":  70,
+        "jersey":  21,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "109807"
+                       ]
+    },
+    {
+        "id":  "5180148",
+        "firstName":  "Marc",
+        "lastName":  "Woods",
+        "team":  "Jacksonville State",
+        "weight":  189,
+        "height":  76,
+        "jersey":  31,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Madison",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6928726,
+        "homeLongitude":  -86.7511427,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+                           "112939"
+                       ]
+    },
+    {
+        "id":  "5181758",
+        "firstName":  "Jeremiah",
+        "lastName":  "Colbert",
+        "team":  "Jacksonville State",
+        "weight":  176,
+        "height":  68,
+        "jersey":  27,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "110929"
+                       ]
+    },
+    {
+        "id":  "5184023",
+        "firstName":  "Amare",
+        "lastName":  "Grayson",
+        "team":  "Jacksonville State",
+        "weight":  318,
+        "height":  75,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Stockbridge",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5442781,
+        "homeLongitude":  -84.2338093,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+                           "110791"
+                       ]
+    },
+    {
+        "id":  "5193215",
+        "firstName":  "Franklin",
+        "lastName":  "Baret Jr.",
+        "team":  "Jacksonville State",
+        "weight":  200,
+        "height":  76,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Wake Forest",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9803138,
+        "homeLongitude":  -78.5103731,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194327",
+        "firstName":  "Wyatt",
+        "lastName":  "Sonderman",
+        "team":  "Jacksonville State",
+        "weight":  181,
+        "height":  73,
+        "jersey":  9,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "111218"
+                       ]
+    },
+    {
+        "id":  "5194328",
+        "firstName":  "AJ",
+        "lastName":  "Watkins",
+        "team":  "Jacksonville State",
+        "weight":  191,
+        "height":  73,
+        "jersey":  10,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Lithonia",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7123305,
+        "homeLongitude":  -84.1051939,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+                           "111181"
+                       ]
+    },
+    {
+        "id":  "5196356",
+        "firstName":  "Daylan",
+        "lastName":  "Martin",
+        "team":  "Jacksonville State",
+        "weight":  315,
+        "height":  74,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Saraland",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.820742,
+        "homeLongitude":  -88.0705556,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196861",
+        "firstName":  "Jayke",
+        "lastName":  "Jones",
+        "team":  "Jacksonville State",
+        "weight":  175,
+        "height":  72,
+        "jersey":  24,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5203599",
+        "firstName":  "Blake",
+        "lastName":  "Wallace",
+        "team":  "Jacksonville State",
+        "weight":  170,
+        "height":  72,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Boca Raton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.3586885,
+        "homeLongitude":  -80.0830984,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "108074"
+                       ]
+    },
+    {
+        "id":  "5209790",
+        "firstName":  "Manny",
+        "lastName":  "Watkins",
+        "team":  "Jacksonville State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Temple",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.733194499999996,
+        "homeLongitude":  -85.03112422515679,
+        "homeCountyFIPS":  "13045",
+        "recruitIds":  [
+                           "108170"
+                       ]
+    },
+    {
+        "id":  "5215544",
+        "firstName":  "Christopher",
+        "lastName":  "Johnson",
+        "team":  "Jacksonville State",
+        "weight":  270,
+        "height":  75,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "107574"
+                       ]
+    },
+    {
+        "id":  "5216500",
+        "firstName":  "Mac",
+        "lastName":  "Sanders",
+        "team":  "Jacksonville State",
+        "weight":  225,
+        "height":  74,
+        "jersey":  59,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+                           "108059"
+                       ]
+    },
+    {
+        "id":  "5219036",
+        "firstName":  "Dylan",
+        "lastName":  "Gentry",
+        "team":  "Jacksonville State",
+        "weight":  155,
+        "height":  69,
+        "jersey":  5,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222557",
+        "firstName":  "Jack",
+        "lastName":  "Moran",
+        "team":  "Jacksonville State",
+        "weight":  225,
+        "height":  77,
+        "jersey":  19,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Hillsborough",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.498516,
+        "homeLongitude":  -74.69516247480118,
+        "homeCountyFIPS":  "34035",
+        "recruitIds":  [
+                           "107444"
+                       ]
+    },
+    {
+        "id":  "5222561",
+        "firstName":  "RJ",
+        "lastName":  "Rainer",
+        "team":  "Jacksonville State",
+        "weight":  170,
+        "height":  71,
+        "jersey":  10,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "108567"
+                       ]
+    },
+    {
+        "id":  "5222573",
+        "firstName":  "McCade",
+        "lastName":  "Wright",
+        "team":  "Jacksonville State",
+        "weight":  245,
+        "height":  77,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Gadsden",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.010929,
+        "homeLongitude":  -85.9989596,
+        "homeCountyFIPS":  "01055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226549",
+        "firstName":  "Greg",
+        "lastName":  "Jones",
+        "team":  "Jacksonville State",
+        "weight":  205,
+        "height":  76,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226550",
+        "firstName":  "Khristian",
+        "lastName":  "Lando",
+        "team":  "Jacksonville State",
+        "weight":  194,
+        "height":  73,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Cartersville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1650972,
+        "homeLongitude":  -84.7999383,
+        "homeCountyFIPS":  "13015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226551",
+        "firstName":  "Jalen",
+        "lastName":  "Likely",
+        "team":  "Jacksonville State",
+        "weight":  184,
+        "height":  68,
+        "jersey":  6,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Brewton",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1051779,
+        "homeLongitude":  -87.0721918,
+        "homeCountyFIPS":  "01053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226552",
+        "firstName":  "Brice",
+        "lastName":  "McKenzie",
+        "team":  "Jacksonville State",
+        "weight":  192,
+        "height":  69,
+        "jersey":  26,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Highland Home",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.953702,
+        "homeLongitude":  -86.3142945,
+        "homeCountyFIPS":  "01041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226553",
+        "firstName":  "Santonio",
+        "lastName":  "Jones",
+        "team":  "Jacksonville State",
+        "weight":  153,
+        "height":  70,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226554",
+        "firstName":  "Chase",
+        "lastName":  "Alexander",
+        "team":  "Jacksonville State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  14,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226555",
+        "firstName":  "Walter",
+        "lastName":  "Reddick",
+        "team":  "Jacksonville State",
+        "weight":  247,
+        "height":  75,
+        "jersey":  11,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Thomasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8365815,
+        "homeLongitude":  -83.9787808,
+        "homeCountyFIPS":  "13275",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226557",
+        "firstName":  "Thaxton",
+        "lastName":  "Gallagher",
+        "team":  "Jacksonville State",
+        "weight":  223,
+        "height":  74,
+        "jersey":  49,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Dunwoody",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9462467,
+        "homeLongitude":  -84.3342749,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226558",
+        "firstName":  "Lucas",
+        "lastName":  "Mrachkovskiy",
+        "team":  "Jacksonville State",
+        "weight":  295,
+        "height":  74,
+        "jersey":  50,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Odenville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6773237,
+        "homeLongitude":  -86.3966481,
+        "homeCountyFIPS":  "01115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226560",
+        "firstName":  "Jaedon",
+        "lastName":  "Hill",
+        "team":  "Jacksonville State",
+        "weight":  296,
+        "height":  79,
+        "jersey":  61,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Elberta",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226561",
+        "firstName":  "Ryland",
+        "lastName":  "Bragg",
+        "team":  "Jacksonville State",
+        "weight":  298,
+        "height":  74,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Pensacola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.421309,
+        "homeLongitude":  -87.2169149,
+        "homeCountyFIPS":  "12033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226562",
+        "firstName":  "Shaun",
+        "lastName":  "Martin",
+        "team":  "Jacksonville State",
+        "weight":  307,
+        "height":  76,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226563",
+        "firstName":  "KD",
+        "lastName":  "Small",
+        "team":  "Jacksonville State",
+        "weight":  295,
+        "height":  76,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Tuscaloosa",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2095614,
+        "homeLongitude":  -87.5675258,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226566",
+        "firstName":  "Jaxon",
+        "lastName":  "Shuttlesworth",
+        "team":  "Jacksonville State",
+        "weight":  212,
+        "height":  77,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Chelsea",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3467195,
+        "homeLongitude":  -86.63644825,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226567",
+        "firstName":  "Talan",
+        "lastName":  "Carter",
+        "team":  "Jacksonville State",
+        "weight":  300,
+        "height":  73,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Ocean Springs",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4112904,
+        "homeLongitude":  -88.8279165,
+        "homeCountyFIPS":  "28059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226568",
+        "firstName":  "Jawaun",
+        "lastName":  "Campbell",
+        "team":  "Jacksonville State",
+        "weight":  267,
+        "height":  71,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Defuniak Springs",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7210227,
+        "homeLongitude":  -86.1152184,
+        "homeCountyFIPS":  "12131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226569",
+        "firstName":  "Emmanuel",
+        "lastName":  "Oyebadejo",
+        "team":  "Jacksonville State",
+        "weight":  320,
+        "height":  79,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Exeter",
+        "homeState":  null,
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230293",
+        "firstName":  "Kam",
+        "lastName":  "Bell",
+        "team":  "Jacksonville State",
+        "weight":  215,
+        "height":  76,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Leesburg",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7324556,
+        "homeLongitude":  -84.1711966,
+        "homeCountyFIPS":  "13177",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5257214",
+        "firstName":  "Lucas",
+        "lastName":  "Farrington",
+        "team":  "Jacksonville State",
+        "weight":  195,
+        "height":  68,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "107774"
+                       ]
+    },
+    {
+        "id":  "5258012",
+        "firstName":  "JQ",
+        "lastName":  "Brooks",
+        "team":  "Jacksonville State",
+        "weight":  175,
+        "height":  75,
+        "jersey":  25,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Hueytown",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4512197,
+        "homeLongitude":  -86.9966606,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "107494"
+                       ]
+    },
+    {
+        "id":  "5258438",
+        "firstName":  "Markevian",
+        "lastName":  "Blake",
+        "team":  "Jacksonville State",
+        "weight":  295,
+        "height":  74,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gainestown",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4454421,
+        "homeLongitude":  -87.6933268,
+        "homeCountyFIPS":  "01025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258439",
+        "firstName":  "Lance",
+        "lastName":  "Johnson",
+        "team":  "Jacksonville State",
+        "weight":  290,
+        "height":  76,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "107499"
+                       ]
+    },
+    {
+        "id":  "5258443",
+        "firstName":  "Luke",
+        "lastName":  "Reynolds",
+        "team":  "Jacksonville State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  41,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258448",
+        "firstName":  "DJ",
+        "lastName":  "Vinson",
+        "team":  "Jacksonville State",
+        "weight":  195,
+        "height":  76,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "107997"
+                       ]
+    },
+    {
+        "id":  "5263214",
+        "firstName":  "Temarion",
+        "lastName":  "Foster",
+        "team":  "Jacksonville State",
+        "weight":  165,
+        "height":  69,
+        "jersey":  23,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Riviera Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.7753405,
+        "homeLongitude":  -80.0580969,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265472",
+        "firstName":  "Khari",
+        "lastName":  "Bendolph",
+        "team":  "Jacksonville State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  54,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265478",
+        "firstName":  "Luke",
+        "lastName":  "Gilbert",
+        "team":  "Jacksonville State",
+        "weight":  null,
+        "height":  72,
+        "jersey":  30,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Pisgah",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265479",
+        "firstName":  "Gabe",
+        "lastName":  "Glover",
+        "team":  "Jacksonville State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Dothan",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2237434,
+        "homeLongitude":  -85.3933906,
+        "homeCountyFIPS":  "01069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265483",
+        "firstName":  "Quay",
+        "lastName":  "Hood",
+        "team":  "Jacksonville State",
+        "weight":  275,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Decatur",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7737582,
+        "homeLongitude":  -84.296069,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265496",
+        "firstName":  "Wes",
+        "lastName":  "Ryan",
+        "team":  "Jacksonville State",
+        "weight":  240,
+        "height":  79,
+        "jersey":  48,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265499",
+        "firstName":  "Jameson",
+        "lastName":  "Scissum",
+        "team":  "Jacksonville State",
+        "weight":  215,
+        "height":  76,
+        "jersey":  44,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Attalla",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0217639,
+        "homeLongitude":  -86.0885851,
+        "homeCountyFIPS":  "01055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265503",
+        "firstName":  "Timothy",
+        "lastName":  "Taylor Jr.",
+        "team":  "Jacksonville State",
+        "weight":  280,
+        "height":  73,
+        "jersey":  89,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Williston",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.3880028,
+        "homeLongitude":  -82.4481694,
+        "homeCountyFIPS":  "12075",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265565",
+        "firstName":  "Ian",
+        "lastName":  "Mitchell",
+        "team":  "Jacksonville State",
+        "weight":  245,
+        "height":  75,
+        "jersey":  53,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pleasant Grove",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4909405,
+        "homeLongitude":  -86.9702714,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296090",
+        "firstName":  "Kadyn",
+        "lastName":  "Mitchell",
+        "team":  "Jacksonville State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  20,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Dothan",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2237434,
+        "homeLongitude":  -85.3933906,
+        "homeCountyFIPS":  "01069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296091",
+        "firstName":  "Myles",
+        "lastName":  "Butler",
+        "team":  "Jacksonville State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  21,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Carrollton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5801103,
+        "homeLongitude":  -85.0766113,
+        "homeCountyFIPS":  "13045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296092",
+        "firstName":  "Riggs",
+        "lastName":  "Dunn",
+        "team":  "Jacksonville State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Trussville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.626629,
+        "homeLongitude":  -86.5549335251678,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296093",
+        "firstName":  "Bryson",
+        "lastName":  "Rouillier",
+        "team":  "Jacksonville State",
+        "weight":  183,
+        "height":  69,
+        "jersey":  39,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Gulf Breeze",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3612885,
+        "homeLongitude":  -87.1683428131116,
+        "homeCountyFIPS":  "12113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296094",
+        "firstName":  "Drew",
+        "lastName":  "Keller",
+        "team":  "Jacksonville State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  46,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Northport",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2449315,
+        "homeLongitude":  -87.6728397782913,
+        "homeCountyFIPS":  "01125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296095",
+        "firstName":  "Ethan",
+        "lastName":  "Ferguson",
+        "team":  "Jacksonville State",
+        "weight":  190,
+        "height":  73,
+        "jersey":  51,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Roanoke",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.270973,
+        "homeLongitude":  -79.9414313,
+        "homeCountyFIPS":  "51770",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296096",
+        "firstName":  "Storm",
+        "lastName":  "Fain",
+        "team":  "Jacksonville State",
+        "weight":  290,
+        "height":  75,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296097",
+        "firstName":  "Oliver",
+        "lastName":  "Maldonado",
+        "team":  "Jacksonville State",
+        "weight":  295,
+        "height":  76,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296098",
+        "firstName":  "J.R.",
+        "lastName":  "Jernigan",
+        "team":  "Jacksonville State",
+        "weight":  270,
+        "height":  76,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Brewton",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1051779,
+        "homeLongitude":  -87.0721918,
+        "homeCountyFIPS":  "01053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296099",
+        "firstName":  "Cianan",
+        "lastName":  "Williams",
+        "team":  "Jacksonville State",
+        "weight":  175,
+        "height":  76,
+        "jersey":  80,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Salem",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296100",
+        "firstName":  "Nabi",
+        "lastName":  "Hoyt",
+        "team":  "Jacksonville State",
+        "weight":  170,
+        "height":  70,
+        "jersey":  86,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Karmiel",
+        "homeState":  "",
+        "homeCountry":  "Israel",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296101",
+        "firstName":  "Nick",
+        "lastName":  "Sims",
+        "team":  "Jacksonville State",
+        "weight":  260,
+        "height":  70,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Wedowee",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3090047,
+        "homeLongitude":  -85.484675,
+        "homeCountyFIPS":  "01111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296102",
+        "firstName":  "Myles",
+        "lastName":  "Smalls",
+        "team":  "Jacksonville State",
+        "weight":  290,
+        "height":  74,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Douglasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7514966,
+        "homeLongitude":  -84.7477136,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304175",
+        "firstName":  "Nate",
+        "lastName":  "Thomas",
+        "team":  "Jacksonville State",
+        "weight":  192,
+        "height":  70,
+        "jersey":  49,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Thorsby",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304176",
+        "firstName":  "Cleat",
+        "lastName":  "Forrest",
+        "team":  "Jacksonville State",
+        "weight":  165,
+        "height":  69,
+        "jersey":  97,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Alexandria",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304177",
+        "firstName":  "Conor",
+        "lastName":  "Donaghy",
+        "team":  "Jacksonville State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  87,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Belfast",
+        "homeState":  "",
+        "homeCountry":  "Ireland",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

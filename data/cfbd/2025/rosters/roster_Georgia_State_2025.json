@@ -1,0 +1,2442 @@
+﻿[
+    {
+        "id":  "4429212",
+        "firstName":  "Rashad",
+        "lastName":  "Amos",
+        "team":  "Georgia State",
+        "weight":  220,
+        "height":  72,
+        "jersey":  30,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Tyrone",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4713249,
+        "homeLongitude":  -84.5972005,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429325",
+        "firstName":  "Henry",
+        "lastName":  "Bryant",
+        "team":  "Georgia State",
+        "weight":  275,
+        "height":  72,
+        "jersey":  10,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Delray Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.4614625,
+        "homeLongitude":  -80.0728201,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430712",
+        "firstName":  "Jordon",
+        "lastName":  "Simmons",
+        "team":  "Georgia State",
+        "weight":  200,
+        "height":  71,
+        "jersey":  9,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431948",
+        "firstName":  "TJ",
+        "lastName":  "Finley",
+        "team":  "Georgia State",
+        "weight":  238,
+        "height":  79,
+        "jersey":  2,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Ponchatoula",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4388041,
+        "homeLongitude":  -90.4414762,
+        "homeCountyFIPS":  "22105",
+        "recruitIds":  [
+                           "118897"
+                       ]
+    },
+    {
+        "id":  "4432612",
+        "firstName":  "Christian",
+        "lastName":  "Veilleux",
+        "team":  "Georgia State",
+        "weight":  209,
+        "height":  77,
+        "jersey":  11,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Ottawa",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "116183"
+                       ]
+    },
+    {
+        "id":  "4432675",
+        "firstName":  "Zavier",
+        "lastName":  "Carter",
+        "team":  "Georgia State",
+        "weight":  225,
+        "height":  76,
+        "jersey":  49,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "115965"
+                       ]
+    },
+    {
+        "id":  "4568265",
+        "firstName":  "Jordan",
+        "lastName":  "Huff",
+        "team":  "Georgia State",
+        "weight":  188,
+        "height":  72,
+        "jersey":  6,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Madison",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5956814,
+        "homeLongitude":  -83.467944,
+        "homeCountyFIPS":  "13211",
+        "recruitIds":  [
+                           "183517"
+                       ]
+    },
+    {
+        "id":  "4568684",
+        "firstName":  "Derrell",
+        "lastName":  "Bailey Jr.",
+        "team":  "Georgia State",
+        "weight":  310,
+        "height":  78,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4605997",
+        "firstName":  "Mason",
+        "lastName":  "Cook",
+        "team":  "Georgia State",
+        "weight":  290,
+        "height":  76,
+        "jersey":  68,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+                           "120993"
+                       ]
+    },
+    {
+        "id":  "4683515",
+        "firstName":  "Leo",
+        "lastName":  "Blackburn",
+        "team":  "Georgia State",
+        "weight":  220,
+        "height":  76,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "116082"
+                       ]
+    },
+    {
+        "id":  "4685471",
+        "firstName":  "Sam",
+        "lastName":  "McCall",
+        "team":  "Georgia State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  12,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "113591"
+                       ]
+    },
+    {
+        "id":  "4685794",
+        "firstName":  "Fuches",
+        "lastName":  "Lewis II",
+        "team":  "Georgia State",
+        "weight":  298,
+        "height":  75,
+        "jersey":  56,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "117475"
+                       ]
+    },
+    {
+        "id":  "4691362",
+        "firstName":  "Isaiah",
+        "lastName":  "Dunson",
+        "team":  "Georgia State",
+        "weight":  197,
+        "height":  73,
+        "jersey":  14,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "118722"
+                       ]
+    },
+    {
+        "id":  "4695044",
+        "firstName":  "Zaire",
+        "lastName":  "Thornton",
+        "team":  "Georgia State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  17,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "121012"
+                       ]
+    },
+    {
+        "id":  "4696094",
+        "firstName":  "Dorian",
+        "lastName":  "Royal",
+        "team":  "Georgia State",
+        "weight":  285,
+        "height":  75,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Quebec City",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710423",
+        "firstName":  "Ian",
+        "lastName":  "Mathews",
+        "team":  "Georgia State",
+        "weight":  290,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4711234",
+        "firstName":  "Sir",
+        "lastName":  "Mells",
+        "team":  "Georgia State",
+        "weight":  300,
+        "height":  75,
+        "jersey":  40,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4713489",
+        "firstName":  "Branson",
+        "lastName":  "Robinson",
+        "team":  "Georgia State",
+        "weight":  211,
+        "height":  70,
+        "jersey":  22,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Canton",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6126381,
+        "homeLongitude":  -90.0367512,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+                           "113605"
+                       ]
+    },
+    {
+        "id":  "4742092",
+        "firstName":  "Bishop",
+        "lastName":  "Thomas",
+        "team":  "Georgia State",
+        "weight":  295,
+        "height":  73,
+        "jersey":  16,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "112674"
+                       ]
+    },
+    {
+        "id":  "4812474",
+        "firstName":  "DJ",
+        "lastName":  "Riles",
+        "team":  "Georgia State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  10,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+                           "114884"
+                       ]
+    },
+    {
+        "id":  "4869971",
+        "firstName":  "D-Icey",
+        "lastName":  "Hopkins",
+        "team":  "Georgia State",
+        "weight":  187,
+        "height":  71,
+        "jersey":  4,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Macon",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8406946,
+        "homeLongitude":  -83.6324022,
+        "homeCountyFIPS":  "13021",
+        "recruitIds":  [
+                           "115646"
+                       ]
+    },
+    {
+        "id":  "4870684",
+        "firstName":  "Deandre",
+        "lastName":  "Duffus",
+        "team":  "Georgia State",
+        "weight":  330,
+        "height":  76,
+        "jersey":  56,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Hollywood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.0112014,
+        "homeLongitude":  -80.1494901,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "112512"
+                       ]
+    },
+    {
+        "id":  "4872725",
+        "firstName":  "Alec",
+        "lastName":  "Johnson",
+        "team":  "Georgia State",
+        "weight":  285,
+        "height":  73,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Blythewood",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2187005,
+        "homeLongitude":  -80.98456918011235,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "115731"
+                       ]
+    },
+    {
+        "id":  "4880316",
+        "firstName":  "Joe",
+        "lastName":  "Laterza",
+        "team":  "Georgia State",
+        "weight":  210,
+        "height":  77,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Arlington Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0811563,
+        "homeLongitude":  -87.9802164,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880360",
+        "firstName":  "Josiah",
+        "lastName":  "Robinson",
+        "team":  "Georgia State",
+        "weight":  208,
+        "height":  71,
+        "jersey":  25,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Apopka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6779683,
+        "homeLongitude":  -81.5115214,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "115306"
+                       ]
+    },
+    {
+        "id":  "4888163",
+        "firstName":  "Avion",
+        "lastName":  "McBride",
+        "team":  "Georgia State",
+        "weight":  257,
+        "height":  77,
+        "jersey":  35,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Florence",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1984435,
+        "homeLongitude":  -79.7671658,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+                           "115636"
+                       ]
+    },
+    {
+        "id":  "4889173",
+        "firstName":  "Braeden",
+        "lastName":  "McAlister",
+        "team":  "Georgia State",
+        "weight":  180,
+        "height":  73,
+        "jersey":  15,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Indian Trail",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0768141,
+        "homeLongitude":  -80.6692352,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+                           "115634"
+                       ]
+    },
+    {
+        "id":  "4916387",
+        "firstName":  "Tyhler",
+        "lastName":  "Williams",
+        "team":  "Georgia State",
+        "weight":  315,
+        "height":  75,
+        "jersey":  54,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5076098",
+        "firstName":  "Obadiah",
+        "lastName":  "Obasuyi",
+        "team":  "Georgia State",
+        "weight":  330,
+        "height":  77,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5076906",
+        "firstName":  "Tyler",
+        "lastName":  "Scott",
+        "team":  "Georgia State",
+        "weight":  199,
+        "height":  73,
+        "jersey":  5,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Mableton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8188333,
+        "homeLongitude":  -84.5822632,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "183422"
+                       ]
+    },
+    {
+        "id":  "5083894",
+        "firstName":  "Camden",
+        "lastName":  "Overton-Howard",
+        "team":  "Georgia State",
+        "weight":  245,
+        "height":  76,
+        "jersey":  0,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086498",
+        "firstName":  "Jaylen",
+        "lastName":  "Jones",
+        "team":  "Georgia State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  23,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096044",
+        "firstName":  "Chams",
+        "lastName":  "Diagne",
+        "team":  "Georgia State",
+        "weight":  207,
+        "height":  76,
+        "jersey":  18,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Riverdale",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5726113,
+        "homeLongitude":  -84.4132594,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096045",
+        "firstName":  "Michael",
+        "lastName":  "Fitzmeyer",
+        "team":  "Georgia State",
+        "weight":  215,
+        "height":  71,
+        "jersey":  47,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096050",
+        "firstName":  "Liam",
+        "lastName":  "Rickman",
+        "team":  "Georgia State",
+        "weight":  222,
+        "height":  72,
+        "jersey":  92,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Guyton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3363045,
+        "homeLongitude":  -81.3914992,
+        "homeCountyFIPS":  "13103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5112634",
+        "firstName":  "Jaylin",
+        "lastName":  "Marshall",
+        "team":  "Georgia State",
+        "weight":  160,
+        "height":  71,
+        "jersey":  16,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Hamilton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7579107,
+        "homeLongitude":  -84.8749311,
+        "homeCountyFIPS":  "13145",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125765",
+        "firstName":  "PJ",
+        "lastName":  "Hatter",
+        "team":  "Georgia State",
+        "weight":  188,
+        "height":  72,
+        "jersey":  7,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "112875"
+                       ]
+    },
+    {
+        "id":  "5138656",
+        "firstName":  "Lane",
+        "lastName":  "Wadle",
+        "team":  "Georgia State",
+        "weight":  233,
+        "height":  76,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Greenfield",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7855096,
+        "homeLongitude":  -85.7681979,
+        "homeCountyFIPS":  "18059",
+        "recruitIds":  [
+                           "110484"
+                       ]
+    },
+    {
+        "id":  "5141396",
+        "firstName":  "Kelan",
+        "lastName":  "Butler",
+        "team":  "Georgia State",
+        "weight":  235,
+        "height":  75,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Jefferson",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1170537,
+        "homeLongitude":  -83.5723876,
+        "homeCountyFIPS":  "13157",
+        "recruitIds":  [
+                           "107131"
+                       ]
+    },
+    {
+        "id":  "5141538",
+        "firstName":  "Ladainnian",
+        "lastName":  "Martin",
+        "team":  "Georgia State",
+        "weight":  180,
+        "height":  70,
+        "jersey":  32,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Greer",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9381361,
+        "homeLongitude":  -82.2272119,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "107253"
+                       ]
+    },
+    {
+        "id":  "5145653",
+        "firstName":  "Austin",
+        "lastName":  "McGee",
+        "team":  "Georgia State",
+        "weight":  160,
+        "height":  68,
+        "jersey":  87,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Watkinsville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8628959,
+        "homeLongitude":  -83.4087709,
+        "homeCountyFIPS":  "13219",
+        "recruitIds":  [
+                           "110569"
+                       ]
+    },
+    {
+        "id":  "5146273",
+        "firstName":  "Dennis",
+        "lastName":  "Murray Jr.",
+        "team":  "Georgia State",
+        "weight":  155,
+        "height":  70,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Daytona Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.2108147,
+        "homeLongitude":  -81.0228331,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+                           "111067"
+                       ]
+    },
+    {
+        "id":  "5147165",
+        "firstName":  "Bernard",
+        "lastName":  "Causey III",
+        "team":  "Georgia State",
+        "weight":  165,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "109452"
+                       ]
+    },
+    {
+        "id":  "5147202",
+        "firstName":  "Deuce",
+        "lastName":  "Walker",
+        "team":  "Georgia State",
+        "weight":  188,
+        "height":  71,
+        "jersey":  7,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Salisbury",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6709727,
+        "homeLongitude":  -80.4742261,
+        "homeCountyFIPS":  "37159",
+        "recruitIds":  [
+                           "110096"
+                       ]
+    },
+    {
+        "id":  "5147692",
+        "firstName":  "Damaine",
+        "lastName":  "Wilson",
+        "team":  "Georgia State",
+        "weight":  215,
+        "height":  74,
+        "jersey":  1,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Pompano Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.2378597,
+        "homeLongitude":  -80.1247667,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "110708"
+                       ]
+    },
+    {
+        "id":  "5149004",
+        "firstName":  "Kyle",
+        "lastName":  "Washington",
+        "team":  "Georgia State",
+        "weight":  170,
+        "height":  68,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hollywood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.0112014,
+        "homeLongitude":  -80.1494901,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "107226"
+                       ]
+    },
+    {
+        "id":  "5151140",
+        "firstName":  "Remez",
+        "lastName":  "Lockhart",
+        "team":  "Georgia State",
+        "weight":  192,
+        "height":  70,
+        "jersey":  31,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Freeport",
+        "homeState":  "GB",
+        "homeCountry":  "Bahamas",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154338",
+        "firstName":  "Djay",
+        "lastName":  "Braswell",
+        "team":  "Georgia State",
+        "weight":  215,
+        "height":  71,
+        "jersey":  2,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Sandersville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9832812,
+        "homeLongitude":  -82.8116031,
+        "homeCountyFIPS":  "13303",
+        "recruitIds":  [
+                           "111501"
+                       ]
+    },
+    {
+        "id":  "5155355",
+        "firstName":  "Jamal",
+        "lastName":  "Bing Jr.",
+        "team":  "Georgia State",
+        "weight":  192,
+        "height":  69,
+        "jersey":  20,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157079",
+        "firstName":  "Jeremiah",
+        "lastName":  "McCrimmon",
+        "team":  "Georgia State",
+        "weight":  320,
+        "height":  76,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OT",
+        "homeCity":  "Apex",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7325352,
+        "homeLongitude":  -78.8505516,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157272",
+        "firstName":  "Derrick",
+        "lastName":  "Maxey III",
+        "team":  "Georgia State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  21,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "112664"
+                       ]
+    },
+    {
+        "id":  "5158829",
+        "firstName":  "Javon",
+        "lastName":  "Robinson",
+        "team":  "Georgia State",
+        "weight":  155,
+        "height":  67,
+        "jersey":  5,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Florida City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.4480101,
+        "homeLongitude":  -80.479102,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161197",
+        "firstName":  "Bo",
+        "lastName":  "Gaines",
+        "team":  "Georgia State",
+        "weight":  188,
+        "height":  71,
+        "jersey":  93,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Watkinsville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8628959,
+        "homeLongitude":  -83.4087709,
+        "homeCountyFIPS":  "13219",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164034",
+        "firstName":  "Daysan",
+        "lastName":  "Ranew",
+        "team":  "Georgia State",
+        "weight":  325,
+        "height":  75,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OT",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167181",
+        "firstName":  "Chandler",
+        "lastName":  "Jordan",
+        "team":  "Georgia State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  24,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "107835"
+                       ]
+    },
+    {
+        "id":  "5173078",
+        "firstName":  "Dominic",
+        "lastName":  "Johnson",
+        "team":  "Georgia State",
+        "weight":  270,
+        "height":  76,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+                           "110780"
+                       ]
+    },
+    {
+        "id":  "5193926",
+        "firstName":  "Cameran",
+        "lastName":  "Brown",
+        "team":  "Georgia State",
+        "weight":  238,
+        "height":  75,
+        "jersey":  8,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5195994",
+        "firstName":  "Brent",
+        "lastName":  "Washington",
+        "team":  "Georgia State",
+        "weight":  250,
+        "height":  70,
+        "jersey":  36,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Rockmart",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0026005,
+        "homeLongitude":  -85.0416133,
+        "homeCountyFIPS":  "13233",
+        "recruitIds":  [
+                           "110942"
+                       ]
+    },
+    {
+        "id":  "5199956",
+        "firstName":  "Ahmed",
+        "lastName":  "Souare",
+        "team":  "Georgia State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Loganville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8389977,
+        "homeLongitude":  -83.9007382,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+                           "108049"
+                       ]
+    },
+    {
+        "id":  "5200100",
+        "firstName":  "Zion",
+        "lastName":  "Lawson",
+        "team":  "Georgia State",
+        "weight":  240,
+        "height":  74,
+        "jersey":  91,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "107753"
+                       ]
+    },
+    {
+        "id":  "5216404",
+        "firstName":  "Joseph",
+        "lastName":  "Holt",
+        "team":  "Georgia State",
+        "weight":  186,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "107894"
+                       ]
+    },
+    {
+        "id":  "5216495",
+        "firstName":  "Derrick",
+        "lastName":  "Avery Jr.",
+        "team":  "Georgia State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216496",
+        "firstName":  "D\u0027Ontae",
+        "lastName":  "Fulton",
+        "team":  "Georgia State",
+        "weight":  160,
+        "height":  71,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Sylvester",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5307349,
+        "homeLongitude":  -83.8354542,
+        "homeCountyFIPS":  "13321",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216497",
+        "firstName":  "Pherleski",
+        "lastName":  "Martin",
+        "team":  "Georgia State",
+        "weight":  320,
+        "height":  76,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "108076"
+                       ]
+    },
+    {
+        "id":  "5216655",
+        "firstName":  "Alex",
+        "lastName":  "Mullings",
+        "team":  "Georgia State",
+        "weight":  290,
+        "height":  73,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Demopolis",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5178284,
+        "homeLongitude":  -87.8368201,
+        "homeCountyFIPS":  "01091",
+        "recruitIds":  [
+                           "108064"
+                       ]
+    },
+    {
+        "id":  "5216698",
+        "firstName":  "TJ",
+        "lastName":  "Peyton",
+        "team":  "Georgia State",
+        "weight":  196,
+        "height":  68,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216706",
+        "firstName":  "TJ",
+        "lastName":  "Stanley",
+        "team":  "Georgia State",
+        "weight":  206,
+        "height":  74,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Lyons",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2043546,
+        "homeLongitude":  -82.321791,
+        "homeCountyFIPS":  "13279",
+        "recruitIds":  [
+                           "108242"
+                       ]
+    },
+    {
+        "id":  "5217750",
+        "firstName":  "Cayden",
+        "lastName":  "Adkins",
+        "team":  "Georgia State",
+        "weight":  235,
+        "height":  73,
+        "jersey":  34,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Elba",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4146108,
+        "homeLongitude":  -86.0677243,
+        "homeCountyFIPS":  "01031",
+        "recruitIds":  [
+                           "108203"
+                       ]
+    },
+    {
+        "id":  "5217752",
+        "firstName":  "Jamari",
+        "lastName":  "Miller",
+        "team":  "Georgia State",
+        "weight":  150,
+        "height":  68,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Opelika",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.72667,
+        "homeLongitude":  -85.39249304591837,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+                           "108374"
+                       ]
+    },
+    {
+        "id":  "5217870",
+        "firstName":  "Aidan",
+        "lastName":  "Andrews",
+        "team":  "Georgia State",
+        "weight":  290,
+        "height":  75,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Griffin",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2467807,
+        "homeLongitude":  -84.2640904,
+        "homeCountyFIPS":  "13255",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220219",
+        "firstName":  "Wesley",
+        "lastName":  "Campbell VI",
+        "team":  "Georgia State",
+        "weight":  240,
+        "height":  76,
+        "jersey":  6,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Fairburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5670562,
+        "homeLongitude":  -84.5810418,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220652",
+        "firstName":  "Marlin",
+        "lastName":  "Dean",
+        "team":  "Georgia State",
+        "weight":  245,
+        "height":  77,
+        "jersey":  9,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Elberton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1112226,
+        "homeLongitude":  -82.8670839,
+        "homeCountyFIPS":  "13105",
+        "recruitIds":  [
+                           "183028"
+                       ]
+    },
+    {
+        "id":  "5220680",
+        "firstName":  "Ted",
+        "lastName":  "Hurst",
+        "team":  "Georgia State",
+        "weight":  185,
+        "height":  75,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220683",
+        "firstName":  "Phoenix",
+        "lastName":  "Moss",
+        "team":  "Georgia State",
+        "weight":  215,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220686",
+        "firstName":  "Chris",
+        "lastName":  "Manuel",
+        "team":  "Georgia State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  36,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Milledgeville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0801429,
+        "homeLongitude":  -83.2320991,
+        "homeCountyFIPS":  "13009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220688",
+        "firstName":  "Tylan",
+        "lastName":  "Smith",
+        "team":  "Georgia State",
+        "weight":  170,
+        "height":  69,
+        "jersey":  42,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220691",
+        "firstName":  "Donovan",
+        "lastName":  "Funsch",
+        "team":  "Georgia State",
+        "weight":  280,
+        "height":  78,
+        "jersey":  52,
+        "year":  2,
+        "position":  "OT",
+        "homeCity":  "Perry",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4586695,
+        "homeLongitude":  -83.7319658,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220692",
+        "firstName":  "Malik",
+        "lastName":  "Jackson",
+        "team":  "Georgia State",
+        "weight":  275,
+        "height":  74,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220694",
+        "firstName":  "Antonio",
+        "lastName":  "Wesley",
+        "team":  "Georgia State",
+        "weight":  175,
+        "height":  69,
+        "jersey":  55,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220696",
+        "firstName":  "Myles",
+        "lastName":  "Abernathy",
+        "team":  "Georgia State",
+        "weight":  200,
+        "height":  75,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220697",
+        "firstName":  "Keron",
+        "lastName":  "Milton",
+        "team":  "Georgia State",
+        "weight":  160,
+        "height":  71,
+        "jersey":  86,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220698",
+        "firstName":  "Spencer",
+        "lastName":  "Radnoti",
+        "team":  "Georgia State",
+        "weight":  230,
+        "height":  76,
+        "jersey":  97,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222607",
+        "firstName":  "Chandler",
+        "lastName":  "Covington",
+        "team":  "Georgia State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Loganville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8389977,
+        "homeLongitude":  -83.9007382,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+                           "108042"
+                       ]
+    },
+    {
+        "id":  "5225888",
+        "firstName":  "Reed",
+        "lastName":  "Chandley",
+        "team":  "Georgia State",
+        "weight":  175,
+        "height":  72,
+        "jersey":  91,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Canton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2367621,
+        "homeLongitude":  -84.4907621,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226466",
+        "firstName":  "Richard",
+        "lastName":  "Kramer",
+        "team":  "Georgia State",
+        "weight":  252,
+        "height":  75,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Port Saint Lucie",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.2939333,
+        "homeLongitude":  -80.3503283,
+        "homeCountyFIPS":  "12111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229332",
+        "firstName":  "Grant",
+        "lastName":  "Hollier",
+        "team":  "Georgia State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Woodstock",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1014112,
+        "homeLongitude":  -84.5192192,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+                           "107577"
+                       ]
+    },
+    {
+        "id":  "5231025",
+        "firstName":  "Gary",
+        "lastName":  "Turner",
+        "team":  "Georgia State",
+        "weight":  160,
+        "height":  72,
+        "jersey":  37,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231027",
+        "firstName":  "Breylen",
+        "lastName":  "Gilbert",
+        "team":  "Georgia State",
+        "weight":  210,
+        "height":  75,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Fairburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5670562,
+        "homeLongitude":  -84.5810418,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231028",
+        "firstName":  "Amari",
+        "lastName":  "Powell",
+        "team":  "Georgia State",
+        "weight":  190,
+        "height":  76,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Cairo",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8774063,
+        "homeLongitude":  -84.2013936,
+        "homeCountyFIPS":  "13131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231030",
+        "firstName":  "Jalen",
+        "lastName":  "Jordan",
+        "team":  "Georgia State",
+        "weight":  270,
+        "height":  72,
+        "jersey":  96,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5232192",
+        "firstName":  "Noah",
+        "lastName":  "Nelson",
+        "team":  "Georgia State",
+        "weight":  299,
+        "height":  77,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5239116",
+        "firstName":  "Jartavius",
+        "lastName":  "Flounoy",
+        "team":  "Georgia State",
+        "weight":  300,
+        "height":  73,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Moultrie",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.179998,
+        "homeLongitude":  -83.7887928,
+        "homeCountyFIPS":  "13071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5255517",
+        "firstName":  "Zachary",
+        "lastName":  "Davis",
+        "team":  "Georgia State",
+        "weight":  225,
+        "height":  71,
+        "jersey":  33,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Homestead",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.4718946,
+        "homeLongitude":  -80.4759905,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "108340"
+                       ]
+    },
+    {
+        "id":  "5258260",
+        "firstName":  "Tyler",
+        "lastName":  "Moore",
+        "team":  "Georgia State",
+        "weight":  230,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Opelika",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.72667,
+        "homeLongitude":  -85.39249304591837,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+                           "108159"
+                       ]
+    },
+    {
+        "id":  "5258537",
+        "firstName":  "Ty",
+        "lastName":  "Snead",
+        "team":  "Georgia State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  22,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "East Dublin",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265682",
+        "firstName":  "Braylin",
+        "lastName":  "Roberts",
+        "team":  "Georgia State",
+        "weight":  310,
+        "height":  76,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Newnan",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3806716,
+        "homeLongitude":  -84.7996573,
+        "homeCountyFIPS":  "13077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295768",
+        "firstName":  "Jonah",
+        "lastName":  "Reeder",
+        "team":  "Georgia State",
+        "weight":  294,
+        "height":  74,
+        "jersey":  0,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Moreno Valley",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.937517,
+        "homeLongitude":  -117.2305944,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295769",
+        "firstName":  "Deuce",
+        "lastName":  "Fillmore",
+        "team":  "Georgia State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  2,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Biloxi",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.374673,
+        "homeLongitude":  -88.84594333482862,
+        "homeCountyFIPS":  "28047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295770",
+        "firstName":  "Demonte",
+        "lastName":  "Gaston",
+        "team":  "Georgia State",
+        "weight":  199,
+        "height":  74,
+        "jersey":  3,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Pensacola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.421309,
+        "homeLongitude":  -87.2169149,
+        "homeCountyFIPS":  "12033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295771",
+        "firstName":  "Jadon",
+        "lastName":  "Olafsson",
+        "team":  "Georgia State",
+        "weight":  170,
+        "height":  69,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295772",
+        "firstName":  "Jabriel",
+        "lastName":  "Rhodes-Nelson",
+        "team":  "Georgia State",
+        "weight":  284,
+        "height":  76,
+        "jersey":  13,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295773",
+        "firstName":  "Coby",
+        "lastName":  "Owens",
+        "team":  "Georgia State",
+        "weight":  210,
+        "height":  71,
+        "jersey":  20,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Saltillo",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3765897,
+        "homeLongitude":  -88.6844613,
+        "homeCountyFIPS":  "28081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295774",
+        "firstName":  "Tayo",
+        "lastName":  "Ashadele",
+        "team":  "Georgia State",
+        "weight":  195,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Sugar Hill",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1064895,
+        "homeLongitude":  -84.0335197,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295775",
+        "firstName":  "Kedrick",
+        "lastName":  "Walker",
+        "team":  "Georgia State",
+        "weight":  210,
+        "height":  74,
+        "jersey":  30,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Adamsville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6009389,
+        "homeLongitude":  -86.9561059,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295776",
+        "firstName":  "Tyson",
+        "lastName":  "McCrary",
+        "team":  "Georgia State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295777",
+        "firstName":  "Ty",
+        "lastName":  "McKey",
+        "team":  "Georgia State",
+        "weight":  175,
+        "height":  69,
+        "jersey":  33,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Villa Rica",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.732052,
+        "homeLongitude":  -84.9191081,
+        "homeCountyFIPS":  "13045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295778",
+        "firstName":  "Timothe",
+        "lastName":  "Dorce",
+        "team":  "Georgia State",
+        "weight":  180,
+        "height":  70,
+        "jersey":  34,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Sandy Springs",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9242688,
+        "homeLongitude":  -84.3785379,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295779",
+        "firstName":  "Kyle",
+        "lastName":  "Veasley",
+        "team":  "Georgia State",
+        "weight":  170,
+        "height":  70,
+        "jersey":  35,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295780",
+        "firstName":  "Christon",
+        "lastName":  "Jones",
+        "team":  "Georgia State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  38,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295781",
+        "firstName":  "Khalil",
+        "lastName":  "Quinn",
+        "team":  "Georgia State",
+        "weight":  170,
+        "height":  70,
+        "jersey":  38,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295782",
+        "firstName":  "Adrian",
+        "lastName":  "Floyd",
+        "team":  "Georgia State",
+        "weight":  175,
+        "height":  69,
+        "jersey":  41,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Rome",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.257038,
+        "homeLongitude":  -85.1646726,
+        "homeCountyFIPS":  "13115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295783",
+        "firstName":  "Kyle",
+        "lastName":  "Mullenix",
+        "team":  "Georgia State",
+        "weight":  215,
+        "height":  78,
+        "jersey":  44,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Woodstock",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1014112,
+        "homeLongitude":  -84.5192192,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295784",
+        "firstName":  "Sean",
+        "lastName":  "Ademokun",
+        "team":  "Georgia State",
+        "weight":  215,
+        "height":  74,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295785",
+        "firstName":  "Dylan",
+        "lastName":  "Dennard",
+        "team":  "Georgia State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  48,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Stockbridge",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5442781,
+        "homeLongitude":  -84.2338093,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295786",
+        "firstName":  "Abdul",
+        "lastName":  "Mohammed",
+        "team":  "Georgia State",
+        "weight":  278,
+        "height":  73,
+        "jersey":  57,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Lilburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901036,
+        "homeLongitude":  -84.1429719,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295787",
+        "firstName":  "Gabriel",
+        "lastName":  "Chigwere",
+        "team":  "Georgia State",
+        "weight":  265,
+        "height":  73,
+        "jersey":  59,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Milton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1321631,
+        "homeLongitude":  -84.300666,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295788",
+        "firstName":  "Jeff",
+        "lastName":  "Burton",
+        "team":  "Georgia State",
+        "weight":  310,
+        "height":  76,
+        "jersey":  62,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Dearborn",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3222599,
+        "homeLongitude":  -83.1763145,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295789",
+        "firstName":  "Hunter",
+        "lastName":  "Britt",
+        "team":  "Georgia State",
+        "weight":  305,
+        "height":  76,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295790",
+        "firstName":  "Neil",
+        "lastName":  "Sledge",
+        "team":  "Georgia State",
+        "weight":  305,
+        "height":  77,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295791",
+        "firstName":  "Jaden",
+        "lastName":  "Roper",
+        "team":  "Georgia State",
+        "weight":  310,
+        "height":  75,
+        "jersey":  98,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Goose Creek",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9961038,
+        "homeLongitude":  -80.0387292,
+        "homeCountyFIPS":  "45015",
+        "recruitIds":  [
+                           "182961"
+                       ]
+    },
+    {
+        "id":  "5306616",
+        "firstName":  "Kynjrick",
+        "lastName":  "Boyd",
+        "team":  "Georgia State",
+        "weight":  310,
+        "height":  75,
+        "jersey":  59,
+        "year":  3,
+        "position":  "OT",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306617",
+        "firstName":  "LeState",
+        "lastName":  "Williams",
+        "team":  "Georgia State",
+        "weight":  320,
+        "height":  74,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    }
+]

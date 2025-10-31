@@ -1,0 +1,2242 @@
+﻿[
+    {
+        "id":  "4430150",
+        "firstName":  "Cameron",
+        "lastName":  "Kinnie",
+        "team":  "UCF",
+        "weight":  315,
+        "height":  75,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "119984"
+                       ]
+    },
+    {
+        "id":  "4431264",
+        "firstName":  "Gaard",
+        "lastName":  "Memmelaar",
+        "team":  "UCF",
+        "weight":  315,
+        "height":  76,
+        "jersey":  64,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Middleton",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.7068282,
+        "homeLongitude":  -116.6201357,
+        "homeCountyFIPS":  "16027",
+        "recruitIds":  [
+                           "118921"
+                       ]
+    },
+    {
+        "id":  "4433595",
+        "firstName":  "Dallan",
+        "lastName":  "Coleman",
+        "team":  "UCF",
+        "weight":  210,
+        "height":  78,
+        "jersey":  83,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4565488",
+        "firstName":  "Patrick",
+        "lastName":  "Barnett",
+        "team":  "UCF",
+        "weight":  300,
+        "height":  78,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Key West",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  24.5625566,
+        "homeLongitude":  -81.7724368,
+        "homeCountyFIPS":  "12087",
+        "recruitIds":  [
+                           "120055"
+                       ]
+    },
+    {
+        "id":  "4567896",
+        "firstName":  "Paul",
+        "lastName":  "Rubelt",
+        "team":  "UCF",
+        "weight":  330,
+        "height":  82,
+        "jersey":  69,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Berlin",
+        "homeState":  null,
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4592832",
+        "firstName":  "Marcus",
+        "lastName":  "Burke",
+        "team":  "UCF",
+        "weight":  197,
+        "height":  75,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "115926"
+                       ]
+    },
+    {
+        "id":  "4676889",
+        "firstName":  "Myles",
+        "lastName":  "Montgomery",
+        "team":  "UCF",
+        "weight":  205,
+        "height":  71,
+        "jersey":  22,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683165",
+        "firstName":  "Jaden",
+        "lastName":  "Nixon",
+        "team":  "UCF",
+        "weight":  185,
+        "height":  70,
+        "jersey":  5,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Irving",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8295183,
+        "homeLongitude":  -96.9442177,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684084",
+        "firstName":  "Keli",
+        "lastName":  "Lawson",
+        "team":  "UCF",
+        "weight":  223,
+        "height":  76,
+        "jersey":  0,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Stephens City",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0834398,
+        "homeLongitude":  -78.2180567,
+        "homeCountyFIPS":  "51069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685066",
+        "firstName":  "Noe",
+        "lastName":  "Ruelas",
+        "team":  "UCF",
+        "weight":  197,
+        "height":  73,
+        "jersey":  16,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "West Hartford",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7629122,
+        "homeLongitude":  -72.75664456297505,
+        "homeCountyFIPS":  "09003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685291",
+        "firstName":  "Jacurri",
+        "lastName":  "Brown",
+        "team":  "UCF",
+        "weight":  220,
+        "height":  76,
+        "jersey":  11,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "115982"
+                       ]
+    },
+    {
+        "id":  "4685294",
+        "firstName":  "Jyaire",
+        "lastName":  "Brown",
+        "team":  "UCF",
+        "weight":  177,
+        "height":  71,
+        "jersey":  15,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "111317"
+                       ]
+    },
+    {
+        "id":  "4685353",
+        "firstName":  "Jaeden",
+        "lastName":  "Gould",
+        "team":  "UCF",
+        "weight":  205,
+        "height":  74,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Somerset",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2762189,
+        "homeLongitude":  -74.8490528,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+                           "113804"
+                       ]
+    },
+    {
+        "id":  "4695840",
+        "firstName":  "Jabari",
+        "lastName":  "Brooks",
+        "team":  "UCF",
+        "weight":  335,
+        "height":  75,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Sandersville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9832812,
+        "homeLongitude":  -82.8116031,
+        "homeCountyFIPS":  "13303",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4700135",
+        "firstName":  "Cam",
+        "lastName":  "Fancher",
+        "team":  "UCF",
+        "weight":  200,
+        "height":  74,
+        "jersey":  14,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "117496"
+                       ]
+    },
+    {
+        "id":  "4708164",
+        "firstName":  "Jayden",
+        "lastName":  "McDonald",
+        "team":  "UCF",
+        "weight":  232,
+        "height":  76,
+        "jersey":  38,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Salem",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.293378,
+        "homeLongitude":  -80.054667,
+        "homeCountyFIPS":  "51775",
+        "recruitIds":  [
+                           "117748"
+                       ]
+    },
+    {
+        "id":  "4709684",
+        "firstName":  "Jayden",
+        "lastName":  "Williams",
+        "team":  "UCF",
+        "weight":  185,
+        "height":  71,
+        "jersey":  23,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Valrico",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9484265,
+        "homeLongitude":  -82.23621545220522,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "117927"
+                       ]
+    },
+    {
+        "id":  "4710067",
+        "firstName":  "Malachi",
+        "lastName":  "Lawrence",
+        "team":  "UCF",
+        "weight":  250,
+        "height":  76,
+        "jersey":  51,
+        "year":  4,
+        "position":  "EDGE",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4726151",
+        "firstName":  "Nyjalik",
+        "lastName":  "Kelly",
+        "team":  "UCF",
+        "weight":  250,
+        "height":  77,
+        "jersey":  9,
+        "year":  4,
+        "position":  "EDGE",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "113633"
+                       ]
+    },
+    {
+        "id":  "4738818",
+        "firstName":  "Jamaal",
+        "lastName":  "Johnson",
+        "team":  "UCF",
+        "weight":  250,
+        "height":  74,
+        "jersey":  99,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4801307",
+        "firstName":  "Tayven",
+        "lastName":  "Jackson",
+        "team":  "UCF",
+        "weight":  212,
+        "height":  76,
+        "jersey":  2,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Greenwood",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6136578,
+        "homeLongitude":  -86.1066526,
+        "homeCountyFIPS":  "18081",
+        "recruitIds":  [
+                           "113741"
+                       ]
+    },
+    {
+        "id":  "4808742",
+        "firstName":  "Ja\u0027Cari",
+        "lastName":  "Henderson",
+        "team":  "UCF",
+        "weight":  175,
+        "height":  72,
+        "jersey":  1,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Sanford",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.8117297,
+        "homeLongitude":  -81.2680345,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4808748",
+        "firstName":  "Demari",
+        "lastName":  "Henderson",
+        "team":  "UCF",
+        "weight":  170,
+        "height":  72,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Sanford",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.8117297,
+        "homeLongitude":  -81.2680345,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+                           "114164"
+                       ]
+    },
+    {
+        "id":  "4812373",
+        "firstName":  "TJ",
+        "lastName":  "Bullard",
+        "team":  "UCF",
+        "weight":  200,
+        "height":  73,
+        "jersey":  16,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4812380",
+        "firstName":  "Kam",
+        "lastName":  "Moore",
+        "team":  "UCF",
+        "weight":  205,
+        "height":  73,
+        "jersey":  30,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Sanford",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.8117297,
+        "homeLongitude":  -81.2680345,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+                           "114819"
+                       ]
+    },
+    {
+        "id":  "4832028",
+        "firstName":  "Jayden",
+        "lastName":  "Bellamy",
+        "team":  "UCF",
+        "weight":  180,
+        "height":  73,
+        "jersey":  29,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Freehold",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2601096,
+        "homeLongitude":  -74.2737573,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+                           "113995"
+                       ]
+    },
+    {
+        "id":  "4836467",
+        "firstName":  "Keshaun",
+        "lastName":  "Hudson",
+        "team":  "UCF",
+        "weight":  323,
+        "height":  73,
+        "jersey":  91,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837207",
+        "firstName":  "Preston",
+        "lastName":  "Cushman",
+        "team":  "UCF",
+        "weight":  305,
+        "height":  77,
+        "jersey":  78,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870654",
+        "firstName":  "Lewis",
+        "lastName":  "Carter",
+        "team":  "UCF",
+        "weight":  224,
+        "height":  72,
+        "jersey":  20,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "111410"
+                       ]
+    },
+    {
+        "id":  "4870740",
+        "firstName":  "Troy",
+        "lastName":  "Ford Jr.",
+        "team":  "UCF",
+        "weight":  235,
+        "height":  74,
+        "jersey":  28,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Richmond Hill",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9382652,
+        "homeLongitude":  -81.3034433,
+        "homeCountyFIPS":  "13029",
+        "recruitIds":  [
+                           "112116"
+                       ]
+    },
+    {
+        "id":  "4870792",
+        "firstName":  "Derrick",
+        "lastName":  "LeBlanc",
+        "team":  "UCF",
+        "weight":  310,
+        "height":  77,
+        "jersey":  88,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Kissimmee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2918995,
+        "homeLongitude":  -81.4075838,
+        "homeCountyFIPS":  "12097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4871055",
+        "firstName":  "John",
+        "lastName":  "Walker",
+        "team":  "UCF",
+        "weight":  324,
+        "height":  76,
+        "jersey":  55,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Kissimmee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2918995,
+        "homeLongitude":  -81.4075838,
+        "homeCountyFIPS":  "12097",
+        "recruitIds":  [
+                           "111340"
+                       ]
+    },
+    {
+        "id":  "4873906",
+        "firstName":  "Phillip",
+        "lastName":  "Dunnam",
+        "team":  "UCF",
+        "weight":  190,
+        "height":  73,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Miami Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7929198,
+        "homeLongitude":  -80.1353006,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "114187"
+                       ]
+    },
+    {
+        "id":  "4874685",
+        "firstName":  "Dominick",
+        "lastName":  "Campbell",
+        "team":  "UCF",
+        "weight":  268,
+        "height":  81,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Scarborough",
+        "homeState":  "ME",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.5902122,
+        "homeLongitude":  -70.3392584,
+        "homeCountyFIPS":  "23005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875126",
+        "firstName":  "Horace",
+        "lastName":  "Lockett",
+        "team":  "UCF",
+        "weight":  355,
+        "height":  78,
+        "jersey":  13,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875681",
+        "firstName":  "Keegan",
+        "lastName":  "Smith",
+        "team":  "UCF",
+        "weight":  314,
+        "height":  75,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Sunrise",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1482449,
+        "homeLongitude":  -80.32888594100868,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "120308"
+                       ]
+    },
+    {
+        "id":  "4876462",
+        "firstName":  "Isaiah",
+        "lastName":  "Reed",
+        "team":  "UCF",
+        "weight":  185,
+        "height":  72,
+        "jersey":  14,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899481",
+        "firstName":  "Phil",
+        "lastName":  "Picciotti",
+        "team":  "UCF",
+        "weight":  245,
+        "height":  75,
+        "jersey":  33,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Perkasie",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.372048,
+        "homeLongitude":  -75.292676,
+        "homeCountyFIPS":  "42017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4911931",
+        "firstName":  "Carter",
+        "lastName":  "Miller",
+        "team":  "UCF",
+        "weight":  300,
+        "height":  74,
+        "jersey":  52,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918127",
+        "firstName":  "Braeden",
+        "lastName":  "Marshall",
+        "team":  "UCF",
+        "weight":  175,
+        "height":  70,
+        "jersey":  4,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Lake Mary",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.756618000000003,
+        "homeLongitude":  -81.33888382214167,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+                           "111723"
+                       ]
+    },
+    {
+        "id":  "4920155",
+        "firstName":  "Andrew",
+        "lastName":  "Rumph",
+        "team":  "UCF",
+        "weight":  330,
+        "height":  77,
+        "jersey":  87,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Palmetto",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.5214269,
+        "homeLongitude":  -82.5723193,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4922996",
+        "firstName":  "Dylan",
+        "lastName":  "Wade",
+        "team":  "UCF",
+        "weight":  240,
+        "height":  74,
+        "jersey":  0,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4941009",
+        "firstName":  "Isaiah",
+        "lastName":  "Nixon",
+        "team":  "UCF",
+        "weight":  240,
+        "height":  76,
+        "jersey":  6,
+        "year":  2,
+        "position":  "EDGE",
+        "homeCity":  "Saint Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "111527"
+                       ]
+    },
+    {
+        "id":  "5077874",
+        "firstName":  "Max",
+        "lastName":  "Drag",
+        "team":  "UCF",
+        "weight":  230,
+        "height":  76,
+        "jersey":  80,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Chapin",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1659795,
+        "homeLongitude":  -81.3498212,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+                           "113457"
+                       ]
+    },
+    {
+        "id":  "5077897",
+        "firstName":  "Rodney",
+        "lastName":  "Lora",
+        "team":  "UCF",
+        "weight":  300,
+        "height":  75,
+        "jersey":  94,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "North Arlington",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.788434,
+        "homeLongitude":  -74.1331988,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+                           "111957"
+                       ]
+    },
+    {
+        "id":  "5079386",
+        "firstName":  "Ric\u0027Darious",
+        "lastName":  "Farmer",
+        "team":  "UCF",
+        "weight":  170,
+        "height":  72,
+        "jersey":  6,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Melbourne",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0836269,
+        "homeLongitude":  -80.6081089,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "109116"
+                       ]
+    },
+    {
+        "id":  "5079405",
+        "firstName":  "Stacy",
+        "lastName":  "Gage",
+        "team":  "UCF",
+        "weight":  210,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079427",
+        "firstName":  "Sincere",
+        "lastName":  "Edwards",
+        "team":  "UCF",
+        "weight":  240,
+        "height":  75,
+        "jersey":  10,
+        "year":  2,
+        "position":  "EDGE",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079462",
+        "firstName":  "Kylan",
+        "lastName":  "Fox",
+        "team":  "UCF",
+        "weight":  229,
+        "height":  76,
+        "jersey":  1,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "108998"
+                       ]
+    },
+    {
+        "id":  "5079502",
+        "firstName":  "Jaylen",
+        "lastName":  "Heyward",
+        "team":  "UCF",
+        "weight":  185,
+        "height":  72,
+        "jersey":  17,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Rockledge",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.313751500000002,
+        "homeLongitude":  -80.72421890178558,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "108930"
+                       ]
+    },
+    {
+        "id":  "5079623",
+        "firstName":  "Christian",
+        "lastName":  "Peterson",
+        "team":  "UCF",
+        "weight":  175,
+        "height":  70,
+        "jersey":  26,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Dothan",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2237434,
+        "homeLongitude":  -85.3933906,
+        "homeCountyFIPS":  "01069",
+        "recruitIds":  [
+                           "109313"
+                       ]
+    },
+    {
+        "id":  "5079686",
+        "firstName":  "Bredell",
+        "lastName":  "Richardson",
+        "team":  "UCF",
+        "weight":  180,
+        "height":  73,
+        "jersey":  8,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "109065"
+                       ]
+    },
+    {
+        "id":  "5080698",
+        "firstName":  "Dalton",
+        "lastName":  "Riggs",
+        "team":  "UCF",
+        "weight":  230,
+        "height":  75,
+        "jersey":  47,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Eagle",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6954424,
+        "homeLongitude":  -116.3540138,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5080968",
+        "firstName":  "Aymeric",
+        "lastName":  "Koumba",
+        "team":  "UCF",
+        "weight":  260,
+        "height":  77,
+        "jersey":  12,
+        "year":  2,
+        "position":  "EDGE",
+        "homeCity":  "Bordeaux",
+        "homeState":  "",
+        "homeCountry":  "France",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081213",
+        "firstName":  "DJ",
+        "lastName":  "Black",
+        "team":  "UCF",
+        "weight":  195,
+        "height":  75,
+        "jersey":  9,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Inman",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0470617,
+        "homeLongitude":  -82.0901088,
+        "homeCountyFIPS":  "45083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081393",
+        "firstName":  "Connor",
+        "lastName":  "Meadows",
+        "team":  "UCF",
+        "weight":  300,
+        "height":  76,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Trenton",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9807252,
+        "homeLongitude":  -88.9416829,
+        "homeCountyFIPS":  "47053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082953",
+        "firstName":  "Anthony",
+        "lastName":  "Venneri",
+        "team":  "UCF",
+        "weight":  225,
+        "height":  72,
+        "jersey":  40,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Hamilton",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083371",
+        "firstName":  "Davi",
+        "lastName":  "Belfort",
+        "team":  "UCF",
+        "weight":  196,
+        "height":  71,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Rio De Janeiro",
+        "homeState":  "",
+        "homeCountry":  "Brazil",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "109461"
+                       ]
+    },
+    {
+        "id":  "5085395",
+        "firstName":  "Terrell",
+        "lastName":  "Jackson",
+        "team":  "UCF",
+        "weight":  170,
+        "height":  73,
+        "jersey":  34,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085403",
+        "firstName":  "Shaheem",
+        "lastName":  "Hill",
+        "team":  "UCF",
+        "weight":  320,
+        "height":  76,
+        "jersey":  63,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085404",
+        "firstName":  "Thomas",
+        "lastName":  "Wadsworth",
+        "team":  "UCF",
+        "weight":  240,
+        "height":  75,
+        "jersey":  84,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Melbourne",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0836269,
+        "homeLongitude":  -80.6081089,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085405",
+        "firstName":  "Dwartney",
+        "lastName":  "Wortham",
+        "team":  "UCF",
+        "weight":  175,
+        "height":  72,
+        "jersey":  87,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lagrange",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.039291,
+        "homeLongitude":  -85.0313269,
+        "homeCountyFIPS":  "13285",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085950",
+        "firstName":  "Cole",
+        "lastName":  "Kozlowski",
+        "team":  "UCF",
+        "weight":  230,
+        "height":  74,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Spring Lake",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1535132,
+        "homeLongitude":  -74.0293941,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088159",
+        "firstName":  "Chris",
+        "lastName":  "Domercant",
+        "team":  "UCF",
+        "weight":  187,
+        "height":  73,
+        "jersey":  13,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Bellingham",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0869493,
+        "homeLongitude":  -71.4746436,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092511",
+        "firstName":  "Brock",
+        "lastName":  "Hansel",
+        "team":  "UCF",
+        "weight":  160,
+        "height":  70,
+        "jersey":  17,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Lake Worth",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.615891,
+        "homeLongitude":  -80.0691435,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092994",
+        "firstName":  "DJ",
+        "lastName":  "Bell",
+        "team":  "UCF",
+        "weight":  180,
+        "height":  74,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Pensacola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.421309,
+        "homeLongitude":  -87.2169149,
+        "homeCountyFIPS":  "12033",
+        "recruitIds":  [
+                           "115384"
+                       ]
+    },
+    {
+        "id":  "5101237",
+        "firstName":  "Anthony",
+        "lastName":  "Coaxum",
+        "team":  "UCF",
+        "weight":  255,
+        "height":  76,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125729",
+        "firstName":  "RJ",
+        "lastName":  "Jackson Jr.",
+        "team":  "UCF",
+        "weight":  310,
+        "height":  75,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Choctaw",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4975654,
+        "homeLongitude":  -97.2689263,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5130410",
+        "firstName":  "Jakob",
+        "lastName":  "Gude",
+        "team":  "UCF",
+        "weight":  176,
+        "height":  71,
+        "jersey":  18,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "109126"
+                       ]
+    },
+    {
+        "id":  "5141668",
+        "firstName":  "Taevion",
+        "lastName":  "Swint",
+        "team":  "UCF",
+        "weight":  185,
+        "height":  70,
+        "jersey":  4,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Kissimmee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2918995,
+        "homeLongitude":  -81.4075838,
+        "homeCountyFIPS":  "12097",
+        "recruitIds":  [
+                           "106502"
+                       ]
+    },
+    {
+        "id":  "5141762",
+        "firstName":  "Tony",
+        "lastName":  "Williams",
+        "team":  "UCF",
+        "weight":  190,
+        "height":  74,
+        "jersey":  3,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "106600"
+                       ]
+    },
+    {
+        "id":  "5142600",
+        "firstName":  "Waden",
+        "lastName":  "Charles",
+        "team":  "UCF",
+        "weight":  185,
+        "height":  74,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Boynton Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.5256179,
+        "homeLongitude":  -80.0666026,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142612",
+        "firstName":  "Rukeem",
+        "lastName":  "Stroud",
+        "team":  "UCF",
+        "weight":  160,
+        "height":  71,
+        "jersey":  25,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Plant City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.01806015,
+        "homeLongitude":  -82.11848198507127,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "106723"
+                       ]
+    },
+    {
+        "id":  "5146914",
+        "firstName":  "Tyreek\u0027e",
+        "lastName":  "Robinson",
+        "team":  "UCF",
+        "weight":  340,
+        "height":  74,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148656",
+        "firstName":  "Caden",
+        "lastName":  "Piening",
+        "team":  "UCF",
+        "weight":  245,
+        "height":  77,
+        "jersey":  18,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151048",
+        "firstName":  "Duane",
+        "lastName":  "Thomas Jr.",
+        "team":  "UCF",
+        "weight":  175,
+        "height":  68,
+        "jersey":  7,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Miami Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.9423108,
+        "homeLongitude":  -80.23976495072381,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "113212"
+                       ]
+    },
+    {
+        "id":  "5152180",
+        "firstName":  "Hudson",
+        "lastName":  "Gibbs",
+        "team":  "UCF",
+        "weight":  185,
+        "height":  69,
+        "jersey":  19,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Winter Park",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.13784445,
+        "homeLongitude":  -81.75399813758739,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152183",
+        "firstName":  "Nicholas",
+        "lastName":  "Antoine",
+        "team":  "UCF",
+        "weight":  198,
+        "height":  76,
+        "jersey":  27,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Daytona Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.2108147,
+        "homeLongitude":  -81.0228331,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152185",
+        "firstName":  "Matthew",
+        "lastName":  "Prigmore",
+        "team":  "UCF",
+        "weight":  320,
+        "height":  75,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Weston",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.103632,
+        "homeLongitude":  -80.40310198173701,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152186",
+        "firstName":  "Andrew",
+        "lastName":  "Phelan",
+        "team":  "UCF",
+        "weight":  250,
+        "height":  75,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160072",
+        "firstName":  "Antione",
+        "lastName":  "Jackson",
+        "team":  "UCF",
+        "weight":  175,
+        "height":  73,
+        "jersey":  7,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Lauderhill",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1567308,
+        "homeLongitude":  -80.22506769232564,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161780",
+        "firstName":  "Jordyn",
+        "lastName":  "Bridgewater",
+        "team":  "UCF",
+        "weight":  170,
+        "height":  72,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Winter Garden",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5656649,
+        "homeLongitude":  -81.5856742,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "109994"
+                       ]
+    },
+    {
+        "id":  "5163493",
+        "firstName":  "Quentin",
+        "lastName":  "Hatch",
+        "team":  "UCF",
+        "weight":  215,
+        "height":  73,
+        "jersey":  45,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163494",
+        "firstName":  "Ethan",
+        "lastName":  "Higgins",
+        "team":  "UCF",
+        "weight":  280,
+        "height":  78,
+        "jersey":  68,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Brooksville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5552719,
+        "homeLongitude":  -82.3878709,
+        "homeCountyFIPS":  "12053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163560",
+        "firstName":  "Jeffson",
+        "lastName":  "Lafontant",
+        "team":  "UCF",
+        "weight":  295,
+        "height":  75,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "North Miami Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.9331488,
+        "homeLongitude":  -80.1625463,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164357",
+        "firstName":  "Carl",
+        "lastName":  "Jenkins Jr.",
+        "team":  "UCF",
+        "weight":  177,
+        "height":  74,
+        "jersey":  12,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Saint Augustine",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8946952,
+        "homeLongitude":  -81.3145395,
+        "homeCountyFIPS":  "12109",
+        "recruitIds":  [
+                           "106842"
+                       ]
+    },
+    {
+        "id":  "5166452",
+        "firstName":  "Josh",
+        "lastName":  "Dorsainvil",
+        "team":  "UCF",
+        "weight":  230,
+        "height":  77,
+        "jersey":  44,
+        "year":  4,
+        "position":  "EDGE",
+        "homeCity":  "Orange Park",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1654707,
+        "homeLongitude":  -81.7016346,
+        "homeCountyFIPS":  "12019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166884",
+        "firstName":  "Jaquez",
+        "lastName":  "Joiner",
+        "team":  "UCF",
+        "weight":  260,
+        "height":  76,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cocoa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.3553873,
+        "homeLongitude":  -80.7318827,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "107417"
+                       ]
+    },
+    {
+        "id":  "5198311",
+        "firstName":  "Malakhi",
+        "lastName":  "Boone",
+        "team":  "UCF",
+        "weight":  235,
+        "height":  74,
+        "jersey":  32,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Bushnell",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6644827,
+        "homeLongitude":  -82.1117399,
+        "homeCountyFIPS":  "12119",
+        "recruitIds":  [
+                           "107034"
+                       ]
+    },
+    {
+        "id":  "5212731",
+        "firstName":  "Jacob",
+        "lastName":  "Maiava",
+        "team":  "UCF",
+        "weight":  275,
+        "height":  74,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kahuku",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.679124,
+        "homeLongitude":  -157.94838,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "107868"
+                       ]
+    },
+    {
+        "id":  "5221387",
+        "firstName":  "Chase",
+        "lastName":  "Jarrett",
+        "team":  "UCF",
+        "weight":  195,
+        "height":  72,
+        "jersey":  36,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221388",
+        "firstName":  "Tyler",
+        "lastName":  "Wrenn",
+        "team":  "UCF",
+        "weight":  195,
+        "height":  71,
+        "jersey":  32,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Fort Pierce",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4467056,
+        "homeLongitude":  -80.3256056,
+        "homeCountyFIPS":  "12111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221390",
+        "firstName":  "Colin",
+        "lastName":  "Cook",
+        "team":  "UCF",
+        "weight":  310,
+        "height":  75,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221391",
+        "firstName":  "Thomas",
+        "lastName":  "Gearity",
+        "team":  "UCF",
+        "weight":  312,
+        "height":  76,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Saint Cloud",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2498534,
+        "homeLongitude":  -81.2839038,
+        "homeCountyFIPS":  "12097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221392",
+        "firstName":  "Carson",
+        "lastName":  "Hinshaw",
+        "team":  "UCF",
+        "weight":  170,
+        "height":  70,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lake Mary",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.756618000000003,
+        "homeLongitude":  -81.33888382214167,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221393",
+        "firstName":  "Caleb",
+        "lastName":  "Rollerson",
+        "team":  "UCF",
+        "weight":  205,
+        "height":  74,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5232402",
+        "firstName":  "Justin",
+        "lastName":  "Royes",
+        "team":  "UCF",
+        "weight":  310,
+        "height":  77,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Suffolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7282096,
+        "homeLongitude":  -76.5835703,
+        "homeCountyFIPS":  "51800",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265070",
+        "firstName":  "Camp",
+        "lastName":  "Lott",
+        "team":  "UCF",
+        "weight":  250,
+        "height":  78,
+        "jersey":  57,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mccomb",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2437872,
+        "homeLongitude":  -90.4531536,
+        "homeCountyFIPS":  "28113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265516",
+        "firstName":  "RaiShaun",
+        "lastName":  "McHaney",
+        "team":  "UCF",
+        "weight":  260,
+        "height":  80,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265522",
+        "firstName":  "Trenton",
+        "lastName":  "Turner",
+        "team":  "UCF",
+        "weight":  320,
+        "height":  74,
+        "jersey":  54,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5279724",
+        "firstName":  "Owen",
+        "lastName":  "Spell",
+        "team":  "UCF",
+        "weight":  310,
+        "height":  80,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Jesup",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.6074365,
+        "homeLongitude":  -81.8853924,
+        "homeCountyFIPS":  "13305",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296076",
+        "firstName":  "Noah",
+        "lastName":  "McGough",
+        "team":  "UCF",
+        "weight":  175,
+        "height":  71,
+        "jersey":  31,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296077",
+        "firstName":  "Agyeman",
+        "lastName":  "Addae",
+        "team":  "UCF",
+        "weight":  185,
+        "height":  70,
+        "jersey":  35,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296078",
+        "firstName":  "Rocklyn",
+        "lastName":  "Kelley",
+        "team":  "UCF",
+        "weight":  235,
+        "height":  73,
+        "jersey":  37,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296079",
+        "firstName":  "Andrea",
+        "lastName":  "Parisi",
+        "team":  "UCF",
+        "weight":  167,
+        "height":  71,
+        "jersey":  39,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bergamo",
+        "homeState":  "",
+        "homeCountry":  "Italy",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296080",
+        "firstName":  "Chance",
+        "lastName":  "Nixon",
+        "team":  "UCF",
+        "weight":  179,
+        "height":  69,
+        "jersey":  42,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Oviedo",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6702526,
+        "homeLongitude":  -81.2084941,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296081",
+        "firstName":  "LaParka",
+        "lastName":  "Langston",
+        "team":  "UCF",
+        "weight":  305,
+        "height":  79,
+        "jersey":  53,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "182933"
+                       ]
+    },
+    {
+        "id":  "5296082",
+        "firstName":  "Noah",
+        "lastName":  "Senka",
+        "team":  "UCF",
+        "weight":  270,
+        "height":  74,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Seminole",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.842588,
+        "homeLongitude":  -82.7788139333887,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296083",
+        "firstName":  "Zack",
+        "lastName":  "Palmer",
+        "team":  "UCF",
+        "weight":  185,
+        "height":  72,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296084",
+        "firstName":  "Chase",
+        "lastName":  "Hinshaw",
+        "team":  "UCF",
+        "weight":  185,
+        "height":  74,
+        "jersey":  86,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lake Mary",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.756618000000003,
+        "homeLongitude":  -81.33888382214167,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296085",
+        "firstName":  "Mason",
+        "lastName":  "Denaburg",
+        "team":  "UCF",
+        "weight":  195,
+        "height":  76,
+        "jersey":  97,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Merritt Island",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5391651,
+        "homeLongitude":  -80.6719958,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5305889",
+        "firstName":  "Donnell",
+        "lastName":  "Johnson",
+        "team":  "UCF",
+        "weight":  null,
+        "height":  null,
+        "jersey":  49,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

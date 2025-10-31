@@ -1,0 +1,42 @@
+[
+  {
+    "player_name": "Malachi Nelson",
+    "team": "UTEP",
+    "opponent": "LIB",
+    "kickoff_et": "2025-10-09T00:00:00+00:00",
+    "stat_name": "pass_yds",
+    "threshold": 229.5,
+    "prop": "Passing Yards",
+    "league": "cfb"
+  },
+  {
+    "player_name": "Malachi Nelson",
+    "team": "UTEP",
+    "opponent": "LIB",
+    "kickoff_et": "2025-10-09T00:00:00+00:00",
+    "stat_name": "pass_yds",
+    "threshold": 235.5,
+    "prop": "Passing Yards",
+    "league": "cfb"
+  },
+  {
+    "player_name": "Malachi Nelson",
+    "team": "UTEP",
+    "opponent": "LIB",
+    "kickoff_et": "2025-10-09T00:00:00+00:00",
+    "stat_name": "pass_yds",
+    "threshold": 220.5,
+    "prop": "Passing Yards",
+    "league": "cfb"
+  },
+  {
+    "player_name": "Jake Retzlaff",
+    "team": "TUL",
+    "opponent": "ECU",
+    "kickoff_et": "2025-10-09T23:30:00+00:00",
+    "stat_name": "rush_yds",
+    "threshold": 56.5,
+    "prop": "Rushing Yards",
+    "league": "cfb"
+  }
+]

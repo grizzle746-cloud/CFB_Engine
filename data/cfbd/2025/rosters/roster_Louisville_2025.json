@@ -1,0 +1,2182 @@
+﻿[
+    {
+        "id":  "4427011",
+        "firstName":  "Vic",
+        "lastName":  "Cutler",
+        "team":  "Louisville",
+        "weight":  300,
+        "height":  75,
+        "jersey":  59,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "West Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5184775,
+        "homeLongitude":  -92.1476353,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+                           "125664"
+                       ]
+    },
+    {
+        "id":  "4429604",
+        "firstName":  "Michael",
+        "lastName":  "Flores",
+        "team":  "Louisville",
+        "weight":  310,
+        "height":  75,
+        "jersey":  51,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430185",
+        "firstName":  "Caullin",
+        "lastName":  "Lacy",
+        "team":  "Louisville",
+        "weight":  190,
+        "height":  70,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "120370"
+                       ]
+    },
+    {
+        "id":  "4430919",
+        "firstName":  "Wesley",
+        "lastName":  "Bailey",
+        "team":  "Louisville",
+        "weight":  265,
+        "height":  77,
+        "jersey":  23,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Ottawa",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431209",
+        "firstName":  "Dacari",
+        "lastName":  "Collins",
+        "team":  "Louisville",
+        "weight":  215,
+        "height":  76,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "115923"
+                       ]
+    },
+    {
+        "id":  "4431580",
+        "firstName":  "Miller",
+        "lastName":  "Moss",
+        "team":  "Louisville",
+        "weight":  210,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "115817"
+                       ]
+    },
+    {
+        "id":  "4433908",
+        "firstName":  "Trevonte",
+        "lastName":  "Sylvester",
+        "team":  "Louisville",
+        "weight":  280,
+        "height":  78,
+        "jersey":  70,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Breaux Bridge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2735323,
+        "homeLongitude":  -91.8992837,
+        "homeCountyFIPS":  "22099",
+        "recruitIds":  [
+                           "120399"
+                       ]
+    },
+    {
+        "id":  "4568099",
+        "firstName":  "Justin",
+        "lastName":  "Beadles",
+        "team":  "Louisville",
+        "weight":  270,
+        "height":  77,
+        "jersey":  19,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4568699",
+        "firstName":  "Rasheed",
+        "lastName":  "Miller",
+        "team":  "Louisville",
+        "weight":  310,
+        "height":  79,
+        "jersey":  60,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lake Wales",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9014133,
+        "homeLongitude":  -81.5859099,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "120265"
+                       ]
+    },
+    {
+        "id":  "4576120",
+        "firstName":  "Lance",
+        "lastName":  "Robinson",
+        "team":  "Louisville",
+        "weight":  290,
+        "height":  76,
+        "jersey":  53,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Camilla",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2312887,
+        "homeLongitude":  -84.2103726,
+        "homeCountyFIPS":  "13205",
+        "recruitIds":  [
+                           "120674"
+                       ]
+    },
+    {
+        "id":  "4585554",
+        "firstName":  "Nigel",
+        "lastName":  "Williams",
+        "team":  "Louisville",
+        "weight":  200,
+        "height":  71,
+        "jersey":  33,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "119869"
+                       ]
+    },
+    {
+        "id":  "4682626",
+        "firstName":  "Pete",
+        "lastName":  "Nygra",
+        "team":  "Louisville",
+        "weight":  300,
+        "height":  76,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "117967"
+                       ]
+    },
+    {
+        "id":  "4682906",
+        "firstName":  "Makylan",
+        "lastName":  "Pounders",
+        "team":  "Louisville",
+        "weight":  310,
+        "height":  77,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Byhalia",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8723179,
+        "homeLongitude":  -89.6906396,
+        "homeCountyFIPS":  "28093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684030",
+        "firstName":  "TJ",
+        "lastName":  "Quinn",
+        "team":  "Louisville",
+        "weight":  235,
+        "height":  73,
+        "jersey":  34,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685288",
+        "firstName":  "Selah",
+        "lastName":  "Brown",
+        "team":  "Louisville",
+        "weight":  290,
+        "height":  74,
+        "jersey":  44,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685387",
+        "firstName":  "Tayon",
+        "lastName":  "Holloway",
+        "team":  "Louisville",
+        "weight":  190,
+        "height":  73,
+        "jersey":  25,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "113749"
+                       ]
+    },
+    {
+        "id":  "4685560",
+        "firstName":  "Jaleel",
+        "lastName":  "Skinner",
+        "team":  "Louisville",
+        "weight":  230,
+        "height":  77,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Greer",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9381361,
+        "homeLongitude":  -82.2272119,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "113645"
+                       ]
+    },
+    {
+        "id":  "4685691",
+        "firstName":  "Brady",
+        "lastName":  "Allen",
+        "team":  "Louisville",
+        "weight":  220,
+        "height":  78,
+        "jersey":  12,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Fort Branch",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2511525,
+        "homeLongitude":  -87.5811189,
+        "homeCountyFIPS":  "18051",
+        "recruitIds":  [
+                           "113718"
+                       ]
+    },
+    {
+        "id":  "4690010",
+        "firstName":  "JoJo",
+        "lastName":  "Evans Jr.",
+        "team":  "Louisville",
+        "weight":  200,
+        "height":  73,
+        "jersey":  27,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Riviera Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.7753405,
+        "homeLongitude":  -80.0580969,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690031",
+        "firstName":  "Jayshaun",
+        "lastName":  "Coffman",
+        "team":  "Louisville",
+        "weight":  285,
+        "height":  77,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "124654"
+                       ]
+    },
+    {
+        "id":  "4691108",
+        "firstName":  "Rodney",
+        "lastName":  "Johnson",
+        "team":  "Louisville",
+        "weight":  200,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698109",
+        "firstName":  "Rene",
+        "lastName":  "Konga",
+        "team":  "Louisville",
+        "weight":  300,
+        "height":  76,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Ottawa",
+        "homeState":  "ON",
+        "homeCountry":  "CAN",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709389",
+        "firstName":  "Mahamane",
+        "lastName":  "Moussa",
+        "team":  "Louisville",
+        "weight":  305,
+        "height":  76,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710679",
+        "firstName":  "Jordan",
+        "lastName":  "Guerad",
+        "team":  "Louisville",
+        "weight":  300,
+        "height":  74,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Valrico",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9484265,
+        "homeLongitude":  -82.23621545220522,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "117710"
+                       ]
+    },
+    {
+        "id":  "4710780",
+        "firstName":  "Denzel",
+        "lastName":  "Lowry",
+        "team":  "Louisville",
+        "weight":  290,
+        "height":  73,
+        "jersey":  45,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4812358",
+        "firstName":  "D\u0027Angelo",
+        "lastName":  "Hutchinson",
+        "team":  "Louisville",
+        "weight":  200,
+        "height":  75,
+        "jersey":  21,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Saint Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "114744"
+                       ]
+    },
+    {
+        "id":  "4816083",
+        "firstName":  "Daeh",
+        "lastName":  "McCullough",
+        "team":  "Louisville",
+        "weight":  195,
+        "height":  74,
+        "jersey":  28,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "South Bend",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6833813,
+        "homeLongitude":  -86.2500066,
+        "homeCountyFIPS":  "18141",
+        "recruitIds":  [
+                           "111670"
+                       ]
+    },
+    {
+        "id":  "4816323",
+        "firstName":  "Nate",
+        "lastName":  "Kurisky",
+        "team":  "Louisville",
+        "weight":  240,
+        "height":  75,
+        "jersey":  85,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4838276",
+        "firstName":  "Antonio",
+        "lastName":  "Watts",
+        "team":  "Louisville",
+        "weight":  225,
+        "height":  74,
+        "jersey":  9,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+                           "115116"
+                       ]
+    },
+    {
+        "id":  "4869389",
+        "firstName":  "Sam",
+        "lastName":  "Secrest",
+        "team":  "Louisville",
+        "weight":  265,
+        "height":  77,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Greenwood",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6136578,
+        "homeLongitude":  -86.1066526,
+        "homeCountyFIPS":  "18081",
+        "recruitIds":  [
+                           "115264"
+                       ]
+    },
+    {
+        "id":  "4869961",
+        "firstName":  "Chris",
+        "lastName":  "Bell",
+        "team":  "Louisville",
+        "weight":  220,
+        "height":  74,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Yazoo City",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8551326,
+        "homeLongitude":  -90.4056469,
+        "homeCountyFIPS":  "28163",
+        "recruitIds":  [
+                           "114804"
+                       ]
+    },
+    {
+        "id":  "4870279",
+        "firstName":  "Corey",
+        "lastName":  "Gordon",
+        "team":  "Louisville",
+        "weight":  195,
+        "height":  74,
+        "jersey":  24,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Oklahoma City",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4729886,
+        "homeLongitude":  -97.5170536,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870657",
+        "firstName":  "Micah",
+        "lastName":  "Carter",
+        "team":  "Louisville",
+        "weight":  255,
+        "height":  78,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870663",
+        "firstName":  "Jordan",
+        "lastName":  "Church",
+        "team":  "Louisville",
+        "weight":  310,
+        "height":  76,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870664",
+        "firstName":  "Stanquan",
+        "lastName":  "Clark",
+        "team":  "Louisville",
+        "weight":  235,
+        "height":  75,
+        "jersey":  6,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111624"
+                       ]
+    },
+    {
+        "id":  "4875464",
+        "firstName":  "Justin",
+        "lastName":  "Agu",
+        "team":  "Louisville",
+        "weight":  185,
+        "height":  74,
+        "jersey":  13,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Prairieville",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3029721,
+        "homeLongitude":  -90.9720451,
+        "homeCountyFIPS":  "01065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877252",
+        "firstName":  "Blake",
+        "lastName":  "Ruffin",
+        "team":  "Louisville",
+        "weight":  205,
+        "height":  75,
+        "jersey":  29,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880083",
+        "firstName":  "Shai",
+        "lastName":  "Kochav",
+        "team":  "Louisville",
+        "weight":  230,
+        "height":  75,
+        "jersey":  48,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899476",
+        "firstName":  "Kendrick",
+        "lastName":  "Gilbert",
+        "team":  "Louisville",
+        "weight":  265,
+        "height":  77,
+        "jersey":  91,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "111631"
+                       ]
+    },
+    {
+        "id":  "4899477",
+        "firstName":  "AJ",
+        "lastName":  "Green",
+        "team":  "Louisville",
+        "weight":  250,
+        "height":  78,
+        "jersey":  17,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Ellenwood",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6101096,
+        "homeLongitude":  -84.287978,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+                           "111438"
+                       ]
+    },
+    {
+        "id":  "4912334",
+        "firstName":  "David",
+        "lastName":  "Chapeau",
+        "team":  "Louisville",
+        "weight":  235,
+        "height":  74,
+        "jersey":  93,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Athens",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9597677,
+        "homeLongitude":  -83.376398,
+        "homeCountyFIPS":  "13059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4914987",
+        "firstName":  "Naeer",
+        "lastName":  "Jackson",
+        "team":  "Louisville",
+        "weight":  310,
+        "height":  78,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "115671"
+                       ]
+    },
+    {
+        "id":  "4916306",
+        "firstName":  "Bobby",
+        "lastName":  "Golden",
+        "team":  "Louisville",
+        "weight":  185,
+        "height":  69,
+        "jersey":  81,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "115022"
+                       ]
+    },
+    {
+        "id":  "4917353",
+        "firstName":  "Jabari",
+        "lastName":  "Mack",
+        "team":  "Louisville",
+        "weight":  185,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923046",
+        "firstName":  "Keyjuan",
+        "lastName":  "Brown",
+        "team":  "Louisville",
+        "weight":  210,
+        "height":  70,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078049",
+        "firstName":  "Terrence",
+        "lastName":  "McWilliams Jr.",
+        "team":  "Louisville",
+        "weight":  190,
+        "height":  72,
+        "jersey":  82,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079330",
+        "firstName":  "T.J.",
+        "lastName":  "Capers",
+        "team":  "Louisville",
+        "weight":  225,
+        "height":  74,
+        "jersey":  11,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111363"
+                       ]
+    },
+    {
+        "id":  "5079349",
+        "firstName":  "Isaac",
+        "lastName":  "Brown",
+        "team":  "Louisville",
+        "weight":  190,
+        "height":  69,
+        "jersey":  1,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Homestead",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.4718946,
+        "homeLongitude":  -80.4759905,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "109221"
+                       ]
+    },
+    {
+        "id":  "5079590",
+        "firstName":  "Dylan",
+        "lastName":  "Mesman",
+        "team":  "Louisville",
+        "weight":  240,
+        "height":  77,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Saline",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1667072,
+        "homeLongitude":  -83.7816075,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+                           "109130"
+                       ]
+    },
+    {
+        "id":  "5079675",
+        "firstName":  "Xavier",
+        "lastName":  "Porter",
+        "team":  "Louisville",
+        "weight":  280,
+        "height":  74,
+        "jersey":  58,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "109367"
+                       ]
+    },
+    {
+        "id":  "5081159",
+        "firstName":  "Nick",
+        "lastName":  "Keller",
+        "team":  "Louisville",
+        "weight":  200,
+        "height":  73,
+        "jersey":  98,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081395",
+        "firstName":  "Kalib",
+        "lastName":  "Perry",
+        "team":  "Louisville",
+        "weight":  230,
+        "height":  75,
+        "jersey":  12,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Georgetown",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2097967,
+        "homeLongitude":  -84.5588311,
+        "homeCountyFIPS":  "21209",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082149",
+        "firstName":  "Clev",
+        "lastName":  "Lubin",
+        "team":  "Louisville",
+        "weight":  250,
+        "height":  75,
+        "jersey":  50,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Suffern",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1151372,
+        "homeLongitude":  -74.1493948,
+        "homeCountyFIPS":  "36087",
+        "recruitIds":  [
+                           "118304"
+                       ]
+    },
+    {
+        "id":  "5085609",
+        "firstName":  "TreyShun",
+        "lastName":  "Hurry",
+        "team":  "Louisville",
+        "weight":  195,
+        "height":  74,
+        "jersey":  2,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Palmdale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5793131,
+        "homeLongitude":  -118.1171108,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093014",
+        "firstName":  "Sam",
+        "lastName":  "Young",
+        "team":  "Louisville",
+        "weight":  195,
+        "height":  75,
+        "jersey":  18,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5099305",
+        "firstName":  "Antonio",
+        "lastName":  "Meeks",
+        "team":  "Louisville",
+        "weight":  195,
+        "height":  73,
+        "jersey":  15,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lilburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901036,
+        "homeLongitude":  -84.1429719,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5106295",
+        "firstName":  "C.J.",
+        "lastName":  "Jacobsen",
+        "team":  "Louisville",
+        "weight":  235,
+        "height":  77,
+        "jersey":  null,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5109795",
+        "firstName":  "Rae\u0027mon",
+        "lastName":  "Mosby",
+        "team":  "Louisville",
+        "weight":  190,
+        "height":  72,
+        "jersey":  30,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Marrero",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8993723,
+        "homeLongitude":  -90.1003506,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+                           "109987"
+                       ]
+    },
+    {
+        "id":  "5126464",
+        "firstName":  "Deuce",
+        "lastName":  "Adams",
+        "team":  "Louisville",
+        "weight":  190,
+        "height":  74,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "109326"
+                       ]
+    },
+    {
+        "id":  "5126571",
+        "firstName":  "Ransom",
+        "lastName":  "McDermott",
+        "team":  "Louisville",
+        "weight":  305,
+        "height":  80,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Noblesville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0455918,
+        "homeLongitude":  -86.0085955,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5136049",
+        "firstName":  "Duke",
+        "lastName":  "Watson",
+        "team":  "Louisville",
+        "weight":  180,
+        "height":  72,
+        "jersey":  26,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Forsyth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0342974,
+        "homeLongitude":  -83.938242,
+        "homeCountyFIPS":  "13207",
+        "recruitIds":  [
+                           "109079"
+                       ]
+    },
+    {
+        "id":  "5141558",
+        "firstName":  "Davon",
+        "lastName":  "Mitchell",
+        "team":  "Louisville",
+        "weight":  260,
+        "height":  75,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "York",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4862491,
+        "homeLongitude":  -88.2964183,
+        "homeCountyFIPS":  "01119",
+        "recruitIds":  [
+                           "108852"
+                       ]
+    },
+    {
+        "id":  "5142592",
+        "firstName":  "CJ",
+        "lastName":  "May",
+        "team":  "Louisville",
+        "weight":  225,
+        "height":  76,
+        "jersey":  10,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Highland Home",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.953702,
+        "homeLongitude":  -86.3142945,
+        "homeCountyFIPS":  "01041",
+        "recruitIds":  [
+                           "106679"
+                       ]
+    },
+    {
+        "id":  "5143172",
+        "firstName":  "Jimmy",
+        "lastName":  "Williams III",
+        "team":  "Louisville",
+        "weight":  300,
+        "height":  76,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Miami Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.9423108,
+        "homeLongitude":  -80.23976495072381,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "110218"
+                       ]
+    },
+    {
+        "id":  "5143595",
+        "firstName":  "Shaun",
+        "lastName":  "Boykins Jr.",
+        "team":  "Louisville",
+        "weight":  195,
+        "height":  73,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Radcliff",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8403456,
+        "homeLongitude":  -85.9491298,
+        "homeCountyFIPS":  "21093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5145593",
+        "firstName":  "Trent",
+        "lastName":  "Carter",
+        "team":  "Louisville",
+        "weight":  225,
+        "height":  75,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "111762"
+                       ]
+    },
+    {
+        "id":  "5146832",
+        "firstName":  "Fred",
+        "lastName":  "Johnson",
+        "team":  "Louisville",
+        "weight":  290,
+        "height":  77,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "111574"
+                       ]
+    },
+    {
+        "id":  "5146867",
+        "firstName":  "Maurice",
+        "lastName":  "Davis",
+        "team":  "Louisville",
+        "weight":  235,
+        "height":  76,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Albany",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5782062,
+        "homeLongitude":  -84.1556809,
+        "homeCountyFIPS":  "13095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151017",
+        "firstName":  "Travis",
+        "lastName":  "Egan",
+        "team":  "Louisville",
+        "weight":  220,
+        "height":  74,
+        "jersey":  17,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151019",
+        "firstName":  "Hayden",
+        "lastName":  "Travelstead",
+        "team":  "Louisville",
+        "weight":  210,
+        "height":  72,
+        "jersey":  32,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Acworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0659329,
+        "homeLongitude":  -84.6768796,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151021",
+        "firstName":  "Jaden",
+        "lastName":  "Minkins",
+        "team":  "Louisville",
+        "weight":  180,
+        "height":  70,
+        "jersey":  42,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151023",
+        "firstName":  "Carter",
+        "lastName":  "Schwartz",
+        "team":  "Louisville",
+        "weight":  225,
+        "height":  76,
+        "jersey":  39,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151024",
+        "firstName":  "Jaedon",
+        "lastName":  "King",
+        "team":  "Louisville",
+        "weight":  180,
+        "height":  72,
+        "jersey":  47,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Columbus",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2014405,
+        "homeLongitude":  -85.9213796,
+        "homeCountyFIPS":  "18005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151026",
+        "firstName":  "James",
+        "lastName":  "Glover-Tyson",
+        "team":  "Louisville",
+        "weight":  350,
+        "height":  78,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152021",
+        "firstName":  "Jerry",
+        "lastName":  "Lawson",
+        "team":  "Louisville",
+        "weight":  295,
+        "height":  74,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Breckenridge",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156440",
+        "firstName":  "Jamarice",
+        "lastName":  "Wilder",
+        "team":  "Louisville",
+        "weight":  180,
+        "height":  69,
+        "jersey":  33,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+                           "107298"
+                       ]
+    },
+    {
+        "id":  "5159944",
+        "firstName":  "Kris",
+        "lastName":  "Hughes",
+        "team":  "Louisville",
+        "weight":  195,
+        "height":  71,
+        "jersey":  14,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Morganfield",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6833776,
+        "homeLongitude":  -87.9166916,
+        "homeCountyFIPS":  "21225",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159945",
+        "firstName":  "Jaxon",
+        "lastName":  "Panariello",
+        "team":  "Louisville",
+        "weight":  225,
+        "height":  74,
+        "jersey":  54,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164309",
+        "firstName":  "Mason",
+        "lastName":  "Mims",
+        "team":  "Louisville",
+        "weight":  210,
+        "height":  75,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Oxford",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5853695,
+        "homeLongitude":  -85.91428175037092,
+        "homeCountyFIPS":  "01121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165314",
+        "firstName":  "Destin",
+        "lastName":  "Cheirs",
+        "team":  "Louisville",
+        "weight":  185,
+        "height":  74,
+        "jersey":  36,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Madisonville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3280037,
+        "homeLongitude":  -87.4986989,
+        "homeCountyFIPS":  "21107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5192420",
+        "firstName":  "Cooper",
+        "lastName":  "Ranvier",
+        "team":  "Louisville",
+        "weight":  200,
+        "height":  74,
+        "jersey":  36,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196296",
+        "firstName":  "Gradey",
+        "lastName":  "Anthony",
+        "team":  "Louisville",
+        "weight":  280,
+        "height":  77,
+        "jersey":  61,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Goshen",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.402676,
+        "homeLongitude":  -85.58129408231585,
+        "homeCountyFIPS":  "21185",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209261",
+        "firstName":  "Dillon",
+        "lastName":  "Smith",
+        "team":  "Louisville",
+        "weight":  260,
+        "height":  76,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Union",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9458951,
+        "homeLongitude":  -84.680501,
+        "homeCountyFIPS":  "21015",
+        "recruitIds":  [
+                           "107522"
+                       ]
+    },
+    {
+        "id":  "5209935",
+        "firstName":  "Eric",
+        "lastName":  "Hazzard",
+        "team":  "Louisville",
+        "weight":  250,
+        "height":  75,
+        "jersey":  40,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+                           "107752"
+                       ]
+    },
+    {
+        "id":  "5211161",
+        "firstName":  "Grant",
+        "lastName":  "Houser",
+        "team":  "Louisville",
+        "weight":  230,
+        "height":  78,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Wapakoneta",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5678265,
+        "homeLongitude":  -84.1935594,
+        "homeCountyFIPS":  "39011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214454",
+        "firstName":  "Cameron",
+        "lastName":  "Gorin",
+        "team":  "Louisville",
+        "weight":  270,
+        "height":  77,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214535",
+        "firstName":  "Micah",
+        "lastName":  "Rice",
+        "team":  "Louisville",
+        "weight":  195,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Goshen",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.402676,
+        "homeLongitude":  -85.58129408231585,
+        "homeCountyFIPS":  "21185",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214562",
+        "firstName":  "Antonio",
+        "lastName":  "Harris",
+        "team":  "Louisville",
+        "weight":  180,
+        "height":  72,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214934",
+        "firstName":  "Caleb",
+        "lastName":  "Matelau",
+        "team":  "Louisville",
+        "weight":  225,
+        "height":  73,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+                           "107172"
+                       ]
+    },
+    {
+        "id":  "5217872",
+        "firstName":  "Cameron",
+        "lastName":  "White",
+        "team":  "Louisville",
+        "weight":  225,
+        "height":  73,
+        "jersey":  38,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218989",
+        "firstName":  "Adam",
+        "lastName":  "Winkenhofer",
+        "team":  "Louisville",
+        "weight":  195,
+        "height":  70,
+        "jersey":  90,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Bardstown",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8092279,
+        "homeLongitude":  -85.4669025,
+        "homeCountyFIPS":  "21179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220614",
+        "firstName":  "Jacob",
+        "lastName":  "Stewart",
+        "team":  "Louisville",
+        "weight":  230,
+        "height":  77,
+        "jersey":  86,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Woodland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6786109,
+        "homeLongitude":  -121.7733285,
+        "homeCountyFIPS":  "06113",
+        "recruitIds":  [
+                           "183114"
+                       ]
+    },
+    {
+        "id":  "5225765",
+        "firstName":  "Carter",
+        "lastName":  "Guillaume",
+        "team":  "Louisville",
+        "weight":  285,
+        "height":  74,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226570",
+        "firstName":  "Ryan",
+        "lastName":  "Zimmerman",
+        "team":  "Louisville",
+        "weight":  235,
+        "height":  78,
+        "jersey":  20,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Noblesville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0455918,
+        "homeLongitude":  -86.0085955,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226571",
+        "firstName":  "Anderson",
+        "lastName":  "Mitchell",
+        "team":  "Louisville",
+        "weight":  190,
+        "height":  74,
+        "jersey":  48,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Richmond",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7478572,
+        "homeLongitude":  -84.2946539,
+        "homeCountyFIPS":  "21151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226573",
+        "firstName":  "Shammai",
+        "lastName":  "Gates",
+        "team":  "Louisville",
+        "weight":  200,
+        "height":  71,
+        "jersey":  43,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226574",
+        "firstName":  "Brady",
+        "lastName":  "McEnaney",
+        "team":  "Louisville",
+        "weight":  210,
+        "height":  74,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226575",
+        "firstName":  "Eli",
+        "lastName":  "Limouris",
+        "team":  "Louisville",
+        "weight":  185,
+        "height":  70,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Glen Ellyn",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8775293,
+        "homeLongitude":  -88.0670118,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226576",
+        "firstName":  "Ellis",
+        "lastName":  "McAdoo",
+        "team":  "Louisville",
+        "weight":  295,
+        "height":  77,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Oakdale",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4662093,
+        "homeLongitude":  -72.1573008,
+        "homeCountyFIPS":  "09011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226577",
+        "firstName":  "Hamilton",
+        "lastName":  "Atkins",
+        "team":  "Louisville",
+        "weight":  250,
+        "height":  76,
+        "jersey":  90,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226578",
+        "firstName":  "Eli",
+        "lastName":  "Adams",
+        "team":  "Louisville",
+        "weight":  190,
+        "height":  72,
+        "jersey":  44,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236287",
+        "firstName":  "Tyler",
+        "lastName":  "Folmar",
+        "team":  "Louisville",
+        "weight":  325,
+        "height":  78,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cantonment",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.605427,
+        "homeLongitude":  -87.344442,
+        "homeCountyFIPS":  "12033",
+        "recruitIds":  [
+                           "108523"
+                       ]
+    },
+    {
+        "id":  "5243671",
+        "firstName":  "Brock",
+        "lastName":  "Coffman",
+        "team":  "Louisville",
+        "weight":  180,
+        "height":  72,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "108089"
+                       ]
+    },
+    {
+        "id":  "5258299",
+        "firstName":  "Bailey",
+        "lastName":  "Abercrombie",
+        "team":  "Louisville",
+        "weight":  295,
+        "height":  75,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "107580"
+                       ]
+    },
+    {
+        "id":  "5296134",
+        "firstName":  "Carson",
+        "lastName":  "Hilbert",
+        "team":  "Louisville",
+        "weight":  215,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296135",
+        "firstName":  "Emmanuel",
+        "lastName":  "Ulinfun",
+        "team":  "Louisville",
+        "weight":  200,
+        "height":  73,
+        "jersey":  42,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296136",
+        "firstName":  "Braxton",
+        "lastName":  "Jennings",
+        "team":  "Louisville",
+        "weight":  195,
+        "height":  71,
+        "jersey":  46,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Ashland",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4784144,
+        "homeLongitude":  -82.6379387,
+        "homeCountyFIPS":  "21019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296137",
+        "firstName":  "DeVuan",
+        "lastName":  "Jones",
+        "team":  "Louisville",
+        "weight":  180,
+        "height":  72,
+        "jersey":  49,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296138",
+        "firstName":  "Chris",
+        "lastName":  "Jones Jr.",
+        "team":  "Louisville",
+        "weight":  320,
+        "height":  76,
+        "jersey":  62,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,2422 @@
+﻿[
+    {
+        "id":  "4429156",
+        "firstName":  "Myles",
+        "lastName":  "Slusher",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  72,
+        "jersey":  9,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Broken Arrow",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0525993,
+        "homeLongitude":  -95.7908195,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "118579"
+                       ]
+    },
+    {
+        "id":  "4429406",
+        "firstName":  "An\u0027Darius",
+        "lastName":  "Coffey",
+        "team":  "Purdue",
+        "weight":  203,
+        "height":  70,
+        "jersey":  14,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Winona",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4820678,
+        "homeLongitude":  -89.7281369,
+        "homeCountyFIPS":  "28097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431281",
+        "firstName":  "Christian",
+        "lastName":  "Moore",
+        "team":  "Purdue",
+        "weight":  250,
+        "height":  75,
+        "jersey":  44,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "120424"
+                       ]
+    },
+    {
+        "id":  "4431647",
+        "firstName":  "Chauncey",
+        "lastName":  "Magwood",
+        "team":  "Purdue",
+        "weight":  200,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Albany",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5782062,
+        "homeLongitude":  -84.1556809,
+        "homeCountyFIPS":  "13095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432563",
+        "firstName":  "Jalen",
+        "lastName":  "St. John",
+        "team":  "Purdue",
+        "weight":  330,
+        "height":  77,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4569086",
+        "firstName":  "Charles",
+        "lastName":  "Ross",
+        "team":  "Purdue",
+        "weight":  165,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Culver City",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0278787,
+        "homeLongitude":  -118.3888493,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4592573",
+        "firstName":  "Michael",
+        "lastName":  "Jackson III",
+        "team":  "Purdue",
+        "weight":  205,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4603083",
+        "firstName":  "Jamarius",
+        "lastName":  "Dinkins",
+        "team":  "Purdue",
+        "weight":  305,
+        "height":  77,
+        "jersey":  55,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4608533",
+        "firstName":  "EJ",
+        "lastName":  "Horton Jr.",
+        "team":  "Purdue",
+        "weight":  190,
+        "height":  73,
+        "jersey":  13,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+                           "121153"
+                       ]
+    },
+    {
+        "id":  "4613201",
+        "firstName":  "Crew",
+        "lastName":  "Wakley",
+        "team":  "Purdue",
+        "weight":  202,
+        "height":  72,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Sandy",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5664878,
+        "homeLongitude":  -111.838904,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685586",
+        "firstName":  "Joey",
+        "lastName":  "Tanona",
+        "team":  "Purdue",
+        "weight":  305,
+        "height":  78,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Zionsville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.950724,
+        "homeLongitude":  -86.2616968,
+        "homeCountyFIPS":  "18011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686065",
+        "firstName":  "Devin",
+        "lastName":  "Mockobee",
+        "team":  "Purdue",
+        "weight":  202,
+        "height":  72,
+        "jersey":  45,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Boonville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0493288,
+        "homeLongitude":  -87.2746568,
+        "homeCountyFIPS":  "18173",
+        "recruitIds":  [
+                           "117811"
+                       ]
+    },
+    {
+        "id":  "4686223",
+        "firstName":  "Malachi",
+        "lastName":  "Thomas",
+        "team":  "Purdue",
+        "weight":  220,
+        "height":  72,
+        "jersey":  24,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Hartwell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3528825,
+        "homeLongitude":  -82.932087,
+        "homeCountyFIPS":  "13147",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4688816",
+        "firstName":  "Tony",
+        "lastName":  "Grimes",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  74,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "118435"
+                       ]
+    },
+    {
+        "id":  "4702561",
+        "firstName":  "De\u0027Nylon",
+        "lastName":  "Morrissette",
+        "team":  "Purdue",
+        "weight":  203,
+        "height":  73,
+        "jersey":  8,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Stone Mountain",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8080924,
+        "homeLongitude":  -84.1706273,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+                           "113777"
+                       ]
+    },
+    {
+        "id":  "4702893",
+        "firstName":  "Richard",
+        "lastName":  "Toney Jr.",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "117916"
+                       ]
+    },
+    {
+        "id":  "4710776",
+        "firstName":  "Tahj",
+        "lastName":  "Ra-El",
+        "team":  "Purdue",
+        "weight":  208,
+        "height":  74,
+        "jersey":  21,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "118180"
+                       ]
+    },
+    {
+        "id":  "4714424",
+        "firstName":  "CJ",
+        "lastName":  "Nunnally IV",
+        "team":  "Purdue",
+        "weight":  265,
+        "height":  75,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Douglasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7514966,
+        "homeLongitude":  -84.7477136,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4722881",
+        "firstName":  "CJ",
+        "lastName":  "Madden",
+        "team":  "Purdue",
+        "weight":  275,
+        "height":  76,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Ellenwood",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6101096,
+        "homeLongitude":  -84.287978,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+                           "113895"
+                       ]
+    },
+    {
+        "id":  "4794110",
+        "firstName":  "Ryan",
+        "lastName":  "Turner",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  72,
+        "jersey":  12,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Broward County",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113884"
+                       ]
+    },
+    {
+        "id":  "4833031",
+        "firstName":  "Mani",
+        "lastName":  "Powell",
+        "team":  "Purdue",
+        "weight":  230,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870634",
+        "firstName":  "Drake",
+        "lastName":  "Carlson",
+        "team":  "Purdue",
+        "weight":  302,
+        "height":  75,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "111960"
+                       ]
+    },
+    {
+        "id":  "4870817",
+        "firstName":  "Bradyn",
+        "lastName":  "Joiner",
+        "team":  "Purdue",
+        "weight":  310,
+        "height":  74,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Anniston",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.695381,
+        "homeLongitude":  -85.83984227882328,
+        "homeCountyFIPS":  "01015",
+        "recruitIds":  [
+                           "111760"
+                       ]
+    },
+    {
+        "id":  "4870999",
+        "firstName":  "Malachi",
+        "lastName":  "Singleton",
+        "team":  "Purdue",
+        "weight":  235,
+        "height":  73,
+        "jersey":  3,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "111635"
+                       ]
+    },
+    {
+        "id":  "4871019",
+        "firstName":  "Rico",
+        "lastName":  "Walker",
+        "team":  "Purdue",
+        "weight":  250,
+        "height":  75,
+        "jersey":  17,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Hickory",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7333312,
+        "homeLongitude":  -81.3442915,
+        "homeCountyFIPS":  "37035",
+        "recruitIds":  [
+                           "111479"
+                       ]
+    },
+    {
+        "id":  "4879462",
+        "firstName":  "Breylon",
+        "lastName":  "Charles",
+        "team":  "Purdue",
+        "weight":  272,
+        "height":  75,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4887609",
+        "firstName":  "Josh",
+        "lastName":  "Burney",
+        "team":  "Purdue",
+        "weight":  330,
+        "height":  75,
+        "jersey":  53,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Gary",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890419",
+        "firstName":  "Jack",
+        "lastName":  "McCallister",
+        "team":  "Purdue",
+        "weight":  213,
+        "height":  72,
+        "jersey":  38,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Edmonds",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.8105738,
+        "homeLongitude":  -122.3774952,
+        "homeCountyFIPS":  "53061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899880",
+        "firstName":  "Bennett",
+        "lastName":  "Meredith",
+        "team":  "Purdue",
+        "weight":  200,
+        "height":  75,
+        "jersey":  18,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917983",
+        "firstName":  "Alex",
+        "lastName":  "Sanford Jr.",
+        "team":  "Purdue",
+        "weight":  232,
+        "height":  73,
+        "jersey":  10,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Oxford",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3664127,
+        "homeLongitude":  -89.5187664,
+        "homeCountyFIPS":  "28071",
+        "recruitIds":  [
+                           "112018"
+                       ]
+    },
+    {
+        "id":  "4918135",
+        "firstName":  "Carson",
+        "lastName":  "Dean",
+        "team":  "Purdue",
+        "weight":  235,
+        "height":  76,
+        "jersey":  11,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "112019"
+                       ]
+    },
+    {
+        "id":  "4918431",
+        "firstName":  "Breeon",
+        "lastName":  "Ishmail",
+        "team":  "Purdue",
+        "weight":  270,
+        "height":  76,
+        "jersey":  58,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923033",
+        "firstName":  "Winston",
+        "lastName":  "Berglund",
+        "team":  "Purdue",
+        "weight":  230,
+        "height":  74,
+        "jersey":  20,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+                           "112269"
+                       ]
+    },
+    {
+        "id":  "5075542",
+        "firstName":  "Owen",
+        "lastName":  "Davis",
+        "team":  "Purdue",
+        "weight":  230,
+        "height":  75,
+        "jersey":  27,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Richwood",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4264477,
+        "homeLongitude":  -83.2968631,
+        "homeCountyFIPS":  "39159",
+        "recruitIds":  [
+                           "112738"
+                       ]
+    },
+    {
+        "id":  "5075564",
+        "firstName":  "Jamarrion",
+        "lastName":  "Harkless",
+        "team":  "Purdue",
+        "weight":  345,
+        "height":  75,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "112135"
+                       ]
+    },
+    {
+        "id":  "5075912",
+        "firstName":  "George",
+        "lastName":  "Burhenn",
+        "team":  "Purdue",
+        "weight":  235,
+        "height":  77,
+        "jersey":  81,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "McCordsville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8939648,
+        "homeLongitude":  -85.9219417,
+        "homeCountyFIPS":  "18059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079356",
+        "firstName":  "Chalil",
+        "lastName":  "Cummings",
+        "team":  "Purdue",
+        "weight":  190,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Starke",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9443488,
+        "homeLongitude":  -82.1101137,
+        "homeCountyFIPS":  "12007",
+        "recruitIds":  [
+                           "109682"
+                       ]
+    },
+    {
+        "id":  "5079569",
+        "firstName":  "Luca",
+        "lastName":  "Puccinelli",
+        "team":  "Purdue",
+        "weight":  260,
+        "height":  78,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Glen Allen",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6659781,
+        "homeLongitude":  -77.506374,
+        "homeCountyFIPS":  "51087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079756",
+        "firstName":  "David",
+        "lastName":  "Washington",
+        "team":  "Purdue",
+        "weight":  200,
+        "height":  72,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "109368"
+                       ]
+    },
+    {
+        "id":  "5082002",
+        "firstName":  "Hershey",
+        "lastName":  "McLaurin",
+        "team":  "Purdue",
+        "weight":  210,
+        "height":  74,
+        "jersey":  25,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Friendship",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183436"
+                       ]
+    },
+    {
+        "id":  "5082999",
+        "firstName":  "Zeke",
+        "lastName":  "Williams",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  70,
+        "jersey":  26,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Naperville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7728699,
+        "homeLongitude":  -88.1479278,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "115551"
+                       ]
+    },
+    {
+        "id":  "5085360",
+        "firstName":  "TD",
+        "lastName":  "Williams",
+        "team":  "Purdue",
+        "weight":  205,
+        "height":  73,
+        "jersey":  29,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Hollandale",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1690109,
+        "homeLongitude":  -90.8539887,
+        "homeCountyFIPS":  "28151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086097",
+        "firstName":  "Jaheim",
+        "lastName":  "Merriweather",
+        "team":  "Purdue",
+        "weight":  215,
+        "height":  74,
+        "jersey":  23,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Jackson",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6144446,
+        "homeLongitude":  -88.8177418,
+        "homeCountyFIPS":  "47113",
+        "recruitIds":  [
+                           "109468"
+                       ]
+    },
+    {
+        "id":  "5097134",
+        "firstName":  "Miles",
+        "lastName":  "Mitchell",
+        "team":  "Purdue",
+        "weight":  250,
+        "height":  76,
+        "jersey":  89,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "New Milford",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9350986,
+        "homeLongitude":  -74.0190281,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5097461",
+        "firstName":  "Drew",
+        "lastName":  "Woodruff",
+        "team":  "Purdue",
+        "weight":  290,
+        "height":  75,
+        "jersey":  67,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5099737",
+        "firstName":  "Ian",
+        "lastName":  "Jeffries",
+        "team":  "Purdue",
+        "weight":  303,
+        "height":  76,
+        "jersey":  40,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Southaven",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9889818,
+        "homeLongitude":  -90.0125913,
+        "homeCountyFIPS":  "28033",
+        "recruitIds":  [
+                           "112723"
+                       ]
+    },
+    {
+        "id":  "5101126",
+        "firstName":  "Charles",
+        "lastName":  "Correa",
+        "team":  "Purdue",
+        "weight":  230,
+        "height":  75,
+        "jersey":  5,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Kuli\u0027ou\u0027ou",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110620"
+                       ]
+    },
+    {
+        "id":  "5104738",
+        "firstName":  "Ryan",
+        "lastName":  "Browne",
+        "team":  "Purdue",
+        "weight":  210,
+        "height":  76,
+        "jersey":  15,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Clarkston",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.735863,
+        "homeLongitude":  -83.4188304,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "112272"
+                       ]
+    },
+    {
+        "id":  "5121783",
+        "firstName":  "Traveon",
+        "lastName":  "Wright",
+        "team":  "Purdue",
+        "weight":  190,
+        "height":  72,
+        "jersey":  17,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Perry",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4586695,
+        "homeLongitude":  -83.7319658,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+                           "112962"
+                       ]
+    },
+    {
+        "id":  "5122546",
+        "firstName":  "Addai",
+        "lastName":  "Lewellen",
+        "team":  "Purdue",
+        "weight":  180,
+        "height":  68,
+        "jersey":  28,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Royal Center",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8644849,
+        "homeLongitude":  -86.4997266,
+        "homeCountyFIPS":  "18017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122548",
+        "firstName":  "Hayden",
+        "lastName":  "Timosciek",
+        "team":  "Purdue",
+        "weight":  280,
+        "height":  80,
+        "jersey":  54,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lockport",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5894753,
+        "homeLongitude":  -88.057837,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125521",
+        "firstName":  "Arhmad",
+        "lastName":  "Branch",
+        "team":  "Purdue",
+        "weight":  185,
+        "height":  72,
+        "jersey":  6,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Festus",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2207112,
+        "homeLongitude":  -90.3959504,
+        "homeCountyFIPS":  "29099",
+        "recruitIds":  [
+                           "112032"
+                       ]
+    },
+    {
+        "id":  "5125530",
+        "firstName":  "Hudauri",
+        "lastName":  "Hines",
+        "team":  "Purdue",
+        "weight":  200,
+        "height":  73,
+        "jersey":  4,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126565",
+        "firstName":  "Marques",
+        "lastName":  "Easley",
+        "team":  "Purdue",
+        "weight":  320,
+        "height":  78,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kankakee",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1200325,
+        "homeLongitude":  -87.8611531,
+        "homeCountyFIPS":  "17091",
+        "recruitIds":  [
+                           "108952"
+                       ]
+    },
+    {
+        "id":  "5127035",
+        "firstName":  "TJ",
+        "lastName":  "Lindsey",
+        "team":  "Purdue",
+        "weight":  310,
+        "height":  75,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "109022"
+                       ]
+    },
+    {
+        "id":  "5130792",
+        "firstName":  "Nitro",
+        "lastName":  "Tuggle",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  73,
+        "jersey":  0,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Goshen",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5824086,
+        "homeLongitude":  -85.834366,
+        "homeCountyFIPS":  "18039",
+        "recruitIds":  [
+                           "108800"
+                       ]
+    },
+    {
+        "id":  "5135217",
+        "firstName":  "Marc",
+        "lastName":  "Nave Jr.",
+        "team":  "Purdue",
+        "weight":  350,
+        "height":  76,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+                           "109382"
+                       ]
+    },
+    {
+        "id":  "5138132",
+        "firstName":  "Corey",
+        "lastName":  "Smith",
+        "team":  "Purdue",
+        "weight":  185,
+        "height":  73,
+        "jersey":  12,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Brownsburg",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8433769,
+        "homeLongitude":  -86.3977736,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141590",
+        "firstName":  "Parker",
+        "lastName":  "Meese",
+        "team":  "Purdue",
+        "weight":  230,
+        "height":  74,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "108529"
+                       ]
+    },
+    {
+        "id":  "5142279",
+        "firstName":  "D\u0027mon",
+        "lastName":  "Marable",
+        "team":  "Purdue",
+        "weight":  207,
+        "height":  72,
+        "jersey":  32,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Knoxville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9603948,
+        "homeLongitude":  -83.9210261,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+                           "109373"
+                       ]
+    },
+    {
+        "id":  "5142753",
+        "firstName":  "Jesse",
+        "lastName":  "Watson",
+        "team":  "Purdue",
+        "weight":  172,
+        "height":  69,
+        "jersey":  10,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146739",
+        "firstName":  "Tra\u0027Mar",
+        "lastName":  "Harris",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  73,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "109380"
+                       ]
+    },
+    {
+        "id":  "5146789",
+        "firstName":  "Max",
+        "lastName":  "Parrott",
+        "team":  "Purdue",
+        "weight":  315,
+        "height":  76,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Centennial",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5680644,
+        "homeLongitude":  -104.97783081285026,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+                           "110016"
+                       ]
+    },
+    {
+        "id":  "5147384",
+        "firstName":  "Demeco",
+        "lastName":  "Kennedy",
+        "team":  "Purdue",
+        "weight":  305,
+        "height":  74,
+        "jersey":  18,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148363",
+        "firstName":  "Spencer",
+        "lastName":  "Porath",
+        "team":  "Purdue",
+        "weight":  200,
+        "height":  71,
+        "jersey":  35,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Brownsburg",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8433769,
+        "homeLongitude":  -86.3977736,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+                           "111148"
+                       ]
+    },
+    {
+        "id":  "5148657",
+        "firstName":  "Jalil",
+        "lastName":  "Hall",
+        "team":  "Purdue",
+        "weight":  202,
+        "height":  76,
+        "jersey":  9,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Drexel Hill",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9470567,
+        "homeLongitude":  -75.2921301,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+                           "106614"
+                       ]
+    },
+    {
+        "id":  "5149006",
+        "firstName":  "Evans",
+        "lastName":  "Chuba",
+        "team":  "Purdue",
+        "weight":  220,
+        "height":  76,
+        "jersey":  1,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149453",
+        "firstName":  "John",
+        "lastName":  "Randle Jr.",
+        "team":  "Purdue",
+        "weight":  293,
+        "height":  76,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Horn Lake",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9553719,
+        "homeLongitude":  -90.0348139,
+        "homeCountyFIPS":  "28033",
+        "recruitIds":  [
+                           "110297"
+                       ]
+    },
+    {
+        "id":  "5149832",
+        "firstName":  "Hank",
+        "lastName":  "Purvis",
+        "team":  "Purdue",
+        "weight":  360,
+        "height":  77,
+        "jersey":  58,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+                           "111058"
+                       ]
+    },
+    {
+        "id":  "5150463",
+        "firstName":  "Seth",
+        "lastName":  "Turner",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  73,
+        "jersey":  93,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Malvern",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.034444,
+        "homeLongitude":  -75.514444,
+        "homeCountyFIPS":  "01061",
+        "recruitIds":  [
+                           "114146"
+                       ]
+    },
+    {
+        "id":  "5150867",
+        "firstName":  "Joey",
+        "lastName":  "Sumlin",
+        "team":  "Purdue",
+        "weight":  225,
+        "height":  72,
+        "jersey":  37,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150869",
+        "firstName":  "Tom",
+        "lastName":  "Ewing",
+        "team":  "Purdue",
+        "weight":  300,
+        "height":  74,
+        "jersey":  57,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Westfield",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0428151,
+        "homeLongitude":  -86.1274888,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150870",
+        "firstName":  "Ethan",
+        "lastName":  "Trent",
+        "team":  "Purdue",
+        "weight":  295,
+        "height":  74,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150871",
+        "firstName":  "Bakyne",
+        "lastName":  "Coly",
+        "team":  "Purdue",
+        "weight":  300,
+        "height":  79,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Farmington",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4644795,
+        "homeLongitude":  -83.3763219,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150872",
+        "firstName":  "Andrew",
+        "lastName":  "Adkison",
+        "team":  "Purdue",
+        "weight":  205,
+        "height":  72,
+        "jersey":  83,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Mountain View",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3893889,
+        "homeLongitude":  -122.0832101,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153821",
+        "firstName":  "BJ",
+        "lastName":  "Mayes",
+        "team":  "Purdue",
+        "weight":  205,
+        "height":  72,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Aurora",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7571701,
+        "homeLongitude":  -88.3147539,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154320",
+        "firstName":  "Trey",
+        "lastName":  "Smith",
+        "team":  "Purdue",
+        "weight":  255,
+        "height":  76,
+        "jersey":  23,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Ocoee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5695186,
+        "homeLongitude":  -81.544117,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155194",
+        "firstName":  "Christian",
+        "lastName":  "Earls",
+        "team":  "Purdue",
+        "weight":  280,
+        "height":  80,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155347",
+        "firstName":  "Jude",
+        "lastName":  "McCoskey",
+        "team":  "Purdue",
+        "weight":  325,
+        "height":  80,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Terre Haute",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4667025,
+        "homeLongitude":  -87.4139119,
+        "homeCountyFIPS":  "18167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157328",
+        "firstName":  "Marcus",
+        "lastName":  "Moore Jr.",
+        "team":  "Purdue",
+        "weight":  310,
+        "height":  73,
+        "jersey":  52,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "113339"
+                       ]
+    },
+    {
+        "id":  "5157389",
+        "firstName":  "Sterling",
+        "lastName":  "Smith",
+        "team":  "Purdue",
+        "weight":  198,
+        "height":  73,
+        "jersey":  3,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159308",
+        "firstName":  "Elijah",
+        "lastName":  "St. John",
+        "team":  "Purdue",
+        "weight":  300,
+        "height":  73,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Ottawa",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160167",
+        "firstName":  "Nolan",
+        "lastName":  "Buckman",
+        "team":  "Purdue",
+        "weight":  190,
+        "height":  71,
+        "jersey":  84,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161880",
+        "firstName":  "Zyntreacs",
+        "lastName":  "Otey",
+        "team":  "Purdue",
+        "weight":  180,
+        "height":  71,
+        "jersey":  38,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166670",
+        "firstName":  "Jordan",
+        "lastName":  "Cree",
+        "team":  "Purdue",
+        "weight":  285,
+        "height":  72,
+        "jersey":  96,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Remington",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5172030",
+        "firstName":  "Mason",
+        "lastName":  "Vicari",
+        "team":  "Purdue",
+        "weight":  305,
+        "height":  76,
+        "jersey":  51,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "110933"
+                       ]
+    },
+    {
+        "id":  "5188792",
+        "firstName":  "Garyt",
+        "lastName":  "Odom",
+        "team":  "Purdue",
+        "weight":  187,
+        "height":  74,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0625843,
+        "homeLongitude":  -94.1574328,
+        "homeCountyFIPS":  "05143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5192419",
+        "firstName":  "Luke",
+        "lastName":  "Raab",
+        "team":  "Purdue",
+        "weight":  215,
+        "height":  74,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Brentwood",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0325687,
+        "homeLongitude":  -86.7825235,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5204387",
+        "firstName":  "Landon",
+        "lastName":  "Brooks",
+        "team":  "Purdue",
+        "weight":  255,
+        "height":  78,
+        "jersey":  19,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Albany",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107458"
+                       ]
+    },
+    {
+        "id":  "5214937",
+        "firstName":  "Jaron",
+        "lastName":  "Thomas",
+        "team":  "Purdue",
+        "weight":  210,
+        "height":  72,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Elkhart",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6819935,
+        "homeLongitude":  -85.9766671,
+        "homeCountyFIPS":  "18039",
+        "recruitIds":  [
+                           "107129"
+                       ]
+    },
+    {
+        "id":  "5215210",
+        "firstName":  "Vi\u0027Naz",
+        "lastName":  "Cobb",
+        "team":  "Purdue",
+        "weight":  200,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218706",
+        "firstName":  "Sam",
+        "lastName":  "Dubwig",
+        "team":  "Purdue",
+        "weight":  231,
+        "height":  76,
+        "jersey":  95,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Cabot",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.974532,
+        "homeLongitude":  -92.0165336,
+        "homeCountyFIPS":  "05085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219085",
+        "firstName":  "Smiley",
+        "lastName":  "Bradford",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  72,
+        "jersey":  1,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "109476"
+                       ]
+    },
+    {
+        "id":  "5219089",
+        "firstName":  "Antonio",
+        "lastName":  "Harris",
+        "team":  "Purdue",
+        "weight":  210,
+        "height":  72,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Chandler",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219092",
+        "firstName":  "Isaiah",
+        "lastName":  "Needam",
+        "team":  "Purdue",
+        "weight":  190,
+        "height":  72,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219101",
+        "firstName":  "Luke",
+        "lastName":  "Klare",
+        "team":  "Purdue",
+        "weight":  240,
+        "height":  78,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Guilford",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222635",
+        "firstName":  "Jon",
+        "lastName":  "Grimmett",
+        "team":  "Purdue",
+        "weight":  230,
+        "height":  77,
+        "jersey":  41,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Pauls Valley",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7400809,
+        "homeLongitude":  -97.2222451,
+        "homeCountyFIPS":  "40049",
+        "recruitIds":  [
+                           "107695"
+                       ]
+    },
+    {
+        "id":  "5224212",
+        "firstName":  "Tyrell",
+        "lastName":  "Green",
+        "team":  "Purdue",
+        "weight":  360,
+        "height":  77,
+        "jersey":  56,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225939",
+        "firstName":  "Sanders",
+        "lastName":  "Ellis",
+        "team":  "Purdue",
+        "weight":  240,
+        "height":  74,
+        "jersey":  6,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226887",
+        "firstName":  "Carter",
+        "lastName":  "Holsworth",
+        "team":  "Purdue",
+        "weight":  215,
+        "height":  72,
+        "jersey":  31,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Jasper",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3914228,
+        "homeLongitude":  -86.9308719,
+        "homeCountyFIPS":  "18037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236385",
+        "firstName":  "Mason",
+        "lastName":  "Alnutt",
+        "team":  "Purdue",
+        "weight":  250,
+        "height":  76,
+        "jersey":  41,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "East Amherst",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0183913,
+        "homeLongitude":  -78.696697,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+                           "108413"
+                       ]
+    },
+    {
+        "id":  "5264909",
+        "firstName":  "Justin",
+        "lastName":  "Schmidt",
+        "team":  "Purdue",
+        "weight":  233,
+        "height":  73,
+        "jersey":  59,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265429",
+        "firstName":  "Maxwell",
+        "lastName":  "Barbee",
+        "team":  "Purdue",
+        "weight":  185,
+        "height":  74,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5278899",
+        "firstName":  "Giordano",
+        "lastName":  "Vaccaro",
+        "team":  "Purdue",
+        "weight":  315,
+        "height":  75,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Winnipeg",
+        "homeState":  "MB",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296045",
+        "firstName":  "Jack",
+        "lastName":  "Weeter",
+        "team":  "Purdue",
+        "weight":  180,
+        "height":  71,
+        "jersey":  26,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296046",
+        "firstName":  "Finn",
+        "lastName":  "Goodman",
+        "team":  "Purdue",
+        "weight":  230,
+        "height":  76,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Lake Forest",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2586342,
+        "homeLongitude":  -87.840625,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296047",
+        "firstName":  "Quinn",
+        "lastName":  "Rosenkranz",
+        "team":  "Purdue",
+        "weight":  170,
+        "height":  68,
+        "jersey":  33,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Anaheim",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8347516,
+        "homeLongitude":  -117.911732,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296048",
+        "firstName":  "DJ",
+        "lastName":  "Greene",
+        "team":  "Purdue",
+        "weight":  200,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296049",
+        "firstName":  "Kaleb",
+        "lastName":  "Richmond",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  71,
+        "jersey":  36,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296050",
+        "firstName":  "Aveyawn",
+        "lastName":  "Madry",
+        "team":  "Purdue",
+        "weight":  195,
+        "height":  70,
+        "jersey":  39,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Merrillville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4828144,
+        "homeLongitude":  -87.3328139,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296051",
+        "firstName":  "Jackson",
+        "lastName":  "Berryman",
+        "team":  "Purdue",
+        "weight":  250,
+        "height":  80,
+        "jersey":  43,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296052",
+        "firstName":  "Donivan",
+        "lastName":  "Taylor",
+        "team":  "Purdue",
+        "weight":  170,
+        "height":  68,
+        "jersey":  48,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Columbia",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.951883,
+        "homeLongitude":  -92.3337366,
+        "homeCountyFIPS":  "29019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296053",
+        "firstName":  "Jaxon",
+        "lastName":  "Ott",
+        "team":  "Purdue",
+        "weight":  247,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Marion",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5583739,
+        "homeLongitude":  -85.6591442,
+        "homeCountyFIPS":  "18053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296054",
+        "firstName":  "Rocco",
+        "lastName":  "Daly",
+        "team":  "Purdue",
+        "weight":  267,
+        "height":  72,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Park City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6460635,
+        "homeLongitude":  -111.4979741,
+        "homeCountyFIPS":  "49043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296055",
+        "firstName":  "Jimmy",
+        "lastName":  "Johnsen",
+        "team":  "Purdue",
+        "weight":  320,
+        "height":  76,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Crown Point",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4169806,
+        "homeLongitude":  -87.3653136,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296056",
+        "firstName":  "Sankeerth",
+        "lastName":  "Veluri",
+        "team":  "Purdue",
+        "weight":  295,
+        "height":  77,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296057",
+        "firstName":  "AJ",
+        "lastName":  "Richardson",
+        "team":  "Purdue",
+        "weight":  177,
+        "height":  69,
+        "jersey":  86,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296058",
+        "firstName":  "Sam",
+        "lastName":  "Goellner",
+        "team":  "Purdue",
+        "weight":  247,
+        "height":  75,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296059",
+        "firstName":  "Luke",
+        "lastName":  "Shorter",
+        "team":  "Purdue",
+        "weight":  253,
+        "height":  79,
+        "jersey":  94,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Elmhurst",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8994745,
+        "homeLongitude":  -87.9403418,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306436",
+        "firstName":  "Landon",
+        "lastName":  "Gilmore",
+        "team":  "Purdue",
+        "weight":  160,
+        "height":  70,
+        "jersey":  86,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Walnut Creek",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9020731,
+        "homeLongitude":  -122.0618702,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306438",
+        "firstName":  "Roman",
+        "lastName":  "Mercado",
+        "team":  "Purdue",
+        "weight":  205,
+        "height":  70,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Walnut Creek",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9020731,
+        "homeLongitude":  -122.0618702,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    }
+]

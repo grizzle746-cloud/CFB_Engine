@@ -1,15 +1,18 @@
 # tools/local_receiver.py
-from fastapi import FastAPI, Request
-from pathlib import Path
-from datetime import datetime
 import json
+from datetime import datetime
+from pathlib import Path
+
+from fastapi import FastAPI, Request
 
 app = FastAPI()
 INBOX = Path(__file__).resolve().parents[1] / "inbox"
 INBOX.mkdir(parents=True, exist_ok=True)
 
+
 def ts():
     return datetime.now().strftime("%Y-%m-%d_%H%M%S")
+
 
 @app.post("/pick6")
 async def pick6_endpoint(request: Request):
@@ -28,7 +31,9 @@ async def pick6_endpoint(request: Request):
     print(f"[pick6] saved -> {out} (bytes={len(raw)})")
     return {"ok": True, "path": str(out), "bytes": len(raw)}
 
+
 if __name__ == "__main__":
     import uvicorn
+
     # IMPORTANT: run with the app object to avoid import-by-string issues
     uvicorn.run(app, host="127.0.0.1", port=8787, reload=False)

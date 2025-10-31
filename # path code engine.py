@@ -3,15 +3,14 @@ from __future__ import annotations
 
 import argparse
 import json
+from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterable, List, Optional, Sequence, Tuple
 
 import pandas as pd
 
-
 # Default menu, mirrors original behavior.
-DEFAULT_ENGINE_MENU: List[Tuple[str, Optional[str], float]] = [
+DEFAULT_ENGINE_MENU: list[tuple[str, str | None, float]] = [
     ("60+ Receiving Yards", "Receiving Yards", 60.0),
     ("80+ Rushing Yards", "Rushing Yards", 80.0),
     ("250+ Passing Yards", "Passing Yards", 250.0),
@@ -41,15 +40,15 @@ REQUIRED_COLS = {
 @dataclass(frozen=True)
 class MenuItem:
     prop_name: str
-    stat_name: Optional[str]  # None for composite
+    stat_name: str | None  # None for composite
     threshold: float
 
 
-def _to_menu(items: Sequence[Tuple[str, Optional[str], float]]) -> List[MenuItem]:
+def _to_menu(items: Sequence[tuple[str, str | None, float]]) -> list[MenuItem]:
     return [MenuItem(*t) for t in items]
 
 
-def _load_menu(path: Optional[str]) -> List[MenuItem]:
+def _load_menu(path: str | None) -> list[MenuItem]:
     """Load menu from JSON or CSV. Falls back to DEFAULT_ENGINE_MENU."""
     if not path:
         return _to_menu(DEFAULT_ENGINE_MENU)
@@ -61,7 +60,7 @@ def _load_menu(path: Optional[str]) -> List[MenuItem]:
     if p.suffix.lower() == ".json":
         data = json.loads(p.read_text())
         # Expect list of {prop, stat, threshold} or [prop, stat, threshold]
-        out: List[MenuItem] = []
+        out: list[MenuItem] = []
         for item in data:
             if isinstance(item, dict):
                 out.append(
@@ -73,7 +72,9 @@ def _load_menu(path: Optional[str]) -> List[MenuItem]:
                 )
             elif isinstance(item, (list, tuple)) and len(item) == 3:
                 prop, stat, thr = item
-                out.append(MenuItem(str(prop), (str(stat) if stat is not None else None), float(thr)))
+                out.append(
+                    MenuItem(str(prop), (str(stat) if stat is not None else None), float(thr))
+                )
             else:
                 raise SystemExit(f"Invalid menu JSON item: {item!r}")
         return out
@@ -106,7 +107,16 @@ def _validate_df(df: pd.DataFrame) -> pd.DataFrame:
         raise SystemExit(f"Missing columns in projections: {sorted(missing)}")
 
     # Trim common string columns for stability.
-    for col in ["player_name", "pos", "team", "opponent", "game_date", "kickoff_et", "stat_name", "source"]:
+    for col in [
+        "player_name",
+        "pos",
+        "team",
+        "opponent",
+        "game_date",
+        "kickoff_et",
+        "stat_name",
+        "source",
+    ]:
         if col in df.columns:
             df[col] = df[col].astype(str).str.strip()
 
@@ -119,7 +129,10 @@ def _validate_df(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def build_board(long_df: pd.DataFrame, menu: Optional[Sequence[MenuItem | Tuple[str, Optional[str], float]]] = None) -> pd.DataFrame:
+def build_board(
+    long_df: pd.DataFrame,
+    menu: Sequence[MenuItem | tuple[str, str | None, float]] | None = None,
+) -> pd.DataFrame:
     """
     Turn normalized (long) projections into a menu-aligned board.
 
@@ -152,7 +165,7 @@ def build_board(long_df: pd.DataFrame, menu: Optional[Sequence[MenuItem | Tuple[
             ]
         )
 
-    menu_items: List[MenuItem]
+    menu_items: list[MenuItem]
     if menu is None:
         menu_items = _to_menu(DEFAULT_ENGINE_MENU)
     else:
@@ -182,16 +195,13 @@ def build_board(long_df: pd.DataFrame, menu: Optional[Sequence[MenuItem | Tuple[
         df["spread"] = pd.NA
         index_cols.append("spread")
 
-    wide = (
-        df.pivot_table(
-            index=index_cols,
-            columns="stat_name",
-            values="projection",
-            aggfunc="mean",
-            observed=False,
-        )
-        .reset_index()
-    )
+    wide = df.pivot_table(
+        index=index_cols,
+        columns="stat_name",
+        values="projection",
+        aggfunc="mean",
+        observed=False,
+    ).reset_index()
 
     rows = []
     # Iterate wide rows and compute edges for each menu item.
@@ -254,7 +264,9 @@ def _read_projections(path: str) -> pd.DataFrame:
     return df
 
 
-def _apply_filters(df: pd.DataFrame, game_date: Optional[str], sources: Optional[List[str]]) -> pd.DataFrame:
+def _apply_filters(
+    df: pd.DataFrame, game_date: str | None, sources: list[str] | None
+) -> pd.DataFrame:
     out = df
     if game_date:
         out = out[out["game_date"].astype(str).str.strip() == str(game_date).strip()]
@@ -303,7 +315,12 @@ def _build_arg_parser() -> argparse.ArgumentParser:
         default=None,
         help="Optional custom menu file (.json or .csv) with columns/keys: prop, stat (optional), threshold",
     )
-    ap_eval.add_argument("--date", required=False, default=None, help="Optional exact game_date filter (e.g., 2025-09-28)")
+    ap_eval.add_argument(
+        "--date",
+        required=False,
+        default=None,
+        help="Optional exact game_date filter (e.g., 2025-09-28)",
+    )
     ap_eval.add_argument(
         "--source",
         required=False,

@@ -2,12 +2,16 @@
 """
 CFBD Health Check — verifies API key + basic endpoints.
 Usage examples (PowerShell):
-  python .\tools\cfbd_health.py --year 2025
-  python .\tools\cfbd_health.py --year 2025 --date 2025-10-04
+  python .\tools\\cfbd_health.py --year 2025
+  python .\tools\\cfbd_health.py --year 2025 --date 2025-10-04
 Exit codes:
   0 OK, 2 no key, 3 HTTP error, 4 parse error, 5 missing requests
 """
-import os, sys, argparse, json
+
+import argparse
+import json
+import os
+import sys
 from datetime import datetime
 
 try:
@@ -18,13 +22,14 @@ except ImportError:
 
 DEF_BASE = "https://api.collegefootballdata.com"
 
+
 def bail(msg, code):
     print(msg, file=sys.stderr)
     sys.exit(code)
 
 
 def req(path, params=None, base=DEF_BASE, key=None, timeout=12):
-    url = base.rstrip('/') + path
+    url = base.rstrip("/") + path
     headers = {"Authorization": f"Bearer {key}"} if key else {}
     r = requests.get(url, headers=headers, params=params or {}, timeout=timeout)
     if not r.ok:
@@ -61,19 +66,17 @@ def main():
         }
         games = req("/games", params, base=args.base_url, key=key)
         print(f"Slate {args.date}: {len(games)} game(s)")
-        for g in games[:args._get_kwargs() and args.__dict__.get('print',3)]:
-            h = g.get("home_team","?"); a = g.get("away_team","?"); s = g.get("start_date","?")
+        for g in games[: args._get_kwargs() and args.__dict__.get("print", 3)]:
+            h = g.get("home_team", "?")
+            a = g.get("away_team", "?")
+            s = g.get("start_date", "?")
             print(f"  - {a} @ {h}  {s}")
 
     # Machine‑readable summary (for GUIs/logs)
-    out = {
-        "year": args.year,
-        "date": args.date or None,
-        "teams_count": len(teams),
-        "ok": True
-    }
+    out = {"year": args.year, "date": args.date or None, "teams_count": len(teams), "ok": True}
     print(json.dumps(out))
     sys.exit(0)
+
 
 if __name__ == "__main__":
     main()

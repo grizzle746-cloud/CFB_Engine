@@ -1,0 +1,2083 @@
+﻿[
+    {
+        "id":  "4427966",
+        "firstName":  "Maverick",
+        "lastName":  "McIvor",
+        "team":  "Western Kentucky",
+        "weight":  214,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "San Angelo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.4648357,
+        "homeLongitude":  -100.4398442,
+        "homeCountyFIPS":  "48451",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431663",
+        "firstName":  "Jackson",
+        "lastName":  "West",
+        "team":  "Western Kentucky",
+        "weight":  248,
+        "height":  76,
+        "jersey":  85,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Huntsville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.729847,
+        "homeLongitude":  -86.5859011,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+                           "116341"
+                       ]
+    },
+    {
+        "id":  "4432230",
+        "firstName":  "Jalen",
+        "lastName":  "Hampton",
+        "team":  "Western Kentucky",
+        "weight":  206,
+        "height":  69,
+        "jersey":  23,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Rockville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0840054,
+        "homeLongitude":  -77.1527573,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432763",
+        "firstName":  "Laurence",
+        "lastName":  "Seymore",
+        "team":  "Western Kentucky",
+        "weight":  320,
+        "height":  74,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Miami Gardens",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.9423108,
+        "homeLongitude":  -80.23976495072381,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "115924"
+                       ]
+    },
+    {
+        "id":  "4565536",
+        "firstName":  "Dave",
+        "lastName":  "Herard",
+        "team":  "Western Kentucky",
+        "weight":  202,
+        "height":  72,
+        "jersey":  17,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4602645",
+        "firstName":  "Jalen",
+        "lastName":  "Emery",
+        "team":  "Western Kentucky",
+        "weight":  185,
+        "height":  70,
+        "jersey":  5,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "117072"
+                       ]
+    },
+    {
+        "id":  "4602921",
+        "firstName":  "Dylan",
+        "lastName":  "Flowers",
+        "team":  "Western Kentucky",
+        "weight":  178,
+        "height":  70,
+        "jersey":  10,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Playa Del Rey",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9550828,
+        "homeLongitude":  -118.4367496,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4611517",
+        "firstName":  "Demarko",
+        "lastName":  "Williams",
+        "team":  "Western Kentucky",
+        "weight":  188,
+        "height":  71,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4682770",
+        "firstName":  "Jayden",
+        "lastName":  "Gray",
+        "team":  "Western Kentucky",
+        "weight":  276,
+        "height":  74,
+        "jersey":  15,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "117078"
+                       ]
+    },
+    {
+        "id":  "4683234",
+        "firstName":  "La\u0027Vell",
+        "lastName":  "Wright",
+        "team":  "Western Kentucky",
+        "weight":  222,
+        "height":  72,
+        "jersey":  11,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684281",
+        "firstName":  "Jairus",
+        "lastName":  "Mack",
+        "team":  "Western Kentucky",
+        "weight":  182,
+        "height":  71,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Athens",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9597677,
+        "homeLongitude":  -83.376398,
+        "homeCountyFIPS":  "13059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685462",
+        "firstName":  "Virgil",
+        "lastName":  "Marshall",
+        "team":  "Western Kentucky",
+        "weight":  205,
+        "height":  71,
+        "jersey":  19,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Cocoa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.3553873,
+        "homeLongitude":  -80.7318827,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "114876"
+                       ]
+    },
+    {
+        "id":  "4687708",
+        "firstName":  "Dominic",
+        "lastName":  "Oliver",
+        "team":  "Western Kentucky",
+        "weight":  250,
+        "height":  75,
+        "jersey":  9,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "117187"
+                       ]
+    },
+    {
+        "id":  "4689366",
+        "firstName":  "John",
+        "lastName":  "Cannon",
+        "team":  "Western Kentucky",
+        "weight":  182,
+        "height":  69,
+        "jersey":  39,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4691849",
+        "firstName":  "Quincy",
+        "lastName":  "Jenkins",
+        "team":  "Western Kentucky",
+        "weight":  310,
+        "height":  76,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698237",
+        "firstName":  "Justin",
+        "lastName":  "Wolf",
+        "team":  "Western Kentucky",
+        "weight":  240,
+        "height":  76,
+        "jersey":  15,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Breezy Point",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4701950",
+        "firstName":  "Jaylen",
+        "lastName":  "Lewis",
+        "team":  "Western Kentucky",
+        "weight":  190,
+        "height":  71,
+        "jersey":  7,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Brownsville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5939671,
+        "homeLongitude":  -89.262291,
+        "homeCountyFIPS":  "47075",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4705859",
+        "firstName":  "K.D.",
+        "lastName":  "Hutchinson",
+        "team":  "Western Kentucky",
+        "weight":  180,
+        "height":  68,
+        "jersey":  2,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Hamilton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7579107,
+        "homeLongitude":  -84.8749311,
+        "homeCountyFIPS":  "13145",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4716507",
+        "firstName":  "Quincy",
+        "lastName":  "Burroughs",
+        "team":  "Western Kentucky",
+        "weight":  205,
+        "height":  73,
+        "jersey":  84,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4736504",
+        "firstName":  "Jaden",
+        "lastName":  "Hardy",
+        "team":  "Western Kentucky",
+        "weight":  324,
+        "height":  75,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "119218"
+                       ]
+    },
+    {
+        "id":  "4799985",
+        "firstName":  "Jaylen",
+        "lastName":  "Wester",
+        "team":  "Western Kentucky",
+        "weight":  228,
+        "height":  72,
+        "jersey":  21,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Palmetto",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.5214269,
+        "homeLongitude":  -82.5723193,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+                           "115560"
+                       ]
+    },
+    {
+        "id":  "4806380",
+        "firstName":  "Jackson",
+        "lastName":  "Smith",
+        "team":  "Western Kentucky",
+        "weight":  222,
+        "height":  71,
+        "jersey":  43,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Danville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6456488,
+        "homeLongitude":  -84.7721823,
+        "homeCountyFIPS":  "21021",
+        "recruitIds":  [
+                           "115435"
+                       ]
+    },
+    {
+        "id":  "4808750",
+        "firstName":  "Venson",
+        "lastName":  "Sneed",
+        "team":  "Western Kentucky",
+        "weight":  262,
+        "height":  76,
+        "jersey":  55,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Wabasso",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7483622,
+        "homeLongitude":  -80.436163,
+        "homeCountyFIPS":  "12061",
+        "recruitIds":  [
+                           "114057"
+                       ]
+    },
+    {
+        "id":  "4870863",
+        "firstName":  "Braxton",
+        "lastName":  "Myers",
+        "team":  "Western Kentucky",
+        "weight":  195,
+        "height":  73,
+        "jersey":  14,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Coppell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9552598,
+        "homeLongitude":  -97.0155703,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873687",
+        "firstName":  "Cole",
+        "lastName":  "Maynard",
+        "team":  "Western Kentucky",
+        "weight":  180,
+        "height":  73,
+        "jersey":  18,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Mooresville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5848596,
+        "homeLongitude":  -80.8100724,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875267",
+        "firstName":  "George",
+        "lastName":  "Hart III",
+        "team":  "Western Kentucky",
+        "weight":  215,
+        "height":  71,
+        "jersey":  9,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880519",
+        "firstName":  "Rex",
+        "lastName":  "Robich",
+        "team":  "Western Kentucky",
+        "weight":  225,
+        "height":  75,
+        "jersey":  55,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Palm Coast",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5541432,
+        "homeLongitude":  -81.2207673,
+        "homeCountyFIPS":  "12035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880636",
+        "firstName":  "Marshall",
+        "lastName":  "Jackson",
+        "team":  "Western Kentucky",
+        "weight":  304,
+        "height":  78,
+        "jersey":  53,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Brandenburg",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9989592,
+        "homeLongitude":  -86.1694143,
+        "homeCountyFIPS":  "21163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4882096",
+        "firstName":  "Avarion",
+        "lastName":  "Cole",
+        "team":  "Western Kentucky",
+        "weight":  197,
+        "height":  71,
+        "jersey":  16,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4887620",
+        "firstName":  "Jemeil",
+        "lastName":  "Jackson",
+        "team":  "Western Kentucky",
+        "weight":  292,
+        "height":  76,
+        "jersey":  70,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Beaumont",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0860459,
+        "homeLongitude":  -94.1018461,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4894437",
+        "firstName":  "Robby",
+        "lastName":  "Harrison",
+        "team":  "Western Kentucky",
+        "weight":  320,
+        "height":  76,
+        "jersey":  13,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Greenwood",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1954001,
+        "homeLongitude":  -82.1617883,
+        "homeCountyFIPS":  "45047",
+        "recruitIds":  [
+                           "114935"
+                       ]
+    },
+    {
+        "id":  "4900914",
+        "firstName":  "Jaavan",
+        "lastName":  "Mack",
+        "team":  "Western Kentucky",
+        "weight":  188,
+        "height":  70,
+        "jersey":  12,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Athens",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9597677,
+        "homeLongitude":  -83.376398,
+        "homeCountyFIPS":  "13059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4909947",
+        "firstName":  "Anthony",
+        "lastName":  "Brackenridge",
+        "team":  "Western Kentucky",
+        "weight":  225,
+        "height":  74,
+        "jersey":  3,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "115549"
+                       ]
+    },
+    {
+        "id":  "4917155",
+        "firstName":  "Korbyn",
+        "lastName":  "Green",
+        "team":  "Western Kentucky",
+        "weight":  176,
+        "height":  71,
+        "jersey":  23,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "115090",
+                           "183004"
+                       ]
+    },
+    {
+        "id":  "4923256",
+        "firstName":  "Jai",
+        "lastName":  "Eugene Jr.",
+        "team":  "Western Kentucky",
+        "weight":  202,
+        "height":  73,
+        "jersey":  26,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Destrehan",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.960933,
+        "homeLongitude":  -90.3705407077716,
+        "homeCountyFIPS":  "22089",
+        "recruitIds":  [
+                           "112176"
+                       ]
+    },
+    {
+        "id":  "5077114",
+        "firstName":  "Caleb",
+        "lastName":  "McMickle",
+        "team":  "Western Kentucky",
+        "weight":  202,
+        "height":  74,
+        "jersey":  10,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "112756"
+                       ]
+    },
+    {
+        "id":  "5084770",
+        "firstName":  "Koron",
+        "lastName":  "Hayward",
+        "team":  "Western Kentucky",
+        "weight":  248,
+        "height":  77,
+        "jersey":  34,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "112938"
+                       ]
+    },
+    {
+        "id":  "5085431",
+        "firstName":  "Eli",
+        "lastName":  "Jones",
+        "team":  "Western Kentucky",
+        "weight":  236,
+        "height":  73,
+        "jersey":  33,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Knoxville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9603948,
+        "homeLongitude":  -83.9210261,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086247",
+        "firstName":  "Kent",
+        "lastName":  "Robinson",
+        "team":  "Western Kentucky",
+        "weight":  186,
+        "height":  71,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Grand Prairie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.657368000000005,
+        "homeLongitude":  -97.02846624175038,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088329",
+        "firstName":  "Al-Ma\u0027hi",
+        "lastName":  "Ali",
+        "team":  "Western Kentucky",
+        "weight":  190,
+        "height":  71,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088939",
+        "firstName":  "Mackavelli",
+        "lastName":  "Malotumau",
+        "team":  "Western Kentucky",
+        "weight":  295,
+        "height":  73,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Oceanside",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1958696,
+        "homeLongitude":  -117.3794834,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "115487"
+                       ]
+    },
+    {
+        "id":  "5089051",
+        "firstName":  "Jakeem",
+        "lastName":  "Fletcher",
+        "team":  "Western Kentucky",
+        "weight":  312,
+        "height":  73,
+        "jersey":  52,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Tanner",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7314787,
+        "homeLongitude":  -86.9705632,
+        "homeCountyFIPS":  "01083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091828",
+        "firstName":  "Lofton",
+        "lastName":  "Howard",
+        "team":  "Western Kentucky",
+        "weight":  230,
+        "height":  76,
+        "jersey":  19,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Bowling Green",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9903199,
+        "homeLongitude":  -86.4436018,
+        "homeCountyFIPS":  "21227",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093756",
+        "firstName":  "Rylen",
+        "lastName":  "Su\u0027a-Filo",
+        "team":  "Western Kentucky",
+        "weight":  320,
+        "height":  73,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Orem",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2971825,
+        "homeLongitude":  -111.694943,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095915",
+        "firstName":  "Moussa",
+        "lastName":  "Barry",
+        "team":  "Western Kentucky",
+        "weight":  194,
+        "height":  74,
+        "jersey":  3,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Dacula",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9887165,
+        "homeLongitude":  -83.8979573,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5103802",
+        "firstName":  "Nazir",
+        "lastName":  "Ward",
+        "team":  "Western Kentucky",
+        "weight":  185,
+        "height":  72,
+        "jersey":  6,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "112957"
+                       ]
+    },
+    {
+        "id":  "5121720",
+        "firstName":  "Noah",
+        "lastName":  "Meyers",
+        "team":  "Western Kentucky",
+        "weight":  240,
+        "height":  77,
+        "jersey":  81,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141709",
+        "firstName":  "Sharlandiin",
+        "lastName":  "Strange",
+        "team":  "Western Kentucky",
+        "weight":  262,
+        "height":  75,
+        "jersey":  59,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141716",
+        "firstName":  "Brandon",
+        "lastName":  "Thomas",
+        "team":  "Western Kentucky",
+        "weight":  208,
+        "height":  75,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "107310"
+                       ]
+    },
+    {
+        "id":  "5144446",
+        "firstName":  "Josaiah",
+        "lastName":  "Knight",
+        "team":  "Western Kentucky",
+        "weight":  230,
+        "height":  74,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Tallahassee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4380832,
+        "homeLongitude":  -84.2809332,
+        "homeCountyFIPS":  "12073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146973",
+        "firstName":  "Harper",
+        "lastName":  "Holloman",
+        "team":  "Western Kentucky",
+        "weight":  255,
+        "height":  74,
+        "jersey":  44,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "110300"
+                       ]
+    },
+    {
+        "id":  "5147465",
+        "firstName":  "Tucker",
+        "lastName":  "Parks",
+        "team":  "Western Kentucky",
+        "weight":  202,
+        "height":  74,
+        "jersey":  11,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "110507"
+                       ]
+    },
+    {
+        "id":  "5149364",
+        "firstName":  "Zach",
+        "lastName":  "Smith",
+        "team":  "Western Kentucky",
+        "weight":  220,
+        "height":  72,
+        "jersey":  20,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Red Oak",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5117104,
+        "homeLongitude":  -96.80836332870047,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+                           "110202"
+                       ]
+    },
+    {
+        "id":  "5150882",
+        "firstName":  "Caleb",
+        "lastName":  "Nitta",
+        "team":  "Western Kentucky",
+        "weight":  297,
+        "height":  74,
+        "jersey":  60,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Leesburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1154496,
+        "homeLongitude":  -77.5645446,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151028",
+        "firstName":  "Justin",
+        "lastName":  "Brown",
+        "team":  "Western Kentucky",
+        "weight":  194,
+        "height":  72,
+        "jersey":  22,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Murfreesboro",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.845999,
+        "homeLongitude":  -86.3920452,
+        "homeCountyFIPS":  "47149",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151128",
+        "firstName":  "Corey",
+        "lastName":  "Landers",
+        "team":  "Western Kentucky",
+        "weight":  195,
+        "height":  68,
+        "jersey":  27,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151129",
+        "firstName":  "Joshua",
+        "lastName":  "Mensah",
+        "team":  "Western Kentucky",
+        "weight":  212,
+        "height":  73,
+        "jersey":  29,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Riverdale",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5726113,
+        "homeLongitude":  -84.4132594,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151137",
+        "firstName":  "Aiden",
+        "lastName":  "Miller",
+        "team":  "Western Kentucky",
+        "weight":  242,
+        "height":  75,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Glasgow",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9958841,
+        "homeLongitude":  -85.9119215,
+        "homeCountyFIPS":  "21009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151607",
+        "firstName":  "Devon",
+        "lastName":  "Smith",
+        "team":  "Western Kentucky",
+        "weight":  300,
+        "height":  77,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Biloxi",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.374673,
+        "homeLongitude":  -88.84594333482862,
+        "homeCountyFIPS":  "28047",
+        "recruitIds":  [
+                           "183415"
+                       ]
+    },
+    {
+        "id":  "5151979",
+        "firstName":  "Kelby",
+        "lastName":  "Williams",
+        "team":  "Western Kentucky",
+        "weight":  195,
+        "height":  75,
+        "jersey":  13,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155579",
+        "firstName":  "Cameron",
+        "lastName":  "Flowers",
+        "team":  "Western Kentucky",
+        "weight":  183,
+        "height":  71,
+        "jersey":  4,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+                           "110302"
+                       ]
+    },
+    {
+        "id":  "5162645",
+        "firstName":  "Jaleel",
+        "lastName":  "Walker",
+        "team":  "Western Kentucky",
+        "weight":  185,
+        "height":  74,
+        "jersey":  82,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162646",
+        "firstName":  "Marvin",
+        "lastName":  "Sims",
+        "team":  "Western Kentucky",
+        "weight":  180,
+        "height":  71,
+        "jersey":  18,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193268",
+        "firstName":  "Xavion",
+        "lastName":  "Griffin",
+        "team":  "Western Kentucky",
+        "weight":  184,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Vero Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.6387163,
+        "homeLongitude":  -80.3975399,
+        "homeCountyFIPS":  "12061",
+        "recruitIds":  [
+                           "110407"
+                       ]
+    },
+    {
+        "id":  "5194631",
+        "firstName":  "Damari",
+        "lastName":  "Jefferson",
+        "team":  "Western Kentucky",
+        "weight":  175,
+        "height":  69,
+        "jersey":  12,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194656",
+        "firstName":  "Miller",
+        "lastName":  "Malone",
+        "team":  "Western Kentucky",
+        "weight":  216,
+        "height":  74,
+        "jersey":  8,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Mont Belvieu",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8477222,
+        "homeLongitude":  -94.890758,
+        "homeCountyFIPS":  "48071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194660",
+        "firstName":  "Zsacari",
+        "lastName":  "Minnis",
+        "team":  "Western Kentucky",
+        "weight":  222,
+        "height":  75,
+        "jersey":  48,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Eustis",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.851817150000002,
+        "homeLongitude":  -81.71085533823347,
+        "homeCountyFIPS":  "12069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5196864",
+        "firstName":  "Rodney",
+        "lastName":  "Tisdale Jr.",
+        "team":  "Western Kentucky",
+        "weight":  190,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "111033"
+                       ]
+    },
+    {
+        "id":  "5200099",
+        "firstName":  "Jordan",
+        "lastName":  "Donald",
+        "team":  "Western Kentucky",
+        "weight":  222,
+        "height":  74,
+        "jersey":  22,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Perry",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4586695,
+        "homeLongitude":  -83.7319658,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+                           "108062"
+                       ]
+    },
+    {
+        "id":  "5209596",
+        "firstName":  "Cross",
+        "lastName":  "Nimmo",
+        "team":  "Western Kentucky",
+        "weight":  245,
+        "height":  77,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Mentor",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6661573,
+        "homeLongitude":  -81.339552,
+        "homeCountyFIPS":  "39085",
+        "recruitIds":  [
+                           "107304"
+                       ]
+    },
+    {
+        "id":  "5209932",
+        "firstName":  "Jackson",
+        "lastName":  "Dialls",
+        "team":  "Western Kentucky",
+        "weight":  317,
+        "height":  76,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "108657"
+                       ]
+    },
+    {
+        "id":  "5214450",
+        "firstName":  "Fonzy",
+        "lastName":  "Smith",
+        "team":  "Western Kentucky",
+        "weight":  177,
+        "height":  73,
+        "jersey":  24,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Fayetteville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0525759,
+        "homeLongitude":  -78.878292,
+        "homeCountyFIPS":  "37051",
+        "recruitIds":  [
+                           "107447"
+                       ]
+    },
+    {
+        "id":  "5218827",
+        "firstName":  "Karsten",
+        "lastName":  "Upchurch",
+        "team":  "Western Kentucky",
+        "weight":  295,
+        "height":  77,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Starkville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4503998,
+        "homeLongitude":  -88.8183872,
+        "homeCountyFIPS":  "28105",
+        "recruitIds":  [
+                           "183081"
+                       ]
+    },
+    {
+        "id":  "5219476",
+        "firstName":  "Isaiah",
+        "lastName":  "Myers",
+        "team":  "Western Kentucky",
+        "weight":  188,
+        "height":  76,
+        "jersey":  80,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "183080"
+                       ]
+    },
+    {
+        "id":  "5220032",
+        "firstName":  "Bailey",
+        "lastName":  "Sanders",
+        "team":  "Western Kentucky",
+        "weight":  223,
+        "height":  73,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Mooresville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5848596,
+        "homeLongitude":  -80.8100724,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+                           "183363"
+                       ]
+    },
+    {
+        "id":  "5221141",
+        "firstName":  "Lataj",
+        "lastName":  "Wright",
+        "team":  "Western Kentucky",
+        "weight":  185,
+        "height":  70,
+        "jersey":  24,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "West Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.715364,
+        "homeLongitude":  -80.0532942,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221143",
+        "firstName":  "Donovan",
+        "lastName":  "Jones",
+        "team":  "Western Kentucky",
+        "weight":  208,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Dacula",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9887165,
+        "homeLongitude":  -83.8979573,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221146",
+        "firstName":  "Michael",
+        "lastName":  "Buck",
+        "team":  "Western Kentucky",
+        "weight":  180,
+        "height":  70,
+        "jersey":  58,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Mooresville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5848596,
+        "homeLongitude":  -80.8100724,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221147",
+        "firstName":  "Gabe",
+        "lastName":  "Claybrook",
+        "team":  "Western Kentucky",
+        "weight":  290,
+        "height":  76,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "London",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.1289771,
+        "homeLongitude":  -84.0832646,
+        "homeCountyFIPS":  "21125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221149",
+        "firstName":  "Melvin",
+        "lastName":  "Collins Jr.",
+        "team":  "Western Kentucky",
+        "weight":  320,
+        "height":  76,
+        "jersey":  77,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Terry",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0962633,
+        "homeLongitude":  -90.2942566,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+                           "183132"
+                       ]
+    },
+    {
+        "id":  "5221151",
+        "firstName":  "Chukwunedu",
+        "lastName":  "Okeke",
+        "team":  "Western Kentucky",
+        "weight":  305,
+        "height":  76,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Mableton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8188333,
+        "homeLongitude":  -84.5822632,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "110232"
+                       ]
+    },
+    {
+        "id":  "5221152",
+        "firstName":  "Brandon",
+        "lastName":  "Tobias II",
+        "team":  "Western Kentucky",
+        "weight":  258,
+        "height":  77,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222399",
+        "firstName":  "Elijah",
+        "lastName":  "Williams",
+        "team":  "Western Kentucky",
+        "weight":  300,
+        "height":  74,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+                           "110888"
+                       ]
+    },
+    {
+        "id":  "5222578",
+        "firstName":  "Isiah",
+        "lastName":  "Stoudemire",
+        "team":  "Western Kentucky",
+        "weight":  305,
+        "height":  76,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "108656"
+                       ]
+    },
+    {
+        "id":  "5222583",
+        "firstName":  "Kai",
+        "lastName":  "Micatrotto",
+        "team":  "Western Kentucky",
+        "weight":  250,
+        "height":  71,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "108599"
+                       ]
+    },
+    {
+        "id":  "5225936",
+        "firstName":  "Jaden",
+        "lastName":  "McGill",
+        "team":  "Western Kentucky",
+        "weight":  220,
+        "height":  72,
+        "jersey":  25,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226313",
+        "firstName":  "Matthew",
+        "lastName":  "Henry",
+        "team":  "Western Kentucky",
+        "weight":  183,
+        "height":  72,
+        "jersey":  17,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230779",
+        "firstName":  "Javon",
+        "lastName":  "McMahan",
+        "team":  "Western Kentucky",
+        "weight":  210,
+        "height":  69,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230780",
+        "firstName":  "Jalen",
+        "lastName":  "Jackson",
+        "team":  "Western Kentucky",
+        "weight":  200,
+        "height":  77,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230781",
+        "firstName":  "Khrystian",
+        "lastName":  "Washington",
+        "team":  "Western Kentucky",
+        "weight":  180,
+        "height":  74,
+        "jersey":  36,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231178",
+        "firstName":  "Eric",
+        "lastName":  "Etienne",
+        "team":  "Western Kentucky",
+        "weight":  310,
+        "height":  73,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Miramar",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.975911449999998,
+        "homeLongitude":  -80.33472128115224,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236326",
+        "firstName":  "Sekou",
+        "lastName":  "Peters",
+        "team":  "Western Kentucky",
+        "weight":  296,
+        "height":  74,
+        "jersey":  54,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "107888"
+                       ]
+    },
+    {
+        "id":  "5256613",
+        "firstName":  "Elijah",
+        "lastName":  "Rumph",
+        "team":  "Western Kentucky",
+        "weight":  212,
+        "height":  72,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Eden Prairie",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8546856,
+        "homeLongitude":  -93.470786,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+                           "108134"
+                       ]
+    },
+    {
+        "id":  "5258024",
+        "firstName":  "Marvis",
+        "lastName":  "Parrish",
+        "team":  "Western Kentucky",
+        "weight":  196,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "108254"
+                       ]
+    },
+    {
+        "id":  "5295663",
+        "firstName":  "Jordan",
+        "lastName":  "Bergeron",
+        "team":  "Western Kentucky",
+        "weight":  180,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+                           "108285"
+                       ]
+    },
+    {
+        "id":  "5295664",
+        "firstName":  "Adrion",
+        "lastName":  "Boyd",
+        "team":  "Western Kentucky",
+        "weight":  176,
+        "height":  67,
+        "jersey":  29,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Fontana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0922335,
+        "homeLongitude":  -117.435048,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295665",
+        "firstName":  "Jack",
+        "lastName":  "Cassidy",
+        "team":  "Western Kentucky",
+        "weight":  230,
+        "height":  78,
+        "jersey":  42,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Magherafelt",
+        "homeState":  "",
+        "homeCountry":  "Northern Ireland",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295666",
+        "firstName":  "Branden",
+        "lastName":  "Hollis",
+        "team":  "Western Kentucky",
+        "weight":  376,
+        "height":  80,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295667",
+        "firstName":  "Kennon",
+        "lastName":  "Loftin",
+        "team":  "Western Kentucky",
+        "weight":  228,
+        "height":  74,
+        "jersey":  38,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Laurel",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.74096,
+        "homeLongitude":  -89.13382003619111,
+        "homeCountyFIPS":  "28067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295668",
+        "firstName":  "Owen",
+        "lastName":  "Loy",
+        "team":  "Western Kentucky",
+        "weight":  200,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Russell Springs",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0439,
+        "homeLongitude":  -85.07684871153845,
+        "homeCountyFIPS":  "21207",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295669",
+        "firstName":  "Konner",
+        "lastName":  "Olson",
+        "team":  "Western Kentucky",
+        "weight":  210,
+        "height":  72,
+        "jersey":  49,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295670",
+        "firstName":  "Hackman",
+        "lastName":  "Pierre",
+        "team":  "Western Kentucky",
+        "weight":  303,
+        "height":  77,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Quebec City",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295672",
+        "firstName":  "Max",
+        "lastName":  "Thurston",
+        "team":  "Western Kentucky",
+        "weight":  297,
+        "height":  77,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Monroe",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7948364,
+        "homeLongitude":  -83.713229,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296859",
+        "firstName":  "Elin",
+        "lastName":  "Jones",
+        "team":  "Western Kentucky",
+        "weight":  252,
+        "height":  76,
+        "jersey":  50,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Dacula",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9887165,
+        "homeLongitude":  -83.8979573,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    }
+]

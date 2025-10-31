@@ -1,0 +1,2222 @@
+﻿[
+    {
+        "id":  "4429303",
+        "firstName":  "Jason",
+        "lastName":  "Brooks Jr.",
+        "team":  "Houston",
+        "weight":  315,
+        "height":  76,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429771",
+        "firstName":  "Sione",
+        "lastName":  "Fotu",
+        "team":  "Houston",
+        "weight":  226,
+        "height":  72,
+        "jersey":  12,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430412",
+        "firstName":  "Cedric",
+        "lastName":  "Melton",
+        "team":  "Houston",
+        "weight":  290,
+        "height":  77,
+        "jersey":  76,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "119895"
+                       ]
+    },
+    {
+        "id":  "4432551",
+        "firstName":  "Stacy",
+        "lastName":  "Sneed",
+        "team":  "Houston",
+        "weight":  185,
+        "height":  71,
+        "jersey":  21,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4433896",
+        "firstName":  "Everitt",
+        "lastName":  "Rogers",
+        "team":  "Houston",
+        "weight":  300,
+        "height":  74,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Killeen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1171441,
+        "homeLongitude":  -97.727796,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+                           "119961"
+                       ]
+    },
+    {
+        "id":  "4433972",
+        "firstName":  "Latrell",
+        "lastName":  "McCutchin Sr.",
+        "team":  "Houston",
+        "weight":  185,
+        "height":  73,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "115966"
+                       ]
+    },
+    {
+        "id":  "4567252",
+        "firstName":  "Brandon",
+        "lastName":  "Mack II",
+        "team":  "Houston",
+        "weight":  245,
+        "height":  76,
+        "jersey":  4,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4575835",
+        "firstName":  "David",
+        "lastName":  "Ndukwe",
+        "team":  "Houston",
+        "weight":  325,
+        "height":  78,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lithonia",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7123305,
+        "homeLongitude":  -84.1051939,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4599375",
+        "firstName":  "Matthew",
+        "lastName":  "Wykoff",
+        "team":  "Houston",
+        "weight":  325,
+        "height":  78,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Magnolia",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2093794,
+        "homeLongitude":  -95.7507815,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "116177"
+                       ]
+    },
+    {
+        "id":  "4683412",
+        "firstName":  "Marquis",
+        "lastName":  "Shoulders",
+        "team":  "Houston",
+        "weight":  170,
+        "height":  70,
+        "jersey":  14,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "117230"
+                       ]
+    },
+    {
+        "id":  "4683630",
+        "firstName":  "Corey",
+        "lastName":  "Platt Jr.",
+        "team":  "Houston",
+        "weight":  215,
+        "height":  74,
+        "jersey":  9,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "117066"
+                       ]
+    },
+    {
+        "id":  "4685046",
+        "firstName":  "Jesus",
+        "lastName":  "Machado",
+        "team":  "Houston",
+        "weight":  220,
+        "height":  73,
+        "jersey":  2,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685524",
+        "firstName":  "JD",
+        "lastName":  "Rhym",
+        "team":  "Houston",
+        "weight":  190,
+        "height":  74,
+        "jersey":  3,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "113726"
+                       ]
+    },
+    {
+        "id":  "4685574",
+        "firstName":  "Conner",
+        "lastName":  "Weigman",
+        "team":  "Houston",
+        "weight":  210,
+        "height":  75,
+        "jersey":  1,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "113565"
+                       ]
+    },
+    {
+        "id":  "4685734",
+        "firstName":  "Demetrius",
+        "lastName":  "Hunter",
+        "team":  "Houston",
+        "weight":  310,
+        "height":  74,
+        "jersey":  59,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Orange",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0929879,
+        "homeLongitude":  -93.7365549,
+        "homeCountyFIPS":  "48361",
+        "recruitIds":  [
+                           "114043"
+                       ]
+    },
+    {
+        "id":  "4687326",
+        "firstName":  "Jalen",
+        "lastName":  "Garner",
+        "team":  "Houston",
+        "weight":  225,
+        "height":  73,
+        "jersey":  36,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Norcross",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9412127,
+        "homeLongitude":  -84.2135309,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4689679",
+        "firstName":  "Jacob",
+        "lastName":  "Garza",
+        "team":  "Houston",
+        "weight":  215,
+        "height":  74,
+        "jersey":  56,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Corpus Christi",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7477253,
+        "homeLongitude":  -97.4014129,
+        "homeCountyFIPS":  "48355",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690984",
+        "firstName":  "Jayden",
+        "lastName":  "York",
+        "team":  "Houston",
+        "weight":  245,
+        "height":  76,
+        "jersey":  13,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4692177",
+        "firstName":  "Anthony",
+        "lastName":  "Gangi Jr.",
+        "team":  "Houston",
+        "weight":  180,
+        "height":  70,
+        "jersey":  81,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Long Island",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.151860299999996,
+        "homeLongitude":  -76.06119317631908,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696117",
+        "firstName":  "Carlos",
+        "lastName":  "Allen Jr.",
+        "team":  "Houston",
+        "weight":  295,
+        "height":  73,
+        "jersey":  5,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702819",
+        "firstName":  "Alvin",
+        "lastName":  "Ebosele",
+        "team":  "Houston",
+        "weight":  312,
+        "height":  78,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Coppell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9552598,
+        "homeLongitude":  -97.0155703,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702830",
+        "firstName":  "Stephon",
+        "lastName":  "Johnson",
+        "team":  "Houston",
+        "weight":  190,
+        "height":  74,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709998",
+        "firstName":  "Wrook",
+        "lastName":  "Brown",
+        "team":  "Houston",
+        "weight":  190,
+        "height":  71,
+        "jersey":  24,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Salado",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9473351,
+        "homeLongitude":  -97.5382009,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+                           "118124"
+                       ]
+    },
+    {
+        "id":  "4833590",
+        "firstName":  "Kentrell",
+        "lastName":  "Webb",
+        "team":  "Houston",
+        "weight":  185,
+        "height":  71,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "114772"
+                       ]
+    },
+    {
+        "id":  "4870518",
+        "firstName":  "Zeon",
+        "lastName":  "Chriss",
+        "team":  "Houston",
+        "weight":  210,
+        "height":  75,
+        "jersey":  2,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "114707"
+                       ]
+    },
+    {
+        "id":  "4870597",
+        "firstName":  "Johnsley",
+        "lastName":  "Barbas",
+        "team":  "Houston",
+        "weight":  185,
+        "height":  71,
+        "jersey":  33,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870637",
+        "firstName":  "Christian",
+        "lastName":  "Brathwaite",
+        "team":  "Houston",
+        "weight":  220,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "111740"
+                       ]
+    },
+    {
+        "id":  "4873636",
+        "firstName":  "Jordan",
+        "lastName":  "Allen",
+        "team":  "Houston",
+        "weight":  200,
+        "height":  71,
+        "jersey":  6,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Lafayette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2240897,
+        "homeLongitude":  -92.0198427,
+        "homeCountyFIPS":  "22055",
+        "recruitIds":  [
+                           "113977"
+                       ]
+    },
+    {
+        "id":  "4875686",
+        "firstName":  "Quindario",
+        "lastName":  "Lee",
+        "team":  "Houston",
+        "weight":  285,
+        "height":  77,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Mc Kenzie",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183672"
+                       ]
+    },
+    {
+        "id":  "4877357",
+        "firstName":  "Eddie",
+        "lastName":  "Walls III",
+        "team":  "Houston",
+        "weight":  250,
+        "height":  76,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4881836",
+        "firstName":  "Mekhi",
+        "lastName":  "Mews",
+        "team":  "Houston",
+        "weight":  185,
+        "height":  68,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Grayson",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8942729,
+        "homeLongitude":  -83.95574,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4882078",
+        "firstName":  "Dalton",
+        "lastName":  "Merryman",
+        "team":  "Houston",
+        "weight":  305,
+        "height":  81,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Montgomery",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3882613,
+        "homeLongitude":  -95.6963355,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4909949",
+        "firstName":  "Marc",
+        "lastName":  "Stampley II",
+        "team":  "Houston",
+        "weight":  185,
+        "height":  71,
+        "jersey":  22,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Peachtree City",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3967829,
+        "homeLongitude":  -84.5957629,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+                           "115529"
+                       ]
+    },
+    {
+        "id":  "4912353",
+        "firstName":  "Ethan",
+        "lastName":  "Sanchez",
+        "team":  "Houston",
+        "weight":  192,
+        "height":  69,
+        "jersey":  92,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Dallas",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9237141,
+        "homeLongitude":  -84.8407732,
+        "homeCountyFIPS":  "13223",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912361",
+        "firstName":  "Devan",
+        "lastName":  "Williams",
+        "team":  "Houston",
+        "weight":  190,
+        "height":  73,
+        "jersey":  8,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Temple",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.098207,
+        "homeLongitude":  -97.3427847,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+                           "115578"
+                       ]
+    },
+    {
+        "id":  "4917203",
+        "firstName":  "Carmycah",
+        "lastName":  "Glass",
+        "team":  "Houston",
+        "weight":  230,
+        "height":  76,
+        "jersey":  25,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5093109,
+        "homeLongitude":  -92.1193012,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917427",
+        "firstName":  "Tanner",
+        "lastName":  "Koziol",
+        "team":  "Houston",
+        "weight":  240,
+        "height":  79,
+        "jersey":  9,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Bloomingdale",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9575285,
+        "homeLongitude":  -88.0809036,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "118290"
+                       ]
+    },
+    {
+        "id":  "4918412",
+        "firstName":  "Harvey",
+        "lastName":  "Broussard III",
+        "team":  "Houston",
+        "weight":  185,
+        "height":  75,
+        "jersey":  3,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Saint Martinville",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1252011,
+        "homeLongitude":  -91.8334498,
+        "homeCountyFIPS":  "22099",
+        "recruitIds":  [
+                           "111979"
+                       ]
+    },
+    {
+        "id":  "4918436",
+        "firstName":  "Jamaal",
+        "lastName":  "Shaw",
+        "team":  "Houston",
+        "weight":  200,
+        "height":  73,
+        "jersey":  26,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Orange",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0929879,
+        "homeLongitude":  -93.7365549,
+        "homeCountyFIPS":  "48361",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4966464",
+        "firstName":  "Will",
+        "lastName":  "James",
+        "team":  "Houston",
+        "weight":  185,
+        "height":  72,
+        "jersey":  15,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Grand Bay",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4763084,
+        "homeLongitude":  -88.3422303,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "112832"
+                       ]
+    },
+    {
+        "id":  "5075986",
+        "firstName":  "Cayden",
+        "lastName":  "Bowie",
+        "team":  "Houston",
+        "weight":  325,
+        "height":  76,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Port Arthur",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8988618,
+        "homeLongitude":  -93.9288723,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+                           "112760"
+                       ]
+    },
+    {
+        "id":  "5076083",
+        "firstName":  "Latreveon",
+        "lastName":  "McCutchin",
+        "team":  "Houston",
+        "weight":  245,
+        "height":  75,
+        "jersey":  10,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077060",
+        "firstName":  "Amare",
+        "lastName":  "Thomas",
+        "team":  "Houston",
+        "weight":  205,
+        "height":  72,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078223",
+        "firstName":  "Re\u0027Shaun",
+        "lastName":  "Sanford II",
+        "team":  "Houston",
+        "weight":  190,
+        "height":  69,
+        "jersey":  6,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Harker Heights",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.0746347,
+        "homeLongitude":  -97.6590473,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+                           "112666"
+                       ]
+    },
+    {
+        "id":  "5079360",
+        "firstName":  "J\u0027Marion",
+        "lastName":  "Burnette",
+        "team":  "Houston",
+        "weight":  225,
+        "height":  74,
+        "jersey":  20,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Andalusia",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3085039,
+        "homeLongitude":  -86.4832033,
+        "homeCountyFIPS":  "01039",
+        "recruitIds":  [
+                           "109086"
+                       ]
+    },
+    {
+        "id":  "5081705",
+        "firstName":  "Zac",
+        "lastName":  "Yoakam",
+        "team":  "Houston",
+        "weight":  195,
+        "height":  68,
+        "jersey":  96,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Upper Arlington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9945084,
+        "homeLongitude":  -83.0624078,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081859",
+        "firstName":  "Blake",
+        "lastName":  "Thompson",
+        "team":  "Houston",
+        "weight":  195,
+        "height":  73,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082269",
+        "firstName":  "Dean",
+        "lastName":  "Connors",
+        "team":  "Houston",
+        "weight":  206,
+        "height":  72,
+        "jersey":  44,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Kamuela",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  20.008250500000003,
+        "homeLongitude":  -155.64791046201805,
+        "homeCountyFIPS":  "15001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083530",
+        "firstName":  "Zelmar",
+        "lastName":  "Vedder",
+        "team":  "Houston",
+        "weight":  195,
+        "height":  75,
+        "jersey":  21,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Manteca",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7986184,
+        "homeLongitude":  -121.2117148,
+        "homeCountyFIPS":  "06077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092279",
+        "firstName":  "Keany",
+        "lastName":  "Parks",
+        "team":  "Houston",
+        "weight":  180,
+        "height":  73,
+        "jersey":  19,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Kenosha",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5846773,
+        "homeLongitude":  -87.8212263,
+        "homeCountyFIPS":  "55059",
+        "recruitIds":  [
+                           "113314"
+                       ]
+    },
+    {
+        "id":  "5092989",
+        "firstName":  "Cavan",
+        "lastName":  "Tuley",
+        "team":  "Houston",
+        "weight":  255,
+        "height":  74,
+        "jersey":  55,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Tomball",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0971621,
+        "homeLongitude":  -95.6160549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093979",
+        "firstName":  "McKenzie",
+        "lastName":  "Agnello",
+        "team":  "Houston",
+        "weight":  314,
+        "height":  76,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Copperas Cove",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.124062,
+        "homeLongitude":  -97.9030785,
+        "homeCountyFIPS":  "48099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5103851",
+        "firstName":  "Dylan",
+        "lastName":  "Caddle",
+        "team":  "Houston",
+        "weight":  165,
+        "height":  70,
+        "jersey":  34,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5103860",
+        "firstName":  "Jake",
+        "lastName":  "Sock",
+        "team":  "Houston",
+        "weight":  190,
+        "height":  74,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5118341",
+        "firstName":  "Khalil",
+        "lastName":  "Laufau",
+        "team":  "Houston",
+        "weight":  300,
+        "height":  75,
+        "jersey":  18,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Salt Lake City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7596198,
+        "homeLongitude":  -111.8867975,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "112985"
+                       ]
+    },
+    {
+        "id":  "5125472",
+        "firstName":  "Zion",
+        "lastName":  "Taylor",
+        "team":  "Houston",
+        "weight":  235,
+        "height":  74,
+        "jersey":  50,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "110056"
+                       ]
+    },
+    {
+        "id":  "5125734",
+        "firstName":  "Luke",
+        "lastName":  "McGary",
+        "team":  "Houston",
+        "weight":  250,
+        "height":  76,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5136180",
+        "firstName":  "Traville",
+        "lastName":  "Frederick Jr.",
+        "team":  "Houston",
+        "weight":  240,
+        "height":  75,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Jeanerette",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9110378,
+        "homeLongitude":  -91.6634484,
+        "homeCountyFIPS":  "22045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142230",
+        "firstName":  "Ronnell",
+        "lastName":  "McLain",
+        "team":  "Houston",
+        "weight":  310,
+        "height":  76,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "110538"
+                       ]
+    },
+    {
+        "id":  "5142615",
+        "firstName":  "Demetris",
+        "lastName":  "Dean II",
+        "team":  "Houston",
+        "weight":  300,
+        "height":  76,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Jasper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9201995,
+        "homeLongitude":  -93.9965759,
+        "homeCountyFIPS":  "48241",
+        "recruitIds":  [
+                           "106592"
+                       ]
+    },
+    {
+        "id":  "5146728",
+        "firstName":  "Koby",
+        "lastName":  "Young",
+        "team":  "Houston",
+        "weight":  180,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "109230"
+                       ]
+    },
+    {
+        "id":  "5146841",
+        "firstName":  "Derek",
+        "lastName":  "Joiner",
+        "team":  "Houston",
+        "weight":  305,
+        "height":  75,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "110064"
+                       ]
+    },
+    {
+        "id":  "5148827",
+        "firstName":  "Kaleb",
+        "lastName":  "Thomas",
+        "team":  "Houston",
+        "weight":  250,
+        "height":  76,
+        "jersey":  35,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "110191"
+                       ]
+    },
+    {
+        "id":  "5148991",
+        "firstName":  "Alvin",
+        "lastName":  "Williamson Jr.",
+        "team":  "Houston",
+        "weight":  200,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Cibolo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5707831,
+        "homeLongitude":  -98.2330927,
+        "homeCountyFIPS":  "48187",
+        "recruitIds":  [
+                           "110145"
+                       ]
+    },
+    {
+        "id":  "5149563",
+        "firstName":  "DJ",
+        "lastName":  "Butler",
+        "team":  "Houston",
+        "weight":  190,
+        "height":  72,
+        "jersey":  25,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153781",
+        "firstName":  "Myles",
+        "lastName":  "Parker",
+        "team":  "Houston",
+        "weight":  335,
+        "height":  72,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155872",
+        "firstName":  "JayShon",
+        "lastName":  "Ridgle",
+        "team":  "Houston",
+        "weight":  197,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Athens",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.828382500000004,
+        "homeLongitude":  -86.91713375,
+        "homeCountyFIPS":  "01083",
+        "recruitIds":  [
+                           "109318"
+                       ]
+    },
+    {
+        "id":  "5156173",
+        "firstName":  "C.J.",
+        "lastName":  "Douglas",
+        "team":  "Houston",
+        "weight":  200,
+        "height":  71,
+        "jersey":  13,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Leeds",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.506102,
+        "homeLongitude":  -86.61711816402307,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161720",
+        "firstName":  "Indiana",
+        "lastName":  "Wijay",
+        "team":  "Houston",
+        "weight":  200,
+        "height":  76,
+        "jersey":  17,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "113334"
+                       ]
+    },
+    {
+        "id":  "5161722",
+        "firstName":  "Samuel",
+        "lastName":  "Padgitt",
+        "team":  "Houston",
+        "weight":  195,
+        "height":  74,
+        "jersey":  84,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161724",
+        "firstName":  "Steve",
+        "lastName":  "Polk",
+        "team":  "Houston",
+        "weight":  210,
+        "height":  71,
+        "jersey":  40,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161726",
+        "firstName":  "Hunter",
+        "lastName":  "Teichman",
+        "team":  "Houston",
+        "weight":  175,
+        "height":  73,
+        "jersey":  42,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161730",
+        "firstName":  "Hunter",
+        "lastName":  "Jones",
+        "team":  "Houston",
+        "weight":  280,
+        "height":  74,
+        "jersey":  51,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "114821"
+                       ]
+    },
+    {
+        "id":  "5177566",
+        "firstName":  "Jack",
+        "lastName":  "Raney",
+        "team":  "Houston",
+        "weight":  210,
+        "height":  75,
+        "jersey":  62,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5192408",
+        "firstName":  "Jonathan",
+        "lastName":  "Dimas",
+        "team":  "Houston",
+        "weight":  185,
+        "height":  70,
+        "jersey":  49,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5192915",
+        "firstName":  "Darius",
+        "lastName":  "Washington",
+        "team":  "Houston",
+        "weight":  265,
+        "height":  78,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5195699",
+        "firstName":  "Carmello",
+        "lastName":  "Brooks",
+        "team":  "Houston",
+        "weight":  275,
+        "height":  75,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5197155",
+        "firstName":  "Liam",
+        "lastName":  "Dougherty",
+        "team":  "Houston",
+        "weight":  205,
+        "height":  74,
+        "jersey":  91,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Geelong",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207654",
+        "firstName":  "RJ",
+        "lastName":  "Lee",
+        "team":  "Houston",
+        "weight":  335,
+        "height":  80,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "107973"
+                       ]
+    },
+    {
+        "id":  "5207791",
+        "firstName":  "Grayson",
+        "lastName":  "Boeker",
+        "team":  "Houston",
+        "weight":  220,
+        "height":  75,
+        "jersey":  48,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "The Woodlands",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1734194,
+        "homeLongitude":  -95.504686,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207794",
+        "firstName":  "Chance",
+        "lastName":  "Bryant",
+        "team":  "Houston",
+        "weight":  255,
+        "height":  74,
+        "jersey":  45,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Fulshear",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.690292,
+        "homeLongitude":  -95.8996261,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "107484"
+                       ]
+    },
+    {
+        "id":  "5207799",
+        "firstName":  "Wyatt",
+        "lastName":  "Herbel",
+        "team":  "Houston",
+        "weight":  210,
+        "height":  75,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "107586"
+                       ]
+    },
+    {
+        "id":  "5207803",
+        "firstName":  "Sheldon",
+        "lastName":  "Rice",
+        "team":  "Houston",
+        "weight":  250,
+        "height":  75,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fulshear",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.690292,
+        "homeLongitude":  -95.8996261,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207934",
+        "firstName":  "Austin",
+        "lastName":  "Carlisle",
+        "team":  "Houston",
+        "weight":  190,
+        "height":  70,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207940",
+        "firstName":  "Zaylen",
+        "lastName":  "Cormier",
+        "team":  "Houston",
+        "weight":  190,
+        "height":  71,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209529",
+        "firstName":  "Reshad",
+        "lastName":  "Sterling",
+        "team":  "Houston",
+        "weight":  250,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lutcher",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0404796,
+        "homeLongitude":  -90.6989797,
+        "homeCountyFIPS":  "22093",
+        "recruitIds":  [
+                           "106800"
+                       ]
+    },
+    {
+        "id":  "5210557",
+        "firstName":  "Travis",
+        "lastName":  "Buhake",
+        "team":  "Houston",
+        "weight":  265,
+        "height":  74,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "106627"
+                       ]
+    },
+    {
+        "id":  "5212242",
+        "firstName":  "Richmond",
+        "lastName":  "Ugochukwu",
+        "team":  "Houston",
+        "weight":  220,
+        "height":  73,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Richardson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9481789,
+        "homeLongitude":  -96.7297206,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214509",
+        "firstName":  "DK",
+        "lastName":  "Mays",
+        "team":  "Houston",
+        "weight":  250,
+        "height":  76,
+        "jersey":  47,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215578",
+        "firstName":  "Jacory",
+        "lastName":  "Thurman",
+        "team":  "Houston",
+        "weight":  240,
+        "height":  76,
+        "jersey":  88,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "107589"
+                       ]
+    },
+    {
+        "id":  "5216686",
+        "firstName":  "Eythan",
+        "lastName":  "Thompson",
+        "team":  "Houston",
+        "weight":  310,
+        "height":  75,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Waco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.549333,
+        "homeLongitude":  -97.1466695,
+        "homeCountyFIPS":  "48309",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5217450",
+        "firstName":  "Tristan",
+        "lastName":  "Jackson",
+        "team":  "Houston",
+        "weight":  200,
+        "height":  72,
+        "jersey":  31,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fort Walton Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4057552,
+        "homeLongitude":  -86.618842,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+                           "108256"
+                       ]
+    },
+    {
+        "id":  "5218247",
+        "firstName":  "Weston",
+        "lastName":  "Edwards",
+        "team":  "Houston",
+        "weight":  215,
+        "height":  74,
+        "jersey":  69,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219194",
+        "firstName":  "Aaron",
+        "lastName":  "Davis",
+        "team":  "Houston",
+        "weight":  180,
+        "height":  71,
+        "jersey":  38,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Universal City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5480071,
+        "homeLongitude":  -98.2911235,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219196",
+        "firstName":  "Zavian",
+        "lastName":  "Tibbs",
+        "team":  "Houston",
+        "weight":  275,
+        "height":  73,
+        "jersey":  41,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Killeen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1171441,
+        "homeLongitude":  -97.727796,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219198",
+        "firstName":  "Brock",
+        "lastName":  "Foster",
+        "team":  "Houston",
+        "weight":  250,
+        "height":  77,
+        "jersey":  48,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Friendswood",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5293998,
+        "homeLongitude":  -95.2010447,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219200",
+        "firstName":  "Phillips",
+        "lastName":  "Ojo",
+        "team":  "Houston",
+        "weight":  240,
+        "height":  76,
+        "jersey":  57,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219202",
+        "firstName":  "Hingano",
+        "lastName":  "Hautau",
+        "team":  "Houston",
+        "weight":  325,
+        "height":  78,
+        "jersey":  67,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "183101"
+                       ]
+    },
+    {
+        "id":  "5219204",
+        "firstName":  "Larry",
+        "lastName":  "Crawford",
+        "team":  "Houston",
+        "weight":  300,
+        "height":  77,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Monroe",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7948364,
+        "homeLongitude":  -83.713229,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+                           "183083"
+                       ]
+    },
+    {
+        "id":  "5219206",
+        "firstName":  "Xavier",
+        "lastName":  "Stillman",
+        "team":  "Houston",
+        "weight":  310,
+        "height":  75,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Saint Joseph",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7686055,
+        "homeLongitude":  -94.8466322,
+        "homeCountyFIPS":  "29021",
+        "recruitIds":  [
+                           "183066"
+                       ]
+    },
+    {
+        "id":  "5220975",
+        "firstName":  "Jaquise",
+        "lastName":  "Martin",
+        "team":  "Houston",
+        "weight":  180,
+        "height":  70,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bryan",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6743643,
+        "homeLongitude":  -96.3699632,
+        "homeCountyFIPS":  "48041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228786",
+        "firstName":  "Anthony",
+        "lastName":  "Saragusa",
+        "team":  "Houston",
+        "weight":  265,
+        "height":  74,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230282",
+        "firstName":  "Dylan",
+        "lastName":  "Gayton",
+        "team":  "Houston",
+        "weight":  150,
+        "height":  70,
+        "jersey":  33,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Red Oak",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5117104,
+        "homeLongitude":  -96.80836332870047,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230283",
+        "firstName":  "Elijah",
+        "lastName":  "Young",
+        "team":  "Houston",
+        "weight":  175,
+        "height":  70,
+        "jersey":  37,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Klein",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0477196,
+        "homeLongitude":  -95.5324412,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230284",
+        "firstName":  "Ricardo",
+        "lastName":  "Cordova",
+        "team":  "Houston",
+        "weight":  270,
+        "height":  72,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Pasadena",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6910625,
+        "homeLongitude":  -95.2091006,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5248205",
+        "firstName":  "Kenzy",
+        "lastName":  "West",
+        "team":  "Houston",
+        "weight":  185,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Flowood",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3095903,
+        "homeLongitude":  -90.1389757,
+        "homeCountyFIPS":  "28121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296225",
+        "firstName":  "Nehemiah",
+        "lastName":  "Warmate",
+        "team":  "Houston",
+        "weight":  190,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Denton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2150386,
+        "homeLongitude":  -97.1330516,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296226",
+        "firstName":  "Zane",
+        "lastName":  "Smith",
+        "team":  "Houston",
+        "weight":  235,
+        "height":  69,
+        "jersey":  37,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fulshear",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.690292,
+        "homeLongitude":  -95.8996261,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296227",
+        "firstName":  "Caleb",
+        "lastName":  "Augustus",
+        "team":  "Houston",
+        "weight":  215,
+        "height":  75,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fulshear",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.690292,
+        "homeLongitude":  -95.8996261,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296228",
+        "firstName":  "Jeffrey",
+        "lastName":  "Strozier Jr.",
+        "team":  "Houston",
+        "weight":  160,
+        "height":  66,
+        "jersey":  46,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296229",
+        "firstName":  "Sean",
+        "lastName":  "Terrell",
+        "team":  "Houston",
+        "weight":  280,
+        "height":  77,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "107988"
+                       ]
+    }
+]

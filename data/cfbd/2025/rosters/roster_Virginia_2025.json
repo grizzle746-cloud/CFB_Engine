@@ -1,0 +1,2462 @@
+﻿[
+    {
+        "id":  "4426931",
+        "firstName":  "Antonio",
+        "lastName":  "Clary",
+        "team":  "Virginia",
+        "weight":  204,
+        "height":  72,
+        "jersey":  0,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "123188"
+                       ]
+    },
+    {
+        "id":  "4429371",
+        "firstName":  "Jahmeer",
+        "lastName":  "Carter",
+        "team":  "Virginia",
+        "weight":  311,
+        "height":  74,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Severn",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1278864,
+        "homeLongitude":  -76.6869128,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430420",
+        "firstName":  "Drake",
+        "lastName":  "Metcalf",
+        "team":  "Virginia",
+        "weight":  300,
+        "height":  74,
+        "jersey":  60,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Orange",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7872568,
+        "homeLongitude":  -117.8503088,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431081",
+        "firstName":  "Sage",
+        "lastName":  "Ennis",
+        "team":  "Virginia",
+        "weight":  245,
+        "height":  76,
+        "jersey":  0,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Graceville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9568503,
+        "homeLongitude":  -85.5165993,
+        "homeCountyFIPS":  "12063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431292",
+        "firstName":  "Devin",
+        "lastName":  "Neal",
+        "team":  "Virginia",
+        "weight":  214,
+        "height":  72,
+        "jersey":  27,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431600",
+        "firstName":  "Jayden",
+        "lastName":  "Thomas",
+        "team":  "Virginia",
+        "weight":  220,
+        "height":  74,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Paulding County",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "116067"
+                       ]
+    },
+    {
+        "id":  "4568271",
+        "firstName":  "Kenan",
+        "lastName":  "Johnson",
+        "team":  "Virginia",
+        "weight":  181,
+        "height":  73,
+        "jersey":  20,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Minneola",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5744441,
+        "homeLongitude":  -81.7461873,
+        "homeCountyFIPS":  "12069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4569001",
+        "firstName":  "Cam",
+        "lastName":  "Ross",
+        "team":  "Virginia",
+        "weight":  186,
+        "height":  70,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Newark",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6852191,
+        "homeLongitude":  -75.7508289,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+                           "124053"
+                       ]
+    },
+    {
+        "id":  "4576153",
+        "firstName":  "Brady",
+        "lastName":  "Wilson",
+        "team":  "Virginia",
+        "weight":  298,
+        "height":  74,
+        "jersey":  76,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Spanish Fort",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6749127,
+        "homeLongitude":  -87.9152724,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+                           "120992"
+                       ]
+    },
+    {
+        "id":  "4576294",
+        "firstName":  "Harrison",
+        "lastName":  "Waylee",
+        "team":  "Virginia",
+        "weight":  212,
+        "height":  70,
+        "jersey":  21,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Johnston",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6731523,
+        "homeLongitude":  -93.6973395,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "121339"
+                       ]
+    },
+    {
+        "id":  "4589518",
+        "firstName":  "Noah",
+        "lastName":  "Josey",
+        "team":  "Virginia",
+        "weight":  310,
+        "height":  77,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Brentwood",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0325687,
+        "homeLongitude":  -86.7825235,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+                           "116157"
+                       ]
+    },
+    {
+        "id":  "4603092",
+        "firstName":  "David",
+        "lastName":  "Wohlabaugh Jr.",
+        "team":  "Virginia",
+        "weight":  301,
+        "height":  78,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Stow",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1596261,
+        "homeLongitude":  -81.4406258,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "116493"
+                       ]
+    },
+    {
+        "id":  "4682999",
+        "firstName":  "Makilan",
+        "lastName":  "Thomas",
+        "team":  "Virginia",
+        "weight":  315,
+        "height":  75,
+        "jersey":  54,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "120441"
+                       ]
+    },
+    {
+        "id":  "4683141",
+        "firstName":  "Kevin",
+        "lastName":  "Wigenton II",
+        "team":  "Virginia",
+        "weight":  335,
+        "height":  77,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Colts Neck",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.278173100000004,
+        "homeLongitude":  -74.17801734190269,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+                           "117099"
+                       ]
+    },
+    {
+        "id":  "4683886",
+        "firstName":  "Jahmal",
+        "lastName":  "Edrine",
+        "team":  "Virginia",
+        "weight":  221,
+        "height":  75,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "117155"
+                       ]
+    },
+    {
+        "id":  "4684933",
+        "firstName":  "Monroe",
+        "lastName":  "Mills",
+        "team":  "Virginia",
+        "weight":  320,
+        "height":  79,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Columbia",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.951883,
+        "homeLongitude":  -92.3337366,
+        "homeCountyFIPS":  "29019",
+        "recruitIds":  [
+                           "119863"
+                       ]
+    },
+    {
+        "id":  "4685364",
+        "firstName":  "Andre",
+        "lastName":  "Greene Jr.",
+        "team":  "Virginia",
+        "weight":  202,
+        "height":  74,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "113617"
+                       ]
+    },
+    {
+        "id":  "4685594",
+        "firstName":  "Dakota",
+        "lastName":  "Twitty",
+        "team":  "Virginia",
+        "weight":  245,
+        "height":  77,
+        "jersey":  9,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Columbus",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113852"
+                       ]
+    },
+    {
+        "id":  "4686028",
+        "firstName":  "James",
+        "lastName":  "Jackson",
+        "team":  "Virginia",
+        "weight":  234,
+        "height":  75,
+        "jersey":  1,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Roanoke",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.270973,
+        "homeLongitude":  -79.9414313,
+        "homeCountyFIPS":  "51770",
+        "recruitIds":  [
+                           "117061"
+                       ]
+    },
+    {
+        "id":  "4687416",
+        "firstName":  "Jack",
+        "lastName":  "Witmer",
+        "team":  "Virginia",
+        "weight":  306,
+        "height":  79,
+        "jersey":  68,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4689896",
+        "firstName":  "Daniel",
+        "lastName":  "Sparks",
+        "team":  "Virginia",
+        "weight":  217,
+        "height":  78,
+        "jersey":  38,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Gadsden",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.010929,
+        "homeLongitude":  -85.9989596,
+        "homeCountyFIPS":  "01055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4692530",
+        "firstName":  "Chandler",
+        "lastName":  "Morris",
+        "team":  "Virginia",
+        "weight":  192,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Highland Park",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.831563,
+        "homeLongitude":  -96.80077329849314,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "122624"
+                       ]
+    },
+    {
+        "id":  "4693205",
+        "firstName":  "Mitchell",
+        "lastName":  "Melton",
+        "team":  "Virginia",
+        "weight":  256,
+        "height":  76,
+        "jersey":  17,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Silver Spring",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9959461,
+        "homeLongitude":  -77.0276231,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "118751"
+                       ]
+    },
+    {
+        "id":  "4694482",
+        "firstName":  "Ethan",
+        "lastName":  "Sipe",
+        "team":  "Virginia",
+        "weight":  325,
+        "height":  77,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695022",
+        "firstName":  "Daniel",
+        "lastName":  "Rickert",
+        "team":  "Virginia",
+        "weight":  232,
+        "height":  74,
+        "jersey":  52,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Nolensville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9522852,
+        "homeLongitude":  -86.6694413,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696058",
+        "firstName":  "Tyshawn",
+        "lastName":  "Wyatt",
+        "team":  "Virginia",
+        "weight":  308,
+        "height":  76,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698882",
+        "firstName":  "Christian",
+        "lastName":  "Charles",
+        "team":  "Virginia",
+        "weight":  200,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Gainesville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2978794,
+        "homeLongitude":  -83.8240663,
+        "homeCountyFIPS":  "13139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4713118",
+        "firstName":  "J\u0027Mari",
+        "lastName":  "Taylor",
+        "team":  "Virginia",
+        "weight":  204,
+        "height":  69,
+        "jersey":  3,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4781742",
+        "firstName":  "Trey",
+        "lastName":  "McDonald",
+        "team":  "Virginia",
+        "weight":  235,
+        "height":  76,
+        "jersey":  16,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+                           "114929"
+                       ]
+    },
+    {
+        "id":  "4816096",
+        "firstName":  "Jacob",
+        "lastName":  "Holmes",
+        "team":  "Virginia",
+        "weight":  290,
+        "height":  74,
+        "jersey":  23,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "114681"
+                       ]
+    },
+    {
+        "id":  "4838522",
+        "firstName":  "Stevie",
+        "lastName":  "Bracey",
+        "team":  "Virginia",
+        "weight":  235,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4868249",
+        "firstName":  "Davis",
+        "lastName":  "Lane Jr.",
+        "team":  "Virginia",
+        "weight":  200,
+        "height":  73,
+        "jersey":  29,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Lynchburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4137536,
+        "homeLongitude":  -79.1422464,
+        "homeCountyFIPS":  "51680",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870783",
+        "firstName":  "Jason",
+        "lastName":  "Hammond",
+        "team":  "Virginia",
+        "weight":  295,
+        "height":  74,
+        "jersey":  91,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Pembroke Pines",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.02322025,
+        "homeLongitude":  -80.34123906625615,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "112516"
+                       ]
+    },
+    {
+        "id":  "4870878",
+        "firstName":  "Hunter",
+        "lastName":  "Osborne",
+        "team":  "Virginia",
+        "weight":  301,
+        "height":  76,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Trussville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.626629,
+        "homeLongitude":  -86.5549335251678,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "111429"
+                       ]
+    },
+    {
+        "id":  "4871220",
+        "firstName":  "Will",
+        "lastName":  "Bettridge",
+        "team":  "Virginia",
+        "weight":  183,
+        "height":  71,
+        "jersey":  41,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "115241"
+                       ]
+    },
+    {
+        "id":  "4873442",
+        "firstName":  "Xavier",
+        "lastName":  "Brown",
+        "team":  "Virginia",
+        "weight":  198,
+        "height":  70,
+        "jersey":  20,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876608",
+        "firstName":  "McKale",
+        "lastName":  "Boley",
+        "team":  "Virginia",
+        "weight":  316,
+        "height":  77,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4901423",
+        "firstName":  "Terrell",
+        "lastName":  "Jones",
+        "team":  "Virginia",
+        "weight":  273,
+        "height":  77,
+        "jersey":  25,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4911300",
+        "firstName":  "Bryce",
+        "lastName":  "Robinson",
+        "team":  "Virginia",
+        "weight":  265,
+        "height":  79,
+        "jersey":  69,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Winston",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.725108,
+        "homeLongitude":  -84.8249382,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912130",
+        "firstName":  "Trell",
+        "lastName":  "Harris",
+        "team":  "Virginia",
+        "weight":  200,
+        "height":  72,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "La Grange",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8054577,
+        "homeLongitude":  -87.8748644,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "115683"
+                       ]
+    },
+    {
+        "id":  "4912224",
+        "firstName":  "Fisher",
+        "lastName":  "Camac",
+        "team":  "Virginia",
+        "weight":  248,
+        "height":  79,
+        "jersey":  14,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "115723"
+                       ]
+    },
+    {
+        "id":  "4915512",
+        "firstName":  "Houston",
+        "lastName":  "Curry",
+        "team":  "Virginia",
+        "weight":  280,
+        "height":  77,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fountain Inn",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6912995,
+        "homeLongitude":  -82.19889995545773,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "114969"
+                       ]
+    },
+    {
+        "id":  "4921412",
+        "firstName":  "Cole",
+        "lastName":  "Surber",
+        "team":  "Virginia",
+        "weight":  310,
+        "height":  77,
+        "jersey":  64,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bristow",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7233263,
+        "homeLongitude":  -77.5365669,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923299",
+        "firstName":  "Emmanuel",
+        "lastName":  "Karnley",
+        "team":  "Virginia",
+        "weight":  184,
+        "height":  75,
+        "jersey":  19,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Antioch",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0049214,
+        "homeLongitude":  -121.805789,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077816",
+        "firstName":  "TeKai",
+        "lastName":  "Kirby",
+        "team":  "Virginia",
+        "weight":  240,
+        "height":  74,
+        "jersey":  81,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "112959"
+                       ]
+    },
+    {
+        "id":  "5078110",
+        "firstName":  "Noah",
+        "lastName":  "Vaughn",
+        "team":  "Virginia",
+        "weight":  199,
+        "height":  69,
+        "jersey":  28,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Maryville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7564719,
+        "homeLongitude":  -83.9704593,
+        "homeCountyFIPS":  "47009",
+        "recruitIds":  [
+                           "112551"
+                       ]
+    },
+    {
+        "id":  "5078423",
+        "firstName":  "Kam",
+        "lastName":  "Robinson",
+        "team":  "Virginia",
+        "weight":  234,
+        "height":  74,
+        "jersey":  5,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Tappahannock",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9254168,
+        "homeLongitude":  -76.8591362,
+        "homeCountyFIPS":  "51057",
+        "recruitIds":  [
+                           "111718"
+                       ]
+    },
+    {
+        "id":  "5081082",
+        "firstName":  "Jordan",
+        "lastName":  "Robinson",
+        "team":  "Virginia",
+        "weight":  210,
+        "height":  76,
+        "jersey":  9,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081197",
+        "firstName":  "Grady",
+        "lastName":  "Brosterhous",
+        "team":  "Virginia",
+        "weight":  219,
+        "height":  75,
+        "jersey":  19,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Weddington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.020790500000004,
+        "homeLongitude":  -80.74746745704525,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081204",
+        "firstName":  "John",
+        "lastName":  "Hurley",
+        "team":  "Virginia",
+        "weight":  179,
+        "height":  71,
+        "jersey":  37,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Vienna",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9013729,
+        "homeLongitude":  -77.2651762,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081205",
+        "firstName":  "Robbie",
+        "lastName":  "Engelberg",
+        "team":  "Virginia",
+        "weight":  195,
+        "height":  71,
+        "jersey":  39,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Alexandria",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8051095,
+        "homeLongitude":  -77.0470229,
+        "homeCountyFIPS":  "51510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081206",
+        "firstName":  "Logan",
+        "lastName":  "Kotter",
+        "team":  "Virginia",
+        "weight":  222,
+        "height":  72,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081207",
+        "firstName":  "Noah",
+        "lastName":  "Hartsoe",
+        "team":  "Virginia",
+        "weight":  319,
+        "height":  75,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Henrico",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4957023,
+        "homeLongitude":  -77.335257,
+        "homeCountyFIPS":  "51087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081209",
+        "firstName":  "Eli",
+        "lastName":  "Wood",
+        "team":  "Virginia",
+        "weight":  209,
+        "height":  73,
+        "jersey":  82,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lynchburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4137536,
+        "homeLongitude":  -79.1422464,
+        "homeCountyFIPS":  "51680",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082121",
+        "firstName":  "Donavon",
+        "lastName":  "Platt",
+        "team":  "Virginia",
+        "weight":  204,
+        "height":  71,
+        "jersey":  28,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Jamestown",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9941053,
+        "homeLongitude":  -79.9356589,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085246",
+        "firstName":  "TyLyric",
+        "lastName":  "Coleman",
+        "team":  "Virginia",
+        "weight":  194,
+        "height":  74,
+        "jersey":  17,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Danville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5859718,
+        "homeLongitude":  -79.3950228,
+        "homeCountyFIPS":  "51590",
+        "recruitIds":  [
+                           "112745"
+                       ]
+    },
+    {
+        "id":  "5086542",
+        "firstName":  "Cazeem",
+        "lastName":  "Moore",
+        "team":  "Virginia",
+        "weight":  252,
+        "height":  76,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Vanceboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3084953,
+        "homeLongitude":  -77.1541195,
+        "homeCountyFIPS":  "37049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089413",
+        "firstName":  "Anthony",
+        "lastName":  "Britton",
+        "team":  "Virginia",
+        "weight":  317,
+        "height":  75,
+        "jersey":  55,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+                           "112770"
+                       ]
+    },
+    {
+        "id":  "5092258",
+        "firstName":  "Elijah",
+        "lastName":  "Slibeck",
+        "team":  "Virginia",
+        "weight":  239,
+        "height":  78,
+        "jersey":  99,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095116",
+        "firstName":  "Jam",
+        "lastName":  "Jackson",
+        "team":  "Virginia",
+        "weight":  191,
+        "height":  74,
+        "jersey":  9,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Plant City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.01806015,
+        "homeLongitude":  -82.11848198507127,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5106061",
+        "firstName":  "Landon",
+        "lastName":  "Danley",
+        "team":  "Virginia",
+        "weight":  222,
+        "height":  75,
+        "jersey":  32,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+                           "112643"
+                       ]
+    },
+    {
+        "id":  "5112377",
+        "firstName":  "Vadin",
+        "lastName":  "Bruot",
+        "team":  "Virginia",
+        "weight":  209,
+        "height":  72,
+        "jersey":  47,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Haymarket",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8121398,
+        "homeLongitude":  -77.6368038,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5113180",
+        "firstName":  "Caleb",
+        "lastName":  "Hardy",
+        "team":  "Virginia",
+        "weight":  215,
+        "height":  76,
+        "jersey":  26,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+                           "112720"
+                       ]
+    },
+    {
+        "id":  "5114331",
+        "firstName":  "Suderian",
+        "lastName":  "Harrison",
+        "team":  "Virginia",
+        "weight":  184,
+        "height":  70,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "McCormick",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9134577,
+        "homeLongitude":  -82.2934586,
+        "homeCountyFIPS":  "45065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121605",
+        "firstName":  "Mekhi",
+        "lastName":  "Buchanan",
+        "team":  "Virginia",
+        "weight":  245,
+        "height":  76,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Acworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0659329,
+        "homeLongitude":  -84.6768796,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126471",
+        "firstName":  "Daniel",
+        "lastName":  "Kaelin",
+        "team":  "Virginia",
+        "weight":  218,
+        "height":  75,
+        "jersey":  10,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Elkhorn",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2860699,
+        "homeLongitude":  -96.2346121,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "109392"
+                       ]
+    },
+    {
+        "id":  "5139080",
+        "firstName":  "Ethan",
+        "lastName":  "Minter",
+        "team":  "Virginia",
+        "weight":  201,
+        "height":  72,
+        "jersey":  30,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Chester",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3569086,
+        "homeLongitude":  -77.4421818,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+                           "110503"
+                       ]
+    },
+    {
+        "id":  "5140228",
+        "firstName":  "Ben",
+        "lastName":  "York",
+        "team":  "Virginia",
+        "weight":  305,
+        "height":  77,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Burke",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7771321,
+        "homeLongitude":  -77.2754691,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141351",
+        "firstName":  "Josiah",
+        "lastName":  "Abdullah",
+        "team":  "Virginia",
+        "weight":  186,
+        "height":  70,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141657",
+        "firstName":  "Isaiah",
+        "lastName":  "Robinson",
+        "team":  "Virginia",
+        "weight":  185,
+        "height":  74,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Chester",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3569086,
+        "homeLongitude":  -77.4421818,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141705",
+        "firstName":  "CJ",
+        "lastName":  "Spence",
+        "team":  "Virginia",
+        "weight":  190,
+        "height":  76,
+        "jersey":  29,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5143920",
+        "firstName":  "John",
+        "lastName":  "Rogers",
+        "team":  "Virginia",
+        "weight":  235,
+        "height":  76,
+        "jersey":  89,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "The Plains",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110146"
+                       ]
+    },
+    {
+        "id":  "5145789",
+        "firstName":  "Cole",
+        "lastName":  "Geer",
+        "team":  "Virginia",
+        "weight":  205,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Griswold",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146637",
+        "firstName":  "Grant",
+        "lastName":  "Ellinger",
+        "team":  "Virginia",
+        "weight":  290,
+        "height":  76,
+        "jersey":  65,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Naperville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7728699,
+        "homeLongitude":  -88.1479278,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146780",
+        "firstName":  "Chase",
+        "lastName":  "Morrison",
+        "team":  "Virginia",
+        "weight":  248,
+        "height":  76,
+        "jersey":  46,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146813",
+        "firstName":  "Tyler",
+        "lastName":  "Simmons",
+        "team":  "Virginia",
+        "weight":  266,
+        "height":  75,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Windermere",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.4944695,
+        "homeLongitude":  -81.5345547,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147171",
+        "firstName":  "Kevon",
+        "lastName":  "Gray",
+        "team":  "Virginia",
+        "weight":  180,
+        "height":  72,
+        "jersey":  3,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147376",
+        "firstName":  "Kameron",
+        "lastName":  "Courtney",
+        "team":  "Virginia",
+        "weight":  193,
+        "height":  71,
+        "jersey":  5,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Manassas",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7509488,
+        "homeLongitude":  -77.4752667,
+        "homeCountyFIPS":  "51683",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148626",
+        "firstName":  "Triston",
+        "lastName":  "Ward",
+        "team":  "Virginia",
+        "weight":  192,
+        "height":  73,
+        "jersey":  23,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Griswold",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150889",
+        "firstName":  "Rob",
+        "lastName":  "Keys",
+        "team":  "Virginia",
+        "weight":  224,
+        "height":  75,
+        "jersey":  40,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Chantilly",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8941543,
+        "homeLongitude":  -77.4311513,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150890",
+        "firstName":  "Gabe",
+        "lastName":  "Sneed",
+        "team":  "Virginia",
+        "weight":  239,
+        "height":  76,
+        "jersey":  47,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Big Stone Gap",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.860479,
+        "homeLongitude":  -82.78393414755436,
+        "homeCountyFIPS":  "51195",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150893",
+        "firstName":  "Andy",
+        "lastName":  "Lutes",
+        "team":  "Virginia",
+        "weight":  275,
+        "height":  76,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Salem",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.293378,
+        "homeLongitude":  -80.054667,
+        "homeCountyFIPS":  "51775",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150894",
+        "firstName":  "Dane",
+        "lastName":  "Steele",
+        "team":  "Virginia",
+        "weight":  308,
+        "height":  76,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150896",
+        "firstName":  "Hayden",
+        "lastName":  "Rollison",
+        "team":  "Virginia",
+        "weight":  245,
+        "height":  75,
+        "jersey":  94,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151202",
+        "firstName":  "Da\u0027Marcus",
+        "lastName":  "Crosby II",
+        "team":  "Virginia",
+        "weight":  193,
+        "height":  74,
+        "jersey":  22,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151824",
+        "firstName":  "Wallace",
+        "lastName":  "Unamba",
+        "team":  "Virginia",
+        "weight":  335,
+        "height":  78,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "183342"
+                       ]
+    },
+    {
+        "id":  "5152179",
+        "firstName":  "Ja\u0027Maric",
+        "lastName":  "Morris",
+        "team":  "Virginia",
+        "weight":  205,
+        "height":  75,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Timmonsville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1348782,
+        "homeLongitude":  -79.9397885,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153257",
+        "firstName":  "Maddox",
+        "lastName":  "Marcellus",
+        "team":  "Virginia",
+        "weight":  228,
+        "height":  74,
+        "jersey":  11,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154535",
+        "firstName":  "Ja\u0027son",
+        "lastName":  "Prevard",
+        "team":  "Virginia",
+        "weight":  199,
+        "height":  74,
+        "jersey":  10,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Atlantic City",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3642852,
+        "homeLongitude":  -74.4229351,
+        "homeCountyFIPS":  "34001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155747",
+        "firstName":  "Jon",
+        "lastName":  "Adair",
+        "team":  "Virginia",
+        "weight":  280,
+        "height":  77,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156385",
+        "firstName":  "Jewett",
+        "lastName":  "Hayes",
+        "team":  "Virginia",
+        "weight":  233,
+        "height":  76,
+        "jersey":  85,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157060",
+        "firstName":  "Dane",
+        "lastName":  "Wleklinski",
+        "team":  "Virginia",
+        "weight":  295,
+        "height":  78,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Dublin",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0992294,
+        "homeLongitude":  -83.1140771,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "110200"
+                       ]
+    },
+    {
+        "id":  "5161640",
+        "firstName":  "Dre",
+        "lastName":  "Walker",
+        "team":  "Virginia",
+        "weight":  195,
+        "height":  74,
+        "jersey":  1,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Denver",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5312452,
+        "homeLongitude":  -81.0297994,
+        "homeCountyFIPS":  "37109",
+        "recruitIds":  [
+                           "112547"
+                       ]
+    },
+    {
+        "id":  "5164659",
+        "firstName":  "Grayson",
+        "lastName":  "Reid",
+        "team":  "Virginia",
+        "weight":  290,
+        "height":  75,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+                           "107476"
+                       ]
+    },
+    {
+        "id":  "5176070",
+        "firstName":  "Myles",
+        "lastName":  "Brown",
+        "team":  "Virginia",
+        "weight":  220,
+        "height":  75,
+        "jersey":  13,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "110174"
+                       ]
+    },
+    {
+        "id":  "5181214",
+        "firstName":  "Isaiah",
+        "lastName":  "Reese",
+        "team":  "Virginia",
+        "weight":  220,
+        "height":  75,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Gilford",
+        "homeState":  "NH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5188318",
+        "firstName":  "Kevin",
+        "lastName":  "Chadwick Jr.",
+        "team":  "Virginia",
+        "weight":  205,
+        "height":  71,
+        "jersey":  34,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Vienna",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9013729,
+        "homeLongitude":  -77.2651762,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5195479",
+        "firstName":  "Corey",
+        "lastName":  "Costner",
+        "team":  "Virginia",
+        "weight":  201,
+        "height":  73,
+        "jersey":  18,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207807",
+        "firstName":  "Justin",
+        "lastName":  "Zames",
+        "team":  "Virginia",
+        "weight":  237,
+        "height":  76,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "107468"
+                       ]
+    },
+    {
+        "id":  "5210204",
+        "firstName":  "Willem",
+        "lastName":  "Thurber",
+        "team":  "Virginia",
+        "weight":  235,
+        "height":  77,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Brattleboro",
+        "homeState":  "VT",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8509152,
+        "homeLongitude":  -72.5578678,
+        "homeCountyFIPS":  "50025",
+        "recruitIds":  [
+                           "107962"
+                       ]
+    },
+    {
+        "id":  "5210560",
+        "firstName":  "Justin",
+        "lastName":  "Rowe",
+        "team":  "Virginia",
+        "weight":  210,
+        "height":  74,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Ottawa",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107582"
+                       ]
+    },
+    {
+        "id":  "5210729",
+        "firstName":  "Xay",
+        "lastName":  "Davis",
+        "team":  "Virginia",
+        "weight":  193,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+                           "107512"
+                       ]
+    },
+    {
+        "id":  "5211117",
+        "firstName":  "Bjorn",
+        "lastName":  "Jurgensen",
+        "team":  "Virginia",
+        "weight":  195,
+        "height":  75,
+        "jersey":  18,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "106828"
+                       ]
+    },
+    {
+        "id":  "5212231",
+        "firstName":  "Dillon",
+        "lastName":  "Newton-Short",
+        "team":  "Virginia",
+        "weight":  210,
+        "height":  72,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Matoaca",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.232279500000004,
+        "homeLongitude":  -77.46952350617516,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214353",
+        "firstName":  "Josiah",
+        "lastName":  "Persinger",
+        "team":  "Virginia",
+        "weight":  170,
+        "height":  71,
+        "jersey":  33,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Roanoke",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.270973,
+        "homeLongitude":  -79.9414313,
+        "homeCountyFIPS":  "51770",
+        "recruitIds":  [
+                           "107039"
+                       ]
+    },
+    {
+        "id":  "5214365",
+        "firstName":  "Lukas",
+        "lastName":  "Sanker",
+        "team":  "Virginia",
+        "weight":  180,
+        "height":  72,
+        "jersey":  36,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Charlottesville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.029306,
+        "homeLongitude":  -78.4766781,
+        "homeCountyFIPS":  "51540",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214467",
+        "firstName":  "Jim",
+        "lastName":  "Harris Jr.",
+        "team":  "Virginia",
+        "weight":  294,
+        "height":  77,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Muskegon",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.2341813,
+        "homeLongitude":  -86.2483921,
+        "homeCountyFIPS":  "26121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216074",
+        "firstName":  "Evan",
+        "lastName":  "Ward",
+        "team":  "Virginia",
+        "weight":  220,
+        "height":  77,
+        "jersey":  44,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Peachtree City",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3967829,
+        "homeLongitude":  -84.5957629,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216634",
+        "firstName":  "Sichan",
+        "lastName":  "John",
+        "team":  "Virginia",
+        "weight":  322,
+        "height":  75,
+        "jersey":  51,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "107537"
+                       ]
+    },
+    {
+        "id":  "5219289",
+        "firstName":  "Boone",
+        "lastName":  "Lourd",
+        "team":  "Virginia",
+        "weight":  203,
+        "height":  73,
+        "jersey":  14,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219291",
+        "firstName":  "Keke",
+        "lastName":  "Adams",
+        "team":  "Virginia",
+        "weight":  192,
+        "height":  72,
+        "jersey":  21,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Hartford",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.764582,
+        "homeLongitude":  -72.6908547,
+        "homeCountyFIPS":  "09003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219292",
+        "firstName":  "Armstrong",
+        "lastName":  "Jones",
+        "team":  "Virginia",
+        "weight":  199,
+        "height":  73,
+        "jersey":  38,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Greenville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0021105,
+        "homeLongitude":  -79.15799903125,
+        "homeCountyFIPS":  "51015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219293",
+        "firstName":  "Henry",
+        "lastName":  "Omohundro",
+        "team":  "Virginia",
+        "weight":  247,
+        "height":  75,
+        "jersey":  30,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Midlothian",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5062673,
+        "homeLongitude":  -77.649268,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219294",
+        "firstName":  "Cayden",
+        "lastName":  "Cook-Cash",
+        "team":  "Virginia",
+        "weight":  233,
+        "height":  75,
+        "jersey":  49,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Greenville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0021105,
+        "homeLongitude":  -79.15799903125,
+        "homeCountyFIPS":  "51015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219296",
+        "firstName":  "Alex",
+        "lastName":  "Reisig",
+        "team":  "Virginia",
+        "weight":  265,
+        "height":  78,
+        "jersey":  66,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Washington",
+        "homeState":  "DC",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8949855,
+        "homeLongitude":  -77.0365708,
+        "homeCountyFIPS":  "11001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219297",
+        "firstName":  "Trevor",
+        "lastName":  "Ladd",
+        "team":  "Virginia",
+        "weight":  235,
+        "height":  74,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Encinitas",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0369867,
+        "homeLongitude":  -117.2919818,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "110781"
+                       ]
+    },
+    {
+        "id":  "5219298",
+        "firstName":  "Billy",
+        "lastName":  "Koudelka",
+        "team":  "Virginia",
+        "weight":  255,
+        "height":  80,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Lynchburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4137536,
+        "homeLongitude":  -79.1422464,
+        "homeCountyFIPS":  "51680",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5266864",
+        "firstName":  "Jacob",
+        "lastName":  "Tannenbaum",
+        "team":  "Virginia",
+        "weight":  215,
+        "height":  73,
+        "jersey":  49,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Wallingford",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4570418,
+        "homeLongitude":  -72.8231552,
+        "homeCountyFIPS":  "09009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294114",
+        "firstName":  "Owen",
+        "lastName":  "Gardner",
+        "team":  "Virginia",
+        "weight":  180,
+        "height":  66,
+        "jersey":  27,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Cassopolis",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294115",
+        "firstName":  "Montino",
+        "lastName":  "Williams",
+        "team":  "Virginia",
+        "weight":  187,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Chesterfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3770935,
+        "homeLongitude":  -77.5058196,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+                           "107434"
+                       ]
+    },
+    {
+        "id":  "5294116",
+        "firstName":  "Will",
+        "lastName":  "Rosen",
+        "team":  "Virginia",
+        "weight":  285,
+        "height":  73,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294117",
+        "firstName":  "Walker",
+        "lastName":  "Wallace",
+        "team":  "Virginia",
+        "weight":  242,
+        "height":  79,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294118",
+        "firstName":  "Jorge",
+        "lastName":  "Diaz Nicolas",
+        "team":  "Virginia",
+        "weight":  235,
+        "height":  76,
+        "jersey":  92,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Madrid",
+        "homeState":  "",
+        "homeCountry":  "Spain",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

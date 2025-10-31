@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Pick6 Options</title>
+    <style>
+      body { font: 14px system-ui, sans-serif; padding: 12px; }
+      label { display:block; margin: 8px 0 4px; }
+      input, select { width: 100%; padding: 6px; }
+      .row { margin-bottom: 10px; }
+      button { padding: 8px 12px; }
+    </style>
+  </head>
+  <body>
+    <h2>Pick6 Settings</h2>
+    <div class="row">
+      <label>Post URL</label>
+      <input id="postURL" placeholder="http://127.0.0.1:8787/pick6">
+    </div>
+    <div class="row">
+      <label>League</label>
+      <select id="league">
+        <option value="nfl">NFL</option>
+        <option value="cfb">CFB</option>
+      </select>
+    </div>
+    <div class="row">
+      <label>Token (optional)</label>
+      <input id="token" placeholder="">
+    </div>
+    <button id="save">Save</button>
+    <div id="msg" style="margin-top:10px;color:green;"></div>
+    <script src="options.js"></script>
+  </body>
+</html>

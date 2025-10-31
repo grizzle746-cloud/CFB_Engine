@@ -1,4 +1,5 @@
-﻿"""CLI wrapper to run the Pick-6 engine and emit picks + tickets CSVs."""
+"""CLI wrapper to run the Pick-6 engine and emit picks + tickets CSVs."""
+
 from __future__ import annotations
 
 import argparse

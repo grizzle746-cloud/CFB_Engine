@@ -1,0 +1,3882 @@
+﻿[
+    {
+        "id":  "4505554",
+        "firstName":  "Mack",
+        "lastName":  "Taylor",
+        "team":  "Navy",
+        "weight":  260,
+        "height":  77,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OT",
+        "homeCity":  "Queen Creek",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2483858,
+        "homeLongitude":  -111.6341585,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837275",
+        "firstName":  "Luke",
+        "lastName":  "Pirris",
+        "team":  "Navy",
+        "weight":  217,
+        "height":  76,
+        "jersey":  35,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Ponte Vedra Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2396865,
+        "homeLongitude":  -81.3856384,
+        "homeCountyFIPS":  "12109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880685",
+        "firstName":  "Marcus",
+        "lastName":  "Bleazard",
+        "team":  "Navy",
+        "weight":  224,
+        "height":  72,
+        "jersey":  53,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081502",
+        "firstName":  "Nathan",
+        "lastName":  "Kent",
+        "team":  "Navy",
+        "weight":  180,
+        "height":  75,
+        "jersey":  82,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Rocklin",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7907339,
+        "homeLongitude":  -121.2357828,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081504",
+        "firstName":  "Blake",
+        "lastName":  "Horvath",
+        "team":  "Navy",
+        "weight":  195,
+        "height":  74,
+        "jersey":  11,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Hilliard",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.033814,
+        "homeLongitude":  -83.1596108,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081505",
+        "firstName":  "Cody",
+        "lastName":  "Howard",
+        "team":  "Navy",
+        "weight":  231,
+        "height":  74,
+        "jersey":  83,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "North Beach",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081507",
+        "firstName":  "Jaxson",
+        "lastName":  "Campbell",
+        "team":  "Navy",
+        "weight":  202,
+        "height":  72,
+        "jersey":  14,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Thompsons Station",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.802011,
+        "homeLongitude":  -86.9113908,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+                           "118127"
+                       ]
+    },
+    {
+        "id":  "5081508",
+        "firstName":  "Eli",
+        "lastName":  "Heidenreich",
+        "team":  "Navy",
+        "weight":  206,
+        "height":  72,
+        "jersey":  22,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081510",
+        "firstName":  "Kenneth",
+        "lastName":  "Hall",
+        "team":  "Navy",
+        "weight":  180,
+        "height":  70,
+        "jersey":  6,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Madison",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6928726,
+        "homeLongitude":  -86.7511427,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081512",
+        "firstName":  "Andrew",
+        "lastName":  "Duhart",
+        "team":  "Navy",
+        "weight":  185,
+        "height":  70,
+        "jersey":  13,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Chesterfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3770935,
+        "homeLongitude":  -77.5058196,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081513",
+        "firstName":  "Adam",
+        "lastName":  "Walker II",
+        "team":  "Navy",
+        "weight":  201,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081517",
+        "firstName":  "Brandon",
+        "lastName":  "Chatman",
+        "team":  "Navy",
+        "weight":  174,
+        "height":  69,
+        "jersey":  24,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Coral Springs",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.26485615,
+        "homeLongitude":  -80.26534203798758,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081519",
+        "firstName":  "Stephen",
+        "lastName":  "Glenn",
+        "team":  "Navy",
+        "weight":  197,
+        "height":  72,
+        "jersey":  33,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Graham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0690258,
+        "homeLongitude":  -79.4005756,
+        "homeCountyFIPS":  "37001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081522",
+        "firstName":  "Shane",
+        "lastName":  "Reynolds",
+        "team":  "Navy",
+        "weight":  215,
+        "height":  73,
+        "jersey":  37,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Glen Mills",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.919698,
+        "homeLongitude":  -75.4904323,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081524",
+        "firstName":  "Kenneth",
+        "lastName":  "McShan",
+        "team":  "Navy",
+        "weight":  207,
+        "height":  73,
+        "jersey":  0,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Gardendale",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6601033,
+        "homeLongitude":  -86.8127702,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081526",
+        "firstName":  "Alex",
+        "lastName":  "Tecza",
+        "team":  "Navy",
+        "weight":  199,
+        "height":  72,
+        "jersey":  46,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081528",
+        "firstName":  "Brady",
+        "lastName":  "Wine",
+        "team":  "Navy",
+        "weight":  189,
+        "height":  70,
+        "jersey":  45,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Excelsior",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081530",
+        "firstName":  "Ian",
+        "lastName":  "Pourciau",
+        "team":  "Navy",
+        "weight":  213,
+        "height":  74,
+        "jersey":  33,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081536",
+        "firstName":  "Kendall",
+        "lastName":  "Whiteside",
+        "team":  "Navy",
+        "weight":  280,
+        "height":  74,
+        "jersey":  98,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081538",
+        "firstName":  "Ben",
+        "lastName":  "Purvis",
+        "team":  "Navy",
+        "weight":  300,
+        "height":  75,
+        "jersey":  68,
+        "year":  4,
+        "position":  "G",
+        "homeCity":  "Goddard",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6597363,
+        "homeLongitude":  -97.5753256,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081539",
+        "firstName":  "Harry",
+        "lastName":  "Spencer",
+        "team":  "Navy",
+        "weight":  275,
+        "height":  74,
+        "jersey":  77,
+        "year":  4,
+        "position":  "G",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081542",
+        "firstName":  "Landon",
+        "lastName":  "Robinson",
+        "team":  "Navy",
+        "weight":  287,
+        "height":  72,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Fairlawn",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1326644,
+        "homeLongitude":  -81.6262051,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "117808"
+                       ]
+    },
+    {
+        "id":  "5081543",
+        "firstName":  "Liam",
+        "lastName":  "Barbee",
+        "team":  "Navy",
+        "weight":  216,
+        "height":  72,
+        "jersey":  51,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Stanfield",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081544",
+        "firstName":  "Greyson",
+        "lastName":  "Crawford",
+        "team":  "Navy",
+        "weight":  284,
+        "height":  75,
+        "jersey":  72,
+        "year":  4,
+        "position":  "G",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081547",
+        "firstName":  "Adam",
+        "lastName":  "Klenk",
+        "team":  "Navy",
+        "weight":  215,
+        "height":  74,
+        "jersey":  49,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Tabernacle",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081549",
+        "firstName":  "Chreign",
+        "lastName":  "LaFond",
+        "team":  "Navy",
+        "weight":  262,
+        "height":  77,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Silver Spring",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9959461,
+        "homeLongitude":  -77.0276231,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081551",
+        "firstName":  "Tyler",
+        "lastName":  "Narayan",
+        "team":  "Navy",
+        "weight":  249,
+        "height":  73,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Irvine",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6856969,
+        "homeLongitude":  -117.8259819,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "117672"
+                       ]
+    },
+    {
+        "id":  "5081552",
+        "firstName":  "Jake",
+        "lastName":  "Lusk",
+        "team":  "Navy",
+        "weight":  257,
+        "height":  75,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OT",
+        "homeCity":  "Pataskala",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9956193,
+        "homeLongitude":  -82.6743341,
+        "homeCountyFIPS":  "39089",
+        "recruitIds":  [
+                           "117626"
+                       ]
+    },
+    {
+        "id":  "5081559",
+        "firstName":  "Dylan",
+        "lastName":  "Spelios",
+        "team":  "Navy",
+        "weight":  230,
+        "height":  76,
+        "jersey":  57,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Newnan",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3806716,
+        "homeLongitude":  -84.7996573,
+        "homeCountyFIPS":  "13077",
+        "recruitIds":  [
+                           "118125"
+                       ]
+    },
+    {
+        "id":  "5105172",
+        "firstName":  "Nathan",
+        "lastName":  "Kirkwood",
+        "team":  "Navy",
+        "weight":  174,
+        "height":  74,
+        "jersey":  17,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Greencastle",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.790371,
+        "homeLongitude":  -77.7277714,
+        "homeCountyFIPS":  "42055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158338",
+        "firstName":  "Alex",
+        "lastName":  "McCalop",
+        "team":  "Navy",
+        "weight":  275,
+        "height":  74,
+        "jersey":  92,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158339",
+        "firstName":  "Arnel",
+        "lastName":  "Heathington",
+        "team":  "Navy",
+        "weight":  193,
+        "height":  73,
+        "jersey":  80,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Waldorf",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6263882,
+        "homeLongitude":  -76.9106581,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158341",
+        "firstName":  "Luke",
+        "lastName":  "Hutchison",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  72,
+        "jersey":  89,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Round Rock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.508235,
+        "homeLongitude":  -97.6788934,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158343",
+        "firstName":  "Braxton",
+        "lastName":  "Woodson",
+        "team":  "Navy",
+        "weight":  215,
+        "height":  75,
+        "jersey":  5,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Altamonte Springs",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.6619154,
+        "homeLongitude":  -81.3885899,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+                           "113114"
+                       ]
+    },
+    {
+        "id":  "5158348",
+        "firstName":  "Casey",
+        "lastName":  "Smith",
+        "team":  "Navy",
+        "weight":  204,
+        "height":  76,
+        "jersey":  81,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Annapolis",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9786401,
+        "homeLongitude":  -76.492786,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158351",
+        "firstName":  "TK",
+        "lastName":  "Hodges",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  69,
+        "jersey":  20,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158353",
+        "firstName":  "JaSean",
+        "lastName":  "McLean",
+        "team":  "Navy",
+        "weight":  205,
+        "height":  74,
+        "jersey":  21,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Laurel",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0992752,
+        "homeLongitude":  -76.8483061,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158354",
+        "firstName":  "Seth",
+        "lastName":  "English",
+        "team":  "Navy",
+        "weight":  199,
+        "height":  75,
+        "jersey":  1,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158355",
+        "firstName":  "Tyler",
+        "lastName":  "Bradley",
+        "team":  "Navy",
+        "weight":  165,
+        "height":  66,
+        "jersey":  23,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Daphne",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6035255,
+        "homeLongitude":  -87.9036047,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158356",
+        "firstName":  "Carson",
+        "lastName":  "de Avila",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  72,
+        "jersey":  24,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Newport Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6170092,
+        "homeLongitude":  -117.9294401,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158358",
+        "firstName":  "Bryce",
+        "lastName":  "Allen",
+        "team":  "Navy",
+        "weight":  181,
+        "height":  71,
+        "jersey":  28,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Cumming",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2073196,
+        "homeLongitude":  -84.1401926,
+        "homeCountyFIPS":  "13117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158359",
+        "firstName":  "Giuseppe",
+        "lastName":  "Sessi",
+        "team":  "Navy",
+        "weight":  204,
+        "height":  71,
+        "jersey":  16,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158360",
+        "firstName":  "Conner",
+        "lastName":  "Lessane",
+        "team":  "Navy",
+        "weight":  198,
+        "height":  72,
+        "jersey":  2,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Lewisville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0970819,
+        "homeLongitude":  -80.4192216,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158361",
+        "firstName":  "Luke",
+        "lastName":  "Lawson",
+        "team":  "Navy",
+        "weight":  212,
+        "height":  74,
+        "jersey":  31,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Cranberry Township",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7099343,
+        "homeLongitude":  -80.1060506,
+        "homeCountyFIPS":  "42019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158362",
+        "firstName":  "Nolan",
+        "lastName":  "McCamy",
+        "team":  "Navy",
+        "weight":  212,
+        "height":  74,
+        "jersey":  52,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158363",
+        "firstName":  "Joshua",
+        "lastName":  "Switzer",
+        "team":  "Navy",
+        "weight":  188,
+        "height":  70,
+        "jersey":  9,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158364",
+        "firstName":  "Kush\u0027i",
+        "lastName":  "Abraham",
+        "team":  "Navy",
+        "weight":  186,
+        "height":  69,
+        "jersey":  7,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158365",
+        "firstName":  "Gage",
+        "lastName":  "Leonard",
+        "team":  "Navy",
+        "weight":  185,
+        "height":  69,
+        "jersey":  29,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Chatsworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7665942,
+        "homeLongitude":  -84.7698842,
+        "homeCountyFIPS":  "13213",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158366",
+        "firstName":  "Irabonoise",
+        "lastName":  "Oniha",
+        "team":  "Navy",
+        "weight":  183,
+        "height":  73,
+        "jersey":  3,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Silver Spring",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9959461,
+        "homeLongitude":  -77.0276231,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158367",
+        "firstName":  "Job",
+        "lastName":  "Grant",
+        "team":  "Navy",
+        "weight":  223,
+        "height":  74,
+        "jersey":  39,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158368",
+        "firstName":  "Noah",
+        "lastName":  "Bull",
+        "team":  "Navy",
+        "weight":  210,
+        "height":  72,
+        "jersey":  84,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158369",
+        "firstName":  "Stefan",
+        "lastName":  "Egbe",
+        "team":  "Navy",
+        "weight":  218,
+        "height":  72,
+        "jersey":  41,
+        "year":  3,
+        "position":  "FB",
+        "homeCity":  "Ellicott City",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2673284,
+        "homeLongitude":  -76.7983067,
+        "homeCountyFIPS":  "24027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158370",
+        "firstName":  "William",
+        "lastName":  "Ingle",
+        "team":  "Navy",
+        "weight":  215,
+        "height":  70,
+        "jersey":  42,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158371",
+        "firstName":  "Matthew",
+        "lastName":  "Seliga",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  71,
+        "jersey":  5,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158372",
+        "firstName":  "Gavin",
+        "lastName":  "Noe",
+        "team":  "Navy",
+        "weight":  227,
+        "height":  73,
+        "jersey":  43,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Norris",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113509"
+                       ]
+    },
+    {
+        "id":  "5158373",
+        "firstName":  "Vic",
+        "lastName":  "Listorti",
+        "team":  "Navy",
+        "weight":  200,
+        "height":  71,
+        "jersey":  40,
+        "year":  3,
+        "position":  "FB",
+        "homeCity":  "Pasadena",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1361859,
+        "homeLongitude":  -76.5490844,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158374",
+        "firstName":  "Isaiah",
+        "lastName":  "Bryant",
+        "team":  "Navy",
+        "weight":  165,
+        "height":  69,
+        "jersey":  25,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Mount Dora",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.818746750000003,
+        "homeLongitude":  -81.64585723799206,
+        "homeCountyFIPS":  "12069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158376",
+        "firstName":  "Zarian",
+        "lastName":  "Simms",
+        "team":  "Navy",
+        "weight":  288,
+        "height":  76,
+        "jersey":  60,
+        "year":  3,
+        "position":  "G",
+        "homeCity":  "Concord",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4093772,
+        "homeLongitude":  -80.5797416,
+        "homeCountyFIPS":  "37025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158377",
+        "firstName":  "Isaac",
+        "lastName":  "Bunker",
+        "team":  "Navy",
+        "weight":  298,
+        "height":  75,
+        "jersey":  71,
+        "year":  3,
+        "position":  "G",
+        "homeCity":  "Monroe",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158382",
+        "firstName":  "Coleman",
+        "lastName":  "Cauley",
+        "team":  "Navy",
+        "weight":  233,
+        "height":  73,
+        "jersey":  58,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Macon",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8406946,
+        "homeLongitude":  -83.6324022,
+        "homeCountyFIPS":  "13021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158384",
+        "firstName":  "Terrence",
+        "lastName":  "McCauley",
+        "team":  "Navy",
+        "weight":  279,
+        "height":  72,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "White Plains",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3717842,
+        "homeLongitude":  -75.5457562,
+        "homeCountyFIPS":  "24045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158385",
+        "firstName":  "Cam",
+        "lastName":  "Nichols",
+        "team":  "Navy",
+        "weight":  288,
+        "height":  73,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158386",
+        "firstName":  "Ikenna",
+        "lastName":  "Ozurumba",
+        "team":  "Navy",
+        "weight":  256,
+        "height":  77,
+        "jersey":  70,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Acworth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0659329,
+        "homeLongitude":  -84.6768796,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158387",
+        "firstName":  "Griffen",
+        "lastName":  "Willis",
+        "team":  "Navy",
+        "weight":  273,
+        "height":  73,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158388",
+        "firstName":  "Ben",
+        "lastName":  "Reiland",
+        "team":  "Navy",
+        "weight":  298,
+        "height":  74,
+        "jersey":  78,
+        "year":  3,
+        "position":  "G",
+        "homeCity":  "Shakopee",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.7980186,
+        "homeLongitude":  -93.5268986,
+        "homeCountyFIPS":  "27139",
+        "recruitIds":  [
+                           "113433"
+                       ]
+    },
+    {
+        "id":  "5158390",
+        "firstName":  "Matt",
+        "lastName":  "Reyes",
+        "team":  "Navy",
+        "weight":  284,
+        "height":  75,
+        "jersey":  97,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Friendswood",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5293998,
+        "homeLongitude":  -95.2010447,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158391",
+        "firstName":  "Hoke",
+        "lastName":  "Smith II",
+        "team":  "Navy",
+        "weight":  317,
+        "height":  75,
+        "jersey":  79,
+        "year":  3,
+        "position":  "G",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158392",
+        "firstName":  "Justice",
+        "lastName":  "Rider",
+        "team":  "Navy",
+        "weight":  235,
+        "height":  74,
+        "jersey":  47,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158393",
+        "firstName":  "Gavin",
+        "lastName":  "Woods",
+        "team":  "Navy",
+        "weight":  232,
+        "height":  75,
+        "jersey":  50,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Bulverde",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7438332,
+        "homeLongitude":  -98.4530729,
+        "homeCountyFIPS":  "48091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158394",
+        "firstName":  "Kendall",
+        "lastName":  "Evans",
+        "team":  "Navy",
+        "weight":  210,
+        "height":  76,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158395",
+        "firstName":  "Joshua",
+        "lastName":  "Guerin",
+        "team":  "Navy",
+        "weight":  180,
+        "height":  73,
+        "jersey":  86,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158397",
+        "firstName":  "Rayne",
+        "lastName":  "Fry",
+        "team":  "Navy",
+        "weight":  196,
+        "height":  74,
+        "jersey":  92,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158398",
+        "firstName":  "Jake",
+        "lastName":  "Norris",
+        "team":  "Navy",
+        "weight":  230,
+        "height":  75,
+        "jersey":  85,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Madison",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4618086,
+        "homeLongitude":  -90.1153638,
+        "homeCountyFIPS":  "28089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158399",
+        "firstName":  "Lance",
+        "lastName":  "Gossett",
+        "team":  "Navy",
+        "weight":  200,
+        "height":  73,
+        "jersey":  99,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211746",
+        "firstName":  "Merrick",
+        "lastName":  "Barlow",
+        "team":  "Navy",
+        "weight":  225,
+        "height":  78,
+        "jersey":  45,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Newbury",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107901"
+                       ]
+    },
+    {
+        "id":  "5211774",
+        "firstName":  "Mason",
+        "lastName":  "Frey",
+        "team":  "Navy",
+        "weight":  230,
+        "height":  74,
+        "jersey":  57,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Southport",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212655",
+        "firstName":  "Jordan",
+        "lastName":  "Collins",
+        "team":  "Navy",
+        "weight":  228,
+        "height":  75,
+        "jersey":  38,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Rock Hill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9248667,
+        "homeLongitude":  -81.0250784,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220469",
+        "firstName":  "Michael",
+        "lastName":  "Barrow",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  67,
+        "jersey":  26,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Grand Prairie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.657368000000005,
+        "homeLongitude":  -97.02846624175038,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220471",
+        "firstName":  "Andre",
+        "lastName":  "Gilbert Jr.",
+        "team":  "Navy",
+        "weight":  160,
+        "height":  67,
+        "jersey":  7,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220472",
+        "firstName":  "Tre",
+        "lastName":  "Jones III",
+        "team":  "Navy",
+        "weight":  195,
+        "height":  74,
+        "jersey":  2,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Plainfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6086711,
+        "homeLongitude":  -88.2054345,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "113015"
+                       ]
+    },
+    {
+        "id":  "5220473",
+        "firstName":  "Jackson",
+        "lastName":  "Gutierrez",
+        "team":  "Navy",
+        "weight":  207,
+        "height":  72,
+        "jersey":  8,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220474",
+        "firstName":  "Mikey",
+        "lastName":  "Pearson III",
+        "team":  "Navy",
+        "weight":  205,
+        "height":  68,
+        "jersey":  28,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Middletown",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4496857,
+        "homeLongitude":  -75.7166811,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220475",
+        "firstName":  "Paul",
+        "lastName":  "Lewis",
+        "team":  "Navy",
+        "weight":  200,
+        "height":  74,
+        "jersey":  15,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Chester",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3569086,
+        "homeLongitude":  -77.4421818,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220476",
+        "firstName":  "Charles",
+        "lastName":  "Robinson",
+        "team":  "Navy",
+        "weight":  179,
+        "height":  72,
+        "jersey":  4,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Knoxville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9603948,
+        "homeLongitude":  -83.9210261,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220477",
+        "firstName":  "Aaron",
+        "lastName":  "Rose",
+        "team":  "Navy",
+        "weight":  184,
+        "height":  74,
+        "jersey":  8,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Windsor Mill",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3328839,
+        "homeLongitude":  -76.7594179,
+        "homeCountyFIPS":  "24005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220478",
+        "firstName":  "Prosper",
+        "lastName":  "Akanna",
+        "team":  "Navy",
+        "weight":  195,
+        "height":  71,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Sachse",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9762327,
+        "homeLongitude":  -96.5952703,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220479",
+        "firstName":  "J.P.",
+        "lastName":  "Doyle",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  73,
+        "jersey":  6,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Lake Geneva",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5916836,
+        "homeLongitude":  -88.4334301,
+        "homeCountyFIPS":  "55127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220480",
+        "firstName":  "Andersen",
+        "lastName":  "Cardoza",
+        "team":  "Navy",
+        "weight":  203,
+        "height":  70,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Fayetteville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4487257,
+        "homeLongitude":  -84.4549262,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220483",
+        "firstName":  "Maxwell",
+        "lastName":  "Williams",
+        "team":  "Navy",
+        "weight":  205,
+        "height":  72,
+        "jersey":  22,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "League City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5074538,
+        "homeLongitude":  -95.0949303,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220484",
+        "firstName":  "Drew",
+        "lastName":  "Hall",
+        "team":  "Navy",
+        "weight":  222,
+        "height":  76,
+        "jersey":  10,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Pembroke",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0714907,
+        "homeLongitude":  -70.8092074,
+        "homeCountyFIPS":  "25023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220485",
+        "firstName":  "Jacob",
+        "lastName":  "Carlson",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  70,
+        "jersey":  11,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220486",
+        "firstName":  "Justin",
+        "lastName":  "Bonsu",
+        "team":  "Navy",
+        "weight":  210,
+        "height":  74,
+        "jersey":  88,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Joliet",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5263603,
+        "homeLongitude":  -88.0840212,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220488",
+        "firstName":  "Nick",
+        "lastName":  "Bell",
+        "team":  "Navy",
+        "weight":  182,
+        "height":  70,
+        "jersey":  10,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Centerton",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.359799,
+        "homeLongitude":  -94.2852085,
+        "homeCountyFIPS":  "05007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220489",
+        "firstName":  "Xavier",
+        "lastName":  "Le Jeune",
+        "team":  "Navy",
+        "weight":  181,
+        "height":  72,
+        "jersey":  15,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Midlothian",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.482361,
+        "homeLongitude":  -96.9944489,
+        "homeCountyFIPS":  "48139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220490",
+        "firstName":  "Jai",
+        "lastName":  "Hundley",
+        "team":  "Navy",
+        "weight":  200,
+        "height":  69,
+        "jersey":  31,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Knoxville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9603948,
+        "homeLongitude":  -83.9210261,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220491",
+        "firstName":  "Aydin",
+        "lastName":  "Woolfolk",
+        "team":  "Navy",
+        "weight":  215,
+        "height":  68,
+        "jersey":  44,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Fredericksburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3031837,
+        "homeLongitude":  -77.4605399,
+        "homeCountyFIPS":  "51630",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220492",
+        "firstName":  "Jadyn",
+        "lastName":  "Jones",
+        "team":  "Navy",
+        "weight":  205,
+        "height":  71,
+        "jersey":  34,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Wyomissing",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.329537,
+        "homeLongitude":  -75.9652117,
+        "homeCountyFIPS":  "42011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220493",
+        "firstName":  "Justin",
+        "lastName":  "Ross",
+        "team":  "Navy",
+        "weight":  185,
+        "height":  74,
+        "jersey":  17,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Gastonia",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2622158,
+        "homeLongitude":  -81.1838794,
+        "homeCountyFIPS":  "37071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220495",
+        "firstName":  "Quinton",
+        "lastName":  "Ezzard",
+        "team":  "Navy",
+        "weight":  210,
+        "height":  73,
+        "jersey":  37,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Smyrna",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.883887,
+        "homeLongitude":  -84.5147454,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220496",
+        "firstName":  "Theo",
+        "lastName":  "Elwell",
+        "team":  "Navy",
+        "weight":  241,
+        "height":  77,
+        "jersey":  87,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Peachtree City",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3967829,
+        "homeLongitude":  -84.5957629,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220497",
+        "firstName":  "Will",
+        "lastName":  "Ross",
+        "team":  "Navy",
+        "weight":  187,
+        "height":  72,
+        "jersey":  40,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Belmont",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2438272,
+        "homeLongitude":  -81.0377322,
+        "homeCountyFIPS":  "37071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220498",
+        "firstName":  "Harry",
+        "lastName":  "Beacham III",
+        "team":  "Navy",
+        "weight":  220,
+        "height":  72,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220499",
+        "firstName":  "Phillip",
+        "lastName":  "Hamilton",
+        "team":  "Navy",
+        "weight":  175,
+        "height":  70,
+        "jersey":  18,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Burleson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5420821,
+        "homeLongitude":  -97.3208492,
+        "homeCountyFIPS":  "48251",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220501",
+        "firstName":  "Noah",
+        "lastName":  "Beck",
+        "team":  "Navy",
+        "weight":  233,
+        "height":  73,
+        "jersey":  46,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Cleves",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.162299,
+        "homeLongitude":  -84.7491723,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220502",
+        "firstName":  "Will",
+        "lastName":  "Miles",
+        "team":  "Navy",
+        "weight":  230,
+        "height":  76,
+        "jersey":  49,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220506",
+        "firstName":  "Carmello",
+        "lastName":  "Michel",
+        "team":  "Navy",
+        "weight":  316,
+        "height":  75,
+        "jersey":  64,
+        "year":  2,
+        "position":  "G",
+        "homeCity":  "Brooklyn",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6501038,
+        "homeLongitude":  -73.9495823,
+        "homeCountyFIPS":  "36047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220507",
+        "firstName":  "Teddy",
+        "lastName":  "Androus",
+        "team":  "Navy",
+        "weight":  220,
+        "height":  72,
+        "jersey":  54,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Annapolis",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9786401,
+        "homeLongitude":  -76.492786,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220508",
+        "firstName":  "Connor",
+        "lastName":  "Heater",
+        "team":  "Navy",
+        "weight":  275,
+        "height":  75,
+        "jersey":  65,
+        "year":  2,
+        "position":  "OT",
+        "homeCity":  "Brookfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.233945,
+        "homeLongitude":  -80.569517,
+        "homeCountyFIPS":  "39155",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220509",
+        "firstName":  "Sean",
+        "lastName":  "Crowley",
+        "team":  "Navy",
+        "weight":  293,
+        "height":  76,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OT",
+        "homeCity":  "Glen Arm",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220511",
+        "firstName":  "MarcAnthony",
+        "lastName":  "Parker",
+        "team":  "Navy",
+        "weight":  218,
+        "height":  72,
+        "jersey":  56,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Fredericksburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3031837,
+        "homeLongitude":  -77.4605399,
+        "homeCountyFIPS":  "51630",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220512",
+        "firstName":  "Fernando",
+        "lastName":  "Baker",
+        "team":  "Navy",
+        "weight":  298,
+        "height":  75,
+        "jersey":  67,
+        "year":  2,
+        "position":  "G",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220513",
+        "firstName":  "Karson",
+        "lastName":  "Young",
+        "team":  "Navy",
+        "weight":  290,
+        "height":  75,
+        "jersey":  58,
+        "year":  2,
+        "position":  "OT",
+        "homeCity":  "Lubbock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5635206,
+        "homeLongitude":  -101.879336,
+        "homeCountyFIPS":  "48303",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220514",
+        "firstName":  "Toran",
+        "lastName":  "Smith",
+        "team":  "Navy",
+        "weight":  277,
+        "height":  74,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Edmond",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6571367,
+        "homeLongitude":  -97.4649038,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220515",
+        "firstName":  "Julien",
+        "lastName":  "Moutome",
+        "team":  "Navy",
+        "weight":  263,
+        "height":  75,
+        "jersey":  90,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Windsor Mill",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3328839,
+        "homeLongitude":  -76.7594179,
+        "homeCountyFIPS":  "24005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220516",
+        "firstName":  "Jaylin",
+        "lastName":  "Acevedo",
+        "team":  "Navy",
+        "weight":  310,
+        "height":  76,
+        "jersey":  66,
+        "year":  2,
+        "position":  "G",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220518",
+        "firstName":  "Xavyer",
+        "lastName":  "Arrington",
+        "team":  "Navy",
+        "weight":  279,
+        "height":  72,
+        "jersey":  94,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Vero Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.6387163,
+        "homeLongitude":  -80.3975399,
+        "homeCountyFIPS":  "12061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220519",
+        "firstName":  "TaMarques",
+        "lastName":  "McNeal",
+        "team":  "Navy",
+        "weight":  291,
+        "height":  72,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Garland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.912624,
+        "homeLongitude":  -96.6388833,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220520",
+        "firstName":  "Chris",
+        "lastName":  "Herock",
+        "team":  "Navy",
+        "weight":  266,
+        "height":  73,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Cumming",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2073196,
+        "homeLongitude":  -84.1401926,
+        "homeCountyFIPS":  "13117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220521",
+        "firstName":  "Aiden",
+        "lastName":  "Lyczek",
+        "team":  "Navy",
+        "weight":  274,
+        "height":  76,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Cranberry Township",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7099343,
+        "homeLongitude":  -80.1060506,
+        "homeCountyFIPS":  "42019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220523",
+        "firstName":  "Hansen",
+        "lastName":  "Collie",
+        "team":  "Navy",
+        "weight":  273,
+        "height":  77,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OT",
+        "homeCity":  "San Marcos",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8826436,
+        "homeLongitude":  -97.9405828,
+        "homeCountyFIPS":  "48209",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220524",
+        "firstName":  "Jake",
+        "lastName":  "Polito",
+        "team":  "Navy",
+        "weight":  295,
+        "height":  75,
+        "jersey":  70,
+        "year":  2,
+        "position":  "C",
+        "homeCity":  "Somers",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3281498,
+        "homeLongitude":  -73.6856857,
+        "homeCountyFIPS":  "36119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220525",
+        "firstName":  "Daveon",
+        "lastName":  "Jones",
+        "team":  "Navy",
+        "weight":  221,
+        "height":  75,
+        "jersey":  38,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Valley Grande",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.472244,
+        "homeLongitude":  -87.06678225745156,
+        "homeCountyFIPS":  "01047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220526",
+        "firstName":  "Benjamin",
+        "lastName":  "Franklin",
+        "team":  "Navy",
+        "weight":  247,
+        "height":  75,
+        "jersey":  34,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Cornersville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220527",
+        "firstName":  "Jake",
+        "lastName":  "Moore",
+        "team":  "Navy",
+        "weight":  220,
+        "height":  74,
+        "jersey":  36,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Mannford",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220528",
+        "firstName":  "Justin",
+        "lastName":  "Coles",
+        "team":  "Navy",
+        "weight":  208,
+        "height":  74,
+        "jersey":  32,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Sunrise",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1482449,
+        "homeLongitude":  -80.32888594100868,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220530",
+        "firstName":  "Matt",
+        "lastName":  "Karpinsky",
+        "team":  "Navy",
+        "weight":  208,
+        "height":  73,
+        "jersey":  43,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220531",
+        "firstName":  "Dom",
+        "lastName":  "Purcell",
+        "team":  "Navy",
+        "weight":  200,
+        "height":  71,
+        "jersey":  86,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220532",
+        "firstName":  "Henry",
+        "lastName":  "Rothwell",
+        "team":  "Navy",
+        "weight":  186,
+        "height":  72,
+        "jersey":  87,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Arcadia",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220533",
+        "firstName":  "Jacob",
+        "lastName":  "Asbeck",
+        "team":  "Navy",
+        "weight":  205,
+        "height":  73,
+        "jersey":  39,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Chester",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222710",
+        "firstName":  "Landon",
+        "lastName":  "Walker",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  71,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230720",
+        "firstName":  "Drew",
+        "lastName":  "Fontana",
+        "team":  "Navy",
+        "weight":  273,
+        "height":  76,
+        "jersey":  61,
+        "year":  2,
+        "position":  "OT",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295372",
+        "firstName":  "Alex",
+        "lastName":  "Erby",
+        "team":  "Navy",
+        "weight":  212,
+        "height":  75,
+        "jersey":  1,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Harrison",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295373",
+        "firstName":  "Santino",
+        "lastName":  "Sanchez",
+        "team":  "Navy",
+        "weight":  180,
+        "height":  68,
+        "jersey":  1,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pikesville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3745035,
+        "homeLongitude":  -76.7227288,
+        "homeCountyFIPS":  "24005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295374",
+        "firstName":  "Jeremiah",
+        "lastName":  "Chalmers",
+        "team":  "Navy",
+        "weight":  180,
+        "height":  71,
+        "jersey":  2,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295375",
+        "firstName":  "Mason",
+        "lastName":  "Baker",
+        "team":  "Navy",
+        "weight":  203,
+        "height":  72,
+        "jersey":  9,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Hendersonville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3049177,
+        "homeLongitude":  -86.621443,
+        "homeCountyFIPS":  "47165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295376",
+        "firstName":  "Eli",
+        "lastName":  "Harris",
+        "team":  "Navy",
+        "weight":  185,
+        "height":  72,
+        "jersey":  9,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Arnold",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0320784,
+        "homeLongitude":  -76.5025431,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295377",
+        "firstName":  "Ryan",
+        "lastName":  "Brass",
+        "team":  "Navy",
+        "weight":  210,
+        "height":  72,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295378",
+        "firstName":  "Collin",
+        "lastName":  "Seals",
+        "team":  "Navy",
+        "weight":  175,
+        "height":  72,
+        "jersey":  11,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Lithonia",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7123305,
+        "homeLongitude":  -84.1051939,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295379",
+        "firstName":  "Landon",
+        "lastName":  "Dolhancyk",
+        "team":  "Navy",
+        "weight":  200,
+        "height":  76,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Peachtree City",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3967829,
+        "homeLongitude":  -84.5957629,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295380",
+        "firstName":  "Maddax",
+        "lastName":  "Fayard",
+        "team":  "Navy",
+        "weight":  195,
+        "height":  70,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Destin",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3935337,
+        "homeLongitude":  -86.4957834,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295381",
+        "firstName":  "Brady",
+        "lastName":  "McDonough",
+        "team":  "Navy",
+        "weight":  215,
+        "height":  72,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295382",
+        "firstName":  "Michael",
+        "lastName":  "Dove",
+        "team":  "Navy",
+        "weight":  200,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Winter Garden",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5656649,
+        "homeLongitude":  -81.5856742,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "108649"
+                       ]
+    },
+    {
+        "id":  "5295383",
+        "firstName":  "Alonzo",
+        "lastName":  "Manning II",
+        "team":  "Navy",
+        "weight":  171,
+        "height":  64,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295384",
+        "firstName":  "Austin",
+        "lastName":  "Stull",
+        "team":  "Navy",
+        "weight":  184,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4443293,
+        "homeLongitude":  -122.1598465,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295385",
+        "firstName":  "Braeden",
+        "lastName":  "George",
+        "team":  "Navy",
+        "weight":  204,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295386",
+        "firstName":  "Derajah",
+        "lastName":  "Hardy",
+        "team":  "Navy",
+        "weight":  178,
+        "height":  70,
+        "jersey":  23,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295387",
+        "firstName":  "Jaxson",
+        "lastName":  "Jewell",
+        "team":  "Navy",
+        "weight":  180,
+        "height":  74,
+        "jersey":  25,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Coral Springs",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.26485615,
+        "homeLongitude":  -80.26534203798758,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295388",
+        "firstName":  "Knowel",
+        "lastName":  "Smith",
+        "team":  "Navy",
+        "weight":  197,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Newport News",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9786449,
+        "homeLongitude":  -76.4321089,
+        "homeCountyFIPS":  "51700",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295389",
+        "firstName":  "Trent",
+        "lastName":  "Gray",
+        "team":  "Navy",
+        "weight":  197,
+        "height":  74,
+        "jersey":  29,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295390",
+        "firstName":  "Cody",
+        "lastName":  "Fair",
+        "team":  "Navy",
+        "weight":  225,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295391",
+        "firstName":  "Christian",
+        "lastName":  "Cromer",
+        "team":  "Navy",
+        "weight":  250,
+        "height":  71,
+        "jersey":  32,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Brooksville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5552719,
+        "homeLongitude":  -82.3878709,
+        "homeCountyFIPS":  "12053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295392",
+        "firstName":  "Mekhai",
+        "lastName":  "Coleman",
+        "team":  "Navy",
+        "weight":  198,
+        "height":  74,
+        "jersey":  34,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Eastover",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295393",
+        "firstName":  "Trent",
+        "lastName":  "Gillis",
+        "team":  "Navy",
+        "weight":  200,
+        "height":  73,
+        "jersey":  35,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Glen Burnie",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1626298,
+        "homeLongitude":  -76.6250756,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295394",
+        "firstName":  "Akeem",
+        "lastName":  "Clark",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  74,
+        "jersey":  36,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "District Heights",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8576128,
+        "homeLongitude":  -76.8894171,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295395",
+        "firstName":  "Brayden",
+        "lastName":  "Robertson",
+        "team":  "Navy",
+        "weight":  225,
+        "height":  79,
+        "jersey":  36,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295396",
+        "firstName":  "Brady",
+        "lastName":  "O\u0027Connor",
+        "team":  "Navy",
+        "weight":  220,
+        "height":  74,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295397",
+        "firstName":  "Mackenzie",
+        "lastName":  "Ardoin",
+        "team":  "Navy",
+        "weight":  235,
+        "height":  76,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Opelousas",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5335302,
+        "homeLongitude":  -92.081509,
+        "homeCountyFIPS":  "22097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295398",
+        "firstName":  "Christian",
+        "lastName":  "Johnson",
+        "team":  "Navy",
+        "weight":  225,
+        "height":  74,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295399",
+        "firstName":  "Cam",
+        "lastName":  "Robinson",
+        "team":  "Navy",
+        "weight":  187,
+        "height":  72,
+        "jersey":  42,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295400",
+        "firstName":  "Jonah",
+        "lastName":  "Cali",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  69,
+        "jersey":  44,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Montverde",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.597741499999998,
+        "homeLongitude":  -81.67591675,
+        "homeCountyFIPS":  "12069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295401",
+        "firstName":  "Malcolm",
+        "lastName":  "Johnson",
+        "team":  "Navy",
+        "weight":  278,
+        "height":  78,
+        "jersey":  50,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "South Jordan",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5621704,
+        "homeLongitude":  -111.929658,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295402",
+        "firstName":  "James",
+        "lastName":  "Cardinali",
+        "team":  "Navy",
+        "weight":  280,
+        "height":  78,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Gibsonia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6300671,
+        "homeLongitude":  -79.9695004,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295403",
+        "firstName":  "Matt",
+        "lastName":  "Tomaszewski",
+        "team":  "Navy",
+        "weight":  285,
+        "height":  75,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Clifton Park",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8656325,
+        "homeLongitude":  -73.7709535,
+        "homeCountyFIPS":  "36091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295404",
+        "firstName":  "Jace",
+        "lastName":  "Williams",
+        "team":  "Navy",
+        "weight":  290,
+        "height":  74,
+        "jersey":  53,
+        "year":  1,
+        "position":  "G",
+        "homeCity":  "Elgin",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295405",
+        "firstName":  "Hunter",
+        "lastName":  "Fay",
+        "team":  "Navy",
+        "weight":  265,
+        "height":  75,
+        "jersey":  54,
+        "year":  1,
+        "position":  "G",
+        "homeCity":  "Weatherford",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7589648,
+        "homeLongitude":  -97.7970748,
+        "homeCountyFIPS":  "48367",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295406",
+        "firstName":  "Bishop",
+        "lastName":  "Rellah",
+        "team":  "Navy",
+        "weight":  227,
+        "height":  74,
+        "jersey":  55,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pelham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3114985,
+        "homeLongitude":  -86.78242528471824,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295407",
+        "firstName":  "Logan",
+        "lastName":  "Wegman",
+        "team":  "Navy",
+        "weight":  275,
+        "height":  76,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Reading",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.335345,
+        "homeLongitude":  -75.9279495,
+        "homeCountyFIPS":  "42011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295408",
+        "firstName":  "Wyatt",
+        "lastName":  "Ferguson",
+        "team":  "Navy",
+        "weight":  295,
+        "height":  76,
+        "jersey":  56,
+        "year":  1,
+        "position":  "G",
+        "homeCity":  "Pasadena",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1361859,
+        "homeLongitude":  -76.5490844,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295409",
+        "firstName":  "John",
+        "lastName":  "Hebert",
+        "team":  "Navy",
+        "weight":  275,
+        "height":  74,
+        "jersey":  57,
+        "year":  1,
+        "position":  "G",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295410",
+        "firstName":  "Paul",
+        "lastName":  "McClune IV",
+        "team":  "Navy",
+        "weight":  285,
+        "height":  76,
+        "jersey":  59,
+        "year":  1,
+        "position":  "G",
+        "homeCity":  "Morgantown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295411",
+        "firstName":  "Parker",
+        "lastName":  "Turner",
+        "team":  "Navy",
+        "weight":  232,
+        "height":  75,
+        "jersey":  59,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295412",
+        "firstName":  "Will",
+        "lastName":  "Hampton",
+        "team":  "Navy",
+        "weight":  305,
+        "height":  77,
+        "jersey":  65,
+        "year":  1,
+        "position":  "G",
+        "homeCity":  "Petal",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3465627,
+        "homeLongitude":  -89.2600605,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295413",
+        "firstName":  "Garrison",
+        "lastName":  "Dibble",
+        "team":  "Navy",
+        "weight":  250,
+        "height":  76,
+        "jersey":  69,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Winston-Salem",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0998131,
+        "homeLongitude":  -80.2440518,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+                           "108113"
+                       ]
+    },
+    {
+        "id":  "5295414",
+        "firstName":  "Bryce",
+        "lastName":  "Rothwell",
+        "team":  "Navy",
+        "weight":  290,
+        "height":  76,
+        "jersey":  71,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Mount Pleasant",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7940651,
+        "homeLongitude":  -79.8625851,
+        "homeCountyFIPS":  "45019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295415",
+        "firstName":  "Clancy",
+        "lastName":  "Orie",
+        "team":  "Navy",
+        "weight":  255,
+        "height":  75,
+        "jersey":  72,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295416",
+        "firstName":  "Rhoen",
+        "lastName":  "Breen",
+        "team":  "Navy",
+        "weight":  265,
+        "height":  77,
+        "jersey":  73,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Cary",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7883046,
+        "homeLongitude":  -78.7811964,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295417",
+        "firstName":  "Cole",
+        "lastName":  "Long",
+        "team":  "Navy",
+        "weight":  265,
+        "height":  74,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Saint Johns",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295418",
+        "firstName":  "Cooper",
+        "lastName":  "Gardiner",
+        "team":  "Navy",
+        "weight":  260,
+        "height":  75,
+        "jersey":  76,
+        "year":  1,
+        "position":  "G",
+        "homeCity":  "Midlothian",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295419",
+        "firstName":  "Connor",
+        "lastName":  "Young",
+        "team":  "Navy",
+        "weight":  270,
+        "height":  75,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295420",
+        "firstName":  "Jaden",
+        "lastName":  "Brock",
+        "team":  "Navy",
+        "weight":  260,
+        "height":  76,
+        "jersey":  78,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295421",
+        "firstName":  "Clinton",
+        "lastName":  "Anyagafu",
+        "team":  "Navy",
+        "weight":  255,
+        "height":  73,
+        "jersey":  79,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295422",
+        "firstName":  "Brandon",
+        "lastName":  "Ihle",
+        "team":  "Navy",
+        "weight":  220,
+        "height":  75,
+        "jersey":  80,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Apex",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7325352,
+        "homeLongitude":  -78.8505516,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295423",
+        "firstName":  "Will",
+        "lastName":  "Miller",
+        "team":  "Navy",
+        "weight":  207,
+        "height":  75,
+        "jersey":  81,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pinehurst",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1946235,
+        "homeLongitude":  -79.4679317,
+        "homeCountyFIPS":  "37125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295424",
+        "firstName":  "Jaden",
+        "lastName":  "Mangini",
+        "team":  "Navy",
+        "weight":  215,
+        "height":  74,
+        "jersey":  82,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295425",
+        "firstName":  "Nash",
+        "lastName":  "Beenen",
+        "team":  "Navy",
+        "weight":  210,
+        "height":  74,
+        "jersey":  83,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Atlantic Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3344077,
+        "homeLongitude":  -81.398696,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295426",
+        "firstName":  "Gavin",
+        "lastName":  "Widener",
+        "team":  "Navy",
+        "weight":  230,
+        "height":  76,
+        "jersey":  84,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Glen Allen",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6659781,
+        "homeLongitude":  -77.506374,
+        "homeCountyFIPS":  "51087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295427",
+        "firstName":  "Amahd",
+        "lastName":  "Clark",
+        "team":  "Navy",
+        "weight":  210,
+        "height":  75,
+        "jersey":  85,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "District Heights",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8576128,
+        "homeLongitude":  -76.8894171,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295428",
+        "firstName":  "Jack",
+        "lastName":  "Armbruster",
+        "team":  "Navy",
+        "weight":  180,
+        "height":  74,
+        "jersey":  90,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295429",
+        "firstName":  "Jaxon",
+        "lastName":  "Endres",
+        "team":  "Navy",
+        "weight":  215,
+        "height":  74,
+        "jersey":  91,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Brentwood",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0325687,
+        "homeLongitude":  -86.7825235,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295430",
+        "firstName":  "Danis",
+        "lastName":  "Bajric",
+        "team":  "Navy",
+        "weight":  186,
+        "height":  71,
+        "jersey":  93,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Temple",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.098207,
+        "homeLongitude":  -97.3427847,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295431",
+        "firstName":  "Eli",
+        "lastName":  "Cronic",
+        "team":  "Navy",
+        "weight":  191,
+        "height":  71,
+        "jersey":  94,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Arnold",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0320784,
+        "homeLongitude":  -76.5025431,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295432",
+        "firstName":  "Justin",
+        "lastName":  "Welch",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  74,
+        "jersey":  95,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Irmo",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.08846885,
+        "homeLongitude":  -81.18021121302588,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295433",
+        "firstName":  "Roman",
+        "lastName":  "Hyland",
+        "team":  "Navy",
+        "weight":  190,
+        "height":  71,
+        "jersey":  97,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Belmont",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2438272,
+        "homeLongitude":  -81.0377322,
+        "homeCountyFIPS":  "37071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295434",
+        "firstName":  "Landon",
+        "lastName":  "Purcell",
+        "team":  "Navy",
+        "weight":  205,
+        "height":  71,
+        "jersey":  98,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Powell",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1578403,
+        "homeLongitude":  -83.0751869,
+        "homeCountyFIPS":  "39041",
+        "recruitIds":  [
+
+                       ]
+    }
+]

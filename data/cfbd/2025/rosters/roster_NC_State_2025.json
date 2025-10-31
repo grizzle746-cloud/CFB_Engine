@@ -1,0 +1,2522 @@
+﻿[
+    {
+        "id":  "4431013",
+        "firstName":  "Anthony",
+        "lastName":  "Carter Jr.",
+        "team":  "NC State",
+        "weight":  315,
+        "height":  75,
+        "jersey":  75,
+        "year":  4,
+        "position":  "G",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "119211"
+                       ]
+    },
+    {
+        "id":  "4431473",
+        "firstName":  "Yousef",
+        "lastName":  "Mugharbil",
+        "team":  "NC State",
+        "weight":  331,
+        "height":  77,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Murphy",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0875836,
+        "homeLongitude":  -84.0346315,
+        "homeCountyFIPS":  "37039",
+        "recruitIds":  [
+                           "116023"
+                       ]
+    },
+    {
+        "id":  "4432756",
+        "firstName":  "Travali",
+        "lastName":  "Price",
+        "team":  "NC State",
+        "weight":  283,
+        "height":  76,
+        "jersey":  13,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Lincolnton",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.473745,
+        "homeLongitude":  -81.2545251,
+        "homeCountyFIPS":  "37109",
+        "recruitIds":  [
+                           "116136"
+                       ]
+    },
+    {
+        "id":  "4565774",
+        "firstName":  "Chazz",
+        "lastName":  "Wallace",
+        "team":  "NC State",
+        "weight":  317,
+        "height":  74,
+        "jersey":  52,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Glenarden",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9292782,
+        "homeLongitude":  -76.8616387,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "120429"
+                       ]
+    },
+    {
+        "id":  "4683096",
+        "firstName":  "Caden",
+        "lastName":  "Fordham",
+        "team":  "NC State",
+        "weight":  232,
+        "height":  73,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Ponte Vedra",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2274645,
+        "homeLongitude":  -81.3800824,
+        "homeCountyFIPS":  "12109",
+        "recruitIds":  [
+                           "116301"
+                       ]
+    },
+    {
+        "id":  "4684139",
+        "firstName":  "Sean",
+        "lastName":  "Brown",
+        "team":  "NC State",
+        "weight":  216,
+        "height":  72,
+        "jersey":  0,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "117493"
+                       ]
+    },
+    {
+        "id":  "4685104",
+        "firstName":  "Matt",
+        "lastName":  "McCabe",
+        "team":  "NC State",
+        "weight":  308,
+        "height":  78,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Cary",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7883046,
+        "homeLongitude":  -78.7811964,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685305",
+        "firstName":  "Brandon",
+        "lastName":  "Cleveland",
+        "team":  "NC State",
+        "weight":  315,
+        "height":  76,
+        "jersey":  44,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "113933"
+                       ]
+    },
+    {
+        "id":  "4695689",
+        "firstName":  "Jalen",
+        "lastName":  "Grant",
+        "team":  "NC State",
+        "weight":  294,
+        "height":  73,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "121048"
+                       ]
+    },
+    {
+        "id":  "4699802",
+        "firstName":  "Sabastian",
+        "lastName":  "Harsh",
+        "team":  "NC State",
+        "weight":  251,
+        "height":  75,
+        "jersey":  54,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Scottsbluff",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.866634,
+        "homeLongitude":  -103.667166,
+        "homeCountyFIPS":  "31157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4703064",
+        "firstName":  "Isaiah",
+        "lastName":  "Crowell",
+        "team":  "NC State",
+        "weight":  184,
+        "height":  71,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Kernersville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1198589,
+        "homeLongitude":  -80.0736533,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+                           "115943"
+                       ]
+    },
+    {
+        "id":  "4703069",
+        "firstName":  "Jackson",
+        "lastName":  "Vick",
+        "team":  "NC State",
+        "weight":  182,
+        "height":  72,
+        "jersey":  22,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Bailey",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7809129,
+        "homeLongitude":  -78.118429,
+        "homeCountyFIPS":  "37127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709773",
+        "firstName":  "Jake",
+        "lastName":  "Mann",
+        "team":  "NC State",
+        "weight":  232,
+        "height":  70,
+        "jersey":  95,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Chapel Hill",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9131542,
+        "homeLongitude":  -79.05578,
+        "homeCountyFIPS":  "37135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4812345",
+        "firstName":  "Rylan",
+        "lastName":  "Vann",
+        "team":  "NC State",
+        "weight":  297,
+        "height":  73,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Cary",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7883046,
+        "homeLongitude":  -78.7811964,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "114792"
+                       ]
+    },
+    {
+        "id":  "4827044",
+        "firstName":  "Val",
+        "lastName":  "Erickson",
+        "team":  "NC State",
+        "weight":  316,
+        "height":  77,
+        "jersey":  50,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832042",
+        "firstName":  "Kenny",
+        "lastName":  "Soares Jr.",
+        "team":  "NC State",
+        "weight":  231,
+        "height":  74,
+        "jersey":  33,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Trumbull",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2428742,
+        "homeLongitude":  -73.2006687,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870719",
+        "firstName":  "Daemon",
+        "lastName":  "Fagan",
+        "team":  "NC State",
+        "weight":  190,
+        "height":  75,
+        "jersey":  20,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "111556"
+                       ]
+    },
+    {
+        "id":  "4870806",
+        "firstName":  "Rico",
+        "lastName":  "Jackson",
+        "team":  "NC State",
+        "weight":  323,
+        "height":  78,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "114728"
+                       ]
+    },
+    {
+        "id":  "4870929",
+        "firstName":  "Noah",
+        "lastName":  "Rogers",
+        "team":  "NC State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  5,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Rolesville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9232862,
+        "homeLongitude":  -78.4573914,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "111298"
+                       ]
+    },
+    {
+        "id":  "4871041",
+        "firstName":  "Isaiah",
+        "lastName":  "Shirley",
+        "team":  "NC State",
+        "weight":  276,
+        "height":  75,
+        "jersey":  88,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Boone",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.216795,
+        "homeLongitude":  -81.6745517,
+        "homeCountyFIPS":  "37189",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4871053",
+        "firstName":  "Hollywood",
+        "lastName":  "Smothers",
+        "team":  "NC State",
+        "weight":  195,
+        "height":  71,
+        "jersey":  3,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "111625"
+                       ]
+    },
+    {
+        "id":  "4872478",
+        "firstName":  "Joseph",
+        "lastName":  "Adedire",
+        "team":  "NC State",
+        "weight":  265,
+        "height":  75,
+        "jersey":  25,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "113973"
+                       ]
+    },
+    {
+        "id":  "4873708",
+        "firstName":  "Caden",
+        "lastName":  "Noonkester",
+        "team":  "NC State",
+        "weight":  220,
+        "height":  78,
+        "jersey":  98,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875128",
+        "firstName":  "Lex",
+        "lastName":  "Thomas",
+        "team":  "NC State",
+        "weight":  196,
+        "height":  71,
+        "jersey":  2,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Wake Forest",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9803138,
+        "homeLongitude":  -78.5103731,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4888723",
+        "firstName":  "Wesley",
+        "lastName":  "Grimes",
+        "team":  "NC State",
+        "weight":  193,
+        "height":  74,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "113869"
+                       ]
+    },
+    {
+        "id":  "4911915",
+        "firstName":  "Jacarrius",
+        "lastName":  "Peak",
+        "team":  "NC State",
+        "weight":  298,
+        "height":  76,
+        "jersey":  65,
+        "year":  3,
+        "position":  "OT",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "114041"
+                       ]
+    },
+    {
+        "id":  "4912052",
+        "firstName":  "Justin",
+        "lastName":  "Joly",
+        "team":  "NC State",
+        "weight":  251,
+        "height":  75,
+        "jersey":  7,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Brewster",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3973335,
+        "homeLongitude":  -73.6171915,
+        "homeCountyFIPS":  "36079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4956740",
+        "firstName":  "Darion",
+        "lastName":  "Rivers",
+        "team":  "NC State",
+        "weight":  315,
+        "height":  78,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "111728"
+                       ]
+    },
+    {
+        "id":  "4972253",
+        "firstName":  "Zack",
+        "lastName":  "Myers",
+        "team":  "NC State",
+        "weight":  202,
+        "height":  73,
+        "jersey":  24,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Arden",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4661821,
+        "homeLongitude":  -82.5164242,
+        "homeCountyFIPS":  "37021",
+        "recruitIds":  [
+                           "111655"
+                       ]
+    },
+    {
+        "id":  "5075566",
+        "firstName":  "Kelvon",
+        "lastName":  "McBride",
+        "team":  "NC State",
+        "weight":  227,
+        "height":  75,
+        "jersey":  36,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079301",
+        "firstName":  "CJ",
+        "lastName":  "Bailey",
+        "team":  "NC State",
+        "weight":  210,
+        "height":  78,
+        "jersey":  11,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "109131"
+                       ]
+    },
+    {
+        "id":  "5079315",
+        "firstName":  "Brody",
+        "lastName":  "Barnhardt",
+        "team":  "NC State",
+        "weight":  192,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079316",
+        "firstName":  "Asaad",
+        "lastName":  "Brown Jr.",
+        "team":  "NC State",
+        "weight":  188,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079411",
+        "firstName":  "Sterling",
+        "lastName":  "Dixon",
+        "team":  "NC State",
+        "weight":  221,
+        "height":  74,
+        "jersey":  25,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Spanish Fort",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6749127,
+        "homeLongitude":  -87.9152724,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+                           "108900"
+                       ]
+    },
+    {
+        "id":  "5079524",
+        "firstName":  "Keenan",
+        "lastName":  "Jackson",
+        "team":  "NC State",
+        "weight":  200,
+        "height":  75,
+        "jersey":  8,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+                           "112874"
+                       ]
+    },
+    {
+        "id":  "5079659",
+        "firstName":  "Jonathan",
+        "lastName":  "Paylor",
+        "team":  "NC State",
+        "weight":  182,
+        "height":  69,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Burlington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0956918,
+        "homeLongitude":  -79.4377991,
+        "homeCountyFIPS":  "37001",
+        "recruitIds":  [
+                           "108802"
+                       ]
+    },
+    {
+        "id":  "5079666",
+        "firstName":  "Ronnie",
+        "lastName":  "Royal III",
+        "team":  "NC State",
+        "weight":  185,
+        "height":  69,
+        "jersey":  2,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Gulf Shores",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.259257,
+        "homeLongitude":  -87.71199293967432,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+                           "109143"
+                       ]
+    },
+    {
+        "id":  "5079837",
+        "firstName":  "Kamen",
+        "lastName":  "Smith",
+        "team":  "NC State",
+        "weight":  323,
+        "height":  77,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OT",
+        "homeCity":  "Wilkesboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.145965,
+        "homeLongitude":  -81.1606401,
+        "homeCountyFIPS":  "37193",
+        "recruitIds":  [
+                           "112098"
+                       ]
+    },
+    {
+        "id":  "5081777",
+        "firstName":  "Tra",
+        "lastName":  "Thomas",
+        "team":  "NC State",
+        "weight":  228,
+        "height":  75,
+        "jersey":  4,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Glen Burnie",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1626298,
+        "homeLongitude":  -76.6250756,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+                           "183438"
+                       ]
+    },
+    {
+        "id":  "5081838",
+        "firstName":  "Blair",
+        "lastName":  "Alexander",
+        "team":  "NC State",
+        "weight":  253,
+        "height":  74,
+        "jersey":  55,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Cary",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7883046,
+        "homeLongitude":  -78.7811964,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081842",
+        "firstName":  "Aiden",
+        "lastName":  "Hollingsworth",
+        "team":  "NC State",
+        "weight":  292,
+        "height":  76,
+        "jersey":  49,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Beaufort",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7180601,
+        "homeLongitude":  -76.6591587,
+        "homeCountyFIPS":  "37031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081845",
+        "firstName":  "Ashton",
+        "lastName":  "Locklear",
+        "team":  "NC State",
+        "weight":  186,
+        "height":  73,
+        "jersey":  27,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Apex",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7325352,
+        "homeLongitude":  -78.8505516,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081846",
+        "firstName":  "Luke",
+        "lastName":  "Peters",
+        "team":  "NC State",
+        "weight":  313,
+        "height":  76,
+        "jersey":  68,
+        "year":  3,
+        "position":  "OT",
+        "homeCity":  "Knightdale",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7878975,
+        "homeLongitude":  -78.4822938,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081847",
+        "firstName":  "Ethan",
+        "lastName":  "Rhodes",
+        "team":  "NC State",
+        "weight":  211,
+        "height":  75,
+        "jersey":  13,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Maiden",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5766048,
+        "homeLongitude":  -81.2139216,
+        "homeCountyFIPS":  "37035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081852",
+        "firstName":  "Kanoah",
+        "lastName":  "Vinesett",
+        "team":  "NC State",
+        "weight":  207,
+        "height":  73,
+        "jersey":  94,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Rock Hill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9248667,
+        "homeLongitude":  -81.0250784,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082438",
+        "firstName":  "Jeremiah",
+        "lastName":  "Johnson",
+        "team":  "NC State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  16,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Anguilla",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183537"
+                       ]
+    },
+    {
+        "id":  "5082623",
+        "firstName":  "Teague",
+        "lastName":  "Andersen",
+        "team":  "NC State",
+        "weight":  319,
+        "height":  77,
+        "jersey":  54,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "115333"
+                       ]
+    },
+    {
+        "id":  "5083287",
+        "firstName":  "Devon",
+        "lastName":  "Marshall",
+        "team":  "NC State",
+        "weight":  200,
+        "height":  71,
+        "jersey":  6,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Boston",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3602534,
+        "homeLongitude":  -71.0582912,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084658",
+        "firstName":  "Terrell",
+        "lastName":  "Anderson",
+        "team":  "NC State",
+        "weight":  204,
+        "height":  74,
+        "jersey":  9,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+                           "108832"
+                       ]
+    },
+    {
+        "id":  "5086529",
+        "firstName":  "Cody",
+        "lastName":  "Hardy",
+        "team":  "NC State",
+        "weight":  268,
+        "height":  76,
+        "jersey":  44,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Monroe",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9854275,
+        "homeLongitude":  -80.5495112,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086869",
+        "firstName":  "Jamel",
+        "lastName":  "Johnson",
+        "team":  "NC State",
+        "weight":  191,
+        "height":  71,
+        "jersey":  21,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089312",
+        "firstName":  "Aiden",
+        "lastName":  "Arias",
+        "team":  "NC State",
+        "weight":  213,
+        "height":  72,
+        "jersey":  92,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5098359",
+        "firstName":  "Foster",
+        "lastName":  "Burt",
+        "team":  "NC State",
+        "weight":  185,
+        "height":  73,
+        "jersey":  39,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Wake Forest",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9803138,
+        "homeLongitude":  -78.5103731,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125151",
+        "firstName":  "Brian",
+        "lastName":  "Nelson II",
+        "team":  "NC State",
+        "weight":  191,
+        "height":  72,
+        "jersey":  7,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126292",
+        "firstName":  "Justin",
+        "lastName":  "Terrell",
+        "team":  "NC State",
+        "weight":  316,
+        "height":  75,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Rome",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.257038,
+        "homeLongitude":  -85.1646726,
+        "homeCountyFIPS":  "13115",
+        "recruitIds":  [
+                           "109785"
+                       ]
+    },
+    {
+        "id":  "5126513",
+        "firstName":  "Jayden",
+        "lastName":  "Scott",
+        "team":  "NC State",
+        "weight":  214,
+        "height":  70,
+        "jersey":  4,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Stockbridge",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5442781,
+        "homeLongitude":  -84.2338093,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126527",
+        "firstName":  "Ian",
+        "lastName":  "Flynt",
+        "team":  "NC State",
+        "weight":  270,
+        "height":  76,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141409",
+        "firstName":  "Deandre",
+        "lastName":  "Desinor",
+        "team":  "NC State",
+        "weight":  175,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Delray Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.4614625,
+        "homeLongitude":  -80.0728201,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "106718"
+                       ]
+    },
+    {
+        "id":  "5141652",
+        "firstName":  "Gus",
+        "lastName":  "Ritchey",
+        "team":  "NC State",
+        "weight":  235,
+        "height":  74,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Pittsboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7201229,
+        "homeLongitude":  -79.1771539,
+        "homeCountyFIPS":  "37037",
+        "recruitIds":  [
+                           "107136"
+                       ]
+    },
+    {
+        "id":  "5146673",
+        "firstName":  "Christian",
+        "lastName":  "Zachary",
+        "team":  "NC State",
+        "weight":  202,
+        "height":  75,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Saint Matthews",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.664876,
+        "homeLongitude":  -80.7778681,
+        "homeCountyFIPS":  "45017",
+        "recruitIds":  [
+                           "109804"
+                       ]
+    },
+    {
+        "id":  "5146779",
+        "firstName":  "Trent",
+        "lastName":  "Mitchell",
+        "team":  "NC State",
+        "weight":  319,
+        "height":  77,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gastonia",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2622158,
+        "homeLongitude":  -81.1838794,
+        "homeCountyFIPS":  "37071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146974",
+        "firstName":  "Josh",
+        "lastName":  "Alexander-Felton",
+        "team":  "NC State",
+        "weight":  271,
+        "height":  75,
+        "jersey":  45,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146992",
+        "firstName":  "Chase",
+        "lastName":  "Bond",
+        "team":  "NC State",
+        "weight":  272,
+        "height":  76,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "110264"
+                       ]
+    },
+    {
+        "id":  "5147144",
+        "firstName":  "Elijah",
+        "lastName":  "Groves",
+        "team":  "NC State",
+        "weight":  225,
+        "height":  76,
+        "jersey":  12,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Cross Plains",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5486597,
+        "homeLongitude":  -86.6961102,
+        "homeCountyFIPS":  "47147",
+        "recruitIds":  [
+                           "108961"
+                       ]
+    },
+    {
+        "id":  "5147162",
+        "firstName":  "Jivan",
+        "lastName":  "Baly",
+        "team":  "NC State",
+        "weight":  165,
+        "height":  71,
+        "jersey":  15,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Norcross",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9412127,
+        "homeLongitude":  -84.2135309,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147187",
+        "firstName":  "Joshua",
+        "lastName":  "Ofor",
+        "team":  "NC State",
+        "weight":  220,
+        "height":  73,
+        "jersey":  28,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Jonesboro",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5215013,
+        "homeLongitude":  -84.3538128,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147510",
+        "firstName":  "Isiah",
+        "lastName":  "Jones",
+        "team":  "NC State",
+        "weight":  195,
+        "height":  68,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Rolesville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9232862,
+        "homeLongitude":  -78.4573914,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "110011"
+                       ]
+    },
+    {
+        "id":  "5147735",
+        "firstName":  "Zane",
+        "lastName":  "Williams",
+        "team":  "NC State",
+        "weight":  227,
+        "height":  71,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Wake Forest",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9803138,
+        "homeLongitude":  -78.5103731,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "110475"
+                       ]
+    },
+    {
+        "id":  "5147970",
+        "firstName":  "Jaren",
+        "lastName":  "Sensabaugh",
+        "team":  "NC State",
+        "weight":  179,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "109317"
+                       ]
+    },
+    {
+        "id":  "5148611",
+        "firstName":  "Will",
+        "lastName":  "Wilson",
+        "team":  "NC State",
+        "weight":  228,
+        "height":  73,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "106811"
+                       ]
+    },
+    {
+        "id":  "5151801",
+        "firstName":  "Michael",
+        "lastName":  "Tate",
+        "team":  "NC State",
+        "weight":  172,
+        "height":  74,
+        "jersey":  32,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7494749,
+        "homeLongitude":  -77.4208221,
+        "homeCountyFIPS":  "37133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151802",
+        "firstName":  "Griffin",
+        "lastName":  "Reimer",
+        "team":  "NC State",
+        "weight":  260,
+        "height":  77,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Matthews",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1170873,
+        "homeLongitude":  -80.723718,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151804",
+        "firstName":  "Odera",
+        "lastName":  "Orizu",
+        "team":  "NC State",
+        "weight":  265,
+        "height":  76,
+        "jersey":  89,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151809",
+        "firstName":  "Jayden",
+        "lastName":  "Hollar",
+        "team":  "NC State",
+        "weight":  205,
+        "height":  75,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151811",
+        "firstName":  "Coleson",
+        "lastName":  "Fields",
+        "team":  "NC State",
+        "weight":  183,
+        "height":  69,
+        "jersey":  31,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Wake Forest",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9803138,
+        "homeLongitude":  -78.5103731,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151812",
+        "firstName":  "Owen",
+        "lastName":  "Fehr",
+        "team":  "NC State",
+        "weight":  175,
+        "height":  71,
+        "jersey":  96,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151813",
+        "firstName":  "Rente",
+        "lastName":  "Hinton",
+        "team":  "NC State",
+        "weight":  211,
+        "height":  75,
+        "jersey":  3,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "183259"
+                       ]
+    },
+    {
+        "id":  "5153665",
+        "firstName":  "Cian",
+        "lastName":  "Slone",
+        "team":  "NC State",
+        "weight":  250,
+        "height":  76,
+        "jersey":  8,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Rocklin",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7907339,
+        "homeLongitude":  -121.2357828,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155981",
+        "firstName":  "AJ",
+        "lastName":  "Richardson",
+        "team":  "NC State",
+        "weight":  245,
+        "height":  73,
+        "jersey":  41,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Kings Mountain",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2450607,
+        "homeLongitude":  -81.3410516,
+        "homeCountyFIPS":  "37045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159451",
+        "firstName":  "Tyler",
+        "lastName":  "West",
+        "team":  "NC State",
+        "weight":  275,
+        "height":  77,
+        "jersey":  61,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Andrews",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2017549,
+        "homeLongitude":  -83.8240667,
+        "homeCountyFIPS":  "37039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159453",
+        "firstName":  "Darius",
+        "lastName":  "Johnson",
+        "team":  "NC State",
+        "weight":  205,
+        "height":  70,
+        "jersey":  25,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Hendersonville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3049177,
+        "homeLongitude":  -86.621443,
+        "homeCountyFIPS":  "47165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159454",
+        "firstName":  "Cole",
+        "lastName":  "Wilson",
+        "team":  "NC State",
+        "weight":  201,
+        "height":  72,
+        "jersey":  19,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0525759,
+        "homeLongitude":  -78.878292,
+        "homeCountyFIPS":  "37051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164579",
+        "firstName":  "Brock",
+        "lastName":  "Stukes",
+        "team":  "NC State",
+        "weight":  303,
+        "height":  74,
+        "jersey":  53,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167700",
+        "firstName":  "Colby",
+        "lastName":  "Cronk",
+        "team":  "NC State",
+        "weight":  270,
+        "height":  75,
+        "jersey":  58,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Palm Coast",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5541432,
+        "homeLongitude":  -81.2207673,
+        "homeCountyFIPS":  "12035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5203717",
+        "firstName":  "Adrian",
+        "lastName":  "Farrow",
+        "team":  "NC State",
+        "weight":  245,
+        "height":  75,
+        "jersey":  47,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5203854",
+        "firstName":  "Omarian",
+        "lastName":  "Abraham",
+        "team":  "NC State",
+        "weight":  286,
+        "height":  73,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "107618"
+                       ]
+    },
+    {
+        "id":  "5207855",
+        "firstName":  "Kevon",
+        "lastName":  "Carter",
+        "team":  "NC State",
+        "weight":  210,
+        "height":  75,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211058",
+        "firstName":  "TK",
+        "lastName":  "Whitset",
+        "team":  "NC State",
+        "weight":  285,
+        "height":  76,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Antioch",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0806394,
+        "homeLongitude":  -83.7799037,
+        "homeCountyFIPS":  "47093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211398",
+        "firstName":  "Tristan",
+        "lastName":  "Teasdell",
+        "team":  "NC State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  19,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Leesburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1154496,
+        "homeLongitude":  -77.5645446,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+                           "107553"
+                       ]
+    },
+    {
+        "id":  "5212698",
+        "firstName":  "Je\u0027rel",
+        "lastName":  "Bolder",
+        "team":  "NC State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Wingate",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212730",
+        "firstName":  "Caden",
+        "lastName":  "Gordon",
+        "team":  "NC State",
+        "weight":  187,
+        "height":  73,
+        "jersey":  31,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Lake Worth",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.615891,
+        "homeLongitude":  -80.0691435,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214465",
+        "firstName":  "Michael",
+        "lastName":  "Gibbs",
+        "team":  "NC State",
+        "weight":  304,
+        "height":  76,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Wilmington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2257282,
+        "homeLongitude":  -77.9447107,
+        "homeCountyFIPS":  "37129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214517",
+        "firstName":  "Cam",
+        "lastName":  "Strong",
+        "team":  "NC State",
+        "weight":  170,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Anderson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5068601,
+        "homeLongitude":  -82.6506264,
+        "homeCountyFIPS":  "45007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215251",
+        "firstName":  "Gerritt",
+        "lastName":  "Kemp",
+        "team":  "NC State",
+        "weight":  177,
+        "height":  74,
+        "jersey":  34,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Grayson",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8942729,
+        "homeLongitude":  -83.95574,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215337",
+        "firstName":  "Preston",
+        "lastName":  "Douglas",
+        "team":  "NC State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Jupiter",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.9260832,
+        "homeLongitude":  -80.12108914060954,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216048",
+        "firstName":  "Terris",
+        "lastName":  "Dudley",
+        "team":  "NC State",
+        "weight":  206,
+        "height":  75,
+        "jersey":  37,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Hilliard",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.033814,
+        "homeLongitude":  -83.1596108,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5217706",
+        "firstName":  "Josiah",
+        "lastName":  "Victor",
+        "team":  "NC State",
+        "weight":  320,
+        "height":  74,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Loganville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8389977,
+        "homeLongitude":  -83.9007382,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+                           "107744"
+                       ]
+    },
+    {
+        "id":  "5219168",
+        "firstName":  "Hudson",
+        "lastName":  "Wilharm",
+        "team":  "NC State",
+        "weight":  190,
+        "height":  77,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Wilmington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2257282,
+        "homeLongitude":  -77.9447107,
+        "homeCountyFIPS":  "37129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220006",
+        "firstName":  "Charlie",
+        "lastName":  "Birtwistle",
+        "team":  "NC State",
+        "weight":  206,
+        "height":  71,
+        "jersey":  84,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Belmont",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2438272,
+        "homeLongitude":  -81.0377322,
+        "homeCountyFIPS":  "37071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220007",
+        "firstName":  "Tank",
+        "lastName":  "Boston",
+        "team":  "NC State",
+        "weight":  193,
+        "height":  71,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Anderson",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5068601,
+        "homeLongitude":  -82.6506264,
+        "homeCountyFIPS":  "45007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220008",
+        "firstName":  "Addison",
+        "lastName":  "Carlson",
+        "team":  "NC State",
+        "weight":  185,
+        "height":  71,
+        "jersey":  37,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Holly Springs",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6512655,
+        "homeLongitude":  -78.8336218,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220011",
+        "firstName":  "Dante",
+        "lastName":  "Daniels",
+        "team":  "NC State",
+        "weight":  272,
+        "height":  78,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Windsor",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183106"
+                       ]
+    },
+    {
+        "id":  "5220012",
+        "firstName":  "Logan",
+        "lastName":  "Foust",
+        "team":  "NC State",
+        "weight":  209,
+        "height":  72,
+        "jersey":  38,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Graham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0690258,
+        "homeLongitude":  -79.4005756,
+        "homeCountyFIPS":  "37001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220013",
+        "firstName":  "Nick",
+        "lastName":  "Konieczynski",
+        "team":  "NC State",
+        "weight":  237,
+        "height":  71,
+        "jersey":  91,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Matthews",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1170873,
+        "homeLongitude":  -80.723718,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220019",
+        "firstName":  "Steven",
+        "lastName":  "Stokes III",
+        "team":  "NC State",
+        "weight":  310,
+        "height":  76,
+        "jersey":  57,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Wilmington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2257282,
+        "homeLongitude":  -77.9447107,
+        "homeCountyFIPS":  "37129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220021",
+        "firstName":  "Bruce",
+        "lastName":  "White",
+        "team":  "NC State",
+        "weight":  241,
+        "height":  77,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Creedmoor",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222362",
+        "firstName":  "Kage",
+        "lastName":  "Payne",
+        "team":  "NC State",
+        "weight":  280,
+        "height":  74,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "107907"
+                       ]
+    },
+    {
+        "id":  "5229556",
+        "firstName":  "Cameron",
+        "lastName":  "Cornthwaite",
+        "team":  "NC State",
+        "weight":  183,
+        "height":  67,
+        "jersey":  36,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Apex",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7325352,
+        "homeLongitude":  -78.8505516,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229838",
+        "firstName":  "Ryan",
+        "lastName":  "Klimp",
+        "team":  "NC State",
+        "weight":  215,
+        "height":  72,
+        "jersey":  46,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5257985",
+        "firstName":  "Cristian",
+        "lastName":  "Harthan",
+        "team":  "NC State",
+        "weight":  190,
+        "height":  77,
+        "jersey":  97,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+                           "108587"
+                       ]
+    },
+    {
+        "id":  "5263574",
+        "firstName":  "LaCorian",
+        "lastName":  "Hodge",
+        "team":  "NC State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296060",
+        "firstName":  "Bailey",
+        "lastName":  "Benson",
+        "team":  "NC State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296061",
+        "firstName":  "Joseph",
+        "lastName":  "Castaneda",
+        "team":  "NC State",
+        "weight":  280,
+        "height":  74,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Raeford",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9809996,
+        "homeLongitude":  -79.2241998,
+        "homeCountyFIPS":  "37093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296062",
+        "firstName":  "Tristan",
+        "lastName":  "Clapp",
+        "team":  "NC State",
+        "weight":  181,
+        "height":  71,
+        "jersey":  39,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Concord",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4093772,
+        "homeLongitude":  -80.5797416,
+        "homeCountyFIPS":  "37025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296064",
+        "firstName":  "DJ",
+        "lastName":  "Dillard",
+        "team":  "NC State",
+        "weight":  165,
+        "height":  68,
+        "jersey":  38,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Collinsville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296065",
+        "firstName":  "Sam",
+        "lastName":  "Dodd",
+        "team":  "NC State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  28,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296066",
+        "firstName":  "Ethan",
+        "lastName":  "Dowdy",
+        "team":  "NC State",
+        "weight":  185,
+        "height":  74,
+        "jersey":  80,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Powhatan",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5420237,
+        "homeLongitude":  -77.9190619,
+        "homeCountyFIPS":  "51145",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296067",
+        "firstName":  "Teddy",
+        "lastName":  "Hoffmann",
+        "team":  "NC State",
+        "weight":  172,
+        "height":  73,
+        "jersey":  12,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Delray Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.4614625,
+        "homeLongitude":  -80.0728201,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296068",
+        "firstName":  "Nathan",
+        "lastName":  "Huffman",
+        "team":  "NC State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  43,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Apex",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7325352,
+        "homeLongitude":  -78.8505516,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296069",
+        "firstName":  "Hunter",
+        "lastName":  "Jackson",
+        "team":  "NC State",
+        "weight":  210,
+        "height":  73,
+        "jersey":  48,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296070",
+        "firstName":  "Jackson",
+        "lastName":  "Mastor",
+        "team":  "NC State",
+        "weight":  186,
+        "height":  72,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Mooresville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5848596,
+        "homeLongitude":  -80.8100724,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296071",
+        "firstName":  "AJ",
+        "lastName":  "Prim",
+        "team":  "NC State",
+        "weight":  287,
+        "height":  74,
+        "jersey":  43,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Foley",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4065868,
+        "homeLongitude":  -87.6835974,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+                           "182945"
+                       ]
+    },
+    {
+        "id":  "5296072",
+        "firstName":  "Hampton",
+        "lastName":  "Roderick",
+        "team":  "NC State",
+        "weight":  174,
+        "height":  70,
+        "jersey":  49,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Wilmington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2257282,
+        "homeLongitude":  -77.9447107,
+        "homeCountyFIPS":  "37129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296074",
+        "firstName":  "Robert",
+        "lastName":  "Sember",
+        "team":  "NC State",
+        "weight":  232,
+        "height":  70,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296075",
+        "firstName":  "Spike",
+        "lastName":  "Sowells",
+        "team":  "NC State",
+        "weight":  300,
+        "height":  74,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+                           "106384"
+                       ]
+    },
+    {
+        "id":  "5305943",
+        "firstName":  "Jj",
+        "lastName":  "Johnson",
+        "team":  "NC State",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

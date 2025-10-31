@@ -1,0 +1,2302 @@
+﻿[
+    {
+        "id":  "4036672",
+        "firstName":  "Alex",
+        "lastName":  "Smith",
+        "team":  "Georgia Southern",
+        "weight":  220,
+        "height":  78,
+        "jersey":  25,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Woodstock",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1014112,
+        "homeLongitude":  -84.5192192,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429081",
+        "firstName":  "Ethan",
+        "lastName":  "Pouncey",
+        "team":  "Georgia Southern",
+        "weight":  180,
+        "height":  73,
+        "jersey":  13,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Winter Park",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.13784445,
+        "homeLongitude":  -81.75399813758739,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+                           "118583"
+                       ]
+    },
+    {
+        "id":  "4429746",
+        "firstName":  "Brendan",
+        "lastName":  "Harrington",
+        "team":  "Georgia Southern",
+        "weight":  235,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Moncure",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4603750",
+        "firstName":  "Davion",
+        "lastName":  "Rhodes",
+        "team":  "Georgia Southern",
+        "weight":  235,
+        "height":  74,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Camilla",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2312887,
+        "homeLongitude":  -84.2103726,
+        "homeCountyFIPS":  "13205",
+        "recruitIds":  [
+                           "118128"
+                       ]
+    },
+    {
+        "id":  "4608936",
+        "firstName":  "Ahmon",
+        "lastName":  "Green",
+        "team":  "Georgia Southern",
+        "weight":  245,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "120664"
+                       ]
+    },
+    {
+        "id":  "4612242",
+        "firstName":  "Davon",
+        "lastName":  "Hicks",
+        "team":  "Georgia Southern",
+        "weight":  215,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Vero Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.6387163,
+        "homeLongitude":  -80.3975399,
+        "homeCountyFIPS":  "12061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4612623",
+        "firstName":  "Prince",
+        "lastName":  "Green III",
+        "team":  "Georgia Southern",
+        "weight":  205,
+        "height":  74,
+        "jersey":  14,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Griffin",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2467807,
+        "homeLongitude":  -84.2640904,
+        "homeCountyFIPS":  "13255",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683560",
+        "firstName":  "Ty",
+        "lastName":  "Furnish",
+        "team":  "Georgia Southern",
+        "weight":  293,
+        "height":  75,
+        "jersey":  53,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Woodstock",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1014112,
+        "homeLongitude":  -84.5192192,
+        "homeCountyFIPS":  "13057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683720",
+        "firstName":  "Caleb",
+        "lastName":  "Cook",
+        "team":  "Georgia Southern",
+        "weight":  320,
+        "height":  75,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Brunswick",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1499528,
+        "homeLongitude":  -81.4914894,
+        "homeCountyFIPS":  "13127",
+        "recruitIds":  [
+                           "117551"
+                       ]
+    },
+    {
+        "id":  "4685345",
+        "firstName":  "JC",
+        "lastName":  "French IV",
+        "team":  "Georgia Southern",
+        "weight":  200,
+        "height":  73,
+        "jersey":  12,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "114763"
+                       ]
+    },
+    {
+        "id":  "4685348",
+        "firstName":  "Terrance",
+        "lastName":  "Gibbs",
+        "team":  "Georgia Southern",
+        "weight":  205,
+        "height":  72,
+        "jersey":  20,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Winter Park",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.13784445,
+        "homeLongitude":  -81.75399813758739,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+                           "113904"
+                       ]
+    },
+    {
+        "id":  "4686415",
+        "firstName":  "Caelan",
+        "lastName":  "Williams",
+        "team":  "Georgia Southern",
+        "weight":  290,
+        "height":  79,
+        "jersey":  64,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Dublin",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5404447,
+        "homeLongitude":  -82.903754,
+        "homeCountyFIPS":  "13175",
+        "recruitIds":  [
+                           "124979"
+                       ]
+    },
+    {
+        "id":  "4688822",
+        "firstName":  "Chance",
+        "lastName":  "Carroll",
+        "team":  "Georgia Southern",
+        "weight":  290,
+        "height":  74,
+        "jersey":  54,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Mooresville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5848596,
+        "homeLongitude":  -80.8100724,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+                           "122055"
+                       ]
+    },
+    {
+        "id":  "4690906",
+        "firstName":  "Jackson",
+        "lastName":  "Wheeler",
+        "team":  "Georgia Southern",
+        "weight":  230,
+        "height":  74,
+        "jersey":  89,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Bainbridge",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9038252,
+        "homeLongitude":  -84.5754768,
+        "homeCountyFIPS":  "13087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4691316",
+        "firstName":  "Justin",
+        "lastName":  "Meyers",
+        "team":  "Georgia Southern",
+        "weight":  215,
+        "height":  70,
+        "jersey":  9,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Washington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7367948,
+        "homeLongitude":  -82.7393089,
+        "homeCountyFIPS":  "13317",
+        "recruitIds":  [
+                           "118282"
+                       ]
+    },
+    {
+        "id":  "4696449",
+        "firstName":  "Jacob",
+        "lastName":  "Ferguson",
+        "team":  "Georgia Southern",
+        "weight":  240,
+        "height":  75,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Troy",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9794923,
+        "homeLongitude":  -90.9806954,
+        "homeCountyFIPS":  "29113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698179",
+        "firstName":  "River",
+        "lastName":  "Helms",
+        "team":  "Georgia Southern",
+        "weight":  230,
+        "height":  76,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Lester",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9906391,
+        "homeLongitude":  -87.1533469,
+        "homeCountyFIPS":  "01083",
+        "recruitIds":  [
+                           "116297"
+                       ]
+    },
+    {
+        "id":  "4808759",
+        "firstName":  "Camden",
+        "lastName":  "Brown",
+        "team":  "Georgia Southern",
+        "weight":  200,
+        "height":  74,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5093109,
+        "homeLongitude":  -92.1193012,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4838269",
+        "firstName":  "OJ",
+        "lastName":  "Arnold",
+        "team":  "Georgia Southern",
+        "weight":  195,
+        "height":  69,
+        "jersey":  22,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Quitman",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7852708,
+        "homeLongitude":  -83.5596907,
+        "homeCountyFIPS":  "13027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4838527",
+        "firstName":  "Josh",
+        "lastName":  "Dallas",
+        "team":  "Georgia Southern",
+        "weight":  205,
+        "height":  73,
+        "jersey":  19,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Sharpsburg",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3392842,
+        "homeLongitude":  -84.6485417,
+        "homeCountyFIPS":  "13077",
+        "recruitIds":  [
+                           "115209"
+                       ]
+    },
+    {
+        "id":  "4838553",
+        "firstName":  "MJ",
+        "lastName":  "Stroud",
+        "team":  "Georgia Southern",
+        "weight":  235,
+        "height":  74,
+        "jersey":  18,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+                           "115278"
+                       ]
+    },
+    {
+        "id":  "4876754",
+        "firstName":  "Chance",
+        "lastName":  "Gamble",
+        "team":  "Georgia Southern",
+        "weight":  180,
+        "height":  74,
+        "jersey":  31,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Fitzgerald",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7149082,
+        "homeLongitude":  -83.2526545,
+        "homeCountyFIPS":  "13017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880355",
+        "firstName":  "Jacob",
+        "lastName":  "Hammonds",
+        "team":  "Georgia Southern",
+        "weight":  195,
+        "height":  74,
+        "jersey":  10,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Griffin",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2467807,
+        "homeLongitude":  -84.2640904,
+        "homeCountyFIPS":  "13255",
+        "recruitIds":  [
+                           "115494"
+                       ]
+    },
+    {
+        "id":  "4880396",
+        "firstName":  "Pichon",
+        "lastName":  "Wimbley",
+        "team":  "Georgia Southern",
+        "weight":  305,
+        "height":  74,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Moreland",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115458"
+                       ]
+    },
+    {
+        "id":  "4884907",
+        "firstName":  "Chris",
+        "lastName":  "Crouch",
+        "team":  "Georgia Southern",
+        "weight":  195,
+        "height":  71,
+        "jersey":  26,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4896491",
+        "firstName":  "Jayden",
+        "lastName":  "Davis",
+        "team":  "Georgia Southern",
+        "weight":  180,
+        "height":  73,
+        "jersey":  17,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "111745"
+                       ]
+    },
+    {
+        "id":  "4907543",
+        "firstName":  "Marcus",
+        "lastName":  "Sanders Jr.",
+        "team":  "Georgia Southern",
+        "weight":  190,
+        "height":  73,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Montezuma",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3051576,
+        "homeLongitude":  -84.0274073,
+        "homeCountyFIPS":  "13193",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4907573",
+        "firstName":  "Dalen",
+        "lastName":  "Cobb",
+        "team":  "Georgia Southern",
+        "weight":  180,
+        "height":  69,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Washington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7367948,
+        "homeLongitude":  -82.7393089,
+        "homeCountyFIPS":  "13317",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4909259",
+        "firstName":  "Chandler",
+        "lastName":  "Strong",
+        "team":  "Georgia Southern",
+        "weight":  270,
+        "height":  73,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4909261",
+        "firstName":  "Da\u0027Shawn",
+        "lastName":  "Davis",
+        "team":  "Georgia Southern",
+        "weight":  225,
+        "height":  74,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "117406"
+                       ]
+    },
+    {
+        "id":  "4911318",
+        "firstName":  "Dorrian",
+        "lastName":  "Smith",
+        "team":  "Georgia Southern",
+        "weight":  185,
+        "height":  70,
+        "jersey":  23,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Fort Valley",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5537585,
+        "homeLongitude":  -83.8874084,
+        "homeCountyFIPS":  "13225",
+        "recruitIds":  [
+                           "113531"
+                       ]
+    },
+    {
+        "id":  "4912238",
+        "firstName":  "Turner",
+        "lastName":  "Helton",
+        "team":  "Georgia Southern",
+        "weight":  175,
+        "height":  74,
+        "jersey":  14,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Palos Verdes Estates",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7872386,
+        "homeLongitude":  -118.401813,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917450",
+        "firstName":  "Latrell",
+        "lastName":  "Bullard",
+        "team":  "Georgia Southern",
+        "weight":  350,
+        "height":  73,
+        "jersey":  57,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Smyrna",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.883887,
+        "homeLongitude":  -84.5147454,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4950393",
+        "firstName":  "Branden",
+        "lastName":  "Palmer",
+        "team":  "Georgia Southern",
+        "weight":  220,
+        "height":  74,
+        "jersey":  27,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078466",
+        "firstName":  "Elija",
+        "lastName":  "Walton",
+        "team":  "Georgia Southern",
+        "weight":  230,
+        "height":  77,
+        "jersey":  83,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+                           "113123"
+                       ]
+    },
+    {
+        "id":  "5081089",
+        "firstName":  "Dylan",
+        "lastName":  "Gary",
+        "team":  "Georgia Southern",
+        "weight":  210,
+        "height":  75,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083705",
+        "firstName":  "Devin",
+        "lastName":  "Collier",
+        "team":  "Georgia Southern",
+        "weight":  185,
+        "height":  70,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Albany",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5782062,
+        "homeLongitude":  -84.1556809,
+        "homeCountyFIPS":  "13095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085349",
+        "firstName":  "Kebba",
+        "lastName":  "Secka",
+        "team":  "Georgia Southern",
+        "weight":  250,
+        "height":  75,
+        "jersey":  51,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Lithia Springs",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7939953,
+        "homeLongitude":  -84.6604899,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+                           "113257"
+                       ]
+    },
+    {
+        "id":  "5085445",
+        "firstName":  "Tracy",
+        "lastName":  "Hill Jr.",
+        "team":  "Georgia Southern",
+        "weight":  200,
+        "height":  74,
+        "jersey":  12,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Athens",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9597677,
+        "homeLongitude":  -83.376398,
+        "homeCountyFIPS":  "13059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085452",
+        "firstName":  "Gaines",
+        "lastName":  "Wood",
+        "team":  "Georgia Southern",
+        "weight":  205,
+        "height":  71,
+        "jersey":  93,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086528",
+        "firstName":  "Brandon",
+        "lastName":  "Tyson",
+        "team":  "Georgia Southern",
+        "weight":  220,
+        "height":  73,
+        "jersey":  1,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Whiteville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3387802,
+        "homeLongitude":  -78.7030721,
+        "homeCountyFIPS":  "37047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091778",
+        "firstName":  "Jackson",
+        "lastName":  "Long",
+        "team":  "Georgia Southern",
+        "weight":  230,
+        "height":  76,
+        "jersey":  82,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Hendersonville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3049177,
+        "homeLongitude":  -86.621443,
+        "homeCountyFIPS":  "47165",
+        "recruitIds":  [
+                           "114747"
+                       ]
+    },
+    {
+        "id":  "5099704",
+        "firstName":  "KD",
+        "lastName":  "Dorsey",
+        "team":  "Georgia Southern",
+        "weight":  200,
+        "height":  73,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Hephzibah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3140311,
+        "homeLongitude":  -82.0967857,
+        "homeCountyFIPS":  "13245",
+        "recruitIds":  [
+                           "113453"
+                       ]
+    },
+    {
+        "id":  "5099874",
+        "firstName":  "Johnnie",
+        "lastName":  "Brown III",
+        "team":  "Georgia Southern",
+        "weight":  315,
+        "height":  75,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lilburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901036,
+        "homeLongitude":  -84.1429719,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5119658",
+        "firstName":  "JP",
+        "lastName":  "Mikhael",
+        "team":  "Georgia Southern",
+        "weight":  225,
+        "height":  75,
+        "jersey":  84,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Niceville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5168639,
+        "homeLongitude":  -86.482172,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+                           "113365"
+                       ]
+    },
+    {
+        "id":  "5121243",
+        "firstName":  "Ethan",
+        "lastName":  "Williams",
+        "team":  "Georgia Southern",
+        "weight":  275,
+        "height":  74,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Palatka",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6487882,
+        "homeLongitude":  -81.6372111,
+        "homeCountyFIPS":  "12107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121711",
+        "firstName":  "Ayden",
+        "lastName":  "Jackson",
+        "team":  "Georgia Southern",
+        "weight":  185,
+        "height":  71,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122093",
+        "firstName":  "Matthew",
+        "lastName":  "Williams",
+        "team":  "Georgia Southern",
+        "weight":  325,
+        "height":  75,
+        "jersey":  51,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Appling",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122101",
+        "firstName":  "JaMari",
+        "lastName":  "Whitehead",
+        "team":  "Georgia Southern",
+        "weight":  240,
+        "height":  74,
+        "jersey":  34,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "112923"
+                       ]
+    },
+    {
+        "id":  "5122105",
+        "firstName":  "Robert",
+        "lastName":  "Wright Jr.",
+        "team":  "Georgia Southern",
+        "weight":  295,
+        "height":  76,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Stockbridge",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5442781,
+        "homeLongitude":  -84.2338093,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5123988",
+        "firstName":  "Taylor",
+        "lastName":  "Bradshaw",
+        "team":  "Georgia Southern",
+        "weight":  185,
+        "height":  72,
+        "jersey":  15,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5145592",
+        "firstName":  "Tyler",
+        "lastName":  "Budge",
+        "team":  "Georgia Southern",
+        "weight":  205,
+        "height":  75,
+        "jersey":  2,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Matthews",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1170873,
+        "homeLongitude":  -80.723718,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "110915"
+                       ]
+    },
+    {
+        "id":  "5146884",
+        "firstName":  "Caleb",
+        "lastName":  "Moore",
+        "team":  "Georgia Southern",
+        "weight":  285,
+        "height":  74,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146901",
+        "firstName":  "Uche",
+        "lastName":  "Iloh",
+        "team":  "Georgia Southern",
+        "weight":  265,
+        "height":  77,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Mount Arlington",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146917",
+        "firstName":  "Marcus",
+        "lastName":  "Downs",
+        "team":  "Georgia Southern",
+        "weight":  290,
+        "height":  77,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "109332"
+                       ]
+    },
+    {
+        "id":  "5147345",
+        "firstName":  "Antonio",
+        "lastName":  "White Jr.",
+        "team":  "Georgia Southern",
+        "weight":  180,
+        "height":  74,
+        "jersey":  11,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "109063"
+                       ]
+    },
+    {
+        "id":  "5148358",
+        "firstName":  "Eli",
+        "lastName":  "Anders",
+        "team":  "Georgia Southern",
+        "weight":  250,
+        "height":  75,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "110859"
+                       ]
+    },
+    {
+        "id":  "5148884",
+        "firstName":  "Elijah",
+        "lastName":  "McDowell",
+        "team":  "Georgia Southern",
+        "weight":  185,
+        "height":  75,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "110707"
+                       ]
+    },
+    {
+        "id":  "5149745",
+        "firstName":  "Phillip",
+        "lastName":  "Gladney",
+        "team":  "Georgia Southern",
+        "weight":  175,
+        "height":  71,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "110997"
+                       ]
+    },
+    {
+        "id":  "5150430",
+        "firstName":  "AJ",
+        "lastName":  "Brown Sr.",
+        "team":  "Georgia Southern",
+        "weight":  200,
+        "height":  73,
+        "jersey":  16,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Cordele",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9635074,
+        "homeLongitude":  -83.7823938,
+        "homeCountyFIPS":  "13081",
+        "recruitIds":  [
+                           "111676"
+                       ]
+    },
+    {
+        "id":  "5151110",
+        "firstName":  "J\u0027Shawn",
+        "lastName":  "Anderson",
+        "team":  "Georgia Southern",
+        "weight":  190,
+        "height":  70,
+        "jersey":  28,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Hartsville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3740431,
+        "homeLongitude":  -80.0734005,
+        "homeCountyFIPS":  "45031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151111",
+        "firstName":  "Jamarian",
+        "lastName":  "Samuel",
+        "team":  "Georgia Southern",
+        "weight":  205,
+        "height":  69,
+        "jersey":  16,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151112",
+        "firstName":  "David",
+        "lastName":  "Mbadinga",
+        "team":  "Georgia Southern",
+        "weight":  190,
+        "height":  67,
+        "jersey":  6,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151113",
+        "firstName":  "Holden",
+        "lastName":  "Trice",
+        "team":  "Georgia Southern",
+        "weight":  210,
+        "height":  70,
+        "jersey":  15,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151114",
+        "firstName":  "Amar",
+        "lastName":  "Jenkins",
+        "team":  "Georgia Southern",
+        "weight":  180,
+        "height":  70,
+        "jersey":  49,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Saint Helena Island",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151898",
+        "firstName":  "Brian",
+        "lastName":  "Green Jr.",
+        "team":  "Georgia Southern",
+        "weight":  190,
+        "height":  73,
+        "jersey":  11,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155780",
+        "firstName":  "Taeo",
+        "lastName":  "Todd",
+        "team":  "Georgia Southern",
+        "weight":  195,
+        "height":  68,
+        "jersey":  35,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "West Point",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8779056,
+        "homeLongitude":  -85.1832746,
+        "homeCountyFIPS":  "13285",
+        "recruitIds":  [
+                           "110289"
+                       ]
+    },
+    {
+        "id":  "5155863",
+        "firstName":  "Jaquari",
+        "lastName":  "Brown",
+        "team":  "Georgia Southern",
+        "weight":  165,
+        "height":  73,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+                           "110833"
+                       ]
+    },
+    {
+        "id":  "5155868",
+        "firstName":  "Korey",
+        "lastName":  "Jordan",
+        "team":  "Georgia Southern",
+        "weight":  300,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Douglasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7514966,
+        "homeLongitude":  -84.7477136,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+                           "110877"
+                       ]
+    },
+    {
+        "id":  "5157054",
+        "firstName":  "Jalen",
+        "lastName":  "Burgess",
+        "team":  "Georgia Southern",
+        "weight":  315,
+        "height":  73,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "110714"
+                       ]
+    },
+    {
+        "id":  "5161740",
+        "firstName":  "Kevin",
+        "lastName":  "Douglas",
+        "team":  "Georgia Southern",
+        "weight":  170,
+        "height":  68,
+        "jersey":  38,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Augusta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4709714,
+        "homeLongitude":  -81.9748429,
+        "homeCountyFIPS":  "13245",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5166485",
+        "firstName":  "Kyle",
+        "lastName":  "Frazier",
+        "team":  "Georgia Southern",
+        "weight":  320,
+        "height":  74,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Augusta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4709714,
+        "homeLongitude":  -81.9748429,
+        "homeCountyFIPS":  "13245",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5172536",
+        "firstName":  "TJ",
+        "lastName":  "Hartley III",
+        "team":  "Georgia Southern",
+        "weight":  175,
+        "height":  71,
+        "jersey":  98,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Fayetteville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4487257,
+        "homeLongitude":  -84.4549262,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5176549",
+        "firstName":  "Jaylen",
+        "lastName":  "Bentley",
+        "team":  "Georgia Southern",
+        "weight":  170,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+                           "110983"
+                       ]
+    },
+    {
+        "id":  "5181735",
+        "firstName":  "Antavious",
+        "lastName":  "Murphy",
+        "team":  "Georgia Southern",
+        "weight":  190,
+        "height":  69,
+        "jersey":  26,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bainbridge",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9038252,
+        "homeLongitude":  -84.5754768,
+        "homeCountyFIPS":  "13087",
+        "recruitIds":  [
+                           "110553"
+                       ]
+    },
+    {
+        "id":  "5182807",
+        "firstName":  "Jordan",
+        "lastName":  "Woolen",
+        "team":  "Georgia Southern",
+        "weight":  165,
+        "height":  71,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "110790"
+                       ]
+    },
+    {
+        "id":  "5193262",
+        "firstName":  "Bryce",
+        "lastName":  "Baker",
+        "team":  "Georgia Southern",
+        "weight":  215,
+        "height":  71,
+        "jersey":  33,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "111127"
+                       ]
+    },
+    {
+        "id":  "5193340",
+        "firstName":  "Kingtriton",
+        "lastName":  "Samuela",
+        "team":  "Georgia Southern",
+        "weight":  290,
+        "height":  74,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mableton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8188333,
+        "homeLongitude":  -84.5822632,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "111187"
+                       ]
+    },
+    {
+        "id":  "5193345",
+        "firstName":  "Colin",
+        "lastName":  "Alexander",
+        "team":  "Georgia Southern",
+        "weight":  305,
+        "height":  76,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Stockbridge",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5442781,
+        "homeLongitude":  -84.2338093,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+                           "111228"
+                       ]
+    },
+    {
+        "id":  "5193352",
+        "firstName":  "Carmelo",
+        "lastName":  "Mays",
+        "team":  "Georgia Southern",
+        "weight":  185,
+        "height":  72,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Macon",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8406946,
+        "homeLongitude":  -83.6324022,
+        "homeCountyFIPS":  "13021",
+        "recruitIds":  [
+                           "111177"
+                       ]
+    },
+    {
+        "id":  "5198460",
+        "firstName":  "Jaylen",
+        "lastName":  "Slaughter",
+        "team":  "Georgia Southern",
+        "weight":  255,
+        "height":  75,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5199949",
+        "firstName":  "Charlie",
+        "lastName":  "Johnston",
+        "team":  "Georgia Southern",
+        "weight":  210,
+        "height":  78,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Moody",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5909365,
+        "homeLongitude":  -86.4908168,
+        "homeCountyFIPS":  "01115",
+        "recruitIds":  [
+                           "107501"
+                       ]
+    },
+    {
+        "id":  "5212638",
+        "firstName":  "Brandon",
+        "lastName":  "Stoner",
+        "team":  "Georgia Southern",
+        "weight":  320,
+        "height":  75,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+                           "108125"
+                       ]
+    },
+    {
+        "id":  "5212641",
+        "firstName":  "Weston",
+        "lastName":  "Bryan",
+        "team":  "Georgia Southern",
+        "weight":  250,
+        "height":  75,
+        "jersey":  9,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Leesburg",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7324556,
+        "homeLongitude":  -84.1711966,
+        "homeCountyFIPS":  "13177",
+        "recruitIds":  [
+                           "106655"
+                       ]
+    },
+    {
+        "id":  "5215427",
+        "firstName":  "Caleb",
+        "lastName":  "Ellis",
+        "team":  "Georgia Southern",
+        "weight":  280,
+        "height":  73,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Milton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1321631,
+        "homeLongitude":  -84.300666,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "108097"
+                       ]
+    },
+    {
+        "id":  "5215497",
+        "firstName":  "Amari",
+        "lastName":  "Wilson",
+        "team":  "Georgia Southern",
+        "weight":  230,
+        "height":  73,
+        "jersey":  48,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Moultrie",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.179998,
+        "homeLongitude":  -83.7887928,
+        "homeCountyFIPS":  "13071",
+        "recruitIds":  [
+                           "107641"
+                       ]
+    },
+    {
+        "id":  "5220637",
+        "firstName":  "Trey",
+        "lastName":  "Townsend",
+        "team":  "Georgia Southern",
+        "weight":  220,
+        "height":  73,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Calhoun",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.502587,
+        "homeLongitude":  -84.9510542,
+        "homeCountyFIPS":  "13129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220640",
+        "firstName":  "CJ",
+        "lastName":  "Allen Jr.",
+        "team":  "Georgia Southern",
+        "weight":  215,
+        "height":  70,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "110846"
+                       ]
+    },
+    {
+        "id":  "5220643",
+        "firstName":  "Jadaan",
+        "lastName":  "Cooper",
+        "team":  "Georgia Southern",
+        "weight":  165,
+        "height":  70,
+        "jersey":  36,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Winder",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9919085,
+        "homeLongitude":  -83.7184368,
+        "homeCountyFIPS":  "13013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220644",
+        "firstName":  "Jeremiah",
+        "lastName":  "Holmes",
+        "team":  "Georgia Southern",
+        "weight":  185,
+        "height":  69,
+        "jersey":  38,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Baxley",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7782514,
+        "homeLongitude":  -82.3484618,
+        "homeCountyFIPS":  "13001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220645",
+        "firstName":  "Temirez",
+        "lastName":  "Williams Jr.",
+        "team":  "Georgia Southern",
+        "weight":  175,
+        "height":  68,
+        "jersey":  39,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Albany",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5782062,
+        "homeLongitude":  -84.1556809,
+        "homeCountyFIPS":  "13095",
+        "recruitIds":  [
+                           "113285"
+                       ]
+    },
+    {
+        "id":  "5220646",
+        "firstName":  "Brandon",
+        "lastName":  "Alford",
+        "team":  "Georgia Southern",
+        "weight":  200,
+        "height":  71,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Forsyth",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0342974,
+        "homeLongitude":  -83.938242,
+        "homeCountyFIPS":  "13207",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220648",
+        "firstName":  "Aubrey",
+        "lastName":  "Heath",
+        "team":  "Georgia Southern",
+        "weight":  195,
+        "height":  73,
+        "jersey":  48,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220650",
+        "firstName":  "Zach",
+        "lastName":  "Pearson",
+        "team":  "Georgia Southern",
+        "weight":  280,
+        "height":  77,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Pembroke",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1360332,
+        "homeLongitude":  -81.6220566,
+        "homeCountyFIPS":  "13029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221161",
+        "firstName":  "Jeremiah",
+        "lastName":  "Ticket",
+        "team":  "Georgia Southern",
+        "weight":  280,
+        "height":  75,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Anaktuvuk Pass",
+        "homeState":  "AK",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107704"
+                       ]
+    },
+    {
+        "id":  "5222643",
+        "firstName":  "Peyton",
+        "lastName":  "Plott",
+        "team":  "Georgia Southern",
+        "weight":  160,
+        "height":  67,
+        "jersey":  24,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Auburn",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6550905,
+        "homeLongitude":  -85.50364346309962,
+        "homeCountyFIPS":  "01081",
+        "recruitIds":  [
+                           "108007"
+                       ]
+    },
+    {
+        "id":  "5223093",
+        "firstName":  "Jeremiah",
+        "lastName":  "Ware",
+        "team":  "Georgia Southern",
+        "weight":  195,
+        "height":  70,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Gainesville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2978794,
+        "homeLongitude":  -83.8240663,
+        "homeCountyFIPS":  "13139",
+        "recruitIds":  [
+                           "107983"
+                       ]
+    },
+    {
+        "id":  "5230771",
+        "firstName":  "Evan",
+        "lastName":  "Scruggs",
+        "team":  "Georgia Southern",
+        "weight":  175,
+        "height":  73,
+        "jersey":  91,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238009",
+        "firstName":  "Braxtin",
+        "lastName":  "McLester",
+        "team":  "Georgia Southern",
+        "weight":  210,
+        "height":  75,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Douglasville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7514966,
+        "homeLongitude":  -84.7477136,
+        "homeCountyFIPS":  "13097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5238178",
+        "firstName":  "Tripp",
+        "lastName":  "Bryant",
+        "team":  "Georgia Southern",
+        "weight":  175,
+        "height":  69,
+        "jersey":  95,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Lexington",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.98390015,
+        "homeLongitude":  -81.22601082617007,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258301",
+        "firstName":  "Caleb",
+        "lastName":  "Butler",
+        "team":  "Georgia Southern",
+        "weight":  240,
+        "height":  73,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Brunswick",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1499528,
+        "homeLongitude":  -81.4914894,
+        "homeCountyFIPS":  "13127",
+        "recruitIds":  [
+                           "107900"
+                       ]
+    },
+    {
+        "id":  "5258302",
+        "firstName":  "Nigel",
+        "lastName":  "Eldridge Jr.",
+        "team":  "Georgia Southern",
+        "weight":  260,
+        "height":  74,
+        "jersey":  44,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "108276"
+                       ]
+    },
+    {
+        "id":  "5258303",
+        "firstName":  "Elijah",
+        "lastName":  "Ffrench",
+        "team":  "Georgia Southern",
+        "weight":  190,
+        "height":  73,
+        "jersey":  22,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Tucker",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8532701,
+        "homeLongitude":  -84.2200729,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258304",
+        "firstName":  "Elijah",
+        "lastName":  "Fears",
+        "team":  "Georgia Southern",
+        "weight":  310,
+        "height":  74,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Atlantic City",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3642852,
+        "homeLongitude":  -74.4229351,
+        "homeCountyFIPS":  "34001",
+        "recruitIds":  [
+                           "108012"
+                       ]
+    },
+    {
+        "id":  "5258306",
+        "firstName":  "Ethan",
+        "lastName":  "Johnson",
+        "team":  "Georgia Southern",
+        "weight":  210,
+        "height":  75,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Decatur",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7737582,
+        "homeLongitude":  -84.296069,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258307",
+        "firstName":  "Jace",
+        "lastName":  "Molden",
+        "team":  "Georgia Southern",
+        "weight":  265,
+        "height":  73,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Albany",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5782062,
+        "homeLongitude":  -84.1556809,
+        "homeCountyFIPS":  "13095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258308",
+        "firstName":  "Ike",
+        "lastName":  "Turner",
+        "team":  "Georgia Southern",
+        "weight":  280,
+        "height":  76,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258309",
+        "firstName":  "Colton",
+        "lastName":  "Veltkamp",
+        "team":  "Georgia Southern",
+        "weight":  210,
+        "height":  73,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Bowling Green",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9903199,
+        "homeLongitude":  -86.4436018,
+        "homeCountyFIPS":  "21227",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258467",
+        "firstName":  "Donal",
+        "lastName":  "Dempsey",
+        "team":  "Georgia Southern",
+        "weight":  195,
+        "height":  72,
+        "jersey":  99,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Dunboyne",
+        "homeState":  "",
+        "homeCountry":  "Ireland",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108527"
+                       ]
+    },
+    {
+        "id":  "5265563",
+        "firstName":  "Henry",
+        "lastName":  "Gregory",
+        "team":  "Georgia Southern",
+        "weight":  225,
+        "height":  79,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296457",
+        "firstName":  "Fabo",
+        "lastName":  "Chaney",
+        "team":  "Georgia Southern",
+        "weight":  180,
+        "height":  73,
+        "jersey":  19,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Thomaston",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8881879,
+        "homeLongitude":  -84.3265855,
+        "homeCountyFIPS":  "13293",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296458",
+        "firstName":  "Gavin",
+        "lastName":  "Kurpis",
+        "team":  "Georgia Southern",
+        "weight":  225,
+        "height":  70,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296459",
+        "firstName":  "Joshua",
+        "lastName":  "Ford",
+        "team":  "Georgia Southern",
+        "weight":  320,
+        "height":  74,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Guyton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3363045,
+        "homeLongitude":  -81.3914992,
+        "homeCountyFIPS":  "13103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296460",
+        "firstName":  "Kwon",
+        "lastName":  "McGinney",
+        "team":  "Georgia Southern",
+        "weight":  310,
+        "height":  74,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296461",
+        "firstName":  "Devan",
+        "lastName":  "Lowe",
+        "team":  "Georgia Southern",
+        "weight":  360,
+        "height":  74,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    }
+]

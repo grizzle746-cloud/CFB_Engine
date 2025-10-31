@@ -1,0 +1,2182 @@
+﻿[
+    {
+        "id":  "4431002",
+        "firstName":  "Latrell",
+        "lastName":  "Caples",
+        "team":  "Boise State",
+        "weight":  191,
+        "height":  72,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lancaster",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5920798,
+        "homeLongitude":  -96.7561083,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "119054"
+                       ]
+    },
+    {
+        "id":  "4592533",
+        "firstName":  "Marco",
+        "lastName":  "Notarainni",
+        "team":  "Boise State",
+        "weight":  238,
+        "height":  75,
+        "jersey":  53,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4607267",
+        "firstName":  "Malik",
+        "lastName":  "Sherrod",
+        "team":  "Boise State",
+        "weight":  177,
+        "height":  68,
+        "jersey":  23,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Oxnard",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1976308,
+        "homeLongitude":  -119.1803818,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+                           "120486"
+                       ]
+    },
+    {
+        "id":  "4612411",
+        "firstName":  "Chase",
+        "lastName":  "Penry",
+        "team":  "Boise State",
+        "weight":  194,
+        "height":  72,
+        "jersey":  13,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Greenwood Village",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6172101,
+        "homeLongitude":  -104.9508141,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685434",
+        "firstName":  "Sterling",
+        "lastName":  "Lane II",
+        "team":  "Boise State",
+        "weight":  232,
+        "height":  75,
+        "jersey":  13,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "113858"
+                       ]
+    },
+    {
+        "id":  "4685474",
+        "firstName":  "Jaden",
+        "lastName":  "Mickey",
+        "team":  "Boise State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  20,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Eastvale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9766799,
+        "homeLongitude":  -117.5598444,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "113760"
+                       ]
+    },
+    {
+        "id":  "4687486",
+        "firstName":  "Matt",
+        "lastName":  "Lauter",
+        "team":  "Boise State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  85,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "117124"
+                       ]
+    },
+    {
+        "id":  "4694741",
+        "firstName":  "Mitch",
+        "lastName":  "Bothwell",
+        "team":  "Boise State",
+        "weight":  244,
+        "height":  76,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709014",
+        "firstName":  "Zion",
+        "lastName":  "Washington",
+        "team":  "Boise State",
+        "weight":  212,
+        "height":  73,
+        "jersey":  21,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710008",
+        "firstName":  "Mason",
+        "lastName":  "Randolph",
+        "team":  "Boise State",
+        "weight":  309,
+        "height":  76,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Yorba Linda",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901096,
+        "homeLongitude":  -117.8249705,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710015",
+        "firstName":  "Dion",
+        "lastName":  "Washington",
+        "team":  "Boise State",
+        "weight":  290,
+        "height":  74,
+        "jersey":  19,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "118176"
+                       ]
+    },
+    {
+        "id":  "4714341",
+        "firstName":  "Ben",
+        "lastName":  "Ford",
+        "team":  "Boise State",
+        "weight":  187,
+        "height":  70,
+        "jersey":  82,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Eagle",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6954424,
+        "homeLongitude":  -116.3540138,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+                           "117963"
+                       ]
+    },
+    {
+        "id":  "4717430",
+        "firstName":  "Chris",
+        "lastName":  "Marshall",
+        "team":  "Boise State",
+        "weight":  211,
+        "height":  75,
+        "jersey":  5,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "183026"
+                       ]
+    },
+    {
+        "id":  "4718540",
+        "firstName":  "Malakai",
+        "lastName":  "Williams",
+        "team":  "Boise State",
+        "weight":  245,
+        "height":  77,
+        "jersey":  15,
+        "year":  4,
+        "position":  "EDGE",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "118375"
+                       ]
+    },
+    {
+        "id":  "4832818",
+        "firstName":  "Hall",
+        "lastName":  "Schmidt",
+        "team":  "Boise State",
+        "weight":  308,
+        "height":  79,
+        "jersey":  65,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Gig Harbor",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.3259697,
+        "homeLongitude":  -122.5878659,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+                           "115178"
+                       ]
+    },
+    {
+        "id":  "4832824",
+        "firstName":  "Austin",
+        "lastName":  "Terry",
+        "team":  "Boise State",
+        "weight":  237,
+        "height":  75,
+        "jersey":  86,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Tumwater",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.0080655,
+        "homeLongitude":  -122.9103689,
+        "homeCountyFIPS":  "53067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4833015",
+        "firstName":  "Jeremiah",
+        "lastName":  "Earby",
+        "team":  "Boise State",
+        "weight":  182,
+        "height":  74,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "East Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4688273,
+        "homeLongitude":  -122.1410751,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "114810"
+                       ]
+    },
+    {
+        "id":  "4868598",
+        "firstName":  "Kage",
+        "lastName":  "Casey",
+        "team":  "Boise State",
+        "weight":  316,
+        "height":  77,
+        "jersey":  77,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "HAPPY VALLEY",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.428679,
+        "homeLongitude":  -122.4971747,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+                           "114679"
+                       ]
+    },
+    {
+        "id":  "4869311",
+        "firstName":  "Roger",
+        "lastName":  "Carreon",
+        "team":  "Boise State",
+        "weight":  306,
+        "height":  77,
+        "jersey":  62,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Jal",
+        "homeState":  "NM",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115004"
+                       ]
+    },
+    {
+        "id":  "4869391",
+        "firstName":  "JJ",
+        "lastName":  "Talo",
+        "team":  "Boise State",
+        "weight":  311,
+        "height":  75,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Kearns",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6597665,
+        "homeLongitude":  -111.9965997,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "115001"
+                       ]
+    },
+    {
+        "id":  "4870243",
+        "firstName":  "Jake",
+        "lastName":  "Steele",
+        "team":  "Boise State",
+        "weight":  302,
+        "height":  76,
+        "jersey":  68,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Temecula",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4946353,
+        "homeLongitude":  -117.1473661,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "112782"
+                       ]
+    },
+    {
+        "id":  "4870513",
+        "firstName":  "Maddux",
+        "lastName":  "Madsen",
+        "team":  "Boise State",
+        "weight":  201,
+        "height":  70,
+        "jersey":  4,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "American Fork",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3768954,
+        "homeLongitude":  -111.7957645,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "115177"
+                       ]
+    },
+    {
+        "id":  "4875340",
+        "firstName":  "Davon",
+        "lastName":  "Banks",
+        "team":  "Boise State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "San Jacinto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7839664,
+        "homeLongitude":  -116.9589086,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878545",
+        "firstName":  "Jake",
+        "lastName":  "Ripp",
+        "team":  "Boise State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  43,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Los Gatos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.226611,
+        "homeLongitude":  -121.9746797,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "115114"
+                       ]
+    },
+    {
+        "id":  "4879570",
+        "firstName":  "Zach",
+        "lastName":  "Holmes",
+        "team":  "Boise State",
+        "weight":  302,
+        "height":  74,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "West Linn",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3656761,
+        "homeLongitude":  -122.6123141,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879888",
+        "firstName":  "Braxton",
+        "lastName":  "Fely",
+        "team":  "Boise State",
+        "weight":  296,
+        "height":  73,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Orem",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2971825,
+        "homeLongitude":  -111.694943,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "115005"
+                       ]
+    },
+    {
+        "id":  "4880201",
+        "firstName":  "Mason",
+        "lastName":  "Hutton",
+        "team":  "Boise State",
+        "weight":  237,
+        "height":  77,
+        "jersey":  42,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Riverside",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9533546,
+        "homeLongitude":  -117.3961623,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880203",
+        "firstName":  "Luke",
+        "lastName":  "Voorhees",
+        "team":  "Boise State",
+        "weight":  240,
+        "height":  75,
+        "jersey":  96,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Arbuckle",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4898261",
+        "firstName":  "Kobe",
+        "lastName":  "Young",
+        "team":  "Boise State",
+        "weight":  208,
+        "height":  79,
+        "jersey":  89,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Pasco",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.2306739,
+        "homeLongitude":  -119.0921006,
+        "homeCountyFIPS":  "53021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4950557",
+        "firstName":  "Jason",
+        "lastName":  "Steele",
+        "team":  "Boise State",
+        "weight":  300,
+        "height":  76,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Temecula",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4946353,
+        "homeLongitude":  -117.1473661,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077390",
+        "firstName":  "Jambres",
+        "lastName":  "Dubar",
+        "team":  "Boise State",
+        "weight":  205,
+        "height":  72,
+        "jersey":  1,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Anna",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.34928,
+        "homeLongitude":  -96.54938,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "111783"
+                       ]
+    },
+    {
+        "id":  "5077767",
+        "firstName":  "Franklyn",
+        "lastName":  "Johnson Jr.",
+        "team":  "Boise State",
+        "weight":  172,
+        "height":  70,
+        "jersey":  16,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Little Elm",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1626194,
+        "homeLongitude":  -96.9375051,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077900",
+        "firstName":  "Kyle",
+        "lastName":  "Cox",
+        "team":  "Boise State",
+        "weight":  296,
+        "height":  78,
+        "jersey":  70,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Eatonville",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.8682516,
+        "homeLongitude":  -122.2700681,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+                           "113099"
+                       ]
+    },
+    {
+        "id":  "5078106",
+        "firstName":  "Carson",
+        "lastName":  "Rasmussen",
+        "team":  "Boise State",
+        "weight":  305,
+        "height":  77,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+                           "113038"
+                       ]
+    },
+    {
+        "id":  "5078406",
+        "firstName":  "Miles",
+        "lastName":  "Walker",
+        "team":  "Boise State",
+        "weight":  317,
+        "height":  77,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Greenwich",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0264862,
+        "homeLongitude":  -73.6284598,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+                           "111747"
+                       ]
+    },
+    {
+        "id":  "5080888",
+        "firstName":  "Matt",
+        "lastName":  "Wagner",
+        "team":  "Boise State",
+        "weight":  243,
+        "height":  77,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Prosper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2385763,
+        "homeLongitude":  -96.7866058,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "113142"
+                       ]
+    },
+    {
+        "id":  "5085396",
+        "firstName":  "Colton",
+        "lastName":  "Boomer",
+        "team":  "Boise State",
+        "weight":  175,
+        "height":  70,
+        "jersey":  35,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Lake Mary",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.756618000000003,
+        "homeLongitude":  -81.33888382214167,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085877",
+        "firstName":  "Michael",
+        "lastName":  "Madrie",
+        "team":  "Boise State",
+        "weight":  281,
+        "height":  76,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Argyle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.110156,
+        "homeLongitude":  -97.17940980147037,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "112607"
+                       ]
+    },
+    {
+        "id":  "5086619",
+        "firstName":  "Jarrett",
+        "lastName":  "Reeser",
+        "team":  "Boise State",
+        "weight":  207,
+        "height":  69,
+        "jersey":  30,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Canyon Country",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4233293,
+        "homeLongitude":  -118.4720281,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089293",
+        "firstName":  "Tyler",
+        "lastName":  "Keinath",
+        "team":  "Boise State",
+        "weight":  322,
+        "height":  74,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Elk Grove",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4087993,
+        "homeLongitude":  -121.3716178,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091728",
+        "firstName":  "Mason",
+        "lastName":  "Jacobsen",
+        "team":  "Boise State",
+        "weight":  263,
+        "height":  74,
+        "jersey":  56,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "Belgrade",
+        "homeState":  "MT",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.773279,
+        "homeLongitude":  -111.184535,
+        "homeCountyFIPS":  "30031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091730",
+        "firstName":  "Seth",
+        "lastName":  "Knothe",
+        "team":  "Boise State",
+        "weight":  216,
+        "height":  73,
+        "jersey":  28,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091748",
+        "firstName":  "Jayden",
+        "lastName":  "Virgin-Morgan",
+        "team":  "Boise State",
+        "weight":  253,
+        "height":  75,
+        "jersey":  5,
+        "year":  3,
+        "position":  "EDGE",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5102758",
+        "firstName":  "Max",
+        "lastName":  "Stege",
+        "team":  "Boise State",
+        "weight":  264,
+        "height":  76,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Cologne",
+        "homeState":  null,
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113023"
+                       ]
+    },
+    {
+        "id":  "5117317",
+        "firstName":  "Chase",
+        "lastName":  "Martin",
+        "team":  "Boise State",
+        "weight":  225,
+        "height":  73,
+        "jersey":  22,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Thousand Oaks",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.17142715,
+        "homeLongitude":  -118.91058772974445,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5117455",
+        "firstName":  "Ty",
+        "lastName":  "Benefield",
+        "team":  "Boise State",
+        "weight":  204,
+        "height":  74,
+        "jersey":  0,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Irvine",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6856969,
+        "homeLongitude":  -117.8259819,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141497",
+        "firstName":  "Kamryn",
+        "lastName":  "Jones",
+        "team":  "Boise State",
+        "weight":  180,
+        "height":  74,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Temecula",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4946353,
+        "homeLongitude":  -117.1473661,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "107474"
+                       ]
+    },
+    {
+        "id":  "5141721",
+        "firstName":  "Stewart",
+        "lastName":  "Taufa",
+        "team":  "Boise State",
+        "weight":  300,
+        "height":  73,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "St. George",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.104153,
+        "homeLongitude":  -113.5841313,
+        "homeCountyFIPS":  "49053",
+        "recruitIds":  [
+                           "107718"
+                       ]
+    },
+    {
+        "id":  "5145819",
+        "firstName":  "Hayden",
+        "lastName":  "Hanks",
+        "team":  "Boise State",
+        "weight":  280,
+        "height":  75,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Thompson Falls",
+        "homeState":  "MT",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.5971287,
+        "homeLongitude":  -115.3443091,
+        "homeCountyFIPS":  "30089",
+        "recruitIds":  [
+                           "110577"
+                       ]
+    },
+    {
+        "id":  "5146712",
+        "firstName":  "Dylan",
+        "lastName":  "Riley",
+        "team":  "Boise State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  24,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Moreno Valley",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.937517,
+        "homeLongitude":  -117.2305944,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146763",
+        "firstName":  "Kaden",
+        "lastName":  "Anderson",
+        "team":  "Boise State",
+        "weight":  223,
+        "height":  75,
+        "jersey":  47,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Gilbert",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3527632,
+        "homeLongitude":  -111.7890373,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "110518"
+                       ]
+    },
+    {
+        "id":  "5147200",
+        "firstName":  "Trey",
+        "lastName":  "Tolmaire",
+        "team":  "Boise State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147379",
+        "firstName":  "Sire",
+        "lastName":  "Gaines",
+        "team":  "Boise State",
+        "weight":  209,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Perris",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7825194,
+        "homeLongitude":  -117.2286478,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147509",
+        "firstName":  "Travis",
+        "lastName":  "Anderson",
+        "team":  "Boise State",
+        "weight":  188,
+        "height":  71,
+        "jersey":  38,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "110263"
+                       ]
+    },
+    {
+        "id":  "5147512",
+        "firstName":  "Tayo",
+        "lastName":  "Omotinugbon",
+        "team":  "Boise State",
+        "weight":  288,
+        "height":  74,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Queen Creek",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2483858,
+        "homeLongitude":  -111.6341585,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "110547"
+                       ]
+    },
+    {
+        "id":  "5149074",
+        "firstName":  "Roman",
+        "lastName":  "Caywood",
+        "team":  "Boise State",
+        "weight":  245,
+        "height":  75,
+        "jersey":  51,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Holladay",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6688363,
+        "homeLongitude":  -111.8246557,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "110462"
+                       ]
+    },
+    {
+        "id":  "5149176",
+        "firstName":  "Clay",
+        "lastName":  "Martineau",
+        "team":  "Boise State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Oregon City",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3573429,
+        "homeLongitude":  -122.6067583,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150537",
+        "firstName":  "Keanu",
+        "lastName":  "Mailoto",
+        "team":  "Boise State",
+        "weight":  280,
+        "height":  77,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Auburn",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.3075369,
+        "homeLongitude":  -122.2301808,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+                           "183337"
+                       ]
+    },
+    {
+        "id":  "5151354",
+        "firstName":  "A\u0027Marion",
+        "lastName":  "McCoy",
+        "team":  "Boise State",
+        "weight":  176,
+        "height":  72,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "East Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4688273,
+        "homeLongitude":  -122.1410751,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "183321"
+                       ]
+    },
+    {
+        "id":  "5151356",
+        "firstName":  "Spencer",
+        "lastName":  "Gieg",
+        "team":  "Boise State",
+        "weight":  274,
+        "height":  74,
+        "jersey":  60,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Morgan Hill",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.130408,
+        "homeLongitude":  -121.6544974,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152111",
+        "firstName":  "Derek",
+        "lastName":  "Ganter Jr.",
+        "team":  "Boise State",
+        "weight":  188,
+        "height":  72,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154248",
+        "firstName":  "Kaleb",
+        "lastName":  "Annett",
+        "team":  "Boise State",
+        "weight":  183,
+        "height":  75,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Newport Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6170092,
+        "homeLongitude":  -117.9294401,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "110414"
+                       ]
+    },
+    {
+        "id":  "5155010",
+        "firstName":  "Trevor",
+        "lastName":  "McKenna",
+        "team":  "Boise State",
+        "weight":  267,
+        "height":  78,
+        "jersey":  58,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Boise",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6166163,
+        "homeLongitude":  -116.200886,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+                           "110660"
+                       ]
+    },
+    {
+        "id":  "5157187",
+        "firstName":  "Cameron",
+        "lastName":  "Bates",
+        "team":  "Boise State",
+        "weight":  170,
+        "height":  70,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158918",
+        "firstName":  "Hunter",
+        "lastName":  "Higham",
+        "team":  "Boise State",
+        "weight":  230,
+        "height":  75,
+        "jersey":  54,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Shelley",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.37998,
+        "homeLongitude":  -112.126914,
+        "homeCountyFIPS":  "16011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159949",
+        "firstName":  "Demetrius",
+        "lastName":  "Freeney",
+        "team":  "Boise State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  14,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "San Leandro",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7249296,
+        "homeLongitude":  -122.1560768,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160730",
+        "firstName":  "Max",
+        "lastName":  "Cutforth",
+        "team":  "Boise State",
+        "weight":  208,
+        "height":  74,
+        "jersey":  14,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Nampa",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.5737361,
+        "homeLongitude":  -116.5596313,
+        "homeCountyFIPS":  "16027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160732",
+        "firstName":  "Cole",
+        "lastName":  "Miller",
+        "team":  "Boise State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  36,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Boise",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6166163,
+        "homeLongitude":  -116.200886,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160733",
+        "firstName":  "Boen",
+        "lastName":  "Phelps",
+        "team":  "Boise State",
+        "weight":  204,
+        "height":  73,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Rockford",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2713945,
+        "homeLongitude":  -89.093966,
+        "homeCountyFIPS":  "17201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160965",
+        "firstName":  "David",
+        "lastName":  "Latu",
+        "team":  "Boise State",
+        "weight":  305,
+        "height":  76,
+        "jersey":  92,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Rose Park",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7917867,
+        "homeLongitude":  -111.9268574,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "183368"
+                       ]
+    },
+    {
+        "id":  "5186589",
+        "firstName":  "Greg",
+        "lastName":  "Bienvenue",
+        "team":  "Boise State",
+        "weight":  315,
+        "height":  76,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mesa",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4151117,
+        "homeLongitude":  -111.8314773,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "110565"
+                       ]
+    },
+    {
+        "id":  "5186905",
+        "firstName":  "Lopez",
+        "lastName":  "Sanusi",
+        "team":  "Boise State",
+        "weight":  299,
+        "height":  75,
+        "jersey":  59,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Dublin",
+        "homeState":  null,
+        "homeCountry":  "Ireland",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111050"
+                       ]
+    },
+    {
+        "id":  "5193145",
+        "firstName":  "Connor",
+        "lastName":  "Warkentin",
+        "team":  "Boise State",
+        "weight":  277,
+        "height":  77,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bakersfield",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3738712,
+        "homeLongitude":  -119.0194639,
+        "homeCountyFIPS":  "06029",
+        "recruitIds":  [
+                           "110688"
+                       ]
+    },
+    {
+        "id":  "5209144",
+        "firstName":  "Jaden",
+        "lastName":  "Williams",
+        "team":  "Boise State",
+        "weight":  254,
+        "height":  75,
+        "jersey":  50,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209425",
+        "firstName":  "Quinton",
+        "lastName":  "Brown",
+        "team":  "Boise State",
+        "weight":  163,
+        "height":  68,
+        "jersey":  25,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Argyle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.110156,
+        "homeLongitude":  -97.17940980147037,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "107646"
+                       ]
+    },
+    {
+        "id":  "5210484",
+        "firstName":  "Josiah",
+        "lastName":  "Alanis",
+        "team":  "Boise State",
+        "weight":  178,
+        "height":  73,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Vancouver",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.6306954,
+        "homeLongitude":  -122.6744557,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+                           "107640"
+                       ]
+    },
+    {
+        "id":  "5210486",
+        "firstName":  "Dominik",
+        "lastName":  "Calhoun",
+        "team":  "Boise State",
+        "weight":  181,
+        "height":  71,
+        "jersey":  34,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Pittsburg",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0181745,
+        "homeLongitude":  -121.8901232,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "107960"
+                       ]
+    },
+    {
+        "id":  "5215338",
+        "firstName":  "AJ",
+        "lastName":  "Jones",
+        "team":  "Boise State",
+        "weight":  183,
+        "height":  73,
+        "jersey":  29,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Murrieta",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.577752399999994,
+        "homeLongitude":  -117.18845420205307,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "108323"
+                       ]
+    },
+    {
+        "id":  "5215383",
+        "firstName":  "Tahj",
+        "lastName":  "Crutchfield",
+        "team":  "Boise State",
+        "weight":  177,
+        "height":  71,
+        "jersey":  36,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Eastvale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9766799,
+        "homeLongitude":  -117.5598444,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216507",
+        "firstName":  "Deshawn",
+        "lastName":  "Toilolo",
+        "team":  "Boise State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  40,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216576",
+        "firstName":  "Gavin",
+        "lastName":  "Packer",
+        "team":  "Boise State",
+        "weight":  172,
+        "height":  70,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Vancouver",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.6306954,
+        "homeLongitude":  -122.6744557,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+                           "107225"
+                       ]
+    },
+    {
+        "id":  "5217703",
+        "firstName":  "Jacob",
+        "lastName":  "Tracy",
+        "team":  "Boise State",
+        "weight":  253,
+        "height":  78,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Yelm",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.9413877,
+        "homeLongitude":  -122.6063902,
+        "homeCountyFIPS":  "53067",
+        "recruitIds":  [
+                           "107953"
+                       ]
+    },
+    {
+        "id":  "5218647",
+        "firstName":  "Carter",
+        "lastName":  "Kuchenbuch",
+        "team":  "Boise State",
+        "weight":  238,
+        "height":  77,
+        "jersey":  46,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Okanogan",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.361262,
+        "homeLongitude":  -119.5833869,
+        "homeCountyFIPS":  "53047",
+        "recruitIds":  [
+                           "108094"
+                       ]
+    },
+    {
+        "id":  "5219110",
+        "firstName":  "Kayden",
+        "lastName":  "Chan",
+        "team":  "Boise State",
+        "weight":  189,
+        "height":  69,
+        "jersey":  27,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Boise",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6166163,
+        "homeLongitude":  -116.200886,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219111",
+        "firstName":  "Timothy",
+        "lastName":  "Mitchell",
+        "team":  "Boise State",
+        "weight":  170,
+        "height":  70,
+        "jersey":  39,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219112",
+        "firstName":  "Troy",
+        "lastName":  "Grizzle",
+        "team":  "Boise State",
+        "weight":  246,
+        "height":  75,
+        "jersey":  45,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219113",
+        "firstName":  "AJ",
+        "lastName":  "Maes",
+        "team":  "Boise State",
+        "weight":  198,
+        "height":  75,
+        "jersey":  49,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Rolling Hills Estates",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7877943,
+        "homeLongitude":  -118.3581284,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219116",
+        "firstName":  "Parker",
+        "lastName":  "Perkins",
+        "team":  "Boise State",
+        "weight":  312,
+        "height":  74,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219117",
+        "firstName":  "Daylon",
+        "lastName":  "Metoyer",
+        "team":  "Boise State",
+        "weight":  331,
+        "height":  76,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Hesperia",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4263886,
+        "homeLongitude":  -117.3008784,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "183078"
+                       ]
+    },
+    {
+        "id":  "5220001",
+        "firstName":  "Alma",
+        "lastName":  "Taleni",
+        "team":  "Boise State",
+        "weight":  297,
+        "height":  79,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gold Coast",
+        "homeState":  "QLD",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5229955",
+        "firstName":  "Oscar",
+        "lastName":  "Doyle",
+        "team":  "Boise State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  37,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Brisbane",
+        "homeState":  "QLD",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5239145",
+        "firstName":  "Mana",
+        "lastName":  "Tuioti",
+        "team":  "Boise State",
+        "weight":  220,
+        "height":  70,
+        "jersey":  55,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Eugene",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0505054,
+        "homeLongitude":  -123.0950506,
+        "homeCountyFIPS":  "41039",
+        "recruitIds":  [
+                           "107847"
+                       ]
+    },
+    {
+        "id":  "5240766",
+        "firstName":  "Arthur",
+        "lastName":  "de Boachie",
+        "team":  "Boise State",
+        "weight":  188,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Amsterdam",
+        "homeState":  "",
+        "homeCountry":  "Netherlands",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5243947",
+        "firstName":  "Bol",
+        "lastName":  "Bol",
+        "team":  "Boise State",
+        "weight":  223,
+        "height":  76,
+        "jersey":  91,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Brooks",
+        "homeState":  "AB",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107626"
+                       ]
+    },
+    {
+        "id":  "5252200",
+        "firstName":  "Qumonte",
+        "lastName":  "Williams Jr.",
+        "team":  "Boise State",
+        "weight":  197,
+        "height":  77,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "107477"
+                       ]
+    },
+    {
+        "id":  "5258479",
+        "firstName":  "Roland",
+        "lastName":  "Podesta",
+        "team":  "Boise State",
+        "weight":  210,
+        "height":  75,
+        "jersey":  48,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Sydney",
+        "homeState":  "NSW",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108672"
+                       ]
+    },
+    {
+        "id":  "5264740",
+        "firstName":  "Bethel",
+        "lastName":  "Imasuen",
+        "team":  "Boise State",
+        "weight":  285,
+        "height":  76,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Reading",
+        "homeState":  "",
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5264762",
+        "firstName":  "Markell",
+        "lastName":  "Bowens",
+        "team":  "Boise State",
+        "weight":  225,
+        "height":  77,
+        "jersey":  45,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Pocatello",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8688613,
+        "homeLongitude":  -112.4401098,
+        "homeCountyFIPS":  "16005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265527",
+        "firstName":  "Greg",
+        "lastName":  "Ard",
+        "team":  "Boise State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  34,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "106648"
+                       ]
+    },
+    {
+        "id":  "5295045",
+        "firstName":  "Zeke",
+        "lastName":  "Martinez",
+        "team":  "Boise State",
+        "weight":  205,
+        "height":  72,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295046",
+        "firstName":  "Demetric",
+        "lastName":  "Whitlock Jr.",
+        "team":  "Boise State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  17,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Gilbert",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295047",
+        "firstName":  "Samuel",
+        "lastName":  "Brooks",
+        "team":  "Boise State",
+        "weight":  180,
+        "height":  73,
+        "jersey":  18,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Doral",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.8184725,
+        "homeLongitude":  -80.35396791309786,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "182984"
+                       ]
+    },
+    {
+        "id":  "5295048",
+        "firstName":  "Sherrod",
+        "lastName":  "Smith",
+        "team":  "Boise State",
+        "weight":  185,
+        "height":  73,
+        "jersey":  23,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "East Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4688273,
+        "homeLongitude":  -122.1410751,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295049",
+        "firstName":  "Jaylen",
+        "lastName":  "Webb",
+        "team":  "Boise State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  25,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "182938"
+                       ]
+    },
+    {
+        "id":  "5295050",
+        "firstName":  "Ja\u0027Bree",
+        "lastName":  "Bickham",
+        "team":  "Boise State",
+        "weight":  179,
+        "height":  75,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295051",
+        "firstName":  "Syncere",
+        "lastName":  "Brackett-Lambey",
+        "team":  "Boise State",
+        "weight":  230,
+        "height":  74,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Compton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.894927,
+        "homeLongitude":  -118.226624,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295052",
+        "firstName":  "Jameson",
+        "lastName":  "Perry",
+        "team":  "Boise State",
+        "weight":  280,
+        "height":  77,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295055",
+        "firstName":  "Ryder",
+        "lastName":  "Swanson",
+        "team":  "Boise State",
+        "weight":  220,
+        "height":  75,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Oregon City",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3573429,
+        "homeLongitude":  -122.6067583,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5305874",
+        "firstName":  "Canaan",
+        "lastName":  "Moore",
+        "team":  "Boise State",
+        "weight":  170,
+        "height":  71,
+        "jersey":  48,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Vancouver",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.6306954,
+        "homeLongitude":  -122.6744557,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+
+                       ]
+    }
+]

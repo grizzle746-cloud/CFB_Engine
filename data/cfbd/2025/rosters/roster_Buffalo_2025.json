@@ -1,0 +1,2282 @@
+﻿[
+    {
+        "id":  "4427313",
+        "firstName":  "Ta\u0027Quan",
+        "lastName":  "Roberson",
+        "team":  "Buffalo",
+        "weight":  200,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.77117355,
+        "homeLongitude":  -74.23102475098881,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "122564"
+                       ]
+    },
+    {
+        "id":  "4433868",
+        "firstName":  "Jalen",
+        "lastName":  "McNair",
+        "team":  "Buffalo",
+        "weight":  198,
+        "height":  69,
+        "jersey":  8,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Durham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.996653,
+        "homeLongitude":  -78.9018053,
+        "homeCountyFIPS":  "37063",
+        "recruitIds":  [
+                           "120586"
+                       ]
+    },
+    {
+        "id":  "4570254",
+        "firstName":  "Solomon",
+        "lastName":  "Brown",
+        "team":  "Buffalo",
+        "weight":  197,
+        "height":  71,
+        "jersey":  7,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Largo",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9094665,
+        "homeLongitude":  -82.7873244,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4573542",
+        "firstName":  "Marcus",
+        "lastName":  "Velez",
+        "team":  "Buffalo",
+        "weight":  250,
+        "height":  78,
+        "jersey":  19,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "East Setauket",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9418427,
+        "homeLongitude":  -73.1058559,
+        "homeCountyFIPS":  "36103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4576192",
+        "firstName":  "George",
+        "lastName":  "Wolo",
+        "team":  "Buffalo",
+        "weight":  295,
+        "height":  72,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Columbia",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.193919550000004,
+        "homeLongitude":  -76.87477229012376,
+        "homeCountyFIPS":  "24027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4599158",
+        "firstName":  "Al-Jay",
+        "lastName":  "Henderson",
+        "team":  "Buffalo",
+        "weight":  216,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "South Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7474966,
+        "homeLongitude":  -74.2635376,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "117218"
+                       ]
+    },
+    {
+        "id":  "4608737",
+        "firstName":  "Tyler",
+        "lastName":  "Doty",
+        "team":  "Buffalo",
+        "weight":  335,
+        "height":  77,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Gasport",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.193281,
+        "homeLongitude":  -78.5766372935035,
+        "homeCountyFIPS":  "36063",
+        "recruitIds":  [
+                           "121739"
+                       ]
+    },
+    {
+        "id":  "4694397",
+        "firstName":  "Connor",
+        "lastName":  "Henderson",
+        "team":  "Buffalo",
+        "weight":  225,
+        "height":  74,
+        "jersey":  33,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Matthews",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1170873,
+        "homeLongitude":  -80.723718,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695746",
+        "firstName":  "Mitchell",
+        "lastName":  "Gonser",
+        "team":  "Buffalo",
+        "weight":  230,
+        "height":  72,
+        "jersey":  39,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Medfield",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1865609,
+        "homeLongitude":  -71.30546,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4697637",
+        "firstName":  "Tristan",
+        "lastName":  "Souza",
+        "team":  "Buffalo",
+        "weight":  285,
+        "height":  73,
+        "jersey":  55,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Camas",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5911103,
+        "homeLongitude":  -122.4122248,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+                           "121492"
+                       ]
+    },
+    {
+        "id":  "4710843",
+        "firstName":  "Jasaiah",
+        "lastName":  "Gathings",
+        "team":  "Buffalo",
+        "weight":  190,
+        "height":  73,
+        "jersey":  8,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Statesville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7826363,
+        "homeLongitude":  -80.8872959,
+        "homeCountyFIPS":  "37097",
+        "recruitIds":  [
+                           "117613"
+                       ]
+    },
+    {
+        "id":  "4713217",
+        "firstName":  "Jake",
+        "lastName":  "Timm",
+        "team":  "Buffalo",
+        "weight":  300,
+        "height":  76,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Poughkeepsie",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7065779,
+        "homeLongitude":  -73.9284101,
+        "homeCountyFIPS":  "36027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4769973",
+        "firstName":  "Charlton",
+        "lastName":  "Goodell",
+        "team":  "Buffalo",
+        "weight":  245,
+        "height":  73,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4827043",
+        "firstName":  "SaVeon",
+        "lastName":  "Brown",
+        "team":  "Buffalo",
+        "weight":  210,
+        "height":  73,
+        "jersey":  15,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Phoenix",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114958"
+                       ]
+    },
+    {
+        "id":  "4869313",
+        "firstName":  "Alex",
+        "lastName":  "Heininger",
+        "team":  "Buffalo",
+        "weight":  295,
+        "height":  76,
+        "jersey":  67,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Rochester",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.157285,
+        "homeLongitude":  -77.615214,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+                           "115394"
+                       ]
+    },
+    {
+        "id":  "4869601",
+        "firstName":  "Chance",
+        "lastName":  "Morrow",
+        "team":  "Buffalo",
+        "weight":  191,
+        "height":  78,
+        "jersey":  6,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "114399"
+                       ]
+    },
+    {
+        "id":  "4869730",
+        "firstName":  "Nik",
+        "lastName":  "McMillan",
+        "team":  "Buffalo",
+        "weight":  187,
+        "height":  73,
+        "jersey":  3,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+                           "115255"
+                       ]
+    },
+    {
+        "id":  "4870681",
+        "firstName":  "Dion",
+        "lastName":  "Crawford",
+        "team":  "Buffalo",
+        "weight":  232,
+        "height":  73,
+        "jersey":  18,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875108",
+        "firstName":  "Jack",
+        "lastName":  "Howes",
+        "team":  "Buffalo",
+        "weight":  200,
+        "height":  73,
+        "jersey":  91,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875202",
+        "firstName":  "Jerrod",
+        "lastName":  "Gentry",
+        "team":  "Buffalo",
+        "weight":  200,
+        "height":  72,
+        "jersey":  29,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875378",
+        "firstName":  "Oliver",
+        "lastName":  "Bridges",
+        "team":  "Buffalo",
+        "weight":  210,
+        "height":  74,
+        "jersey":  3,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Potomac",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.017936,
+        "homeLongitude":  -77.2094542,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "114184"
+                       ]
+    },
+    {
+        "id":  "4876663",
+        "firstName":  "Marquis",
+        "lastName":  "Cooper",
+        "team":  "Buffalo",
+        "weight":  190,
+        "height":  71,
+        "jersey":  1,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Jamaica",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6914852,
+        "homeLongitude":  -73.8056771,
+        "homeCountyFIPS":  "36081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877425",
+        "firstName":  "Kobe",
+        "lastName":  "Stewart",
+        "team":  "Buffalo",
+        "weight":  240,
+        "height":  75,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Alabaster",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2442813,
+        "homeLongitude":  -86.8163773,
+        "homeCountyFIPS":  "01117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878164",
+        "firstName":  "Malin",
+        "lastName":  "White",
+        "team":  "Buffalo",
+        "weight":  250,
+        "height":  74,
+        "jersey":  12,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Syracuse",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0481221,
+        "homeLongitude":  -76.1474244,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880175",
+        "firstName":  "James",
+        "lastName":  "Carrington III",
+        "team":  "Buffalo",
+        "weight":  310,
+        "height":  75,
+        "jersey":  54,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890883",
+        "firstName":  "Devin",
+        "lastName":  "Morgan",
+        "team":  "Buffalo",
+        "weight":  275,
+        "height":  74,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "115531"
+                       ]
+    },
+    {
+        "id":  "4894657",
+        "firstName":  "Cornell",
+        "lastName":  "Evans",
+        "team":  "Buffalo",
+        "weight":  290,
+        "height":  73,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "115613"
+                       ]
+    },
+    {
+        "id":  "4912190",
+        "firstName":  "Red",
+        "lastName":  "Murdock",
+        "team":  "Buffalo",
+        "weight":  240,
+        "height":  75,
+        "jersey":  2,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Hopewell",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7468036,
+        "homeLongitude":  -79.4639158,
+        "homeCountyFIPS":  "51143",
+        "recruitIds":  [
+                           "190074"
+                       ]
+    },
+    {
+        "id":  "4921423",
+        "firstName":  "Gabriel",
+        "lastName":  "Arena",
+        "team":  "Buffalo",
+        "weight":  293,
+        "height":  77,
+        "jersey":  59,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5033015",
+        "firstName":  "Eddie",
+        "lastName":  "Pleasant III",
+        "team":  "Buffalo",
+        "weight":  185,
+        "height":  72,
+        "jersey":  21,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "112134"
+                       ]
+    },
+    {
+        "id":  "5080138",
+        "firstName":  "Keontez",
+        "lastName":  "Bradley",
+        "team":  "Buffalo",
+        "weight":  185,
+        "height":  74,
+        "jersey":  9,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Mansfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.75839,
+        "homeLongitude":  -82.5154471,
+        "homeCountyFIPS":  "39139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082938",
+        "firstName":  "Jonathan",
+        "lastName":  "Capo",
+        "team":  "Buffalo",
+        "weight":  197,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Wappingers Falls",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5965635,
+        "homeLongitude":  -73.9112103,
+        "homeCountyFIPS":  "36027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082949",
+        "firstName":  "Liam",
+        "lastName":  "Hamilton",
+        "team":  "Buffalo",
+        "weight":  254,
+        "height":  75,
+        "jersey":  44,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Ossining",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1613168,
+        "homeLongitude":  -73.8620367,
+        "homeCountyFIPS":  "36119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082951",
+        "firstName":  "Jeremy",
+        "lastName":  "Yancey",
+        "team":  "Buffalo",
+        "weight":  212,
+        "height":  77,
+        "jersey":  87,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084704",
+        "firstName":  "Patrick",
+        "lastName":  "Clacks III",
+        "team":  "Buffalo",
+        "weight":  195,
+        "height":  73,
+        "jersey":  21,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hobart",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5322592,
+        "homeLongitude":  -87.2550353,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+                           "110108"
+                       ]
+    },
+    {
+        "id":  "5084951",
+        "firstName":  "Jacob",
+        "lastName":  "Merritt",
+        "team":  "Buffalo",
+        "weight":  304,
+        "height":  78,
+        "jersey":  64,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Northville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4310806,
+        "homeLongitude":  -83.4832262,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084967",
+        "firstName":  "Victor",
+        "lastName":  "Snow",
+        "team":  "Buffalo",
+        "weight":  168,
+        "height":  68,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Webster",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.212285,
+        "homeLongitude":  -77.429994,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085066",
+        "firstName":  "Mason",
+        "lastName":  "Cumbie",
+        "team":  "Buffalo",
+        "weight":  205,
+        "height":  74,
+        "jersey":  15,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Hopewell",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7468036,
+        "homeLongitude":  -79.4639158,
+        "homeCountyFIPS":  "51143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088967",
+        "firstName":  "Amir",
+        "lastName":  "Proctor",
+        "team":  "Buffalo",
+        "weight":  165,
+        "height":  71,
+        "jersey":  26,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Rochester",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.157285,
+        "homeLongitude":  -77.615214,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091891",
+        "firstName":  "Lamar",
+        "lastName":  "Sperling",
+        "team":  "Buffalo",
+        "weight":  189,
+        "height":  70,
+        "jersey":  32,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "113049"
+                       ]
+    },
+    {
+        "id":  "5091893",
+        "firstName":  "Henry",
+        "lastName":  "Tabansi",
+        "team":  "Buffalo",
+        "weight":  310,
+        "height":  77,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Staten Island",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.564209,
+        "homeLongitude":  -74.12530461995391,
+        "homeCountyFIPS":  "36085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093836",
+        "firstName":  "Evan",
+        "lastName":  "King",
+        "team":  "Buffalo",
+        "weight":  252,
+        "height":  73,
+        "jersey":  14,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Tinley Park",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5733669,
+        "homeLongitude":  -87.7844944,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122016",
+        "firstName":  "Junior",
+        "lastName":  "Poyser",
+        "team":  "Buffalo",
+        "weight":  310,
+        "height":  74,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Brampton",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113527"
+                       ]
+    },
+    {
+        "id":  "5122033",
+        "firstName":  "Mitch",
+        "lastName":  "Viviano",
+        "team":  "Buffalo",
+        "weight":  256,
+        "height":  78,
+        "jersey":  42,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Oxford",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8247524,
+        "homeLongitude":  -83.2646624,
+        "homeCountyFIPS":  "28071",
+        "recruitIds":  [
+                           "113095"
+                       ]
+    },
+    {
+        "id":  "5146913",
+        "firstName":  "Shamar",
+        "lastName":  "Riser-Pressley",
+        "team":  "Buffalo",
+        "weight":  271,
+        "height":  78,
+        "jersey":  17,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Clinton",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5869,
+        "homeLongitude":  -82.9196,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+                           "110043"
+                       ]
+    },
+    {
+        "id":  "5150003",
+        "firstName":  "Terrance",
+        "lastName":  "Shelton Jr.",
+        "team":  "Buffalo",
+        "weight":  213,
+        "height":  72,
+        "jersey":  25,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Franklin",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.888627,
+        "homeLongitude":  -88.0384195,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+                           "110351"
+                       ]
+    },
+    {
+        "id":  "5150323",
+        "firstName":  "Jordan",
+        "lastName":  "Owens",
+        "team":  "Buffalo",
+        "weight":  220,
+        "height":  71,
+        "jersey":  37,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Endwell",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1188265,
+        "homeLongitude":  -76.02255801314774,
+        "homeCountyFIPS":  "36007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151364",
+        "firstName":  "Qua",
+        "lastName":  "Sanders",
+        "team":  "Buffalo",
+        "weight":  200,
+        "height":  74,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Columbus",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4956744,
+        "homeLongitude":  -88.4272627,
+        "homeCountyFIPS":  "28087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151366",
+        "firstName":  "Gunnar",
+        "lastName":  "Gray",
+        "team":  "Buffalo",
+        "weight":  220,
+        "height":  76,
+        "jersey":  9,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "183407"
+                       ]
+    },
+    {
+        "id":  "5151369",
+        "firstName":  "Messiah",
+        "lastName":  "Burch",
+        "team":  "Buffalo",
+        "weight":  190,
+        "height":  70,
+        "jersey":  4,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Staten Island",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.564209,
+        "homeLongitude":  -74.12530461995391,
+        "homeCountyFIPS":  "36085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151370",
+        "firstName":  "Anthony",
+        "lastName":  "Policare",
+        "team":  "Buffalo",
+        "weight":  210,
+        "height":  73,
+        "jersey":  18,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Endwell",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1188265,
+        "homeLongitude":  -76.02255801314774,
+        "homeCountyFIPS":  "36007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151373",
+        "firstName":  "Jamiere",
+        "lastName":  "Munson",
+        "team":  "Buffalo",
+        "weight":  196,
+        "height":  70,
+        "jersey":  10,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Rochester",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.157285,
+        "homeLongitude":  -77.615214,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151374",
+        "firstName":  "Charles",
+        "lastName":  "McCartherens",
+        "team":  "Buffalo",
+        "weight":  175,
+        "height":  71,
+        "jersey":  5,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "113459"
+                       ]
+    },
+    {
+        "id":  "5151375",
+        "firstName":  "Gio",
+        "lastName":  "De Leon",
+        "team":  "Buffalo",
+        "weight":  240,
+        "height":  75,
+        "jersey":  45,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Los Alamitos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8038865,
+        "homeLongitude":  -118.0772433,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151378",
+        "firstName":  "Trevor",
+        "lastName":  "Brock",
+        "team":  "Buffalo",
+        "weight":  314,
+        "height":  78,
+        "jersey":  79,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "183324"
+                       ]
+    },
+    {
+        "id":  "5151379",
+        "firstName":  "Andrew",
+        "lastName":  "Schnackenberg",
+        "team":  "Buffalo",
+        "weight":  220,
+        "height":  77,
+        "jersey":  85,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Arkansas City",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183404"
+                       ]
+    },
+    {
+        "id":  "5151380",
+        "firstName":  "Ryan",
+        "lastName":  "Daly",
+        "team":  "Buffalo",
+        "weight":  235,
+        "height":  78,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Mountain View",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3893889,
+        "homeLongitude":  -122.0832101,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "183379"
+                       ]
+    },
+    {
+        "id":  "5168829",
+        "firstName":  "Mark-Anthony",
+        "lastName":  "Scott Jr.",
+        "team":  "Buffalo",
+        "weight":  172,
+        "height":  69,
+        "jersey":  10,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Port Jefferson Station",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5172332",
+        "firstName":  "Kobi",
+        "lastName":  "Blackwell",
+        "team":  "Buffalo",
+        "weight":  180,
+        "height":  68,
+        "jersey":  36,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "110172"
+                       ]
+    },
+    {
+        "id":  "5180506",
+        "firstName":  "Xavier",
+        "lastName":  "Leonard",
+        "team":  "Buffalo",
+        "weight":  200,
+        "height":  71,
+        "jersey":  23,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "111028"
+                       ]
+    },
+    {
+        "id":  "5184012",
+        "firstName":  "Jackson",
+        "lastName":  "Bellamy",
+        "team":  "Buffalo",
+        "weight":  341,
+        "height":  77,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Ancaster",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111126"
+                       ]
+    },
+    {
+        "id":  "5193059",
+        "firstName":  "Jeremiah",
+        "lastName":  "Watkins",
+        "team":  "Buffalo",
+        "weight":  190,
+        "height":  73,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Gahanna",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0195625,
+        "homeLongitude":  -82.8791363,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "111169"
+                       ]
+    },
+    {
+        "id":  "5193218",
+        "firstName":  "Ronnell",
+        "lastName":  "Davis",
+        "team":  "Buffalo",
+        "weight":  193,
+        "height":  73,
+        "jersey":  22,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "183269"
+                       ]
+    },
+    {
+        "id":  "5193296",
+        "firstName":  "Paul",
+        "lastName":  "Clark",
+        "team":  "Buffalo",
+        "weight":  285,
+        "height":  76,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Crown Point",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4169806,
+        "homeLongitude":  -87.3653136,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+                           "111115"
+                       ]
+    },
+    {
+        "id":  "5193326",
+        "firstName":  "Luke",
+        "lastName":  "Yau Gayle",
+        "team":  "Buffalo",
+        "weight":  280,
+        "height":  76,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "London",
+        "homeState":  null,
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111125"
+                       ]
+    },
+    {
+        "id":  "5194641",
+        "firstName":  "Demetrius",
+        "lastName":  "Ballard",
+        "team":  "Buffalo",
+        "weight":  256,
+        "height":  78,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "New Kensington",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5697893,
+        "homeLongitude":  -79.7647705,
+        "homeCountyFIPS":  "42129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194642",
+        "firstName":  "Jacari",
+        "lastName":  "Bennett",
+        "team":  "Buffalo",
+        "weight":  240,
+        "height":  75,
+        "jersey":  30,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Simpsonville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7370639,
+        "homeLongitude":  -82.2542834,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194644",
+        "firstName":  "Will",
+        "lastName":  "Clark",
+        "team":  "Buffalo",
+        "weight":  258,
+        "height":  76,
+        "jersey":  40,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Crown Point",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4169806,
+        "homeLongitude":  -87.3653136,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+                           "110844"
+                       ]
+    },
+    {
+        "id":  "5194646",
+        "firstName":  "Tyrone",
+        "lastName":  "Davis",
+        "team":  "Buffalo",
+        "weight":  298,
+        "height":  76,
+        "jersey":  51,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Syracuse",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0481221,
+        "homeLongitude":  -76.1474244,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+                           "110454"
+                       ]
+    },
+    {
+        "id":  "5194654",
+        "firstName":  "John",
+        "lastName":  "Keough",
+        "team":  "Buffalo",
+        "weight":  202,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Macedonia",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.313667,
+        "homeLongitude":  -81.50845,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "111012"
+                       ]
+    },
+    {
+        "id":  "5194658",
+        "firstName":  "Bobby",
+        "lastName":  "Mays",
+        "team":  "Buffalo",
+        "weight":  202,
+        "height":  76,
+        "jersey":  20,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bergenfield",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9275987,
+        "homeLongitude":  -73.9973608,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194659",
+        "firstName":  "James",
+        "lastName":  "McNeil Jr.",
+        "team":  "Buffalo",
+        "weight":  217,
+        "height":  74,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5194667",
+        "firstName":  "Tyrell",
+        "lastName":  "Simmons Jr.",
+        "team":  "Buffalo",
+        "weight":  190,
+        "height":  75,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Rochester",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.157285,
+        "homeLongitude":  -77.615214,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+                           "111139"
+                       ]
+    },
+    {
+        "id":  "5194669",
+        "firstName":  "Ramari",
+        "lastName":  "Taylor",
+        "team":  "Buffalo",
+        "weight":  195,
+        "height":  74,
+        "jersey":  24,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Jeffersontown",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111246"
+                       ]
+    },
+    {
+        "id":  "5194670",
+        "firstName":  "Ahmaan",
+        "lastName":  "Thomas",
+        "team":  "Buffalo",
+        "weight":  320,
+        "height":  78,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mansfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.75839,
+        "homeLongitude":  -82.5154471,
+        "homeCountyFIPS":  "39139",
+        "recruitIds":  [
+                           "111240"
+                       ]
+    },
+    {
+        "id":  "5197056",
+        "firstName":  "Mikey",
+        "lastName":  "Crawford",
+        "team":  "Buffalo",
+        "weight":  195,
+        "height":  74,
+        "jersey":  14,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "112636"
+                       ]
+    },
+    {
+        "id":  "5209176",
+        "firstName":  "Thomas",
+        "lastName":  "Barr",
+        "team":  "Buffalo",
+        "weight":  292,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Havertown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9809452,
+        "homeLongitude":  -75.3085201,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+                           "107915"
+                       ]
+    },
+    {
+        "id":  "5216637",
+        "firstName":  "Jonathan",
+        "lastName":  "Rousseau",
+        "team":  "Buffalo",
+        "weight":  193,
+        "height":  73,
+        "jersey":  34,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Coconut Creek",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.271462800000002,
+        "homeLongitude":  -80.18180791688866,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "108429"
+                       ]
+    },
+    {
+        "id":  "5216690",
+        "firstName":  "Nino",
+        "lastName":  "Hill",
+        "team":  "Buffalo",
+        "weight":  217,
+        "height":  72,
+        "jersey":  12,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Canton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7989522,
+        "homeLongitude":  -81.3784445,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "108364"
+                       ]
+    },
+    {
+        "id":  "5218379",
+        "firstName":  "Christopher",
+        "lastName":  "Climes",
+        "team":  "Buffalo",
+        "weight":  280,
+        "height":  74,
+        "jersey":  66,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "La Belle",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107990"
+                       ]
+    },
+    {
+        "id":  "5220025",
+        "firstName":  "Mathew",
+        "lastName":  "Hilty",
+        "team":  "Buffalo",
+        "weight":  220,
+        "height":  71,
+        "jersey":  19,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Apollo",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5814546,
+        "homeLongitude":  -79.5664333,
+        "homeCountyFIPS":  "42005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220026",
+        "firstName":  "Gabe",
+        "lastName":  "Goins",
+        "team":  "Buffalo",
+        "weight":  198,
+        "height":  68,
+        "jersey":  27,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220027",
+        "firstName":  "Shey",
+        "lastName":  "Williams",
+        "team":  "Buffalo",
+        "weight":  181,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lockport",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1705706,
+        "homeLongitude":  -78.6898316,
+        "homeCountyFIPS":  "36063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220029",
+        "firstName":  "Drake",
+        "lastName":  "Saltarelli",
+        "team":  "Buffalo",
+        "weight":  218,
+        "height":  72,
+        "jersey":  31,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Belleair Bluffs",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9214103,
+        "homeLongitude":  -82.8170475,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220031",
+        "firstName":  "Dylan",
+        "lastName":  "Drennan",
+        "team":  "Buffalo",
+        "weight":  205,
+        "height":  74,
+        "jersey":  42,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220033",
+        "firstName":  "Chris",
+        "lastName":  "Martin",
+        "team":  "Buffalo",
+        "weight":  240,
+        "height":  74,
+        "jersey":  47,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Columbia",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.193919550000004,
+        "homeLongitude":  -76.87477229012376,
+        "homeCountyFIPS":  "24027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220034",
+        "firstName":  "Carson",
+        "lastName":  "Selee",
+        "team":  "Buffalo",
+        "weight":  200,
+        "height":  72,
+        "jersey":  48,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Flower Mound",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0283854,
+        "homeLongitude":  -97.0867203,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220035",
+        "firstName":  "DJ",
+        "lastName":  "Mangan",
+        "team":  "Buffalo",
+        "weight":  239,
+        "height":  72,
+        "jersey":  20,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Maplewood",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7312123,
+        "homeLongitude":  -74.2734808,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220036",
+        "firstName":  "Matthew",
+        "lastName":  "Conlin",
+        "team":  "Buffalo",
+        "weight":  230,
+        "height":  73,
+        "jersey":  56,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Greenwich",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220039",
+        "firstName":  "Val",
+        "lastName":  "Kondratenko",
+        "team":  "Buffalo",
+        "weight":  290,
+        "height":  77,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Rochester",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.157285,
+        "homeLongitude":  -77.615214,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220040",
+        "firstName":  "Chayce",
+        "lastName":  "Chadwick",
+        "team":  "Buffalo",
+        "weight":  300,
+        "height":  77,
+        "jersey":  65,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Shawnee",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0416718,
+        "homeLongitude":  -94.7202376,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "183168"
+                       ]
+    },
+    {
+        "id":  "5220041",
+        "firstName":  "Terrell",
+        "lastName":  "Richards",
+        "team":  "Buffalo",
+        "weight":  170,
+        "height":  69,
+        "jersey":  82,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Rochester",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.157285,
+        "homeLongitude":  -77.615214,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220042",
+        "firstName":  "Nick",
+        "lastName":  "Leonard",
+        "team":  "Buffalo",
+        "weight":  255,
+        "height":  75,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Victor",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9825634,
+        "homeLongitude":  -77.4088794,
+        "homeCountyFIPS":  "36069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220044",
+        "firstName":  "Noah",
+        "lastName":  "Wittmer",
+        "team":  "Buffalo",
+        "weight":  230,
+        "height":  71,
+        "jersey":  94,
+        "year":  1,
+        "position":  "EDGE",
+        "homeCity":  "Webster",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.212285,
+        "homeLongitude":  -77.429994,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222585",
+        "firstName":  "Jackson",
+        "lastName":  "Small",
+        "team":  "Buffalo",
+        "weight":  185,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "107984"
+                       ]
+    },
+    {
+        "id":  "5222591",
+        "firstName":  "Jason",
+        "lastName":  "Wright",
+        "team":  "Buffalo",
+        "weight":  200,
+        "height":  75,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Chesterfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3770935,
+        "homeLongitude":  -77.5058196,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+                           "107986"
+                       ]
+    },
+    {
+        "id":  "5222630",
+        "firstName":  "Jackson",
+        "lastName":  "Davenport",
+        "team":  "Buffalo",
+        "weight":  270,
+        "height":  78,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Darien",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0787079,
+        "homeLongitude":  -73.4692873,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+                           "108120"
+                       ]
+    },
+    {
+        "id":  "5223089",
+        "firstName":  "Bradley",
+        "lastName":  "Ilunga-Bisselele",
+        "team":  "Buffalo",
+        "weight":  221,
+        "height":  74,
+        "jersey":  52,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107985"
+                       ]
+    },
+    {
+        "id":  "5226094",
+        "firstName":  "Ethan",
+        "lastName":  "Stumpf",
+        "team":  "Buffalo",
+        "weight":  200,
+        "height":  74,
+        "jersey":  94,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Park Ridge",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0112329,
+        "homeLongitude":  -87.8406031,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236366",
+        "firstName":  "Phillip",
+        "lastName":  "Folmar",
+        "team":  "Buffalo",
+        "weight":  185,
+        "height":  72,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Morristown",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7970384,
+        "homeLongitude":  -74.4809492,
+        "homeCountyFIPS":  "34027",
+        "recruitIds":  [
+                           "107607"
+                       ]
+    },
+    {
+        "id":  "5236367",
+        "firstName":  "Michael",
+        "lastName":  "Gelatko",
+        "team":  "Buffalo",
+        "weight":  240,
+        "height":  76,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Andreas",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108449"
+                       ]
+    },
+    {
+        "id":  "5236369",
+        "firstName":  "George",
+        "lastName":  "Hill",
+        "team":  "Buffalo",
+        "weight":  210,
+        "height":  74,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Turtle Creek",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.405926,
+        "homeLongitude":  -79.8250534,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "108116"
+                       ]
+    },
+    {
+        "id":  "5236378",
+        "firstName":  "Xair",
+        "lastName":  "Stevenson",
+        "team":  "Buffalo",
+        "weight":  188,
+        "height":  73,
+        "jersey":  43,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "108388"
+                       ]
+    },
+    {
+        "id":  "5236379",
+        "firstName":  "Rex",
+        "lastName":  "Stinchcomb",
+        "team":  "Buffalo",
+        "weight":  285,
+        "height":  75,
+        "jersey":  88,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Herndon",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9695316,
+        "homeLongitude":  -77.3859479,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+                           "108403"
+                       ]
+    },
+    {
+        "id":  "5258333",
+        "firstName":  "Aiden",
+        "lastName":  "Pedreros",
+        "team":  "Buffalo",
+        "weight":  235,
+        "height":  78,
+        "jersey":  81,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Staten Island",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.564209,
+        "homeLongitude":  -74.12530461995391,
+        "homeCountyFIPS":  "36085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258334",
+        "firstName":  "Donovan",
+        "lastName":  "Rodriguez",
+        "team":  "Buffalo",
+        "weight":  185,
+        "height":  70,
+        "jersey":  32,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Lancaster",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.03813,
+        "homeLongitude":  -76.3056686,
+        "homeCountyFIPS":  "42071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258336",
+        "firstName":  "Caleb",
+        "lastName":  "Watts",
+        "team":  "Buffalo",
+        "weight":  305,
+        "height":  77,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Prince George",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2204272,
+        "homeLongitude":  -77.288033,
+        "homeCountyFIPS":  "51149",
+        "recruitIds":  [
+                           "108360"
+                       ]
+    },
+    {
+        "id":  "5295435",
+        "firstName":  "Miles",
+        "lastName":  "Greer",
+        "team":  "Buffalo",
+        "weight":  195,
+        "height":  71,
+        "jersey":  6,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Springfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7890522,
+        "homeLongitude":  -77.1870368,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295436",
+        "firstName":  "Dwayne",
+        "lastName":  "Early Jr.",
+        "team":  "Buffalo",
+        "weight":  198,
+        "height":  76,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Springfield",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1014831,
+        "homeLongitude":  -72.589811,
+        "homeCountyFIPS":  "25013",
+        "recruitIds":  [
+                           "107955"
+                       ]
+    },
+    {
+        "id":  "5295437",
+        "firstName":  "Alvin",
+        "lastName":  "Jones III",
+        "team":  "Buffalo",
+        "weight":  185,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Chesapeake",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7183708,
+        "homeLongitude":  -76.2466798,
+        "homeCountyFIPS":  "51550",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295438",
+        "firstName":  "Devare",
+        "lastName":  "Mathis",
+        "team":  "Buffalo",
+        "weight":  210,
+        "height":  72,
+        "jersey":  23,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295439",
+        "firstName":  "Davion",
+        "lastName":  "Coffee",
+        "team":  "Buffalo",
+        "weight":  195,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Rochester",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.157285,
+        "homeLongitude":  -77.615214,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295440",
+        "firstName":  "Oliver",
+        "lastName":  "Hautanen",
+        "team":  "Buffalo",
+        "weight":  182,
+        "height":  72,
+        "jersey":  31,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Colleyville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8809603,
+        "homeLongitude":  -97.155012,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295441",
+        "firstName":  "Robbie",
+        "lastName":  "Westmiller",
+        "team":  "Buffalo",
+        "weight":  271,
+        "height":  74,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Alden",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9000596,
+        "homeLongitude":  -78.4919671,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+
+                       ]
+    }
+]

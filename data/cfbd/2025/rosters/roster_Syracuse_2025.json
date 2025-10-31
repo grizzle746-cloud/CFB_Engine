@@ -1,0 +1,2542 @@
+﻿[
+    {
+        "id":  "4360303",
+        "firstName":  "David",
+        "lastName":  "Reese",
+        "team":  "Syracuse",
+        "weight":  250,
+        "height":  74,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Fort Pierce",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4467056,
+        "homeLongitude":  -80.3256056,
+        "homeCountyFIPS":  "12111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430565",
+        "firstName":  "Will",
+        "lastName":  "Nixon",
+        "team":  "Syracuse",
+        "weight":  205,
+        "height":  71,
+        "jersey":  24,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Waco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.549333,
+        "homeLongitude":  -97.1466695,
+        "homeCountyFIPS":  "48309",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431041",
+        "firstName":  "Austin",
+        "lastName":  "Collins",
+        "team":  "Syracuse",
+        "weight":  305,
+        "height":  75,
+        "jersey":  51,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Perrysburg",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5571178,
+        "homeLongitude":  -83.6279321,
+        "homeCountyFIPS":  "39173",
+        "recruitIds":  [
+                           "119940"
+                       ]
+    },
+    {
+        "id":  "4431531",
+        "firstName":  "George",
+        "lastName":  "Rooks",
+        "team":  "Syracuse",
+        "weight":  295,
+        "height":  77,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Jersey City",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7281575,
+        "homeLongitude":  -74.0776417,
+        "homeCountyFIPS":  "34017",
+        "recruitIds":  [
+                           "116012"
+                       ]
+    },
+    {
+        "id":  "4431542",
+        "firstName":  "TJ",
+        "lastName":  "Ferguson",
+        "team":  "Syracuse",
+        "weight":  320,
+        "height":  76,
+        "jersey":  69,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fort Valley",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5537585,
+        "homeLongitude":  -83.8874084,
+        "homeCountyFIPS":  "13225",
+        "recruitIds":  [
+                           "115799"
+                       ]
+    },
+    {
+        "id":  "4569658",
+        "firstName":  "Duce",
+        "lastName":  "Chestnut",
+        "team":  "Syracuse",
+        "weight":  195,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "116156"
+                       ]
+    },
+    {
+        "id":  "4589439",
+        "firstName":  "Chris",
+        "lastName":  "Thomas",
+        "team":  "Syracuse",
+        "weight":  315,
+        "height":  78,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Tallahassee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4380832,
+        "homeLongitude":  -84.2809332,
+        "homeCountyFIPS":  "12073",
+        "recruitIds":  [
+                           "116187"
+                       ]
+    },
+    {
+        "id":  "4603744",
+        "firstName":  "Mark",
+        "lastName":  "Petry",
+        "team":  "Syracuse",
+        "weight":  301,
+        "height":  76,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hochheim am Main",
+        "homeState":  null,
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183961"
+                       ]
+    },
+    {
+        "id":  "4608858",
+        "firstName":  "Dan",
+        "lastName":  "Villari",
+        "team":  "Syracuse",
+        "weight":  245,
+        "height":  76,
+        "jersey":  89,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Massapequa",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6695725,
+        "homeLongitude":  -73.46977010202824,
+        "homeCountyFIPS":  "36059",
+        "recruitIds":  [
+                           "119590"
+                       ]
+    },
+    {
+        "id":  "4612406",
+        "firstName":  "Anwar",
+        "lastName":  "Sparrow",
+        "team":  "Syracuse",
+        "weight":  225,
+        "height":  73,
+        "jersey":  12,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "120233"
+                       ]
+    },
+    {
+        "id":  "4683224",
+        "firstName":  "Derek",
+        "lastName":  "McDonald",
+        "team":  "Syracuse",
+        "weight":  230,
+        "height":  76,
+        "jersey":  15,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "117141"
+                       ]
+    },
+    {
+        "id":  "4685694",
+        "firstName":  "Steve",
+        "lastName":  "Angeli",
+        "team":  "Syracuse",
+        "weight":  212,
+        "height":  75,
+        "jersey":  9,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Westfield",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6589912,
+        "homeLongitude":  -74.3473717,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+                           "113908"
+                       ]
+    },
+    {
+        "id":  "4689360",
+        "firstName":  "Elijah",
+        "lastName":  "Fuentes-Cundiff",
+        "team":  "Syracuse",
+        "weight":  295,
+        "height":  76,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Bronx",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.85048545,
+        "homeLongitude":  -73.84040355802088,
+        "homeCountyFIPS":  "36005",
+        "recruitIds":  [
+                           "117408"
+                       ]
+    },
+    {
+        "id":  "4690965",
+        "firstName":  "Patrick",
+        "lastName":  "Alberga",
+        "team":  "Syracuse",
+        "weight":  295,
+        "height":  75,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Saranac Lake",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.329497,
+        "homeLongitude":  -74.131279,
+        "homeCountyFIPS":  "36033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4691315",
+        "firstName":  "Umari",
+        "lastName":  "Hatcher",
+        "team":  "Syracuse",
+        "weight":  185,
+        "height":  75,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Woodbridge",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6581723,
+        "homeLongitude":  -77.2497049,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696129",
+        "firstName":  "Max",
+        "lastName":  "Runyon",
+        "team":  "Syracuse",
+        "weight":  235,
+        "height":  72,
+        "jersey":  38,
+        "year":  4,
+        "position":  "FB",
+        "homeCity":  "Saddle River",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0317637,
+        "homeLongitude":  -74.1020866,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4697761",
+        "firstName":  "Dion",
+        "lastName":  "Wilson Jr.",
+        "team":  "Syracuse",
+        "weight":  305,
+        "height":  77,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Perris",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7825194,
+        "homeLongitude":  -117.2286478,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4705631",
+        "firstName":  "Chase",
+        "lastName":  "Simmons",
+        "team":  "Syracuse",
+        "weight":  265,
+        "height":  76,
+        "jersey":  30,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Little River",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8727006,
+        "homeLongitude":  -78.6232583,
+        "homeCountyFIPS":  "45051",
+        "recruitIds":  [
+                           "117776"
+                       ]
+    },
+    {
+        "id":  "4718463",
+        "firstName":  "Cornell",
+        "lastName":  "Perry",
+        "team":  "Syracuse",
+        "weight":  190,
+        "height":  73,
+        "jersey":  19,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Brownstown",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.995878,
+        "homeLongitude":  -88.9528394,
+        "homeCountyFIPS":  "17051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4832037",
+        "firstName":  "Denis",
+        "lastName":  "Jaquez Jr.",
+        "team":  "Syracuse",
+        "weight":  265,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Richland",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4917828,
+        "homeLongitude":  -74.8707243,
+        "homeCountyFIPS":  "34001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837268",
+        "firstName":  "Greg",
+        "lastName":  "Delaine",
+        "team":  "Syracuse",
+        "weight":  180,
+        "height":  72,
+        "jersey":  32,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870141",
+        "firstName":  "Devin",
+        "lastName":  "Grant",
+        "team":  "Syracuse",
+        "weight":  205,
+        "height":  76,
+        "jersey":  23,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Elmont",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.70350835,
+        "homeLongitude":  -73.70776213567353,
+        "homeCountyFIPS":  "36059",
+        "recruitIds":  [
+                           "114768"
+                       ]
+    },
+    {
+        "id":  "4870645",
+        "firstName":  "Rickie",
+        "lastName":  "Collins",
+        "team":  "Syracuse",
+        "weight":  210,
+        "height":  74,
+        "jersey":  10,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "111477"
+                       ]
+    },
+    {
+        "id":  "4870656",
+        "firstName":  "Johntay",
+        "lastName":  "Cook",
+        "team":  "Syracuse",
+        "weight":  198,
+        "height":  72,
+        "jersey":  2,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "111277"
+                       ]
+    },
+    {
+        "id":  "4870767",
+        "firstName":  "James",
+        "lastName":  "Heard",
+        "team":  "Syracuse",
+        "weight":  230,
+        "height":  74,
+        "jersey":  6,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870944",
+        "firstName":  "Chris",
+        "lastName":  "Peal",
+        "team":  "Syracuse",
+        "weight":  200,
+        "height":  73,
+        "jersey":  16,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "111419"
+                       ]
+    },
+    {
+        "id":  "4874436",
+        "firstName":  "Jack",
+        "lastName":  "Stonehouse",
+        "team":  "Syracuse",
+        "weight":  215,
+        "height":  73,
+        "jersey":  41,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Camarillo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2164099,
+        "homeLongitude":  -119.0376573,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878659",
+        "firstName":  "Joe",
+        "lastName":  "Cruz",
+        "team":  "Syracuse",
+        "weight":  315,
+        "height":  77,
+        "jersey":  78,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Holbrook",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.798607149999995,
+        "homeLongitude":  -73.06852547897155,
+        "homeCountyFIPS":  "36103",
+        "recruitIds":  [
+                           "115305"
+                       ]
+    },
+    {
+        "id":  "4878824",
+        "firstName":  "Da\u0027Metrius",
+        "lastName":  "Weatherspoon",
+        "team":  "Syracuse",
+        "weight":  320,
+        "height":  79,
+        "jersey":  57,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Clairton",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2922938,
+        "homeLongitude":  -79.8817181,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880244",
+        "firstName":  "Tommy",
+        "lastName":  "Porter",
+        "team":  "Syracuse",
+        "weight":  200,
+        "height":  71,
+        "jersey":  40,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "La Canada",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.730448,
+        "homeLongitude":  -117.7635725,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4900374",
+        "firstName":  "Isaiah",
+        "lastName":  "Hastings",
+        "team":  "Syracuse",
+        "weight":  310,
+        "height":  76,
+        "jersey":  9,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Toronto",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113762"
+                       ]
+    },
+    {
+        "id":  "4900905",
+        "firstName":  "Jalil",
+        "lastName":  "Martin",
+        "team":  "Syracuse",
+        "weight":  200,
+        "height":  74,
+        "jersey":  17,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4910239",
+        "firstName":  "Justus",
+        "lastName":  "Ross-Simmons",
+        "team":  "Syracuse",
+        "weight":  210,
+        "height":  75,
+        "jersey":  12,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Rochester",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.157285,
+        "homeLongitude":  -77.615214,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+                           "115003"
+                       ]
+    },
+    {
+        "id":  "4912907",
+        "firstName":  "Joshua",
+        "lastName":  "Miller",
+        "team":  "Syracuse",
+        "weight":  320,
+        "height":  76,
+        "jersey":  73,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Chesterfield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3770935,
+        "homeLongitude":  -77.5058196,
+        "homeCountyFIPS":  "51041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4941016",
+        "firstName":  "Zyian",
+        "lastName":  "Moultrie-Goddard",
+        "team":  "Syracuse",
+        "weight":  230,
+        "height":  72,
+        "jersey":  22,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Bronx",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.85048545,
+        "homeLongitude":  -73.84040355802088,
+        "homeCountyFIPS":  "36005",
+        "recruitIds":  [
+                           "113062"
+                       ]
+    },
+    {
+        "id":  "4999860",
+        "firstName":  "Naquil",
+        "lastName":  "Betrand",
+        "team":  "Syracuse",
+        "weight":  320,
+        "height":  78,
+        "jersey":  60,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5004520",
+        "firstName":  "David",
+        "lastName":  "Clement",
+        "team":  "Syracuse",
+        "weight":  260,
+        "height":  78,
+        "jersey":  0,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Albany",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6511674,
+        "homeLongitude":  -73.754968,
+        "homeCountyFIPS":  "36001",
+        "recruitIds":  [
+                           "112701"
+                       ]
+    },
+    {
+        "id":  "5026719",
+        "firstName":  "Rashard",
+        "lastName":  "Perry",
+        "team":  "Syracuse",
+        "weight":  295,
+        "height":  75,
+        "jersey":  92,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+                           "114796"
+                       ]
+    },
+    {
+        "id":  "5079351",
+        "firstName":  "Caden",
+        "lastName":  "Brown",
+        "team":  "Syracuse",
+        "weight":  225,
+        "height":  76,
+        "jersey":  33,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Queens",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7498243,
+        "homeLongitude":  -73.7976337,
+        "homeCountyFIPS":  "36081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079408",
+        "firstName":  "Fatim",
+        "lastName":  "Diggs",
+        "team":  "Syracuse",
+        "weight":  230,
+        "height":  74,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "110986"
+                       ]
+    },
+    {
+        "id":  "5079495",
+        "firstName":  "Jahide",
+        "lastName":  "Lesaine jr.",
+        "team":  "Syracuse",
+        "weight":  250,
+        "height":  76,
+        "jersey":  28,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079649",
+        "firstName":  "Jakhari",
+        "lastName":  "Williams",
+        "team":  "Syracuse",
+        "weight":  210,
+        "height":  74,
+        "jersey":  4,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Macon",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8406946,
+        "homeLongitude":  -83.6324022,
+        "homeCountyFIPS":  "13021",
+        "recruitIds":  [
+                           "109352"
+                       ]
+    },
+    {
+        "id":  "5079677",
+        "firstName":  "Kam",
+        "lastName":  "Pringle",
+        "team":  "Syracuse",
+        "weight":  335,
+        "height":  80,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Dorchester",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8496198,
+        "homeLongitude":  -79.9881442,
+        "homeCountyFIPS":  "45019",
+        "recruitIds":  [
+                           "108878"
+                       ]
+    },
+    {
+        "id":  "5079704",
+        "firstName":  "Emanuel",
+        "lastName":  "Ross",
+        "team":  "Syracuse",
+        "weight":  202,
+        "height":  74,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Jackson",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1151766,
+        "homeLongitude":  -74.3647772,
+        "homeCountyFIPS":  "34029",
+        "recruitIds":  [
+                           "108963"
+                       ]
+    },
+    {
+        "id":  "5079749",
+        "firstName":  "Yasin",
+        "lastName":  "Willis",
+        "team":  "Syracuse",
+        "weight":  235,
+        "height":  73,
+        "jersey":  6,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "109219"
+                       ]
+    },
+    {
+        "id":  "5081058",
+        "firstName":  "Marcus",
+        "lastName":  "Washington jr.",
+        "team":  "Syracuse",
+        "weight":  200,
+        "height":  73,
+        "jersey":  31,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Grovetown",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4504157,
+        "homeLongitude":  -82.1981764,
+        "homeCountyFIPS":  "13073",
+        "recruitIds":  [
+                           "113690"
+                       ]
+    },
+    {
+        "id":  "5081423",
+        "firstName":  "Zach",
+        "lastName":  "Rice",
+        "team":  "Syracuse",
+        "weight":  320,
+        "height":  77,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lynchburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4137536,
+        "homeLongitude":  -79.1422464,
+        "homeCountyFIPS":  "51680",
+        "recruitIds":  [
+                           "113556"
+                       ]
+    },
+    {
+        "id":  "5084846",
+        "firstName":  "Carter",
+        "lastName":  "Clark",
+        "team":  "Syracuse",
+        "weight":  295,
+        "height":  77,
+        "jersey":  63,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Hilton",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.2881104,
+        "homeLongitude":  -77.7928574,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084847",
+        "firstName":  "Josh",
+        "lastName":  "Kubala",
+        "team":  "Syracuse",
+        "weight":  230,
+        "height":  74,
+        "jersey":  49,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Syracuse",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0481221,
+        "homeLongitude":  -76.1474244,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084848",
+        "firstName":  "Ethan",
+        "lastName":  "Stangle",
+        "team":  "Syracuse",
+        "weight":  220,
+        "height":  73,
+        "jersey":  61,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Bel Air",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5355063,
+        "homeLongitude":  -76.3490396,
+        "homeCountyFIPS":  "24025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084849",
+        "firstName":  "Kevin",
+        "lastName":  "Jobity Jr.",
+        "team":  "Syracuse",
+        "weight":  300,
+        "height":  76,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+                           "115098"
+                       ]
+    },
+    {
+        "id":  "5084898",
+        "firstName":  "Ta\u0027Ron",
+        "lastName":  "Haile",
+        "team":  "Syracuse",
+        "weight":  190,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Millville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4020593,
+        "homeLongitude":  -75.0393368,
+        "homeCountyFIPS":  "34011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084905",
+        "firstName":  "Jaylan",
+        "lastName":  "Hornsby",
+        "team":  "Syracuse",
+        "weight":  215,
+        "height":  75,
+        "jersey":  3,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Winslow",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6573385,
+        "homeLongitude":  -74.8623868,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084906",
+        "firstName":  "Jaden",
+        "lastName":  "Hart",
+        "team":  "Syracuse",
+        "weight":  210,
+        "height":  71,
+        "jersey":  22,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Michigan City",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7075394,
+        "homeLongitude":  -86.8950297,
+        "homeCountyFIPS":  "18091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085876",
+        "firstName":  "Trevion",
+        "lastName":  "Mack",
+        "team":  "Syracuse",
+        "weight":  320,
+        "height":  78,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Mounds View",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113068"
+                       ]
+    },
+    {
+        "id":  "5088414",
+        "firstName":  "Gary",
+        "lastName":  "Bryant III",
+        "team":  "Syracuse",
+        "weight":  228,
+        "height":  73,
+        "jersey":  13,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121471",
+        "firstName":  "Tyshawn",
+        "lastName":  "Russell",
+        "team":  "Syracuse",
+        "weight":  195,
+        "height":  71,
+        "jersey":  8,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Harrisburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2663107,
+        "homeLongitude":  -76.8861122,
+        "homeCountyFIPS":  "42043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125819",
+        "firstName":  "Darrell",
+        "lastName":  "Gill jr.",
+        "team":  "Syracuse",
+        "weight":  190,
+        "height":  75,
+        "jersey":  15,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Atascocita",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9990074,
+        "homeLongitude":  -95.1620137,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141655",
+        "firstName":  "Kaylib",
+        "lastName":  "Singleton",
+        "team":  "Syracuse",
+        "weight":  188,
+        "height":  73,
+        "jersey":  3,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141700",
+        "firstName":  "Kahlil",
+        "lastName":  "Stewart",
+        "team":  "Syracuse",
+        "weight":  330,
+        "height":  76,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Norristown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.121497,
+        "homeLongitude":  -75.3399048,
+        "homeCountyFIPS":  "42091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146755",
+        "firstName":  "Jamie",
+        "lastName":  "Tremble",
+        "team":  "Syracuse",
+        "weight":  222,
+        "height":  76,
+        "jersey":  13,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Johns Creek",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0181557,
+        "homeLongitude":  -84.190196,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "109005"
+                       ]
+    },
+    {
+        "id":  "5148278",
+        "firstName":  "Braheem",
+        "lastName":  "Long Jr.",
+        "team":  "Syracuse",
+        "weight":  185,
+        "height":  72,
+        "jersey":  0,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "110471"
+                       ]
+    },
+    {
+        "id":  "5155073",
+        "firstName":  "David",
+        "lastName":  "Omopariola",
+        "team":  "Syracuse",
+        "weight":  260,
+        "height":  75,
+        "jersey":  18,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "112769"
+                       ]
+    },
+    {
+        "id":  "5155076",
+        "firstName":  "Berry",
+        "lastName":  "Buxton III",
+        "team":  "Syracuse",
+        "weight":  212,
+        "height":  74,
+        "jersey":  29,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155077",
+        "firstName":  "Nick",
+        "lastName":  "Armentano",
+        "team":  "Syracuse",
+        "weight":  185,
+        "height":  68,
+        "jersey":  32,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Westport",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1414855,
+        "homeLongitude":  -73.3578955,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155080",
+        "firstName":  "Ted",
+        "lastName":  "Olsen",
+        "team":  "Syracuse",
+        "weight":  285,
+        "height":  74,
+        "jersey":  53,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Palos Verdes Estates",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7872386,
+        "homeLongitude":  -118.401813,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155116",
+        "firstName":  "Fran",
+        "lastName":  "Brown Jr.",
+        "team":  "Syracuse",
+        "weight":  220,
+        "height":  71,
+        "jersey":  21,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Medford",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9009472,
+        "homeLongitude":  -74.8234961,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161637",
+        "firstName":  "Marcale",
+        "lastName":  "Billue",
+        "team":  "Syracuse",
+        "weight":  265,
+        "height":  72,
+        "jersey":  59,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Syracuse",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0481221,
+        "homeLongitude":  -76.1474244,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161638",
+        "firstName":  "Tyler",
+        "lastName":  "Chandler",
+        "team":  "Syracuse",
+        "weight":  170,
+        "height":  68,
+        "jersey":  31,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Plantation",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1265258,
+        "homeLongitude":  -80.25786123765101,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161639",
+        "firstName":  "Jadyn",
+        "lastName":  "Oh",
+        "team":  "Syracuse",
+        "weight":  180,
+        "height":  73,
+        "jersey":  98,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Alexandria",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8051095,
+        "homeLongitude":  -77.0470229,
+        "homeCountyFIPS":  "51510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5173414",
+        "firstName":  "Antoine",
+        "lastName":  "Deslauriers",
+        "team":  "Syracuse",
+        "weight":  235,
+        "height":  73,
+        "jersey":  5,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5173438",
+        "firstName":  "Ja\u0027Meer",
+        "lastName":  "Thomas",
+        "team":  "Syracuse",
+        "weight":  180,
+        "height":  70,
+        "jersey":  23,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+                           "109979"
+                       ]
+    },
+    {
+        "id":  "5195461",
+        "firstName":  "Ibn",
+        "lastName":  "McDaniels",
+        "team":  "Syracuse",
+        "weight":  205,
+        "height":  75,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Elizabeth",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6639916,
+        "homeLongitude":  -74.2107006,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5195707",
+        "firstName":  "Byron",
+        "lastName":  "Washington",
+        "team":  "Syracuse",
+        "weight":  400,
+        "height":  79,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5197158",
+        "firstName":  "Malachi",
+        "lastName":  "James",
+        "team":  "Syracuse",
+        "weight":  200,
+        "height":  71,
+        "jersey":  36,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Burlington",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0712218,
+        "homeLongitude":  -74.8648859,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5199946",
+        "firstName":  "Gabe",
+        "lastName":  "Daniels",
+        "team":  "Syracuse",
+        "weight":  195,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5200435",
+        "firstName":  "Demetres",
+        "lastName":  "Samuel Jr.",
+        "team":  "Syracuse",
+        "weight":  195,
+        "height":  73,
+        "jersey":  1,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Palm Bay",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0330075,
+        "homeLongitude":  -80.6433552,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5203730",
+        "firstName":  "Eric",
+        "lastName":  "Thomas",
+        "team":  "Syracuse",
+        "weight":  330,
+        "height":  76,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5205824",
+        "firstName":  "Javon",
+        "lastName":  "Lawrence",
+        "team":  "Syracuse",
+        "weight":  180,
+        "height":  73,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Spring Valley",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1130231,
+        "homeLongitude":  -74.0437839,
+        "homeCountyFIPS":  "36087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5206061",
+        "firstName":  "Darien",
+        "lastName":  "Williams",
+        "team":  "Syracuse",
+        "weight":  185,
+        "height":  72,
+        "jersey":  7,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Syracuse",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0481221,
+        "homeLongitude":  -76.1474244,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5208129",
+        "firstName":  "Jaylen",
+        "lastName":  "Pray",
+        "team":  "Syracuse",
+        "weight":  290,
+        "height":  78,
+        "jersey":  77,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Bronx",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.85048545,
+        "homeLongitude":  -73.84040355802088,
+        "homeCountyFIPS":  "36005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5208138",
+        "firstName":  "Luke",
+        "lastName":  "Carney",
+        "team":  "Syracuse",
+        "weight":  205,
+        "height":  74,
+        "jersey":  11,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Mesquite",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7666103,
+        "homeLongitude":  -96.599472,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5208930",
+        "firstName":  "Matthew",
+        "lastName":  "Hawn",
+        "team":  "Syracuse",
+        "weight":  310,
+        "height":  78,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Syracuse",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0481221,
+        "homeLongitude":  -76.1474244,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209143",
+        "firstName":  "Julian",
+        "lastName":  "McFadden",
+        "team":  "Syracuse",
+        "weight":  190,
+        "height":  71,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Conshohocken",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0792766,
+        "homeLongitude":  -75.3015714,
+        "homeCountyFIPS":  "42091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209161",
+        "firstName":  "Malachi",
+        "lastName":  "Coleman",
+        "team":  "Syracuse",
+        "weight":  190,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Roanoke",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.270973,
+        "homeLongitude":  -79.9414313,
+        "homeCountyFIPS":  "51770",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209763",
+        "firstName":  "Kardiear",
+        "lastName":  "Shepherd",
+        "team":  "Syracuse",
+        "weight":  310,
+        "height":  79,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Syracuse",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0481221,
+        "homeLongitude":  -76.1474244,
+        "homeCountyFIPS":  "36067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210060",
+        "firstName":  "Terrell",
+        "lastName":  "Wilfong",
+        "team":  "Syracuse",
+        "weight":  185,
+        "height":  78,
+        "jersey":  86,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "West Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7987113,
+        "homeLongitude":  -74.2390353,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210184",
+        "firstName":  "Ziyyon",
+        "lastName":  "Bredell",
+        "team":  "Syracuse",
+        "weight":  185,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210515",
+        "firstName":  "Daunte",
+        "lastName":  "Bacheyie",
+        "team":  "Syracuse",
+        "weight":  210,
+        "height":  77,
+        "jersey":  19,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Sylvan Beach",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211896",
+        "firstName":  "Rayshon",
+        "lastName":  "Andrews",
+        "team":  "Syracuse",
+        "weight":  195,
+        "height":  76,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Bristol",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6735209,
+        "homeLongitude":  -72.9464859,
+        "homeCountyFIPS":  "09003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211914",
+        "firstName":  "Jayden",
+        "lastName":  "Mann",
+        "team":  "Syracuse",
+        "weight":  315,
+        "height":  76,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Brooklyn",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6501038,
+        "homeLongitude":  -73.9495823,
+        "homeCountyFIPS":  "36047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212951",
+        "firstName":  "Travis",
+        "lastName":  "Brown-Miller",
+        "team":  "Syracuse",
+        "weight":  330,
+        "height":  78,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Teaneck",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8860164,
+        "homeLongitude":  -74.0072568,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212990",
+        "firstName":  "Darius",
+        "lastName":  "Johnson",
+        "team":  "Syracuse",
+        "weight":  180,
+        "height":  70,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Carol City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.9406488,
+        "homeLongitude":  -80.2456045,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5213214",
+        "firstName":  "Wyatt",
+        "lastName":  "Bowman",
+        "team":  "Syracuse",
+        "weight":  235,
+        "height":  77,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Bethesda",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9819845,
+        "homeLongitude":  -77.12423413116392,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5213220",
+        "firstName":  "Skylar",
+        "lastName":  "Harvey",
+        "team":  "Syracuse",
+        "weight":  330,
+        "height":  79,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5213297",
+        "firstName":  "Elijah",
+        "lastName":  "Crawford",
+        "team":  "Syracuse",
+        "weight":  285,
+        "height":  76,
+        "jersey":  88,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Perry Hall",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4042496,
+        "homeLongitude":  -76.4795561,
+        "homeCountyFIPS":  "24005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215541",
+        "firstName":  "Quante",
+        "lastName":  "Gillians",
+        "team":  "Syracuse",
+        "weight":  290,
+        "height":  75,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Rochester",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.157285,
+        "homeLongitude":  -77.615214,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216098",
+        "firstName":  "Trey",
+        "lastName":  "Dudley",
+        "team":  "Syracuse",
+        "weight":  230,
+        "height":  73,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216504",
+        "firstName":  "D\u0027Joni",
+        "lastName":  "Scatliffe",
+        "team":  "Syracuse",
+        "weight":  315,
+        "height":  79,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216837",
+        "firstName":  "Rich",
+        "lastName":  "Belin",
+        "team":  "Syracuse",
+        "weight":  195,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Harlem",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8078786,
+        "homeLongitude":  -73.9454154,
+        "homeCountyFIPS":  "36061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216842",
+        "firstName":  "Nathan",
+        "lastName":  "Nyandoro",
+        "team":  "Syracuse",
+        "weight":  270,
+        "height":  78,
+        "jersey":  30,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218933",
+        "firstName":  "Tripp",
+        "lastName":  "Woody",
+        "team":  "Syracuse",
+        "weight":  190,
+        "height":  69,
+        "jersey":  47,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220887",
+        "firstName":  "Nate",
+        "lastName":  "Prater",
+        "team":  "Syracuse",
+        "weight":  180,
+        "height":  69,
+        "jersey":  34,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220892",
+        "firstName":  "Vito",
+        "lastName":  "Shevchenko",
+        "team":  "Syracuse",
+        "weight":  310,
+        "height":  79,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Vancouver",
+        "homeState":  "BC",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220893",
+        "firstName":  "Elijah",
+        "lastName":  "Washington-Baker",
+        "team":  "Syracuse",
+        "weight":  245,
+        "height":  79,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220922",
+        "firstName":  "DeAngelo",
+        "lastName":  "Thompson",
+        "team":  "Syracuse",
+        "weight":  235,
+        "height":  75,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5235453",
+        "firstName":  "Davien",
+        "lastName":  "Kerr",
+        "team":  "Syracuse",
+        "weight":  190,
+        "height":  73,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5235456",
+        "firstName":  "Garvin",
+        "lastName":  "St. John",
+        "team":  "Syracuse",
+        "weight":  235,
+        "height":  null,
+        "jersey":  43,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5235457",
+        "firstName":  "Adam",
+        "lastName":  "Boeheim",
+        "team":  "Syracuse",
+        "weight":  285,
+        "height":  76,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5235459",
+        "firstName":  "Clark",
+        "lastName":  "Calloway",
+        "team":  "Syracuse",
+        "weight":  280,
+        "height":  76,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5239197",
+        "firstName":  "Nissi",
+        "lastName":  "Ogbebor",
+        "team":  "Syracuse",
+        "weight":  300,
+        "height":  78,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Ottawa",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5245415",
+        "firstName":  "Davion",
+        "lastName":  "Kerr",
+        "team":  "Syracuse",
+        "weight":  190,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Bloomfield",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.826488,
+        "homeLongitude":  -72.7300945,
+        "homeCountyFIPS":  "09003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5261613",
+        "firstName":  "Tylik",
+        "lastName":  "Hill",
+        "team":  "Syracuse",
+        "weight":  205,
+        "height":  69,
+        "jersey":  39,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Asbury Park",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2203907,
+        "homeLongitude":  -74.0120817,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297026",
+        "firstName":  "Joseph",
+        "lastName":  "Filardi",
+        "team":  "Syracuse",
+        "weight":  195,
+        "height":  73,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Dix Hills",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.80191705,
+        "homeLongitude":  -73.33743713763212,
+        "homeCountyFIPS":  "36103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297027",
+        "firstName":  "Lucas",
+        "lastName":  "Vermeulen",
+        "team":  "Syracuse",
+        "weight":  175,
+        "height":  null,
+        "jersey":  36,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Beacon",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.504879,
+        "homeLongitude":  -73.9696822,
+        "homeCountyFIPS":  "36027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297028",
+        "firstName":  "Luis",
+        "lastName":  "Puente",
+        "team":  "Syracuse",
+        "weight":  225,
+        "height":  73,
+        "jersey":  37,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297029",
+        "firstName":  "James",
+        "lastName":  "Trotter",
+        "team":  "Syracuse",
+        "weight":  185,
+        "height":  72,
+        "jersey":  38,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297030",
+        "firstName":  "Bradley",
+        "lastName":  "Chandler",
+        "team":  "Syracuse",
+        "weight":  180,
+        "height":  70,
+        "jersey":  39,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Plantation",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1265258,
+        "homeLongitude":  -80.25786123765101,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297031",
+        "firstName":  "Rubin",
+        "lastName":  "Wasserman",
+        "team":  "Syracuse",
+        "weight":  230,
+        "height":  70,
+        "jersey":  42,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Hillsborough",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.498516,
+        "homeLongitude":  -74.69516247480118,
+        "homeCountyFIPS":  "34035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297032",
+        "firstName":  "Evan",
+        "lastName":  "Cox",
+        "team":  "Syracuse",
+        "weight":  170,
+        "height":  null,
+        "jersey":  46,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Wilmington",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7459468,
+        "homeLongitude":  -75.546589,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297033",
+        "firstName":  "Jan",
+        "lastName":  "Bogdan",
+        "team":  "Syracuse",
+        "weight":  180,
+        "height":  72,
+        "jersey":  48,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Northbrook",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.128704,
+        "homeLongitude":  -87.8265089,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297034",
+        "firstName":  "Jackson",
+        "lastName":  "Iak",
+        "team":  "Syracuse",
+        "weight":  300,
+        "height":  76,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Pawling",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5620381,
+        "homeLongitude":  -73.6026271,
+        "homeCountyFIPS":  "36027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297035",
+        "firstName":  "Sean",
+        "lastName":  "Murphy",
+        "team":  "Syracuse",
+        "weight":  170,
+        "height":  68,
+        "jersey":  85,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Churchville",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.104228,
+        "homeLongitude":  -77.884454,
+        "homeCountyFIPS":  "36055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297036",
+        "firstName":  "Nate",
+        "lastName":  "Edwards",
+        "team":  "Syracuse",
+        "weight":  180,
+        "height":  76,
+        "jersey":  87,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Syosset",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304413",
+        "firstName":  "Mateja",
+        "lastName":  "Pavlovich",
+        "team":  "Syracuse",
+        "weight":  220,
+        "height":  74,
+        "jersey":  96,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Hookstown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5992324,
+        "homeLongitude":  -80.4728444,
+        "homeCountyFIPS":  "42007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306227",
+        "firstName":  "Johntay",
+        "lastName":  "Cook Ii",
+        "team":  "Syracuse",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "?",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306228",
+        "firstName":  "James",
+        "lastName":  "Heard Jr.",
+        "team":  "Syracuse",
+        "weight":  null,
+        "height":  null,
+        "jersey":  -1,
+        "year":  0,
+        "position":  "ATH",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

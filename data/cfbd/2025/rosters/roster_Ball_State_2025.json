@@ -1,0 +1,2182 @@
+﻿[
+    {
+        "id":  "4356017",
+        "firstName":  "Luke",
+        "lastName":  "Dalton",
+        "team":  "Ball State",
+        "weight":  300,
+        "height":  77,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Crystal Lake",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2411344,
+        "homeLongitude":  -88.3161965,
+        "homeCountyFIPS":  "17111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429387",
+        "firstName":  "Alfred",
+        "lastName":  "Chea",
+        "team":  "Ball State",
+        "weight":  221,
+        "height":  74,
+        "jersey":  0,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "120407"
+                       ]
+    },
+    {
+        "id":  "4431236",
+        "firstName":  "Qian",
+        "lastName":  "Magwood",
+        "team":  "Ball State",
+        "weight":  184,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Hilltop",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.16454895,
+        "homeLongitude":  -80.7431666127483,
+        "homeCountyFIPS":  "39155",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431257",
+        "firstName":  "Muheem",
+        "lastName":  "McCargo",
+        "team":  "Ball State",
+        "weight":  215,
+        "height":  70,
+        "jersey":  16,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Camden",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9448402,
+        "homeLongitude":  -75.1198911,
+        "homeCountyFIPS":  "34007",
+        "recruitIds":  [
+                           "120398"
+                       ]
+    },
+    {
+        "id":  "4431416",
+        "firstName":  "Kiael",
+        "lastName":  "Kelly",
+        "team":  "Ball State",
+        "weight":  186,
+        "height":  74,
+        "jersey":  1,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4502324",
+        "firstName":  "Caden",
+        "lastName":  "Johnson",
+        "team":  "Ball State",
+        "weight":  228,
+        "height":  74,
+        "jersey":  6,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "115349"
+                       ]
+    },
+    {
+        "id":  "4558733",
+        "firstName":  "Chris",
+        "lastName":  "Hood",
+        "team":  "Ball State",
+        "weight":  315,
+        "height":  82,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Kendallville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4414385,
+        "homeLongitude":  -85.2649754,
+        "homeCountyFIPS":  "18113",
+        "recruitIds":  [
+                           "115474"
+                       ]
+    },
+    {
+        "id":  "4682533",
+        "firstName":  "Michael",
+        "lastName":  "Gravely Jr.",
+        "team":  "Ball State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683002",
+        "firstName":  "Khristian",
+        "lastName":  "Zachary",
+        "team":  "Ball State",
+        "weight":  290,
+        "height":  75,
+        "jersey":  74,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Fayetteville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4487257,
+        "homeLongitude":  -84.4549262,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+                           "116229"
+                       ]
+    },
+    {
+        "id":  "4683510",
+        "firstName":  "Otto",
+        "lastName":  "Hess",
+        "team":  "Ball State",
+        "weight":  323,
+        "height":  79,
+        "jersey":  62,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Oswego",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6789932,
+        "homeLongitude":  -88.3550216,
+        "homeCountyFIPS":  "17093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683562",
+        "firstName":  "Drew",
+        "lastName":  "Hughes",
+        "team":  "Ball State",
+        "weight":  288,
+        "height":  74,
+        "jersey":  47,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Willow Springs",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7402308,
+        "homeLongitude":  -87.8586963,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "117974"
+                       ]
+    },
+    {
+        "id":  "4684434",
+        "firstName":  "Joey",
+        "lastName":  "Stemler",
+        "team":  "Ball State",
+        "weight":  236,
+        "height":  73,
+        "jersey":  21,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Cleves",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.162299,
+        "homeLongitude":  -84.7491723,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "118096"
+                       ]
+    },
+    {
+        "id":  "4686817",
+        "firstName":  "Drew",
+        "lastName":  "Cassens",
+        "team":  "Ball State",
+        "weight":  250,
+        "height":  75,
+        "jersey":  89,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Downers Grove",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7938195,
+        "homeLongitude":  -88.010376,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4689721",
+        "firstName":  "Ty",
+        "lastName":  "Robinson",
+        "team":  "Ball State",
+        "weight":  202,
+        "height":  76,
+        "jersey":  2,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696013",
+        "firstName":  "Adam",
+        "lastName":  "Saul",
+        "team":  "Ball State",
+        "weight":  192,
+        "height":  78,
+        "jersey":  43,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Gurnee",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3702996,
+        "homeLongitude":  -87.9020186,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4711114",
+        "firstName":  "Zavier",
+        "lastName":  "Simpson",
+        "team":  "Ball State",
+        "weight":  217,
+        "height":  73,
+        "jersey":  39,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "118288"
+                       ]
+    },
+    {
+        "id":  "4812346",
+        "firstName":  "Eric",
+        "lastName":  "Weatherly",
+        "team":  "Ball State",
+        "weight":  173,
+        "height":  68,
+        "jersey":  3,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4868896",
+        "firstName":  "DeJuan",
+        "lastName":  "Echoles Jr.",
+        "team":  "Ball State",
+        "weight":  229,
+        "height":  73,
+        "jersey":  31,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "115741"
+                       ]
+    },
+    {
+        "id":  "4869608",
+        "firstName":  "Maximus",
+        "lastName":  "Webster",
+        "team":  "Ball State",
+        "weight":  226,
+        "height":  74,
+        "jersey":  44,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Sheridan",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1350375,
+        "homeLongitude":  -86.2205487,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+                           "115647"
+                       ]
+    },
+    {
+        "id":  "4873590",
+        "firstName":  "Koby",
+        "lastName":  "Gross",
+        "team":  "Ball State",
+        "weight":  245,
+        "height":  74,
+        "jersey":  6,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "San Ramon",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7799273,
+        "homeLongitude":  -121.9780153,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "183623"
+                       ]
+    },
+    {
+        "id":  "4876743",
+        "firstName":  "Adam",
+        "lastName":  "Dolan",
+        "team":  "Ball State",
+        "weight":  300,
+        "height":  80,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Clarkston",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.735863,
+        "homeLongitude":  -83.4188304,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877310",
+        "firstName":  "DC",
+        "lastName":  "Pippin",
+        "team":  "Ball State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  40,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Springfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7990175,
+        "homeLongitude":  -89.6439575,
+        "homeCountyFIPS":  "17167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879282",
+        "firstName":  "Aaron",
+        "lastName":  "Roberts",
+        "team":  "Ball State",
+        "weight":  301,
+        "height":  76,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880093",
+        "firstName":  "Nathan",
+        "lastName":  "Voorhis",
+        "team":  "Ball State",
+        "weight":  247,
+        "height":  75,
+        "jersey":  44,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Stroudsburg",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9864261,
+        "homeLongitude":  -75.1946649,
+        "homeCountyFIPS":  "42089",
+        "recruitIds":  [
+                           "115658"
+                       ]
+    },
+    {
+        "id":  "4880158",
+        "firstName":  "Jack",
+        "lastName":  "Beebe",
+        "team":  "Ball State",
+        "weight":  220,
+        "height":  73,
+        "jersey":  22,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Plainfield",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7042123,
+        "homeLongitude":  -86.3994387,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880167",
+        "firstName":  "Jackson",
+        "lastName":  "Wiegold",
+        "team":  "Ball State",
+        "weight":  228,
+        "height":  74,
+        "jersey":  18,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Vernon Hills",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2204892,
+        "homeLongitude":  -87.9803604,
+        "homeCountyFIPS":  "17097",
+        "recruitIds":  [
+                           "117578"
+                       ]
+    },
+    {
+        "id":  "4880276",
+        "firstName":  "Ashton",
+        "lastName":  "Whitner",
+        "team":  "Ball State",
+        "weight":  201,
+        "height":  71,
+        "jersey":  7,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+                           "115392"
+                       ]
+    },
+    {
+        "id":  "4899350",
+        "firstName":  "Avery",
+        "lastName":  "Stuart",
+        "team":  "Ball State",
+        "weight":  198,
+        "height":  73,
+        "jersey":  8,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "111566"
+                       ]
+    },
+    {
+        "id":  "4899709",
+        "firstName":  "Jahmad",
+        "lastName":  "Harmon",
+        "team":  "Ball State",
+        "weight":  164,
+        "height":  70,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4905600",
+        "firstName":  "Micah",
+        "lastName":  "Wing",
+        "team":  "Ball State",
+        "weight":  229,
+        "height":  74,
+        "jersey":  9,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Wilmington",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7459468,
+        "homeLongitude":  -75.546589,
+        "homeCountyFIPS":  "10003",
+        "recruitIds":  [
+                           "114996"
+                       ]
+    },
+    {
+        "id":  "4915713",
+        "firstName":  "Walter",
+        "lastName":  "Taylor III",
+        "team":  "Ball State",
+        "weight":  236,
+        "height":  77,
+        "jersey":  7,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Jackson",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5090521,
+        "homeLongitude":  -87.8944435,
+        "homeCountyFIPS":  "01025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917436",
+        "firstName":  "Nick",
+        "lastName":  "Presley",
+        "team":  "Ball State",
+        "weight":  199,
+        "height":  72,
+        "jersey":  19,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "118283"
+                       ]
+    },
+    {
+        "id":  "5017837",
+        "firstName":  "Ben",
+        "lastName":  "Marsh",
+        "team":  "Ball State",
+        "weight":  257,
+        "height":  74,
+        "jersey":  41,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Hilliard",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.033814,
+        "homeLongitude":  -83.1596108,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "113395"
+                       ]
+    },
+    {
+        "id":  "5077813",
+        "firstName":  "Derek",
+        "lastName":  "Fields",
+        "team":  "Ball State",
+        "weight":  191,
+        "height":  73,
+        "jersey":  15,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Saint Charles",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7946252,
+        "homeLongitude":  -90.519829,
+        "homeCountyFIPS":  "29183",
+        "recruitIds":  [
+                           "113317"
+                       ]
+    },
+    {
+        "id":  "5077876",
+        "firstName":  "TJ",
+        "lastName":  "Horton",
+        "team":  "Ball State",
+        "weight":  205,
+        "height":  70,
+        "jersey":  4,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "113154"
+                       ]
+    },
+    {
+        "id":  "5078048",
+        "firstName":  "Isaac",
+        "lastName":  "Lucas",
+        "team":  "Ball State",
+        "weight":  288,
+        "height":  75,
+        "jersey":  56,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+                           "113513"
+                       ]
+    },
+    {
+        "id":  "5078053",
+        "firstName":  "Isaiah",
+        "lastName":  "Thacker",
+        "team":  "Ball State",
+        "weight":  202,
+        "height":  71,
+        "jersey":  11,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "New Palestine",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7219882,
+        "homeLongitude":  -85.8891471,
+        "homeCountyFIPS":  "18059",
+        "recruitIds":  [
+                           "113306"
+                       ]
+    },
+    {
+        "id":  "5083111",
+        "firstName":  "Qua",
+        "lastName":  "Ashley",
+        "team":  "Ball State",
+        "weight":  191,
+        "height":  70,
+        "jersey":  9,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Dublin",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5404447,
+        "homeLongitude":  -82.903754,
+        "homeCountyFIPS":  "13175",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083755",
+        "firstName":  "Joedrick",
+        "lastName":  "Lewis",
+        "team":  "Ball State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083804",
+        "firstName":  "Roman",
+        "lastName":  "Pearson",
+        "team":  "Ball State",
+        "weight":  192,
+        "height":  74,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091477",
+        "firstName":  "Caden",
+        "lastName":  "Britton",
+        "team":  "Ball State",
+        "weight":  207,
+        "height":  70,
+        "jersey":  45,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "New Albany",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0811745,
+        "homeLongitude":  -82.8087864,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091491",
+        "firstName":  "Jackson",
+        "lastName":  "Constantine",
+        "team":  "Ball State",
+        "weight":  269,
+        "height":  75,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091530",
+        "firstName":  "Carson",
+        "lastName":  "Holmer",
+        "team":  "Ball State",
+        "weight":  215,
+        "height":  73,
+        "jersey":  98,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Avon",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7628227,
+        "homeLongitude":  -86.3997168,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091557",
+        "firstName":  "Jalon",
+        "lastName":  "Jones",
+        "team":  "Ball State",
+        "weight":  182,
+        "height":  70,
+        "jersey":  30,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Hillside",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8778084,
+        "homeLongitude":  -87.9028398,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091564",
+        "firstName":  "Aidan",
+        "lastName":  "Leffler",
+        "team":  "Ball State",
+        "weight":  209,
+        "height":  73,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091573",
+        "firstName":  "Cole",
+        "lastName":  "Mosier",
+        "team":  "Ball State",
+        "weight":  299,
+        "height":  76,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Columbia City",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.156928,
+        "homeLongitude":  -85.4884616,
+        "homeCountyFIPS":  "18183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091596",
+        "firstName":  "Dahya",
+        "lastName":  "Patel",
+        "team":  "Ball State",
+        "weight":  186,
+        "height":  73,
+        "jersey":  82,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Lawrence",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091880",
+        "firstName":  "Tristan",
+        "lastName":  "Cook",
+        "team":  "Ball State",
+        "weight":  290,
+        "height":  78,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "113277"
+                       ]
+    },
+    {
+        "id":  "5092666",
+        "firstName":  "Trey",
+        "lastName":  "Firestone",
+        "team":  "Ball State",
+        "weight":  197,
+        "height":  75,
+        "jersey":  17,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Zionsville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.950724,
+        "homeLongitude":  -86.2616968,
+        "homeCountyFIPS":  "18011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120377",
+        "firstName":  "Darin",
+        "lastName":  "Conley",
+        "team":  "Ball State",
+        "weight":  277,
+        "height":  75,
+        "jersey":  33,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120379",
+        "firstName":  "Cody",
+        "lastName":  "Smith",
+        "team":  "Ball State",
+        "weight":  292,
+        "height":  80,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "113535"
+                       ]
+    },
+    {
+        "id":  "5123478",
+        "firstName":  "Bradyn",
+        "lastName":  "Fleharty",
+        "team":  "Ball State",
+        "weight":  195,
+        "height":  75,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Galloway",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9139207,
+        "homeLongitude":  -83.1633336,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5134551",
+        "firstName":  "Jordan",
+        "lastName":  "King",
+        "team":  "Ball State",
+        "weight":  302,
+        "height":  75,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141434",
+        "firstName":  "Elisha",
+        "lastName":  "Durham",
+        "team":  "Ball State",
+        "weight":  165,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "West Bloomfield",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5679,
+        "homeLongitude":  -83.3733,
+        "homeCountyFIPS":  "36069",
+        "recruitIds":  [
+                           "107925"
+                       ]
+    },
+    {
+        "id":  "5141979",
+        "firstName":  "Ameir",
+        "lastName":  "Glenn",
+        "team":  "Ball State",
+        "weight":  295,
+        "height":  72,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Fairburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5670562,
+        "homeLongitude":  -84.5810418,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "110073"
+                       ]
+    },
+    {
+        "id":  "5146820",
+        "firstName":  "Zach",
+        "lastName":  "Bandy",
+        "team":  "Ball State",
+        "weight":  281,
+        "height":  77,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Avon",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7628227,
+        "homeLongitude":  -86.3997168,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+                           "110802"
+                       ]
+    },
+    {
+        "id":  "5150865",
+        "firstName":  "Elijah",
+        "lastName":  "Jackson",
+        "team":  "Ball State",
+        "weight":  178,
+        "height":  68,
+        "jersey":  0,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152319",
+        "firstName":  "Ashton",
+        "lastName":  "Nawrocki",
+        "team":  "Ball State",
+        "weight":  242,
+        "height":  74,
+        "jersey":  97,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Elmhurst",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8994745,
+        "homeLongitude":  -87.9403418,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162685",
+        "firstName":  "Leo",
+        "lastName":  "Collins",
+        "team":  "Ball State",
+        "weight":  221,
+        "height":  75,
+        "jersey":  81,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Evansville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9747645,
+        "homeLongitude":  -87.5558483,
+        "homeCountyFIPS":  "18163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162687",
+        "firstName":  "Cole",
+        "lastName":  "Earlewine",
+        "team":  "Ball State",
+        "weight":  201,
+        "height":  71,
+        "jersey":  45,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162689",
+        "firstName":  "Eli",
+        "lastName":  "Hohlt",
+        "team":  "Ball State",
+        "weight":  175,
+        "height":  72,
+        "jersey":  83,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162694",
+        "firstName":  "Jackson",
+        "lastName":  "Ruess",
+        "team":  "Ball State",
+        "weight":  297,
+        "height":  76,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167698",
+        "firstName":  "Jamar",
+        "lastName":  "Birden",
+        "team":  "Ball State",
+        "weight":  225,
+        "height":  75,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Waycross",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2135511,
+        "homeLongitude":  -82.3540178,
+        "homeCountyFIPS":  "13299",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167757",
+        "firstName":  "Michael",
+        "lastName":  "Thacker",
+        "team":  "Ball State",
+        "weight":  284,
+        "height":  72,
+        "jersey":  52,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "New Palestine",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7219882,
+        "homeLongitude":  -85.8891471,
+        "homeCountyFIPS":  "18059",
+        "recruitIds":  [
+                           "108078"
+                       ]
+    },
+    {
+        "id":  "5168644",
+        "firstName":  "Ben",
+        "lastName":  "Dutton",
+        "team":  "Ball State",
+        "weight":  239,
+        "height":  76,
+        "jersey":  36,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Shoreline",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.7558829,
+        "homeLongitude":  -122.34104273295449,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5191056",
+        "firstName":  "Donovan",
+        "lastName":  "Hamilton",
+        "team":  "Ball State",
+        "weight":  215,
+        "height":  75,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193264",
+        "firstName":  "Kameron",
+        "lastName":  "Anthony",
+        "team":  "Ball State",
+        "weight":  238,
+        "height":  76,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+                           "111186"
+                       ]
+    },
+    {
+        "id":  "5193319",
+        "firstName":  "Jordan",
+        "lastName":  "Suggs",
+        "team":  "Ball State",
+        "weight":  174,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "O\u0027Fallon",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5922715,
+        "homeLongitude":  -89.9112124,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+                           "111011"
+                       ]
+    },
+    {
+        "id":  "5194640",
+        "firstName":  "Jalen",
+        "lastName":  "Alexander",
+        "team":  "Ball State",
+        "weight":  188,
+        "height":  71,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+                           "111159"
+                       ]
+    },
+    {
+        "id":  "5194649",
+        "firstName":  "Sam",
+        "lastName":  "Feeney",
+        "team":  "Ball State",
+        "weight":  197,
+        "height":  74,
+        "jersey":  48,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "110511"
+                       ]
+    },
+    {
+        "id":  "5194655",
+        "firstName":  "Micah",
+        "lastName":  "Lillard",
+        "team":  "Ball State",
+        "weight":  184,
+        "height":  73,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Lafayette",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4167022,
+        "homeLongitude":  -86.8752869,
+        "homeCountyFIPS":  "18157",
+        "recruitIds":  [
+                           "111190"
+                       ]
+    },
+    {
+        "id":  "5194657",
+        "firstName":  "Eric",
+        "lastName":  "McClain",
+        "team":  "Ball State",
+        "weight":  180,
+        "height":  71,
+        "jersey":  4,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Lombard",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8864687,
+        "homeLongitude":  -88.0201536,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "111128"
+                       ]
+    },
+    {
+        "id":  "5194668",
+        "firstName":  "Layton",
+        "lastName":  "Starks",
+        "team":  "Ball State",
+        "weight":  235,
+        "height":  76,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Versailles",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.052576,
+        "homeLongitude":  -84.7299464,
+        "homeCountyFIPS":  "21239",
+        "recruitIds":  [
+                           "111243"
+                       ]
+    },
+    {
+        "id":  "5194672",
+        "firstName":  "Willizhuan",
+        "lastName":  "Yates",
+        "team":  "Ball State",
+        "weight":  161,
+        "height":  72,
+        "jersey":  20,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Springboro",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5522815,
+        "homeLongitude":  -84.2332718,
+        "homeCountyFIPS":  "39165",
+        "recruitIds":  [
+                           "111232"
+                       ]
+    },
+    {
+        "id":  "5196930",
+        "firstName":  "Deondre",
+        "lastName":  "Shepherd",
+        "team":  "Ball State",
+        "weight":  193,
+        "height":  70,
+        "jersey":  12,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "110394"
+                       ]
+    },
+    {
+        "id":  "5210022",
+        "firstName":  "Derion",
+        "lastName":  "Talbert",
+        "team":  "Ball State",
+        "weight":  165,
+        "height":  69,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "108365"
+                       ]
+    },
+    {
+        "id":  "5210561",
+        "firstName":  "Lucas",
+        "lastName":  "Szymborski",
+        "team":  "Ball State",
+        "weight":  220,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Crown Point",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4169806,
+        "homeLongitude":  -87.3653136,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+                           "108212"
+                       ]
+    },
+    {
+        "id":  "5215312",
+        "firstName":  "Kaden",
+        "lastName":  "Mayle",
+        "team":  "Ball State",
+        "weight":  315,
+        "height":  78,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fremont",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3503303,
+        "homeLongitude":  -83.1218634,
+        "homeCountyFIPS":  "39143",
+        "recruitIds":  [
+                           "108470"
+                       ]
+    },
+    {
+        "id":  "5216498",
+        "firstName":  "Gabe",
+        "lastName":  "Aramboles",
+        "team":  "Ball State",
+        "weight":  196,
+        "height":  72,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Westfield",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0428151,
+        "homeLongitude":  -86.1274888,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218807",
+        "firstName":  "Brody",
+        "lastName":  "Boehm",
+        "team":  "Ball State",
+        "weight":  191,
+        "height":  73,
+        "jersey":  38,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Westfield",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0428151,
+        "homeLongitude":  -86.1274888,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219095",
+        "firstName":  "Reese",
+        "lastName":  "Hill",
+        "team":  "Ball State",
+        "weight":  293,
+        "height":  75,
+        "jersey":  57,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Greenfield",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7855096,
+        "homeLongitude":  -85.7681979,
+        "homeCountyFIPS":  "18059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221405",
+        "firstName":  "George",
+        "lastName":  "Okorie",
+        "team":  "Ball State",
+        "weight":  222,
+        "height":  74,
+        "jersey":  3,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Vancouver",
+        "homeState":  "BC",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222529",
+        "firstName":  "Tobi",
+        "lastName":  "Adewoyin",
+        "team":  "Ball State",
+        "weight":  185,
+        "height":  71,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "108483"
+                       ]
+    },
+    {
+        "id":  "5222586",
+        "firstName":  "Mikeah",
+        "lastName":  "Webster",
+        "team":  "Ball State",
+        "weight":  230,
+        "height":  73,
+        "jersey":  25,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Sheridan",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1350375,
+        "homeLongitude":  -86.2205487,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+                           "108633"
+                       ]
+    },
+    {
+        "id":  "5222601",
+        "firstName":  "Donovan",
+        "lastName":  "Lanier",
+        "team":  "Ball State",
+        "weight":  162,
+        "height":  71,
+        "jersey":  11,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Winter Garden",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5656649,
+        "homeLongitude":  -81.5856742,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "108536"
+                       ]
+    },
+    {
+        "id":  "5222760",
+        "firstName":  "Bodie",
+        "lastName":  "Derrer",
+        "team":  "Ball State",
+        "weight":  205,
+        "height":  74,
+        "jersey":  9,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Arcadia",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1758704,
+        "homeLongitude":  -86.0216521,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222761",
+        "firstName":  "Jamarion",
+        "lastName":  "McDougle",
+        "team":  "Ball State",
+        "weight":  178,
+        "height":  72,
+        "jersey":  10,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Deerfield Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.318342,
+        "homeLongitude":  -80.0996306,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "183162"
+                       ]
+    },
+    {
+        "id":  "5222763",
+        "firstName":  "Russell",
+        "lastName":  "Peterson",
+        "team":  "Ball State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222765",
+        "firstName":  "Jayden",
+        "lastName":  "Bernavil",
+        "team":  "Ball State",
+        "weight":  184,
+        "height":  67,
+        "jersey":  38,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222769",
+        "firstName":  "Justin",
+        "lastName":  "Thomas",
+        "team":  "Ball State",
+        "weight":  231,
+        "height":  72,
+        "jersey":  49,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Flossmoor",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5428123,
+        "homeLongitude":  -87.6847684,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222770",
+        "firstName":  "Drew",
+        "lastName":  "Elliott",
+        "team":  "Ball State",
+        "weight":  211,
+        "height":  73,
+        "jersey":  50,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222772",
+        "firstName":  "Grant",
+        "lastName":  "Haworth",
+        "team":  "Ball State",
+        "weight":  297,
+        "height":  74,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111030"
+                       ]
+    },
+    {
+        "id":  "5222776",
+        "firstName":  "Cole",
+        "lastName":  "Stumbaugh",
+        "team":  "Ball State",
+        "weight":  210,
+        "height":  74,
+        "jersey":  92,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222777",
+        "firstName":  "Scott",
+        "lastName":  "Hudson",
+        "team":  "Ball State",
+        "weight":  274,
+        "height":  74,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222778",
+        "firstName":  "Hunter",
+        "lastName":  "Sanderson",
+        "team":  "Ball State",
+        "weight":  290,
+        "height":  77,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227441",
+        "firstName":  "Blake",
+        "lastName":  "Scriber",
+        "team":  "Ball State",
+        "weight":  280,
+        "height":  75,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230783",
+        "firstName":  "Drew",
+        "lastName":  "Evans",
+        "team":  "Ball State",
+        "weight":  219,
+        "height":  71,
+        "jersey":  55,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236320",
+        "firstName":  "Kamron",
+        "lastName":  "Chamble",
+        "team":  "Ball State",
+        "weight":  176,
+        "height":  71,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Port Orange",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.101628050000002,
+        "homeLongitude":  -81.01059617608054,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236332",
+        "firstName":  "Khalel",
+        "lastName":  "Wright",
+        "team":  "Ball State",
+        "weight":  190,
+        "height":  74,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "108258"
+                       ]
+    },
+    {
+        "id":  "5265528",
+        "firstName":  "Jalen",
+        "lastName":  "Bonds",
+        "team":  "Ball State",
+        "weight":  200,
+        "height":  72,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265534",
+        "firstName":  "Coby",
+        "lastName":  "Tripp",
+        "team":  "Ball State",
+        "weight":  190,
+        "height":  72,
+        "jersey":  95,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Spring Arbor",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265535",
+        "firstName":  "Michael",
+        "lastName":  "Varon",
+        "team":  "Ball State",
+        "weight":  280,
+        "height":  76,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Palatine",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1105779,
+        "homeLongitude":  -88.0336888,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295203",
+        "firstName":  "Brady",
+        "lastName":  "Barrowman",
+        "team":  "Ball State",
+        "weight":  295,
+        "height":  76,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Minooka",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4553084,
+        "homeLongitude":  -88.2617305,
+        "homeCountyFIPS":  "17063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295204",
+        "firstName":  "Ryan",
+        "lastName":  "Eldridge",
+        "team":  "Ball State",
+        "weight":  290,
+        "height":  79,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Goshen",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5824086,
+        "homeLongitude":  -85.834366,
+        "homeCountyFIPS":  "18039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295205",
+        "firstName":  "Tate",
+        "lastName":  "Hoover",
+        "team":  "Ball State",
+        "weight":  240,
+        "height":  74,
+        "jersey":  84,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Manhattan",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1836082,
+        "homeLongitude":  -96.5716694,
+        "homeCountyFIPS":  "20161",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295206",
+        "firstName":  "Lincoln",
+        "lastName":  "Mason",
+        "team":  "Ball State",
+        "weight":  275,
+        "height":  78,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Wilsonville",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3099218,
+        "homeLongitude":  -122.7681602,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295207",
+        "firstName":  "Mason",
+        "lastName":  "Riggins",
+        "team":  "Ball State",
+        "weight":  244,
+        "height":  77,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Zionsville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.950724,
+        "homeLongitude":  -86.2616968,
+        "homeCountyFIPS":  "18011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295208",
+        "firstName":  "Spencer",
+        "lastName":  "Vaka",
+        "team":  "Ball State",
+        "weight":  265,
+        "height":  74,
+        "jersey":  54,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Shawnee",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0416718,
+        "homeLongitude":  -94.7202376,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295210",
+        "firstName":  "CJ",
+        "lastName":  "Zeltwanger",
+        "team":  "Ball State",
+        "weight":  284,
+        "height":  76,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "West Lafayette",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4258686,
+        "homeLongitude":  -86.9080655,
+        "homeCountyFIPS":  "18157",
+        "recruitIds":  [
+
+                       ]
+    }
+]

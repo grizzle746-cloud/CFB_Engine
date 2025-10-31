@@ -1,0 +1,2402 @@
+﻿[
+    {
+        "id":  "4426333",
+        "firstName":  "John",
+        "lastName":  "Emery Jr.",
+        "team":  "UTSA",
+        "weight":  220,
+        "height":  72,
+        "jersey":  14,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Saint Rose",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6820405,
+        "homeLongitude":  -89.55343803342507,
+        "homeCountyFIPS":  "17027",
+        "recruitIds":  [
+                           "122290"
+                       ]
+    },
+    {
+        "id":  "4427959",
+        "firstName":  "Demetris",
+        "lastName":  "Allen",
+        "team":  "UTSA",
+        "weight":  320,
+        "height":  75,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+                           "125074"
+                       ]
+    },
+    {
+        "id":  "4429095",
+        "firstName":  "Jaylen",
+        "lastName":  "Garth",
+        "team":  "UTSA",
+        "weight":  310,
+        "height":  77,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Port Neches",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9913244,
+        "homeLongitude":  -93.9585067,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+                           "118676"
+                       ]
+    },
+    {
+        "id":  "4431158",
+        "firstName":  "Shad",
+        "lastName":  "Banks Jr.",
+        "team":  "UTSA",
+        "weight":  230,
+        "height":  73,
+        "jersey":  17,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431500",
+        "firstName":  "Kendrick",
+        "lastName":  "Blackshire",
+        "team":  "UTSA",
+        "weight":  230,
+        "height":  73,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Duncanville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6518004,
+        "homeLongitude":  -96.9083366,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "115909"
+                       ]
+    },
+    {
+        "id":  "4431569",
+        "firstName":  "Jonah",
+        "lastName":  "Miller",
+        "team":  "UTSA",
+        "weight":  290,
+        "height":  80,
+        "jersey":  78,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+                           "183033"
+                       ]
+    },
+    {
+        "id":  "4565211",
+        "firstName":  "Dan",
+        "lastName":  "Dishman",
+        "team":  "UTSA",
+        "weight":  245,
+        "height":  78,
+        "jersey":  80,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "League City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5074538,
+        "homeLongitude":  -95.0949303,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+                           "120577"
+                       ]
+    },
+    {
+        "id":  "4592570",
+        "firstName":  "Ian",
+        "lastName":  "Jackson",
+        "team":  "UTSA",
+        "weight":  230,
+        "height":  74,
+        "jersey":  24,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Prattville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4640245,
+        "homeLongitude":  -86.4596966,
+        "homeCountyFIPS":  "01001",
+        "recruitIds":  [
+                           "115987"
+                       ]
+    },
+    {
+        "id":  "4678012",
+        "firstName":  "Jimmy",
+        "lastName":  "Wyrick",
+        "team":  "UTSA",
+        "weight":  185,
+        "height":  70,
+        "jersey":  18,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4680602",
+        "firstName":  "Jon",
+        "lastName":  "Jones",
+        "team":  "UTSA",
+        "weight":  270,
+        "height":  76,
+        "jersey":  35,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "McKinney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1976496,
+        "homeLongitude":  -96.6154471,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684676",
+        "firstName":  "Luke",
+        "lastName":  "Lapeze",
+        "team":  "UTSA",
+        "weight":  320,
+        "height":  77,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Humble",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9988312,
+        "homeLongitude":  -95.2621553,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "117636"
+                       ]
+    },
+    {
+        "id":  "4685528",
+        "firstName":  "Kaian",
+        "lastName":  "Roberts-Day",
+        "team":  "UTSA",
+        "weight":  295,
+        "height":  75,
+        "jersey":  97,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Festus",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2207112,
+        "homeLongitude":  -90.3959504,
+        "homeCountyFIPS":  "29099",
+        "recruitIds":  [
+                           "113818"
+                       ]
+    },
+    {
+        "id":  "4685731",
+        "firstName":  "Don",
+        "lastName":  "Munnerlyn",
+        "team":  "UTSA",
+        "weight":  220,
+        "height":  77,
+        "jersey":  57,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4689272",
+        "firstName":  "Jaren",
+        "lastName":  "Randle",
+        "team":  "UTSA",
+        "weight":  180,
+        "height":  74,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698114",
+        "firstName":  "Kamar",
+        "lastName":  "Missouri",
+        "team":  "UTSA",
+        "weight":  310,
+        "height":  77,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Parkville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3773292,
+        "homeLongitude":  -76.5396875,
+        "homeCountyFIPS":  "24005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4700266",
+        "firstName":  "Trevor",
+        "lastName":  "Timmons",
+        "team":  "UTSA",
+        "weight":  300,
+        "height":  75,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Brunswick",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1499528,
+        "homeLongitude":  -81.4914894,
+        "homeCountyFIPS":  "13127",
+        "recruitIds":  [
+                           "118053"
+                       ]
+    },
+    {
+        "id":  "4702790",
+        "firstName":  "DJ",
+        "lastName":  "Allen Jr.",
+        "team":  "UTSA",
+        "weight":  190,
+        "height":  71,
+        "jersey":  15,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Gladewater",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5365333,
+        "homeLongitude":  -94.9427169,
+        "homeCountyFIPS":  "48183",
+        "recruitIds":  [
+                           "113803"
+                       ]
+    },
+    {
+        "id":  "4702801",
+        "firstName":  "Owen",
+        "lastName":  "Pewee",
+        "team":  "UTSA",
+        "weight":  205,
+        "height":  74,
+        "jersey":  13,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "114188"
+                       ]
+    },
+    {
+        "id":  "4702820",
+        "firstName":  "Bryson",
+        "lastName":  "Donnell",
+        "team":  "UTSA",
+        "weight":  210,
+        "height":  70,
+        "jersey":  22,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Tyler",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3512601,
+        "homeLongitude":  -95.3010624,
+        "homeCountyFIPS":  "48423",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702821",
+        "firstName":  "Camron",
+        "lastName":  "Cooper",
+        "team":  "UTSA",
+        "weight":  245,
+        "height":  75,
+        "jersey":  23,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Dayton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0473202,
+        "homeLongitude":  -94.8873913,
+        "homeCountyFIPS":  "48291",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4775136",
+        "firstName":  "Owen",
+        "lastName":  "McCown",
+        "team":  "UTSA",
+        "weight":  190,
+        "height":  73,
+        "jersey":  13,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Rusk",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.7960064,
+        "homeLongitude":  -95.1502214,
+        "homeCountyFIPS":  "48073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4801276",
+        "firstName":  "Houston",
+        "lastName":  "Thomas",
+        "team":  "UTSA",
+        "weight":  245,
+        "height":  77,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "College Station",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5955289,
+        "homeLongitude":  -96.3071042,
+        "homeCountyFIPS":  "48041",
+        "recruitIds":  [
+                           "114971"
+                       ]
+    },
+    {
+        "id":  "4833601",
+        "firstName":  "Tai",
+        "lastName":  "Leonard",
+        "team":  "UTSA",
+        "weight":  260,
+        "height":  75,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870628",
+        "firstName":  "Jameian",
+        "lastName":  "Buxton",
+        "team":  "UTSA",
+        "weight":  325,
+        "height":  73,
+        "jersey":  98,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+                           "112261"
+                       ]
+    },
+    {
+        "id":  "4875763",
+        "firstName":  "Isaac",
+        "lastName":  "Hatfield",
+        "team":  "UTSA",
+        "weight":  230,
+        "height":  74,
+        "jersey":  91,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Georgetown",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876679",
+        "firstName":  "Deandre",
+        "lastName":  "Marshall",
+        "team":  "UTSA",
+        "weight":  325,
+        "height":  79,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+                           "115434"
+                       ]
+    },
+    {
+        "id":  "4877630",
+        "firstName":  "Ben",
+        "lastName":  "Rios",
+        "team":  "UTSA",
+        "weight":  295,
+        "height":  78,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+                           "114997"
+                       ]
+    },
+    {
+        "id":  "4879221",
+        "firstName":  "Cam",
+        "lastName":  "Blaylock",
+        "team":  "UTSA",
+        "weight":  325,
+        "height":  74,
+        "jersey":  88,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Memphis",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1490215,
+        "homeLongitude":  -90.0516285,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890314",
+        "firstName":  "Alpha",
+        "lastName":  "Khan",
+        "team":  "UTSA",
+        "weight":  175,
+        "height":  73,
+        "jersey":  23,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4890325",
+        "firstName":  "Andrew",
+        "lastName":  "Alvarado",
+        "team":  "UTSA",
+        "weight":  305,
+        "height":  76,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Edinburg",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.3013982,
+        "homeLongitude":  -98.1624501,
+        "homeCountyFIPS":  "48215",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4905591",
+        "firstName":  "Bryce",
+        "lastName":  "Grays",
+        "team":  "UTSA",
+        "weight":  205,
+        "height":  73,
+        "jersey":  26,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Richmond",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5821811,
+        "homeLongitude":  -95.7607832,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "115266"
+                       ]
+    },
+    {
+        "id":  "4910729",
+        "firstName":  "Jakevian",
+        "lastName":  "Rodgers",
+        "team":  "UTSA",
+        "weight":  165,
+        "height":  73,
+        "jersey":  27,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Daingerfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0318031,
+        "homeLongitude":  -94.7219895,
+        "homeCountyFIPS":  "48343",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912251",
+        "firstName":  "Jermarius",
+        "lastName":  "Lewis",
+        "team":  "UTSA",
+        "weight":  195,
+        "height":  71,
+        "jersey":  14,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Summit",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2837867,
+        "homeLongitude":  -90.4684315,
+        "homeCountyFIPS":  "28113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912258",
+        "firstName":  "Zach",
+        "lastName":  "Morris",
+        "team":  "UTSA",
+        "weight":  185,
+        "height":  72,
+        "jersey":  20,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Flower Mound",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0283854,
+        "homeLongitude":  -97.0867203,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "115706"
+                       ]
+    },
+    {
+        "id":  "4917054",
+        "firstName":  "David",
+        "lastName":  "Amador II",
+        "team":  "UTSA",
+        "weight":  195,
+        "height":  72,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "113192"
+                       ]
+    },
+    {
+        "id":  "4918111",
+        "firstName":  "A\u0027Marion",
+        "lastName":  "Peterson",
+        "team":  "UTSA",
+        "weight":  215,
+        "height":  72,
+        "jersey":  28,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Wichita Falls",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9137085,
+        "homeLongitude":  -98.4933873,
+        "homeCountyFIPS":  "48485",
+        "recruitIds":  [
+                           "111616"
+                       ]
+    },
+    {
+        "id":  "4923281",
+        "firstName":  "Jamel",
+        "lastName":  "Hardy Jr.",
+        "team":  "UTSA",
+        "weight":  195,
+        "height":  74,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5074246",
+        "firstName":  "Vic",
+        "lastName":  "Shaw",
+        "team":  "UTSA",
+        "weight":  240,
+        "height":  75,
+        "jersey":  31,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Texarkana",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.44628645,
+        "homeLongitude":  -94.07638067493534,
+        "homeCountyFIPS":  "48037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5076952",
+        "firstName":  "Devin",
+        "lastName":  "McCuin",
+        "team":  "UTSA",
+        "weight":  195,
+        "height":  72,
+        "jersey":  14,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Jacksonville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.963778,
+        "homeLongitude":  -95.2705042,
+        "homeCountyFIPS":  "48073",
+        "recruitIds":  [
+                           "112161"
+                       ]
+    },
+    {
+        "id":  "5077341",
+        "firstName":  "Daemian",
+        "lastName":  "Wimberly",
+        "team":  "UTSA",
+        "weight":  265,
+        "height":  76,
+        "jersey":  42,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078070",
+        "firstName":  "James",
+        "lastName":  "Walley Jr.",
+        "team":  "UTSA",
+        "weight":  250,
+        "height":  74,
+        "jersey":  34,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "112713"
+                       ]
+    },
+    {
+        "id":  "5078911",
+        "firstName":  "Devin",
+        "lastName":  "Scura",
+        "team":  "UTSA",
+        "weight":  270,
+        "height":  77,
+        "jersey":  81,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Manor",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3407629,
+        "homeLongitude":  -97.5569456,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "113420"
+                       ]
+    },
+    {
+        "id":  "5079300",
+        "firstName":  "Frankie",
+        "lastName":  "Arthur Jr.",
+        "team":  "UTSA",
+        "weight":  210,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "109120"
+                       ]
+    },
+    {
+        "id":  "5079459",
+        "firstName":  "Brandon",
+        "lastName":  "Jacob Jr.",
+        "team":  "UTSA",
+        "weight":  175,
+        "height":  74,
+        "jersey":  21,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "109019"
+                       ]
+    },
+    {
+        "id":  "5079538",
+        "firstName":  "Kenyan",
+        "lastName":  "Kelly",
+        "team":  "UTSA",
+        "weight":  175,
+        "height":  73,
+        "jersey":  25,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Denison",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7556593,
+        "homeLongitude":  -96.536658,
+        "homeCountyFIPS":  "48181",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081712",
+        "firstName":  "Lawrence",
+        "lastName":  "Brown Jr.",
+        "team":  "UTSA",
+        "weight":  200,
+        "height":  73,
+        "jersey":  39,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Madison Heights",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082324",
+        "firstName":  "Venly",
+        "lastName":  "Tatafu",
+        "team":  "UTSA",
+        "weight":  345,
+        "height":  76,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+                           "183446"
+                       ]
+    },
+    {
+        "id":  "5083590",
+        "firstName":  "Darion",
+        "lastName":  "White",
+        "team":  "UTSA",
+        "weight":  220,
+        "height":  74,
+        "jersey":  44,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Waco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.549333,
+        "homeLongitude":  -97.1466695,
+        "homeCountyFIPS":  "48309",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084802",
+        "firstName":  "AJ",
+        "lastName":  "Wilson",
+        "team":  "UTSA",
+        "weight":  190,
+        "height":  74,
+        "jersey":  84,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Huntsville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7235263,
+        "homeLongitude":  -95.5507771,
+        "homeCountyFIPS":  "48471",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084909",
+        "firstName":  "RJ",
+        "lastName":  "Lester Jr.",
+        "team":  "UTSA",
+        "weight":  180,
+        "height":  75,
+        "jersey":  13,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Fort Smith",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3872218,
+        "homeLongitude":  -94.4248983,
+        "homeCountyFIPS":  "05131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084961",
+        "firstName":  "KK",
+        "lastName":  "Meier",
+        "team":  "UTSA",
+        "weight":  190,
+        "height":  72,
+        "jersey":  28,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Lubbock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5635206,
+        "homeLongitude":  -101.879336,
+        "homeCountyFIPS":  "48303",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085390",
+        "firstName":  "Davin",
+        "lastName":  "Martin",
+        "team":  "UTSA",
+        "weight":  180,
+        "height":  74,
+        "jersey":  30,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "112921"
+                       ]
+    },
+    {
+        "id":  "5091252",
+        "firstName":  "Travon",
+        "lastName":  "Sylvester",
+        "team":  "UTSA",
+        "weight":  280,
+        "height":  74,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093958",
+        "firstName":  "Brandon",
+        "lastName":  "Tucker",
+        "team":  "UTSA",
+        "weight":  225,
+        "height":  71,
+        "jersey":  40,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120299",
+        "firstName":  "Patrick",
+        "lastName":  "Overmyer",
+        "team":  "UTSA",
+        "weight":  235,
+        "height":  77,
+        "jersey":  89,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Kingwood",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0497077,
+        "homeLongitude":  -95.1846301,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "113284"
+                       ]
+    },
+    {
+        "id":  "5121782",
+        "firstName":  "Jaelen",
+        "lastName":  "Smith",
+        "team":  "UTSA",
+        "weight":  190,
+        "height":  74,
+        "jersey":  24,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5140698",
+        "firstName":  "Davion",
+        "lastName":  "Hurth",
+        "team":  "UTSA",
+        "weight":  295,
+        "height":  76,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mesquite",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7666103,
+        "homeLongitude":  -96.599472,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "110785"
+                       ]
+    },
+    {
+        "id":  "5144408",
+        "firstName":  "Briley",
+        "lastName":  "Brown",
+        "team":  "UTSA",
+        "weight":  300,
+        "height":  76,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Helotes",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5635688,
+        "homeLongitude":  -98.6884208,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146666",
+        "firstName":  "Noah",
+        "lastName":  "Lugo",
+        "team":  "UTSA",
+        "weight":  195,
+        "height":  74,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Haslet",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.96116000000001,
+        "homeLongitude":  -97.34228157049023,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "110080"
+                       ]
+    },
+    {
+        "id":  "5147190",
+        "firstName":  "Jashad",
+        "lastName":  "Presley",
+        "team":  "UTSA",
+        "weight":  215,
+        "height":  75,
+        "jersey":  51,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "109830"
+                       ]
+    },
+    {
+        "id":  "5147476",
+        "firstName":  "Zechariah",
+        "lastName":  "Robinson",
+        "team":  "UTSA",
+        "weight":  285,
+        "height":  75,
+        "jersey":  89,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Brookshire",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7860643,
+        "homeLongitude":  -95.9510661,
+        "homeCountyFIPS":  "48473",
+        "recruitIds":  [
+                           "110054"
+                       ]
+    },
+    {
+        "id":  "5148607",
+        "firstName":  "Ty",
+        "lastName":  "Rupe",
+        "team":  "UTSA",
+        "weight":  245,
+        "height":  79,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Spring",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0798826,
+        "homeLongitude":  -95.4172549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149057",
+        "firstName":  "Chidera",
+        "lastName":  "Otutu",
+        "team":  "UTSA",
+        "weight":  305,
+        "height":  73,
+        "jersey":  90,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Pflugerville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4393696,
+        "homeLongitude":  -97.6200043,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+                           "110374"
+                       ]
+    },
+    {
+        "id":  "5151316",
+        "firstName":  "Brandon",
+        "lastName":  "Tennison",
+        "team":  "UTSA",
+        "weight":  190,
+        "height":  70,
+        "jersey":  17,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Gilmer",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7312256,
+        "homeLongitude":  -94.9469309,
+        "homeCountyFIPS":  "48459",
+        "recruitIds":  [
+                           "115391"
+                       ]
+    },
+    {
+        "id":  "5151317",
+        "firstName":  "Robert",
+        "lastName":  "Henry Jr.",
+        "team":  "UTSA",
+        "weight":  205,
+        "height":  69,
+        "jersey":  20,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Lumberton",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.0010729,
+        "homeLongitude":  -89.4521345,
+        "homeCountyFIPS":  "28073",
+        "recruitIds":  [
+                           "183274"
+                       ]
+    },
+    {
+        "id":  "5151318",
+        "firstName":  "Willie",
+        "lastName":  "McCoy III",
+        "team":  "UTSA",
+        "weight":  185,
+        "height":  72,
+        "jersey":  19,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "183276"
+                       ]
+    },
+    {
+        "id":  "5151319",
+        "firstName":  "Nnanna",
+        "lastName":  "Anyanwu",
+        "team":  "UTSA",
+        "weight":  240,
+        "height":  77,
+        "jersey":  33,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Hampton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3870578,
+        "homeLongitude":  -84.2829784,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+                           "183251"
+                       ]
+    },
+    {
+        "id":  "5151320",
+        "firstName":  "Ezekiel",
+        "lastName":  "Saldana",
+        "team":  "UTSA",
+        "weight":  185,
+        "height":  69,
+        "jersey":  83,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Pecos",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151321",
+        "firstName":  "Mason",
+        "lastName":  "Culton",
+        "team":  "UTSA",
+        "weight":  190,
+        "height":  67,
+        "jersey":  42,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151327",
+        "firstName":  "Cory",
+        "lastName":  "Godinet",
+        "team":  "UTSA",
+        "weight":  330,
+        "height":  76,
+        "jersey":  53,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Leone",
+        "homeState":  null,
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183355"
+                       ]
+    },
+    {
+        "id":  "5151329",
+        "firstName":  "Tim",
+        "lastName":  "Huff Jr.",
+        "team":  "UTSA",
+        "weight":  240,
+        "height":  72,
+        "jersey":  47,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155012",
+        "firstName":  "Joseph",
+        "lastName":  "Ugwu Jr.",
+        "team":  "UTSA",
+        "weight":  300,
+        "height":  76,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "110411"
+                       ]
+    },
+    {
+        "id":  "5158465",
+        "firstName":  "Johnny",
+        "lastName":  "Bowens III",
+        "team":  "UTSA",
+        "weight":  300,
+        "height":  75,
+        "jersey":  19,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Judson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5825939,
+        "homeLongitude":  -94.7531912,
+        "homeCountyFIPS":  "48183",
+        "recruitIds":  [
+                           "111455"
+                       ]
+    },
+    {
+        "id":  "5160461",
+        "firstName":  "Chris",
+        "lastName":  "Bryson II",
+        "team":  "UTSA",
+        "weight":  200,
+        "height":  73,
+        "jersey":  16,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160463",
+        "firstName":  "Amare",
+        "lastName":  "Johnson",
+        "team":  "UTSA",
+        "weight":  215,
+        "height":  73,
+        "jersey":  55,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Del Valle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2091,
+        "homeLongitude":  -97.647,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160464",
+        "firstName":  "Michael",
+        "lastName":  "Petro",
+        "team":  "UTSA",
+        "weight":  180,
+        "height":  69,
+        "jersey":  92,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Flower Mound",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0283854,
+        "homeLongitude":  -97.0867203,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160466",
+        "firstName":  "Donald",
+        "lastName":  "Quaite Jr.",
+        "team":  "UTSA",
+        "weight":  340,
+        "height":  78,
+        "jersey":  91,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160468",
+        "firstName":  "Marcellus",
+        "lastName":  "Wilkerson",
+        "team":  "UTSA",
+        "weight":  210,
+        "height":  73,
+        "jersey":  12,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "183327"
+                       ]
+    },
+    {
+        "id":  "5170280",
+        "firstName":  "Justice",
+        "lastName":  "Hurt",
+        "team":  "UTSA",
+        "weight":  200,
+        "height":  72,
+        "jersey":  87,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5191600",
+        "firstName":  "Elijah",
+        "lastName":  "Newell",
+        "team":  "UTSA",
+        "weight":  190,
+        "height":  70,
+        "jersey":  22,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Maumelle",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8667565,
+        "homeLongitude":  -92.4043219,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "110698"
+                       ]
+    },
+    {
+        "id":  "5194309",
+        "firstName":  "Mekhi",
+        "lastName":  "Anderson",
+        "team":  "UTSA",
+        "weight":  170,
+        "height":  69,
+        "jersey":  33,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5207798",
+        "firstName":  "Max",
+        "lastName":  "Gerlich",
+        "team":  "UTSA",
+        "weight":  215,
+        "height":  75,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215185",
+        "firstName":  "Isaiah",
+        "lastName":  "Butler-Tanner",
+        "team":  "UTSA",
+        "weight":  265,
+        "height":  78,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Killeen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1171441,
+        "homeLongitude":  -97.727796,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215220",
+        "firstName":  "Kingston",
+        "lastName":  "Jones",
+        "team":  "UTSA",
+        "weight":  180,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216320",
+        "firstName":  "Corey",
+        "lastName":  "Walls",
+        "team":  "UTSA",
+        "weight":  250,
+        "height":  74,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Rowlett",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9029017,
+        "homeLongitude":  -96.56388,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220881",
+        "firstName":  "Mark",
+        "lastName":  "Rayson III",
+        "team":  "UTSA",
+        "weight":  205,
+        "height":  74,
+        "jersey":  59,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221116",
+        "firstName":  "Devron",
+        "lastName":  "Williams Jr.",
+        "team":  "UTSA",
+        "weight":  310,
+        "height":  76,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Aledo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.69900905,
+        "homeLongitude":  -97.60396629774493,
+        "homeCountyFIPS":  "48367",
+        "recruitIds":  [
+                           "113143"
+                       ]
+    },
+    {
+        "id":  "5222175",
+        "firstName":  "A\u0027Marion",
+        "lastName":  "Breland",
+        "team":  "UTSA",
+        "weight":  310,
+        "height":  81,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223166",
+        "firstName":  "Caile",
+        "lastName":  "Hogan",
+        "team":  "UTSA",
+        "weight":  210,
+        "height":  73,
+        "jersey":  20,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Eltham",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223167",
+        "firstName":  "Will",
+        "lastName":  "Henderson III",
+        "team":  "UTSA",
+        "weight":  185,
+        "height":  70,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Gilmer",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7312256,
+        "homeLongitude":  -94.9469309,
+        "homeCountyFIPS":  "48459",
+        "recruitIds":  [
+                           "109350"
+                       ]
+    },
+    {
+        "id":  "5223168",
+        "firstName":  "Errionn",
+        "lastName":  "Brow",
+        "team":  "UTSA",
+        "weight":  165,
+        "height":  67,
+        "jersey":  36,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "League City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5074538,
+        "homeLongitude":  -95.0949303,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223169",
+        "firstName":  "Tyan",
+        "lastName":  "Milton",
+        "team":  "UTSA",
+        "weight":  180,
+        "height":  71,
+        "jersey":  15,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223170",
+        "firstName":  "Fred",
+        "lastName":  "Lewis",
+        "team":  "UTSA",
+        "weight":  225,
+        "height":  71,
+        "jersey":  41,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Summit",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2837867,
+        "homeLongitude":  -90.4684315,
+        "homeCountyFIPS":  "28113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223171",
+        "firstName":  "David",
+        "lastName":  "Adedoyin",
+        "team":  "UTSA",
+        "weight":  210,
+        "height":  74,
+        "jersey":  49,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223172",
+        "firstName":  "Preston",
+        "lastName":  "Huneycutt",
+        "team":  "UTSA",
+        "weight":  290,
+        "height":  75,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hutto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5427638,
+        "homeLongitude":  -97.5468898,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223173",
+        "firstName":  "Michael",
+        "lastName":  "Owoeye",
+        "team":  "UTSA",
+        "weight":  215,
+        "height":  70,
+        "jersey":  50,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223174",
+        "firstName":  "Matthew",
+        "lastName":  "Lambert",
+        "team":  "UTSA",
+        "weight":  225,
+        "height":  72,
+        "jersey":  56,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Richmond",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5821811,
+        "homeLongitude":  -95.7607832,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223175",
+        "firstName":  "Kenny",
+        "lastName":  "Ozowalu",
+        "team":  "UTSA",
+        "weight":  270,
+        "height":  76,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223176",
+        "firstName":  "Daniel",
+        "lastName":  "Alonso",
+        "team":  "UTSA",
+        "weight":  310,
+        "height":  76,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223177",
+        "firstName":  "Alan",
+        "lastName":  "Pruneda",
+        "team":  "UTSA",
+        "weight":  185,
+        "height":  68,
+        "jersey":  38,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5223178",
+        "firstName":  "Elliott",
+        "lastName":  "Brow",
+        "team":  "UTSA",
+        "weight":  160,
+        "height":  67,
+        "jersey":  82,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "League City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5074538,
+        "homeLongitude":  -95.0949303,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236921",
+        "firstName":  "Cam",
+        "lastName":  "Upshaw Jr.",
+        "team":  "UTSA",
+        "weight":  200,
+        "height":  74,
+        "jersey":  11,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Perry",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1174351,
+        "homeLongitude":  -83.5818147,
+        "homeCountyFIPS":  "12123",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5259348",
+        "firstName":  "King",
+        "lastName":  "Justice",
+        "team":  "UTSA",
+        "weight":  300,
+        "height":  73,
+        "jersey":  48,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Port Charlotte",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.9761707,
+        "homeLongitude":  -82.0906448,
+        "homeCountyFIPS":  "12015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265470",
+        "firstName":  "TJ",
+        "lastName":  "Andrews",
+        "team":  "UTSA",
+        "weight":  210,
+        "height":  74,
+        "jersey":  38,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265533",
+        "firstName":  "Jon",
+        "lastName":  "Stephens III",
+        "team":  "UTSA",
+        "weight":  230,
+        "height":  75,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Katy",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7857853,
+        "homeLongitude":  -95.8243956,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265587",
+        "firstName":  "Jaffer",
+        "lastName":  "Murphy",
+        "team":  "UTSA",
+        "weight":  185,
+        "height":  73,
+        "jersey":  99,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Marion",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0341658,
+        "homeLongitude":  -91.5976773,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265650",
+        "firstName":  "Jaylan",
+        "lastName":  "Jones",
+        "team":  "UTSA",
+        "weight":  300,
+        "height":  72,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Cibolo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5707831,
+        "homeLongitude":  -98.2330927,
+        "homeCountyFIPS":  "48187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297102",
+        "firstName":  "John",
+        "lastName":  "Solitaire",
+        "team":  "UTSA",
+        "weight":  195,
+        "height":  69,
+        "jersey":  21,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297103",
+        "firstName":  "Armoni",
+        "lastName":  "Rue",
+        "team":  "UTSA",
+        "weight":  175,
+        "height":  71,
+        "jersey":  29,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297104",
+        "firstName":  "Tangoh",
+        "lastName":  "Njoh",
+        "team":  "UTSA",
+        "weight":  195,
+        "height":  73,
+        "jersey":  29,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297105",
+        "firstName":  "Caleb",
+        "lastName":  "Garcia",
+        "team":  "UTSA",
+        "weight":  180,
+        "height":  69,
+        "jersey":  31,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Maricopa",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.058129,
+        "homeLongitude":  -112.0477554,
+        "homeCountyFIPS":  "04021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297106",
+        "firstName":  "Trevon",
+        "lastName":  "Hogan",
+        "team":  "UTSA",
+        "weight":  170,
+        "height":  73,
+        "jersey":  32,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "La Porte",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6657838,
+        "homeLongitude":  -95.0193729,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297107",
+        "firstName":  "Wyatt",
+        "lastName":  "Smiley",
+        "team":  "UTSA",
+        "weight":  180,
+        "height":  76,
+        "jersey":  34,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "West Linn",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.3656761,
+        "homeLongitude":  -122.6123141,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297108",
+        "firstName":  "Breck",
+        "lastName":  "Chambers",
+        "team":  "UTSA",
+        "weight":  200,
+        "height":  73,
+        "jersey":  37,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Crawford",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.5343308,
+        "homeLongitude":  -97.44307,
+        "homeCountyFIPS":  "48309",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297109",
+        "firstName":  "Tristan",
+        "lastName":  "Escobar",
+        "team":  "UTSA",
+        "weight":  190,
+        "height":  72,
+        "jersey":  37,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297111",
+        "firstName":  "Mike",
+        "lastName":  "Williams Jr.",
+        "team":  "UTSA",
+        "weight":  275,
+        "height":  77,
+        "jersey":  46,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Nocatee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.09577555,
+        "homeLongitude":  -81.3999866157192,
+        "homeCountyFIPS":  "12109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297112",
+        "firstName":  "Eucebio",
+        "lastName":  "Ramos",
+        "team":  "UTSA",
+        "weight":  315,
+        "height":  76,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297113",
+        "firstName":  "Darrell",
+        "lastName":  "Jones",
+        "team":  "UTSA",
+        "weight":  340,
+        "height":  76,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297115",
+        "firstName":  "Jesse",
+        "lastName":  "Perez",
+        "team":  "UTSA",
+        "weight":  135,
+        "height":  67,
+        "jersey":  98,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "San Antonio",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4246002,
+        "homeLongitude":  -98.4951405,
+        "homeCountyFIPS":  "48029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297116",
+        "firstName":  "Ahamad",
+        "lastName":  "Chapman",
+        "team":  "UTSA",
+        "weight":  175,
+        "height":  74,
+        "jersey":  0,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "San Bernardino",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1083449,
+        "homeLongitude":  -117.2897652,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    }
+]

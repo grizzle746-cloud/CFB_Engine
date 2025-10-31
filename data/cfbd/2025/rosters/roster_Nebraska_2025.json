@@ -1,0 +1,2502 @@
+﻿[
+    {
+        "id":  "4428941",
+        "firstName":  "Javin",
+        "lastName":  "Wright",
+        "team":  "Nebraska",
+        "weight":  230,
+        "height":  77,
+        "jersey":  33,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429031",
+        "firstName":  "Turner",
+        "lastName":  "Corcoran",
+        "team":  "Nebraska",
+        "weight":  310,
+        "height":  78,
+        "jersey":  69,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lawrence",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9719384,
+        "homeLongitude":  -95.2359496,
+        "homeCountyFIPS":  "20045",
+        "recruitIds":  [
+                           "118455"
+                       ]
+    },
+    {
+        "id":  "4431593",
+        "firstName":  "Rocco",
+        "lastName":  "Spindler",
+        "team":  "Nebraska",
+        "weight":  320,
+        "height":  77,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Clarkston",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.735863,
+        "homeLongitude":  -83.4188304,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "115801"
+                       ]
+    },
+    {
+        "id":  "4431619",
+        "firstName":  "Ceyair",
+        "lastName":  "Wright",
+        "team":  "Nebraska",
+        "weight":  190,
+        "height":  72,
+        "jersey":  15,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "115821"
+                       ]
+    },
+    {
+        "id":  "4432717",
+        "firstName":  "Elijah",
+        "lastName":  "Jeudy",
+        "team":  "Nebraska",
+        "weight":  300,
+        "height":  75,
+        "jersey":  16,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "115949"
+                       ]
+    },
+    {
+        "id":  "4567803",
+        "firstName":  "Teddy",
+        "lastName":  "Prochazka",
+        "team":  "Nebraska",
+        "weight":  320,
+        "height":  82,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Elkhorn",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2860699,
+        "homeLongitude":  -96.2346121,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "115973"
+                       ]
+    },
+    {
+        "id":  "4594329",
+        "firstName":  "Henry",
+        "lastName":  "Lutovsky",
+        "team":  "Nebraska",
+        "weight":  320,
+        "height":  78,
+        "jersey":  59,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Crawfordsville",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "116202"
+                       ]
+    },
+    {
+        "id":  "4613124",
+        "firstName":  "Marques",
+        "lastName":  "Watson-Trent",
+        "team":  "Nebraska",
+        "weight":  225,
+        "height":  71,
+        "jersey":  26,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "121288"
+                       ]
+    },
+    {
+        "id":  "4683263",
+        "firstName":  "Heinrich",
+        "lastName":  "Haarberg",
+        "team":  "Nebraska",
+        "weight":  230,
+        "height":  77,
+        "jersey":  10,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Kearney",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.699478,
+        "homeLongitude":  -99.081858,
+        "homeCountyFIPS":  "31019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685274",
+        "firstName":  "Janiran",
+        "lastName":  "Bonner",
+        "team":  "Nebraska",
+        "weight":  225,
+        "height":  74,
+        "jersey":  16,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Ellenwood",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6101096,
+        "homeLongitude":  -84.287978,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+                           "113856"
+                       ]
+    },
+    {
+        "id":  "4685424",
+        "firstName":  "Dane",
+        "lastName":  "Key",
+        "team":  "Nebraska",
+        "weight":  210,
+        "height":  75,
+        "jersey":  18,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lexington",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0464066,
+        "homeLongitude":  -84.4970393,
+        "homeCountyFIPS":  "21067",
+        "recruitIds":  [
+                           "113778"
+                       ]
+    },
+    {
+        "id":  "4685439",
+        "firstName":  "Dasan",
+        "lastName":  "McCullough",
+        "team":  "Nebraska",
+        "weight":  235,
+        "height":  77,
+        "jersey":  22,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Kansas City",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1134562,
+        "homeLongitude":  -94.626497,
+        "homeCountyFIPS":  "20209",
+        "recruitIds":  [
+                           "113618"
+                       ]
+    },
+    {
+        "id":  "4685519",
+        "firstName":  "Elijah",
+        "lastName":  "Pritchett",
+        "team":  "Nebraska",
+        "weight":  325,
+        "height":  78,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+                           "113580"
+                       ]
+    },
+    {
+        "id":  "4686045",
+        "firstName":  "Marques",
+        "lastName":  "Buford Jr.",
+        "team":  "Nebraska",
+        "weight":  190,
+        "height":  71,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "190078"
+                       ]
+    },
+    {
+        "id":  "4832033",
+        "firstName":  "Justin",
+        "lastName":  "Evans",
+        "team":  "Nebraska",
+        "weight":  315,
+        "height":  74,
+        "jersey":  51,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "East Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.767323,
+        "homeLongitude":  -74.2048677,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "115019"
+                       ]
+    },
+    {
+        "id":  "4832955",
+        "firstName":  "Emmett",
+        "lastName":  "Johnson",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  71,
+        "jersey":  21,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Minneapolis",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9772995,
+        "homeLongitude":  -93.2654692,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869605",
+        "firstName":  "Gage",
+        "lastName":  "Stenger",
+        "team":  "Nebraska",
+        "weight":  220,
+        "height":  74,
+        "jersey":  47,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "114675"
+                       ]
+    },
+    {
+        "id":  "4870725",
+        "firstName":  "Gunnar",
+        "lastName":  "Gottula",
+        "team":  "Nebraska",
+        "weight":  305,
+        "height":  78,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870884",
+        "firstName":  "Mac",
+        "lastName":  "Markway",
+        "team":  "Nebraska",
+        "weight":  250,
+        "height":  76,
+        "jersey":  87,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "111492"
+                       ]
+    },
+    {
+        "id":  "4870891",
+        "firstName":  "Cameron",
+        "lastName":  "Lenhardt",
+        "team":  "Nebraska",
+        "weight":  270,
+        "height":  75,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Staten Island",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.564209,
+        "homeLongitude":  -74.12530461995391,
+        "homeCountyFIPS":  "36085",
+        "recruitIds":  [
+                           "111553"
+                       ]
+    },
+    {
+        "id":  "4870917",
+        "firstName":  "Justyn",
+        "lastName":  "Rhett",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  73,
+        "jersey":  19,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "111622"
+                       ]
+    },
+    {
+        "id":  "4870986",
+        "firstName":  "Rahmir",
+        "lastName":  "Stewart",
+        "team":  "Nebraska",
+        "weight":  220,
+        "height":  71,
+        "jersey":  32,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4872462",
+        "firstName":  "Derek",
+        "lastName":  "Branch",
+        "team":  "Nebraska",
+        "weight":  195,
+        "height":  71,
+        "jersey":  24,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4872467",
+        "firstName":  "Michael",
+        "lastName":  "Booker III",
+        "team":  "Nebraska",
+        "weight":  230,
+        "height":  73,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Grand Prairie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.657368000000005,
+        "homeLongitude":  -97.02846624175038,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4910223",
+        "firstName":  "Malcolm",
+        "lastName":  "Hartzog Jr.",
+        "team":  "Nebraska",
+        "weight":  185,
+        "height":  69,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Silver Creek",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4910230",
+        "firstName":  "Tyler",
+        "lastName":  "Knaak",
+        "team":  "Nebraska",
+        "weight":  325,
+        "height":  78,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Cottonwood Heights",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6196702,
+        "homeLongitude":  -111.8102104,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+                           "114734"
+                       ]
+    },
+    {
+        "id":  "4918420",
+        "firstName":  "Maverick",
+        "lastName":  "Noonan",
+        "team":  "Nebraska",
+        "weight":  245,
+        "height":  76,
+        "jersey":  22,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918457",
+        "firstName":  "Dylan",
+        "lastName":  "Rogers",
+        "team":  "Nebraska",
+        "weight":  240,
+        "height":  75,
+        "jersey":  52,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "112153"
+                       ]
+    },
+    {
+        "id":  "4921253",
+        "firstName":  "Brock",
+        "lastName":  "Knutson",
+        "team":  "Nebraska",
+        "weight":  310,
+        "height":  79,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Scottsbluff",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.866634,
+        "homeLongitude":  -103.667166,
+        "homeCountyFIPS":  "31157",
+        "recruitIds":  [
+                           "112144"
+                       ]
+    },
+    {
+        "id":  "4935302",
+        "firstName":  "Sam",
+        "lastName":  "Sledge",
+        "team":  "Nebraska",
+        "weight":  300,
+        "height":  76,
+        "jersey":  62,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "112277"
+                       ]
+    },
+    {
+        "id":  "4954452",
+        "firstName":  "Riley",
+        "lastName":  "Van Poppel",
+        "team":  "Nebraska",
+        "weight":  295,
+        "height":  77,
+        "jersey":  44,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Argyle",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.110156,
+        "homeLongitude":  -97.17940980147037,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "111632"
+                       ]
+    },
+    {
+        "id":  "5075705",
+        "firstName":  "Demitrius",
+        "lastName":  "Bell",
+        "team":  "Nebraska",
+        "weight":  195,
+        "height":  72,
+        "jersey":  11,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "111712"
+                       ]
+    },
+    {
+        "id":  "5078067",
+        "firstName":  "Sua",
+        "lastName":  "Lefotu",
+        "team":  "Nebraska",
+        "weight":  300,
+        "height":  75,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Bellflower",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8825705,
+        "homeLongitude":  -118.1167679,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "112593"
+                       ]
+    },
+    {
+        "id":  "5078312",
+        "firstName":  "Nyziah",
+        "lastName":  "Hunter",
+        "team":  "Nebraska",
+        "weight":  205,
+        "height":  73,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Salinas",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.6744117,
+        "homeLongitude":  -121.6550372,
+        "homeCountyFIPS":  "06053",
+        "recruitIds":  [
+                           "111647"
+                       ]
+    },
+    {
+        "id":  "5079358",
+        "firstName":  "Mario",
+        "lastName":  "Buford",
+        "team":  "Nebraska",
+        "weight":  175,
+        "height":  72,
+        "jersey":  31,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "109091"
+                       ]
+    },
+    {
+        "id":  "5079525",
+        "firstName":  "Willis",
+        "lastName":  "McGahee IV",
+        "team":  "Nebraska",
+        "weight":  240,
+        "height":  73,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "109343"
+                       ]
+    },
+    {
+        "id":  "5079572",
+        "firstName":  "Dylan",
+        "lastName":  "Raiola",
+        "team":  "Nebraska",
+        "weight":  230,
+        "height":  75,
+        "jersey":  15,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "108719"
+                       ]
+    },
+    {
+        "id":  "5079637",
+        "firstName":  "Gibson",
+        "lastName":  "Pyle",
+        "team":  "Nebraska",
+        "weight":  295,
+        "height":  77,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "109351"
+                       ]
+    },
+    {
+        "id":  "5079639",
+        "firstName":  "Williams",
+        "lastName":  "Nwaneri",
+        "team":  "Nebraska",
+        "weight":  265,
+        "height":  79,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Lee\u0027s Summit",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9107156,
+        "homeLongitude":  -94.3821295,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "108706"
+                       ]
+    },
+    {
+        "id":  "5081093",
+        "firstName":  "DeShon",
+        "lastName":  "Singleton",
+        "team":  "Nebraska",
+        "weight":  210,
+        "height":  75,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Amite",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7265747,
+        "homeLongitude":  -90.5089815,
+        "homeCountyFIPS":  "22105",
+        "recruitIds":  [
+                           "183449"
+                       ]
+    },
+    {
+        "id":  "5081096",
+        "firstName":  "Roman",
+        "lastName":  "Mangini",
+        "team":  "Nebraska",
+        "weight":  170,
+        "height":  70,
+        "jersey":  26,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Mesa",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4151117,
+        "homeLongitude":  -111.8314773,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081100",
+        "firstName":  "Dylan",
+        "lastName":  "Parrott",
+        "team":  "Nebraska",
+        "weight":  320,
+        "height":  77,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Eldridge",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6580864,
+        "homeLongitude":  -90.5845823,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081107",
+        "firstName":  "Luke",
+        "lastName":  "Lindenmeyer",
+        "team":  "Nebraska",
+        "weight":  250,
+        "height":  75,
+        "jersey":  44,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "La Vista",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083370",
+        "firstName":  "Jacory",
+        "lastName":  "Barney Jr.",
+        "team":  "Nebraska",
+        "weight":  170,
+        "height":  72,
+        "jersey":  17,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Florida City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.4480101,
+        "homeLongitude":  -80.479102,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "109157"
+                       ]
+    },
+    {
+        "id":  "5083448",
+        "firstName":  "Kevin",
+        "lastName":  "Gallic",
+        "team":  "Nebraska",
+        "weight":  240,
+        "height":  71,
+        "jersey":  46,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Warren",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6306575,
+        "homeLongitude":  -74.52266907823278,
+        "homeCountyFIPS":  "34035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083700",
+        "firstName":  "Caleb",
+        "lastName":  "Benning",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "109324"
+                       ]
+    },
+    {
+        "id":  "5084564",
+        "firstName":  "Jaylen",
+        "lastName":  "George",
+        "team":  "Nebraska",
+        "weight":  285,
+        "height":  75,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5087700",
+        "firstName":  "Vincent",
+        "lastName":  "Genatone",
+        "team":  "Nebraska",
+        "weight":  225,
+        "height":  72,
+        "jersey":  30,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "North Platte",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1238873,
+        "homeLongitude":  -100.7654232,
+        "homeCountyFIPS":  "31111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092218",
+        "firstName":  "Tristan",
+        "lastName":  "Alvano",
+        "team":  "Nebraska",
+        "weight":  210,
+        "height":  73,
+        "jersey":  30,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "113325"
+                       ]
+    },
+    {
+        "id":  "5092567",
+        "firstName":  "Gabe",
+        "lastName":  "Moore",
+        "team":  "Nebraska",
+        "weight":  290,
+        "height":  77,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Louisville",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1237377,
+        "homeLongitude":  -89.0550624,
+        "homeCountyFIPS":  "28159",
+        "recruitIds":  [
+                           "114000"
+                       ]
+    },
+    {
+        "id":  "5110168",
+        "firstName":  "Carter",
+        "lastName":  "Nelson",
+        "team":  "Nebraska",
+        "weight":  240,
+        "height":  77,
+        "jersey":  29,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Ainsworth",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.546904,
+        "homeLongitude":  -99.8625218,
+        "homeCountyFIPS":  "31017",
+        "recruitIds":  [
+                           "108753"
+                       ]
+    },
+    {
+        "id":  "5110438",
+        "firstName":  "Preston",
+        "lastName":  "Taumua",
+        "team":  "Nebraska",
+        "weight":  325,
+        "height":  76,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Waipahu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.3866667,
+        "homeLongitude":  -158.0091667,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "108971"
+                       ]
+    },
+    {
+        "id":  "5110447",
+        "firstName":  "Grant",
+        "lastName":  "Brix",
+        "team":  "Nebraska",
+        "weight":  310,
+        "height":  78,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Logan",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6430459,
+        "homeLongitude":  -95.7888975,
+        "homeCountyFIPS":  "19085",
+        "recruitIds":  [
+                           "108781"
+                       ]
+    },
+    {
+        "id":  "5110456",
+        "firstName":  "Kahmir",
+        "lastName":  "Prescott",
+        "team":  "Nebraska",
+        "weight":  195,
+        "height":  73,
+        "jersey":  12,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110494",
+        "firstName":  "Marcos",
+        "lastName":  "Davila",
+        "team":  "Nebraska",
+        "weight":  235,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Midland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.9973662,
+        "homeLongitude":  -102.0779482,
+        "homeCountyFIPS":  "48329",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120221",
+        "firstName":  "Brice",
+        "lastName":  "Turner",
+        "team":  "Nebraska",
+        "weight":  205,
+        "height":  73,
+        "jersey":  40,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Bay City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.9827565,
+        "homeLongitude":  -95.969402,
+        "homeCountyFIPS":  "48321",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120456",
+        "firstName":  "Kwinten",
+        "lastName":  "Ives",
+        "team":  "Nebraska",
+        "weight":  215,
+        "height":  75,
+        "jersey":  28,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Beverly",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0653889,
+        "homeLongitude":  -74.9190558,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121534",
+        "firstName":  "Jason",
+        "lastName":  "Maciejczak",
+        "team":  "Nebraska",
+        "weight":  310,
+        "height":  75,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Pierre",
+        "homeState":  "SD",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.368305,
+        "homeLongitude":  -100.351185,
+        "homeCountyFIPS":  "46065",
+        "recruitIds":  [
+                           "112934"
+                       ]
+    },
+    {
+        "id":  "5121603",
+        "firstName":  "Mason",
+        "lastName":  "Goldman",
+        "team":  "Nebraska",
+        "weight":  270,
+        "height":  77,
+        "jersey":  58,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Gretna",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1469269,
+        "homeLongitude":  -96.2390053,
+        "homeCountyFIPS":  "31153",
+        "recruitIds":  [
+                           "112281"
+                       ]
+    },
+    {
+        "id":  "5125074",
+        "firstName":  "Jeremiah",
+        "lastName":  "Charles",
+        "team":  "Nebraska",
+        "weight":  175,
+        "height":  72,
+        "jersey":  25,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "112518"
+                       ]
+    },
+    {
+        "id":  "5127041",
+        "firstName":  "Vincent",
+        "lastName":  "Shavers Jr.",
+        "team":  "Nebraska",
+        "weight":  225,
+        "height":  73,
+        "jersey":  1,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5127737",
+        "firstName":  "Roger",
+        "lastName":  "Gradney",
+        "team":  "Nebraska",
+        "weight":  225,
+        "height":  72,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Lake Charles",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2265949,
+        "homeLongitude":  -93.2173759,
+        "homeCountyFIPS":  "22019",
+        "recruitIds":  [
+                           "109121"
+                       ]
+    },
+    {
+        "id":  "5137739",
+        "firstName":  "Eric",
+        "lastName":  "Ingwerson",
+        "team":  "Nebraska",
+        "weight":  255,
+        "height":  79,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Papillion",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1544433,
+        "homeLongitude":  -96.0422378,
+        "homeCountyFIPS":  "31153",
+        "recruitIds":  [
+                           "110053"
+                       ]
+    },
+    {
+        "id":  "5141536",
+        "firstName":  "Christian",
+        "lastName":  "Jones",
+        "team":  "Nebraska",
+        "weight":  235,
+        "height":  74,
+        "jersey":  50,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Elkhorn",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2860699,
+        "homeLongitude":  -96.2346121,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "106348"
+                       ]
+    },
+    {
+        "id":  "5141556",
+        "firstName":  "TJ",
+        "lastName":  "Lateef",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Compton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.894927,
+        "homeLongitude":  -118.226624,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "106431"
+                       ]
+    },
+    {
+        "id":  "5141577",
+        "firstName":  "Julian",
+        "lastName":  "Marks",
+        "team":  "Nebraska",
+        "weight":  310,
+        "height":  76,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Olathe",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8838856,
+        "homeLongitude":  -94.81887,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141599",
+        "firstName":  "Cortez",
+        "lastName":  "Mills Jr.",
+        "team":  "Nebraska",
+        "weight":  185,
+        "height":  72,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Homestead",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.4718946,
+        "homeLongitude":  -80.4759905,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "106304"
+                       ]
+    },
+    {
+        "id":  "5141607",
+        "firstName":  "Isaiah",
+        "lastName":  "Mozee",
+        "team":  "Nebraska",
+        "weight":  210,
+        "height":  72,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "106510"
+                       ]
+    },
+    {
+        "id":  "5141623",
+        "firstName":  "Jamarion",
+        "lastName":  "Parker",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  71,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "106579"
+                       ]
+    },
+    {
+        "id":  "5141649",
+        "firstName":  "Malcolm",
+        "lastName":  "Simpson",
+        "team":  "Nebraska",
+        "weight":  285,
+        "height":  75,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Hitchcock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.3482905,
+        "homeLongitude":  -95.0160368,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+                           "106462"
+                       ]
+    },
+    {
+        "id":  "5141796",
+        "firstName":  "Ashton",
+        "lastName":  "Murphy",
+        "team":  "Nebraska",
+        "weight":  275,
+        "height":  77,
+        "jersey":  57,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Elkhorn",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2860699,
+        "homeLongitude":  -96.2346121,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142706",
+        "firstName":  "Caden",
+        "lastName":  "VerMaas",
+        "team":  "Nebraska",
+        "weight":  190,
+        "height":  72,
+        "jersey":  48,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5143171",
+        "firstName":  "Larry",
+        "lastName":  "Tarver Jr.",
+        "team":  "Nebraska",
+        "weight":  175,
+        "height":  71,
+        "jersey":  18,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5144160",
+        "firstName":  "Keelan",
+        "lastName":  "Smith",
+        "team":  "Nebraska",
+        "weight":  205,
+        "height":  75,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Liberty",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.246479,
+        "homeLongitude":  -94.419079,
+        "homeCountyFIPS":  "29047",
+        "recruitIds":  [
+                           "112036"
+                       ]
+    },
+    {
+        "id":  "5146969",
+        "firstName":  "Kamdyn",
+        "lastName":  "Koch",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  74,
+        "jersey":  37,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Westminster",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5752639,
+        "homeLongitude":  -76.9959277,
+        "homeCountyFIPS":  "24013",
+        "recruitIds":  [
+                           "110998"
+                       ]
+    },
+    {
+        "id":  "5146970",
+        "firstName":  "Tyson",
+        "lastName":  "Terry",
+        "team":  "Nebraska",
+        "weight":  310,
+        "height":  74,
+        "jersey":  71,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "106645"
+                       ]
+    },
+    {
+        "id":  "5147194",
+        "firstName":  "Amare",
+        "lastName":  "Sanders",
+        "team":  "Nebraska",
+        "weight":  190,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147687",
+        "firstName":  "Jake",
+        "lastName":  "Peters",
+        "team":  "Nebraska",
+        "weight":  300,
+        "height":  75,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cedar Falls",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5274123,
+        "homeLongitude":  -92.4453179,
+        "homeCountyFIPS":  "19013",
+        "recruitIds":  [
+                           "110354"
+                       ]
+    },
+    {
+        "id":  "5147688",
+        "firstName":  "Braylen",
+        "lastName":  "Prude",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  76,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147942",
+        "firstName":  "Landen",
+        "lastName":  "Davidson",
+        "team":  "Nebraska",
+        "weight":  305,
+        "height":  76,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Broomfield",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9203827,
+        "homeLongitude":  -105.0691464,
+        "homeCountyFIPS":  "08014",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148418",
+        "firstName":  "Donovan",
+        "lastName":  "Jones",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  73,
+        "jersey":  37,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "110093"
+                       ]
+    },
+    {
+        "id":  "5148624",
+        "firstName":  "Quinn",
+        "lastName":  "Clark",
+        "team":  "Nebraska",
+        "weight":  210,
+        "height":  77,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bozeman",
+        "homeState":  "MT",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.6794293,
+        "homeLongitude":  -111.0440474,
+        "homeCountyFIPS":  "30031",
+        "recruitIds":  [
+                           "110032"
+                       ]
+    },
+    {
+        "id":  "5148943",
+        "firstName":  "Rex",
+        "lastName":  "Guthrie",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  73,
+        "jersey":  21,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Littleton",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.613321,
+        "homeLongitude":  -105.0166498,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+                           "110210"
+                       ]
+    },
+    {
+        "id":  "5151038",
+        "firstName":  "Kyle",
+        "lastName":  "Cunanan",
+        "team":  "Nebraska",
+        "weight":  180,
+        "height":  70,
+        "jersey":  91,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152192",
+        "firstName":  "Cayden",
+        "lastName":  "Echternach",
+        "team":  "Nebraska",
+        "weight":  260,
+        "height":  76,
+        "jersey":  48,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Bennington",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3647193,
+        "homeLongitude":  -96.1577968,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154764",
+        "firstName":  "Jamir",
+        "lastName":  "Conn",
+        "team":  "Nebraska",
+        "weight":  180,
+        "height":  71,
+        "jersey":  13,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155109",
+        "firstName":  "Blye",
+        "lastName":  "Hill",
+        "team":  "Nebraska",
+        "weight":  195,
+        "height":  76,
+        "jersey":  23,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159492",
+        "firstName":  "Conor",
+        "lastName":  "Connealy",
+        "team":  "Nebraska",
+        "weight":  260,
+        "height":  76,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Elkhorn",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2860699,
+        "homeLongitude":  -96.2346121,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159495",
+        "firstName":  "Jacob",
+        "lastName":  "Bower",
+        "team":  "Nebraska",
+        "weight":  220,
+        "height":  73,
+        "jersey":  54,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Rancho Santa Margarita",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6408845,
+        "homeLongitude":  -117.6029341,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159496",
+        "firstName":  "Jacob",
+        "lastName":  "Brandl",
+        "team":  "Nebraska",
+        "weight":  305,
+        "height":  75,
+        "jersey":  78,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159500",
+        "firstName":  "Luke",
+        "lastName":  "Longval",
+        "team":  "Nebraska",
+        "weight":  215,
+        "height":  74,
+        "jersey":  17,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Sioux City",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4966815,
+        "homeLongitude":  -96.4058782,
+        "homeCountyFIPS":  "19193",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163093",
+        "firstName":  "Conor",
+        "lastName":  "Booth",
+        "team":  "Nebraska",
+        "weight":  215,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Wahoo",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2111084,
+        "homeLongitude":  -96.6197985,
+        "homeCountyFIPS":  "31155",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163745",
+        "firstName":  "Jalyn",
+        "lastName":  "Gramstad",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  72,
+        "jersey":  12,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Lester",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165110",
+        "firstName":  "Andrew",
+        "lastName":  "Marshall",
+        "team":  "Nebraska",
+        "weight":  190,
+        "height":  72,
+        "jersey":  10,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Eastvale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9766799,
+        "homeLongitude":  -117.5598444,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5174993",
+        "firstName":  "Kenneth",
+        "lastName":  "Williams",
+        "team":  "Nebraska",
+        "weight":  190,
+        "height":  69,
+        "jersey":  25,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5195297",
+        "firstName":  "Dawson",
+        "lastName":  "Merritt",
+        "team":  "Nebraska",
+        "weight":  225,
+        "height":  75,
+        "jersey":  51,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Stilwell",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7691755,
+        "homeLongitude":  -94.6563454,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "106312"
+                       ]
+    },
+    {
+        "id":  "5197030",
+        "firstName":  "Jordan",
+        "lastName":  "Ochoa",
+        "team":  "Nebraska",
+        "weight":  240,
+        "height":  76,
+        "jersey":  94,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Castle Rock",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3724232,
+        "homeLongitude":  -104.8586706,
+        "homeCountyFIPS":  "08035",
+        "recruitIds":  [
+                           "110811"
+                       ]
+    },
+    {
+        "id":  "5201876",
+        "firstName":  "Kade",
+        "lastName":  "Pietrzak",
+        "team":  "Nebraska",
+        "weight":  265,
+        "height":  77,
+        "jersey":  73,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "West Fargo",
+        "homeState":  "ND",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.874967,
+        "homeLongitude":  -96.900362,
+        "homeCountyFIPS":  "38017",
+        "recruitIds":  [
+                           "106575"
+                       ]
+    },
+    {
+        "id":  "5207860",
+        "firstName":  "Bryson",
+        "lastName":  "Webber",
+        "team":  "Nebraska",
+        "weight":  190,
+        "height":  75,
+        "jersey":  39,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+                           "106625"
+                       ]
+    },
+    {
+        "id":  "5209708",
+        "firstName":  "Jackson",
+        "lastName":  "Carpenter",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  73,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5210562",
+        "firstName":  "Tanner",
+        "lastName":  "Terch",
+        "team":  "Nebraska",
+        "weight":  190,
+        "height":  73,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Littleton",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.613321,
+        "homeLongitude":  -105.0166498,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214458",
+        "firstName":  "Brian",
+        "lastName":  "Tapu",
+        "team":  "Nebraska",
+        "weight":  295,
+        "height":  77,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "South Auckland",
+        "homeState":  "",
+        "homeCountry":  "New Zealand",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214466",
+        "firstName":  "Shawn",
+        "lastName":  "Hammerbeck",
+        "team":  "Nebraska",
+        "weight":  265,
+        "height":  78,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hamill",
+        "homeState":  "SD",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214503",
+        "firstName":  "Jeremiah",
+        "lastName":  "Jones",
+        "team":  "Nebraska",
+        "weight":  225,
+        "height":  76,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Murray",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.6103334,
+        "homeLongitude":  -88.314761,
+        "homeCountyFIPS":  "21035",
+        "recruitIds":  [
+                           "106563"
+                       ]
+    },
+    {
+        "id":  "5215159",
+        "firstName":  "Pierce",
+        "lastName":  "Mooberry",
+        "team":  "Nebraska",
+        "weight":  220,
+        "height":  75,
+        "jersey":  56,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219062",
+        "firstName":  "Izaac",
+        "lastName":  "Dickey",
+        "team":  "Nebraska",
+        "weight":  220,
+        "height":  70,
+        "jersey":  45,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Stromsburg",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1135884,
+        "homeLongitude":  -97.5977434,
+        "homeCountyFIPS":  "31143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219064",
+        "firstName":  "Bode",
+        "lastName":  "Soukup",
+        "team":  "Nebraska",
+        "weight":  205,
+        "height":  74,
+        "jersey":  11,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Blair",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5444379,
+        "homeLongitude":  -96.1250151,
+        "homeCountyFIPS":  "31177",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219065",
+        "firstName":  "Connor",
+        "lastName":  "Schutt",
+        "team":  "Nebraska",
+        "weight":  225,
+        "height":  78,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Wahoo",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2111084,
+        "homeLongitude":  -96.6197985,
+        "homeCountyFIPS":  "31155",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219066",
+        "firstName":  "Danny",
+        "lastName":  "King",
+        "team":  "Nebraska",
+        "weight":  245,
+        "height":  76,
+        "jersey":  49,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Bloomington",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8322405,
+        "homeLongitude":  -93.3204872,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219067",
+        "firstName":  "Derek",
+        "lastName":  "Wacker",
+        "team":  "Nebraska",
+        "weight":  230,
+        "height":  73,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Yutan",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2450007,
+        "homeLongitude":  -96.3972475,
+        "homeCountyFIPS":  "31155",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219068",
+        "firstName":  "Ethan",
+        "lastName":  "Duda",
+        "team":  "Nebraska",
+        "weight":  250,
+        "height":  77,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219069",
+        "firstName":  "Keona",
+        "lastName":  "Davis",
+        "team":  "Nebraska",
+        "weight":  275,
+        "height":  77,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+                           "109307"
+                       ]
+    },
+    {
+        "id":  "5219071",
+        "firstName":  "Nolan",
+        "lastName":  "Fennessy",
+        "team":  "Nebraska",
+        "weight":  300,
+        "height":  76,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Norfolk",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0283379,
+        "homeLongitude":  -97.4169964,
+        "homeCountyFIPS":  "31119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219072",
+        "firstName":  "Preston",
+        "lastName":  "Okafor",
+        "team":  "Nebraska",
+        "weight":  190,
+        "height":  74,
+        "jersey":  34,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219073",
+        "firstName":  "Rowdy",
+        "lastName":  "Bauer",
+        "team":  "Nebraska",
+        "weight":  195,
+        "height":  71,
+        "jersey":  36,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Norfolk",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0283379,
+        "homeLongitude":  -97.4169964,
+        "homeCountyFIPS":  "31119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219075",
+        "firstName":  "Thomas",
+        "lastName":  "D\u0027Onofrio",
+        "team":  "Nebraska",
+        "weight":  185,
+        "height":  73,
+        "jersey":  38,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Middleton",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0962919,
+        "homeLongitude":  -89.5119565,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219076",
+        "firstName":  "Trent",
+        "lastName":  "Uhlir",
+        "team":  "Nebraska",
+        "weight":  235,
+        "height":  73,
+        "jersey":  32,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Battle Creek",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9995361,
+        "homeLongitude":  -97.5981732,
+        "homeCountyFIPS":  "31119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227013",
+        "firstName":  "Aidan",
+        "lastName":  "Flege",
+        "team":  "Nebraska",
+        "weight":  225,
+        "height":  74,
+        "jersey":  94,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227014",
+        "firstName":  "David",
+        "lastName":  "Hoffken",
+        "team":  "Nebraska",
+        "weight":  285,
+        "height":  79,
+        "jersey":  53,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Kiel",
+        "homeState":  null,
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227016",
+        "firstName":  "Hayes",
+        "lastName":  "Miller",
+        "team":  "Nebraska",
+        "weight":  200,
+        "height":  72,
+        "jersey":  81,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Shawnee",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0416718,
+        "homeLongitude":  -94.7202376,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227017",
+        "firstName":  "John",
+        "lastName":  "Hohl",
+        "team":  "Nebraska",
+        "weight":  195,
+        "height":  72,
+        "jersey":  90,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5227018",
+        "firstName":  "Mekhi",
+        "lastName":  "Nelson",
+        "team":  "Nebraska",
+        "weight":  195,
+        "height":  72,
+        "jersey":  35,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Wilkes-barre",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2464824,
+        "homeLongitude":  -75.8817316,
+        "homeCountyFIPS":  "42079",
+        "recruitIds":  [
+                           "109388"
+                       ]
+    },
+    {
+        "id":  "5230294",
+        "firstName":  "DJ",
+        "lastName":  "Singleton",
+        "team":  "Nebraska",
+        "weight":  150,
+        "height":  70,
+        "jersey":  30,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Greensburg",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8307379,
+        "homeLongitude":  -90.6717642,
+        "homeCountyFIPS":  "42129",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295977",
+        "firstName":  "Houston",
+        "lastName":  "Ka\u0027aha\u0027aina-Torres",
+        "team":  "Nebraska",
+        "weight":  300,
+        "height":  75,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Waimanalo",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.3453025,
+        "homeLongitude":  -157.72142176359188,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295979",
+        "firstName":  "Archie",
+        "lastName":  "Wilson",
+        "team":  "Nebraska",
+        "weight":  215,
+        "height":  74,
+        "jersey":  83,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Frankston",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

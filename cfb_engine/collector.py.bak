@@ -1,0 +1,228 @@
+﻿import os
+import json
+import hashlib
+from datetime import datetime, timezone
+from typing import Any, Dict, List, Optional
+
+from fastapi import FastAPI, Request, Header, HTTPException, Query
+from fastapi.responses import JSONResponse
+from pydantic import BaseModel
+
+from sqlalchemy import (
+    create_engine, Column, Integer, String, Float, UniqueConstraint, text
+)
+from sqlalchemy.orm import declarative_base, sessionmaker
+
+# ---------- ENV & DB ----------
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+DATA_DIR = os.path.join(ROOT, "data")
+os.makedirs(DATA_DIR, exist_ok=True)
+
+DB_PATH = os.getenv("DB_PATH", os.path.join(DATA_DIR, "pick6.db"))
+API_TOKEN = (os.getenv("API_TOKEN", "") or "").strip()
+
+engine = create_engine(
+    f"sqlite:///{DB_PATH}",
+    connect_args={"check_same_thread": False, "timeout": 15},
+    future=True,
+)
+SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False, future=True)
+Base = declarative_base()
+
+# ---------- ORM ----------
+class Offer(Base):
+    __tablename__ = "offers"
+
+    id          = Column(Integer, primary_key=True, autoincrement=True)
+    offer_id    = Column(String, nullable=False)
+    raw_id      = Column(String, nullable=False)     # hash of input row
+    league      = Column(String, nullable=False)
+    market      = Column(String, nullable=False)     # e.g. "Passing Yards"
+    stat_name   = Column(String, nullable=False)     # e.g. "pass_yds"
+    player_id   = Column(String, nullable=True)
+    player_name = Column(String, nullable=False)
+    team        = Column(String, nullable=True, default="")
+    opponent    = Column(String, nullable=True, default="")
+    threshold   = Column(Float,  nullable=False)
+    line_type   = Column(String, nullable=True, default="more_less")
+    created_at  = Column(String, nullable=False)     # ISO timestamp
+
+    __table_args__ = (
+        UniqueConstraint("offer_id", "league", "market", "threshold", name="uq_offer"),
+    )
+
+Base.metadata.create_all(engine)
+
+# ---------- APP ----------
+app = FastAPI(title="CFB Engine Collector", version="0.3")
+
+def now_iso() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S.%f")
+
+def offer_key(player_name: str, prop: str, threshold: float) -> str:
+    return f"{player_name}:{prop}:{threshold}"
+
+def hash_row(d: Dict[str, Any]) -> str:
+    canon = json.dumps(d, sort_keys=True, separators=(",", ":"))
+    return hashlib.md5(canon.encode("utf-8")).hexdigest()
+
+def parse_body_to_rows(body: str) -> List[Dict[str, Any]]:
+    """Accept JSON array/object or NDJSON; return list of normalized row dicts."""
+    def looks_row(o: Any) -> bool:
+        if not isinstance(o, dict):
+            return False
+        need = ["player_name", "stat_name", "threshold", "prop", "league"]
+        return all(k in o for k in need)
+
+    # Try plain JSON first
+    try:
+        obj = json.loads(body)
+        if isinstance(obj, dict):
+            obj = [obj]
+        if isinstance(obj, list) and obj and all(isinstance(x, (dict, list)) for x in obj):
+            rows: List[Dict[str, Any]] = []
+            for x in obj:
+                if isinstance(x, list):
+                    for y in x:
+                        if looks_row(y):
+                            rows.append(y)
+                elif looks_row(x):
+                    rows.append(x)
+            if rows:
+                return rows
+    except Exception:
+        pass
+
+    # NDJSON / concatenated JSON
+    lines = [ln.strip() for ln in body.splitlines() if ln.strip()]
+    out: List[Dict[str, Any]] = []
+    for ln in lines:
+        # strip SSE "data:" prefix
+        if ln.lower().startswith("data:"):
+            ln = ln[5:].strip()
+        try:
+            o = json.loads(ln)
+            if isinstance(o, dict) and looks_row(o):
+                out.append(o)
+            elif isinstance(o, list):
+                for y in o:
+                    if isinstance(y, dict) and looks_row(y):
+                        out.append(y)
+        except Exception:
+            continue
+    return out
+
+def require_token(x_token: Optional[str]) -> None:
+    if API_TOKEN:
+        if not x_token or x_token.strip() != API_TOKEN:
+            raise HTTPException(status_code=401, detail="Unauthorized (bad X-Token)")
+
+@app.get("/health")
+def health():
+    return {"ok": True, "db": DB_PATH, "requires_token": bool(API_TOKEN)}
+
+@app.get("/offers")
+def list_offers(
+    league: str = Query(..., description="League key, e.g., cfb"),
+    limit: int = Query(5, ge=1, le=200)
+):
+    with SessionLocal() as s:
+        # Order by created_at DESC (ISO text is sortable)
+        rows = s.execute(
+            text("""
+              SELECT offer_id, player_name, team, opponent, market, stat_name, threshold, created_at
+              FROM offers
+              WHERE league = :league
+              ORDER BY created_at DESC
+              LIMIT :limit
+            """),
+            {"league": league, "limit": limit}
+        ).mappings().all()
+
+    return [dict(r) for r in rows]
+
+@app.post("/pick6")
+async def ingest_pick6(
+    request: Request,
+    x_league: Optional[str] = Header(None, alias="X-League"),
+    x_token: Optional[str]  = Header(None, alias="X-Token"),
+):
+    require_token(x_token)
+
+    body_bytes = await request.body()
+    body = body_bytes.decode("utf-8", errors="ignore")
+
+    incoming = parse_body_to_rows(body)
+    if not incoming:
+        # If body was a JSON object with known offer-ish keys, we still accept empty insert
+        return JSONResponse({"accepted": True, "offers_upserted": 0, "dedup": True})
+
+    # Normalize rows & prepare payload
+    payload: List[Dict[str, Any]] = []
+    for r in incoming:
+        league = (r.get("league") or x_league or "").strip().lower()
+        if not league:
+            league = "cfb"
+
+        player_name = str(r.get("player_name", "")).strip()
+        prop        = str(r.get("prop", "")).strip()
+        stat_name   = str(r.get("stat_name", "")).strip()
+        try:
+            threshold = float(r.get("threshold"))
+        except Exception:
+            continue
+
+        team     = str(r.get("team", "") or "")
+        opponent = str(r.get("opponent", "") or "")
+        line_type = str(r.get("line_type", "more_less"))
+
+        if not (player_name and prop and stat_name):
+            continue
+
+        offer_id = offer_key(player_name, prop, threshold)
+        raw_id   = hash_row({
+            "player_name": player_name,
+            "prop": prop,
+            "stat_name": stat_name,
+            "threshold": threshold,
+            "league": league
+        })
+
+        payload.append({
+            "offer_id":   offer_id,
+            "raw_id":     raw_id,
+            "league":     league,
+            "market":     prop,
+            "stat_name":  stat_name,
+            "player_id":  None,
+            "player_name":player_name,
+            "team":       team,
+            "opponent":   opponent,
+            "threshold":  threshold,
+            "line_type":  line_type,
+            "created_at": now_iso(),
+        })
+
+    if not payload:
+        return {"accepted": True, "offers_upserted": 0, "dedup": True}
+
+    # INSERT OR IGNORE to avoid 500 on duplicates
+    stmt = text("""
+        INSERT OR IGNORE INTO offers
+          (offer_id, raw_id, league, market, stat_name, player_id, player_name, team, opponent, threshold, line_type, created_at)
+        VALUES
+          (:offer_id, :raw_id, :league, :market, :stat_name, :player_id, :player_name, :team, :opponent, :threshold, :line_type, :created_at)
+    """)
+
+    with SessionLocal() as s:
+        res = s.execute(stmt, payload)
+        s.commit()
+        # rowcount is the number of actually-inserted rows for SQLite executemany
+        inserted = res.rowcount if hasattr(res, "rowcount") and res.rowcount is not None else 0
+
+    return {"accepted": True, "offers_upserted": int(inserted)}
+
+# Optional root hint
+@app.get("/")
+def root():
+    return {"hint": "POST /pick6 with rows; GET /offers?league=cfb&limit=5", "health": "/health"}

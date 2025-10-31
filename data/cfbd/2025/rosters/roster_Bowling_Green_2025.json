@@ -1,0 +1,2162 @@
+﻿[
+    {
+        "id":  "4428605",
+        "firstName":  "Mateo",
+        "lastName":  "Sudipo",
+        "team":  "Bowling Green",
+        "weight":  200,
+        "height":  73,
+        "jersey":  13,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Pompano Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.2378597,
+        "homeLongitude":  -80.1247667,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "125572"
+                       ]
+    },
+    {
+        "id":  "4429088",
+        "firstName":  "Drew",
+        "lastName":  "Pyne",
+        "team":  "Bowling Green",
+        "weight":  200,
+        "height":  72,
+        "jersey":  9,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "New Canaan",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.146763,
+        "homeLongitude":  -73.4948446,
+        "homeCountyFIPS":  "09001",
+        "recruitIds":  [
+                           "118637"
+                       ]
+    },
+    {
+        "id":  "4431246",
+        "firstName":  "Baron",
+        "lastName":  "May",
+        "team":  "Bowling Green",
+        "weight":  195,
+        "height":  72,
+        "jersey":  8,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "New Philadelphia",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4897871,
+        "homeLongitude":  -81.4456706,
+        "homeCountyFIPS":  "39157",
+        "recruitIds":  [
+                           "120466"
+                       ]
+    },
+    {
+        "id":  "4570428",
+        "firstName":  "PaSean",
+        "lastName":  "Wimberly",
+        "team":  "Bowling Green",
+        "weight":  185,
+        "height":  70,
+        "jersey":  30,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4594448",
+        "firstName":  "JoJo",
+        "lastName":  "Johnson",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  72,
+        "jersey":  10,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Merrillville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4828144,
+        "homeLongitude":  -87.3328139,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+                           "183284"
+                       ]
+    },
+    {
+        "id":  "4606899",
+        "firstName":  "Tunde",
+        "lastName":  "Fatukasi",
+        "team":  "Bowling Green",
+        "weight":  310,
+        "height":  77,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OT",
+        "homeCity":  "Far Rockaway",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6053825,
+        "homeLongitude":  -73.7551326,
+        "homeCountyFIPS":  "36081",
+        "recruitIds":  [
+                           "119969"
+                       ]
+    },
+    {
+        "id":  "4682928",
+        "firstName":  "Dierre",
+        "lastName":  "Kelly",
+        "team":  "Bowling Green",
+        "weight":  285,
+        "height":  74,
+        "jersey":  38,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Gary",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6021292,
+        "homeLongitude":  -87.3371372,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+                           "118019"
+                       ]
+    },
+    {
+        "id":  "4683292",
+        "firstName":  "Alex",
+        "lastName":  "Padgett",
+        "team":  "Bowling Green",
+        "weight":  330,
+        "height":  78,
+        "jersey":  57,
+        "year":  4,
+        "position":  "C",
+        "homeCity":  "Avon Lake",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.510033,
+        "homeLongitude":  -82.0185895,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+                           "117561"
+                       ]
+    },
+    {
+        "id":  "4683543",
+        "firstName":  "RJ",
+        "lastName":  "Garcia II",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Land O Lakes",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.2188992,
+        "homeLongitude":  -82.4575938,
+        "homeCountyFIPS":  "12101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683718",
+        "firstName":  "Evan",
+        "lastName":  "Branch-Haynes",
+        "team":  "Bowling Green",
+        "weight":  290,
+        "height":  74,
+        "jersey":  55,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Richmond",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9357576,
+        "homeLongitude":  -122.3477486,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "117817"
+                       ]
+    },
+    {
+        "id":  "4683812",
+        "firstName":  "Nate",
+        "lastName":  "Pabst",
+        "team":  "Bowling Green",
+        "weight":  315,
+        "height":  77,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OT",
+        "homeCity":  "Springdale",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.287002,
+        "homeLongitude":  -84.4852213,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "117908"
+                       ]
+    },
+    {
+        "id":  "4687374",
+        "firstName":  "Andrew",
+        "lastName":  "Kilfoyl",
+        "team":  "Bowling Green",
+        "weight":  315,
+        "height":  77,
+        "jersey":  69,
+        "year":  4,
+        "position":  "G",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "117556"
+                       ]
+    },
+    {
+        "id":  "4690200",
+        "firstName":  "Jake",
+        "lastName":  "Burns",
+        "team":  "Bowling Green",
+        "weight":  320,
+        "height":  74,
+        "jersey":  65,
+        "year":  4,
+        "position":  "C",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695686",
+        "firstName":  "Chris",
+        "lastName":  "Williams",
+        "team":  "Bowling Green",
+        "weight":  235,
+        "height":  74,
+        "jersey":  42,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702556",
+        "firstName":  "Arlis",
+        "lastName":  "Boardingham",
+        "team":  "Bowling Green",
+        "weight":  250,
+        "height":  75,
+        "jersey":  81,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Van Nuys",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1866193,
+        "homeLongitude":  -118.4486669,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "114031"
+                       ]
+    },
+    {
+        "id":  "4710728",
+        "firstName":  "Cade",
+        "lastName":  "Zimmerly",
+        "team":  "Bowling Green",
+        "weight":  300,
+        "height":  73,
+        "jersey":  72,
+        "year":  4,
+        "position":  "G",
+        "homeCity":  "Perrysburg",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5571178,
+        "homeLongitude":  -83.6279321,
+        "homeCountyFIPS":  "39173",
+        "recruitIds":  [
+                           "118356"
+                       ]
+    },
+    {
+        "id":  "4749402",
+        "firstName":  "Jyrin",
+        "lastName":  "Johnson",
+        "team":  "Bowling Green",
+        "weight":  235,
+        "height":  76,
+        "jersey":  7,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Gonzales",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2385294,
+        "homeLongitude":  -90.9200987,
+        "homeCountyFIPS":  "48177",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869654",
+        "firstName":  "Justin",
+        "lastName":  "Eklund",
+        "team":  "Bowling Green",
+        "weight":  235,
+        "height":  74,
+        "jersey":  24,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Rocklin",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7907339,
+        "homeLongitude":  -121.2357828,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+                           "114923"
+                       ]
+    },
+    {
+        "id":  "4875583",
+        "firstName":  "Reis",
+        "lastName":  "Stocksdale",
+        "team":  "Bowling Green",
+        "weight":  185,
+        "height":  70,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Morrow",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879813",
+        "firstName":  "Darius",
+        "lastName":  "Lorfils",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  74,
+        "jersey":  9,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Germantown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1731621,
+        "homeLongitude":  -77.2716502,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "115497"
+                       ]
+    },
+    {
+        "id":  "4879818",
+        "firstName":  "AJ",
+        "lastName":  "Odom",
+        "team":  "Bowling Green",
+        "weight":  240,
+        "height":  75,
+        "jersey":  44,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Oakman",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879925",
+        "firstName":  "Blane",
+        "lastName":  "Cleaver",
+        "team":  "Bowling Green",
+        "weight":  235,
+        "height":  74,
+        "jersey":  89,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Berwick",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0602024,
+        "homeLongitude":  -76.2461259,
+        "homeCountyFIPS":  "42037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880168",
+        "firstName":  "George",
+        "lastName":  "Carlson",
+        "team":  "Bowling Green",
+        "weight":  225,
+        "height":  73,
+        "jersey":  47,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Woodstock",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3147529,
+        "homeLongitude":  -88.4474302,
+        "homeCountyFIPS":  "17111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880171",
+        "firstName":  "Victor",
+        "lastName":  "Vazquez",
+        "team":  "Bowling Green",
+        "weight":  195,
+        "height":  70,
+        "jersey":  28,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880185",
+        "firstName":  "Finn",
+        "lastName":  "Hogan",
+        "team":  "Bowling Green",
+        "weight":  220,
+        "height":  77,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Maple City",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8555539,
+        "homeLongitude":  -85.8559201,
+        "homeCountyFIPS":  "26089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880385",
+        "firstName":  "Zach",
+        "lastName":  "Long",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  75,
+        "jersey":  46,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4887640",
+        "firstName":  "Kaderris",
+        "lastName":  "Roberts",
+        "team":  "Bowling Green",
+        "weight":  170,
+        "height":  68,
+        "jersey":  20,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Zellwood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4893878",
+        "firstName":  "Jalen",
+        "lastName":  "McClendon",
+        "team":  "Bowling Green",
+        "weight":  185,
+        "height":  72,
+        "jersey":  8,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912186",
+        "firstName":  "Trey",
+        "lastName":  "Johnson",
+        "team":  "Bowling Green",
+        "weight":  195,
+        "height":  72,
+        "jersey":  17,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Frankfort",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4958665,
+        "homeLongitude":  -87.8486613,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "117087"
+                       ]
+    },
+    {
+        "id":  "4941006",
+        "firstName":  "Jabari",
+        "lastName":  "Mitchell",
+        "team":  "Bowling Green",
+        "weight":  230,
+        "height":  75,
+        "jersey":  36,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Reynoldsburg",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9547861,
+        "homeLongitude":  -82.8121191,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "113340"
+                       ]
+    },
+    {
+        "id":  "4966288",
+        "firstName":  "Collins",
+        "lastName":  "Acheampong",
+        "team":  "Bowling Green",
+        "weight":  270,
+        "height":  79,
+        "jersey":  11,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Cape Coast",
+        "homeState":  "",
+        "homeCountry":  "Ghana",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111398"
+                       ]
+    },
+    {
+        "id":  "5078215",
+        "firstName":  "Brody",
+        "lastName":  "Bolyn",
+        "team":  "Bowling Green",
+        "weight":  310,
+        "height":  75,
+        "jersey":  54,
+        "year":  2,
+        "position":  "C",
+        "homeCity":  "Uniondale",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8306028,
+        "homeLongitude":  -85.2416379,
+        "homeCountyFIPS":  "18179",
+        "recruitIds":  [
+                           "113437"
+                       ]
+    },
+    {
+        "id":  "5078316",
+        "firstName":  "Dayln",
+        "lastName":  "White",
+        "team":  "Bowling Green",
+        "weight":  300,
+        "height":  76,
+        "jersey":  57,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Lewisville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.046233,
+        "homeLongitude":  -96.994174,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "113392"
+                       ]
+    },
+    {
+        "id":  "5079449",
+        "firstName":  "Andrew",
+        "lastName":  "Hines III",
+        "team":  "Bowling Green",
+        "weight":  230,
+        "height":  72,
+        "jersey":  18,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081353",
+        "firstName":  "Bam",
+        "lastName":  "Booker",
+        "team":  "Bowling Green",
+        "weight":  280,
+        "height":  75,
+        "jersey":  45,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083074",
+        "firstName":  "Ethan",
+        "lastName":  "Warner",
+        "team":  "Bowling Green",
+        "weight":  195,
+        "height":  69,
+        "jersey":  40,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Bowling Green",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3747744,
+        "homeLongitude":  -83.6513229,
+        "homeCountyFIPS":  "39173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084763",
+        "firstName":  "Alexis",
+        "lastName":  "Sanchez",
+        "team":  "Bowling Green",
+        "weight":  335,
+        "height":  75,
+        "jersey":  78,
+        "year":  3,
+        "position":  "G",
+        "homeCity":  "Glendale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5386858,
+        "homeLongitude":  -112.1859941,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086986",
+        "firstName":  "Gideon",
+        "lastName":  "Lampron",
+        "team":  "Bowling Green",
+        "weight":  220,
+        "height":  72,
+        "jersey":  4,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Lagrange",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2373401,
+        "homeLongitude":  -82.1198013,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5087223",
+        "firstName":  "MJ",
+        "lastName":  "Cannon",
+        "team":  "Bowling Green",
+        "weight":  205,
+        "height":  75,
+        "jersey":  22,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Evanston",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0447388,
+        "homeLongitude":  -87.6930459,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091842",
+        "firstName":  "Isaiah",
+        "lastName":  "Thomison",
+        "team":  "Bowling Green",
+        "weight":  280,
+        "height":  75,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1520267,
+        "homeLongitude":  -86.5705509,
+        "homeCountyFIPS":  "47103",
+        "recruitIds":  [
+                           "112858"
+                       ]
+    },
+    {
+        "id":  "5093334",
+        "firstName":  "Myles",
+        "lastName":  "Bradley",
+        "team":  "Bowling Green",
+        "weight":  225,
+        "height":  72,
+        "jersey":  23,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Mansfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.75839,
+        "homeLongitude":  -82.5154471,
+        "homeCountyFIPS":  "39139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122015",
+        "firstName":  "David",
+        "lastName":  "Afogho",
+        "team":  "Bowling Green",
+        "weight":  245,
+        "height":  75,
+        "jersey":  7,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Boston",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3602534,
+        "homeLongitude":  -71.0582912,
+        "homeCountyFIPS":  "25025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122018",
+        "firstName":  "Jacob",
+        "lastName":  "Harris",
+        "team":  "Bowling Green",
+        "weight":  255,
+        "height":  76,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Westerville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.126139,
+        "homeLongitude":  -82.9295287,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122027",
+        "firstName":  "Jackson",
+        "lastName":  "Kleather",
+        "team":  "Bowling Green",
+        "weight":  185,
+        "height":  70,
+        "jersey":  14,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Tipp City",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9583892,
+        "homeLongitude":  -84.1721638,
+        "homeCountyFIPS":  "39109",
+        "recruitIds":  [
+                           "113351"
+                       ]
+    },
+    {
+        "id":  "5122032",
+        "firstName":  "James",
+        "lastName":  "Thomas Jr.",
+        "team":  "Bowling Green",
+        "weight":  295,
+        "height":  77,
+        "jersey":  77,
+        "year":  2,
+        "position":  "G",
+        "homeCity":  "Fairfield",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3458953,
+        "homeLongitude":  -84.5605031,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+                           "113486"
+                       ]
+    },
+    {
+        "id":  "5141553",
+        "firstName":  "DeShaun",
+        "lastName":  "Lanier",
+        "team":  "Bowling Green",
+        "weight":  175,
+        "height":  71,
+        "jersey":  12,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Ferndale",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4605917,
+        "homeLongitude":  -83.1346478,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "107612"
+                       ]
+    },
+    {
+        "id":  "5147347",
+        "firstName":  "Austyn",
+        "lastName":  "Dendy",
+        "team":  "Bowling Green",
+        "weight":  225,
+        "height":  72,
+        "jersey":  14,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Pine Bluff",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2157064,
+        "homeLongitude":  -92.0140402,
+        "homeCountyFIPS":  "05069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148876",
+        "firstName":  "Martreece",
+        "lastName":  "Dillard",
+        "team":  "Bowling Green",
+        "weight":  270,
+        "height":  77,
+        "jersey":  43,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "110102"
+                       ]
+    },
+    {
+        "id":  "5150132",
+        "firstName":  "Mar\u0027Kel",
+        "lastName":  "Porter",
+        "team":  "Bowling Green",
+        "weight":  220,
+        "height":  73,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "110721"
+                       ]
+    },
+    {
+        "id":  "5151218",
+        "firstName":  "Lucian",
+        "lastName":  "Anderson III",
+        "team":  "Bowling Green",
+        "weight":  200,
+        "height":  75,
+        "jersey":  3,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Athens",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9597677,
+        "homeLongitude":  -83.376398,
+        "homeCountyFIPS":  "13059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153514",
+        "firstName":  "Eriq",
+        "lastName":  "George",
+        "team":  "Bowling Green",
+        "weight":  285,
+        "height":  75,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154781",
+        "firstName":  "Allen",
+        "lastName":  "Middleton",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  71,
+        "jersey":  1,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Mascoutah",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.490327,
+        "homeLongitude":  -89.793154,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155089",
+        "firstName":  "Leo",
+        "lastName":  "Kemp",
+        "team":  "Bowling Green",
+        "weight":  245,
+        "height":  71,
+        "jersey":  44,
+        "year":  3,
+        "position":  "FB",
+        "homeCity":  "Paso Robles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6267654,
+        "homeLongitude":  -120.6912456,
+        "homeCountyFIPS":  "06079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158247",
+        "firstName":  "Jay\u0027Quan",
+        "lastName":  "Bostic",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160944",
+        "firstName":  "Bryce",
+        "lastName":  "DeFalco",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  70,
+        "jersey":  24,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Pemberville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4108855,
+        "homeLongitude":  -83.46104,
+        "homeCountyFIPS":  "39173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160945",
+        "firstName":  "Chris",
+        "lastName":  "Edmonds",
+        "team":  "Bowling Green",
+        "weight":  210,
+        "height":  70,
+        "jersey":  23,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160947",
+        "firstName":  "Jace",
+        "lastName":  "Henry",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  72,
+        "jersey":  25,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Pataskala",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9956193,
+        "homeLongitude":  -82.6743341,
+        "homeCountyFIPS":  "39089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160948",
+        "firstName":  "Cynceir",
+        "lastName":  "McNeal",
+        "team":  "Bowling Green",
+        "weight":  210,
+        "height":  76,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Canton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7989522,
+        "homeLongitude":  -81.3784445,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160949",
+        "firstName":  "Jared",
+        "lastName":  "Merk",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  74,
+        "jersey":  87,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160952",
+        "firstName":  "Coleman",
+        "lastName":  "Teasdale",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  73,
+        "jersey":  27,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Louisville",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.977763,
+        "homeLongitude":  -105.1319296,
+        "homeCountyFIPS":  "08013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160953",
+        "firstName":  "Ian",
+        "lastName":  "van der Merwe",
+        "team":  "Bowling Green",
+        "weight":  260,
+        "height":  73,
+        "jersey":  56,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161731",
+        "firstName":  "Quillan",
+        "lastName":  "Jimenez",
+        "team":  "Bowling Green",
+        "weight":  215,
+        "height":  74,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Sickles",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167193",
+        "firstName":  "Tyron",
+        "lastName":  "Steed",
+        "team":  "Bowling Green",
+        "weight":  160,
+        "height":  73,
+        "jersey":  34,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "107966"
+                       ]
+    },
+    {
+        "id":  "5174446",
+        "firstName":  "Keyon",
+        "lastName":  "Washington",
+        "team":  "Bowling Green",
+        "weight":  185,
+        "height":  73,
+        "jersey":  14,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Waldorf",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6263882,
+        "homeLongitude":  -76.9106581,
+        "homeCountyFIPS":  "24017",
+        "recruitIds":  [
+                           "110203"
+                       ]
+    },
+    {
+        "id":  "5177469",
+        "firstName":  "Travis",
+        "lastName":  "Kenner",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  70,
+        "jersey":  85,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Temperance",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7793387,
+        "homeLongitude":  -83.5688311,
+        "homeCountyFIPS":  "26115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5191175",
+        "firstName":  "Caleb",
+        "lastName":  "Goodloe",
+        "team":  "Bowling Green",
+        "weight":  200,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "110173"
+                       ]
+    },
+    {
+        "id":  "5193104",
+        "firstName":  "Austin",
+        "lastName":  "Clay",
+        "team":  "Bowling Green",
+        "weight":  175,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "110036"
+                       ]
+    },
+    {
+        "id":  "5193267",
+        "firstName":  "D\u0027kyah",
+        "lastName":  "Banks",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  77,
+        "jersey":  31,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "110908"
+                       ]
+    },
+    {
+        "id":  "5193281",
+        "firstName":  "TJ",
+        "lastName":  "Nelson",
+        "team":  "Bowling Green",
+        "weight":  215,
+        "height":  72,
+        "jersey":  20,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "111010"
+                       ]
+    },
+    {
+        "id":  "5193283",
+        "firstName":  "Dorian",
+        "lastName":  "Pringle",
+        "team":  "Bowling Green",
+        "weight":  220,
+        "height":  72,
+        "jersey":  3,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "110884"
+                       ]
+    },
+    {
+        "id":  "5193284",
+        "firstName":  "Winn",
+        "lastName":  "Sharp",
+        "team":  "Bowling Green",
+        "weight":  205,
+        "height":  77,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Whitehouse",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5189413,
+        "homeLongitude":  -83.8038284,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+                           "110981"
+                       ]
+    },
+    {
+        "id":  "5193300",
+        "firstName":  "Eli",
+        "lastName":  "Jacon-Duffy",
+        "team":  "Bowling Green",
+        "weight":  245,
+        "height":  76,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Pleasant Plain",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2795049,
+        "homeLongitude":  -84.1121563,
+        "homeCountyFIPS":  "39165",
+        "recruitIds":  [
+                           "111108"
+                       ]
+    },
+    {
+        "id":  "5194643",
+        "firstName":  "Caden",
+        "lastName":  "Campbell",
+        "team":  "Bowling Green",
+        "weight":  275,
+        "height":  76,
+        "jersey":  73,
+        "year":  1,
+        "position":  "G",
+        "homeCity":  "Rochester",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.680588,
+        "homeLongitude":  -83.1338214,
+        "homeCountyFIPS":  "27109",
+        "recruitIds":  [
+                           "111245"
+                       ]
+    },
+    {
+        "id":  "5194650",
+        "firstName":  "Alex",
+        "lastName":  "Harris",
+        "team":  "Bowling Green",
+        "weight":  320,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "113539"
+                       ]
+    },
+    {
+        "id":  "5194661",
+        "firstName":  "Malik",
+        "lastName":  "Moses",
+        "team":  "Bowling Green",
+        "weight":  290,
+        "height":  76,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "111137"
+                       ]
+    },
+    {
+        "id":  "5194662",
+        "firstName":  "Kal-El",
+        "lastName":  "Pascal",
+        "team":  "Bowling Green",
+        "weight":  195,
+        "height":  72,
+        "jersey":  0,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111039"
+                       ]
+    },
+    {
+        "id":  "5194663",
+        "firstName":  "Cameron",
+        "lastName":  "Pettaway",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Farmington Hills",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4853125,
+        "homeLongitude":  -83.3771553,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "111041"
+                       ]
+    },
+    {
+        "id":  "5207804",
+        "firstName":  "Jeremiah",
+        "lastName":  "Scoby",
+        "team":  "Bowling Green",
+        "weight":  210,
+        "height":  75,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Dickinson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4607876,
+        "homeLongitude":  -95.0513173,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+                           "107936"
+                       ]
+    },
+    {
+        "id":  "5211189",
+        "firstName":  "Vincent",
+        "lastName":  "Giordano",
+        "team":  "Bowling Green",
+        "weight":  300,
+        "height":  77,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "West Chester",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3303357,
+        "homeLongitude":  -84.408275,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+                           "108629"
+                       ]
+    },
+    {
+        "id":  "5211209",
+        "firstName":  "Ethan",
+        "lastName":  "Kraatz",
+        "team":  "Bowling Green",
+        "weight":  285,
+        "height":  76,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Saginaw",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.4200387,
+        "homeLongitude":  -83.9490365,
+        "homeCountyFIPS":  "26145",
+        "recruitIds":  [
+                           "108635"
+                       ]
+    },
+    {
+        "id":  "5216312",
+        "firstName":  "Dior",
+        "lastName":  "Garner",
+        "team":  "Bowling Green",
+        "weight":  305,
+        "height":  75,
+        "jersey":  54,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Canton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7989522,
+        "homeLongitude":  -81.3784445,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "108020"
+                       ]
+    },
+    {
+        "id":  "5216798",
+        "firstName":  "Rico",
+        "lastName":  "Garcia",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  70,
+        "jersey":  32,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "108490"
+                       ]
+    },
+    {
+        "id":  "5216845",
+        "firstName":  "Masyn",
+        "lastName":  "Zahursky",
+        "team":  "Bowling Green",
+        "weight":  285,
+        "height":  76,
+        "jersey":  53,
+        "year":  1,
+        "position":  "G",
+        "homeCity":  "Berea",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3661614,
+        "homeLongitude":  -81.8543026,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "108473"
+                       ]
+    },
+    {
+        "id":  "5217821",
+        "firstName":  "Brendon",
+        "lastName":  "Rice",
+        "team":  "Bowling Green",
+        "weight":  300,
+        "height":  74,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Farmington Hills",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4853125,
+        "homeLongitude":  -83.3771553,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "108573"
+                       ]
+    },
+    {
+        "id":  "5219016",
+        "firstName":  "John",
+        "lastName":  "Henderson",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  73,
+        "jersey":  19,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Acton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219017",
+        "firstName":  "Nakai",
+        "lastName":  "Amachree",
+        "team":  "Bowling Green",
+        "weight":  195,
+        "height":  70,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Haslett",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110100"
+                       ]
+    },
+    {
+        "id":  "5219018",
+        "firstName":  "Henry",
+        "lastName":  "Reifschneider",
+        "team":  "Bowling Green",
+        "weight":  220,
+        "height":  72,
+        "jersey":  39,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Waynesville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5297824,
+        "homeLongitude":  -84.086601,
+        "homeCountyFIPS":  "39165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219019",
+        "firstName":  "Josira",
+        "lastName":  "Andrews",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Brooklyn",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6501038,
+        "homeLongitude":  -73.9495823,
+        "homeCountyFIPS":  "36047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219020",
+        "firstName":  "Ocean",
+        "lastName":  "Brabbs",
+        "team":  "Bowling Green",
+        "weight":  205,
+        "height":  75,
+        "jersey":  80,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Ann Arbor",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2681569,
+        "homeLongitude":  -83.7312291,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219021",
+        "firstName":  "Pierce",
+        "lastName":  "St Geme",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  71,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7790262,
+        "homeLongitude":  -122.4199061,
+        "homeCountyFIPS":  "06075",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221382",
+        "firstName":  "Hunter",
+        "lastName":  "Najm",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  71,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Aliso Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5761376,
+        "homeLongitude":  -117.7258122,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222582",
+        "firstName":  "Carsen",
+        "lastName":  "Melvin",
+        "team":  "Bowling Green",
+        "weight":  210,
+        "height":  75,
+        "jersey":  19,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Westfield",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0428151,
+        "homeLongitude":  -86.1274888,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+                           "108250"
+                       ]
+    },
+    {
+        "id":  "5225948",
+        "firstName":  "Caden",
+        "lastName":  "Marshall",
+        "team":  "Bowling Green",
+        "weight":  215,
+        "height":  74,
+        "jersey":  12,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Paris",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3019461,
+        "homeLongitude":  -88.3258578,
+        "homeCountyFIPS":  "47079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226453",
+        "firstName":  "Brennan",
+        "lastName":  "Ridley",
+        "team":  "Bowling Green",
+        "weight":  175,
+        "height":  71,
+        "jersey":  5,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Richmond",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5385087,
+        "homeLongitude":  -77.43428,
+        "homeCountyFIPS":  "51760",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236345",
+        "firstName":  "DeVenchi",
+        "lastName":  "Arnold II",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  73,
+        "jersey":  40,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "District Heights",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8576128,
+        "homeLongitude":  -76.8894171,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236368",
+        "firstName":  "Gavin",
+        "lastName":  "Harris",
+        "team":  "Bowling Green",
+        "weight":  185,
+        "height":  73,
+        "jersey":  21,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "High Point",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9556924,
+        "homeLongitude":  -80.0053176,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+                           "108521"
+                       ]
+    },
+    {
+        "id":  "5238021",
+        "firstName":  "Jaimion",
+        "lastName":  "Olverson",
+        "team":  "Bowling Green",
+        "weight":  275,
+        "height":  75,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "108266"
+                       ]
+    },
+    {
+        "id":  "5239192",
+        "firstName":  "Jahvion",
+        "lastName":  "Jarmon",
+        "team":  "Bowling Green",
+        "weight":  170,
+        "height":  71,
+        "jersey":  41,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5254924",
+        "firstName":  "Zane",
+        "lastName":  "Panchula",
+        "team":  "Bowling Green",
+        "weight":  275,
+        "height":  77,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OT",
+        "homeCity":  "Rockford",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.119721,
+        "homeLongitude":  -85.559604,
+        "homeCountyFIPS":  "17201",
+        "recruitIds":  [
+                           "108274"
+                       ]
+    },
+    {
+        "id":  "5258468",
+        "firstName":  "Preston",
+        "lastName":  "EstoEsta",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Mason",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3600586,
+        "homeLongitude":  -84.309939,
+        "homeCountyFIPS":  "39165",
+        "recruitIds":  [
+                           "108674"
+                       ]
+    },
+    {
+        "id":  "5258471",
+        "firstName":  "Jahai",
+        "lastName":  "Johnson",
+        "team":  "Bowling Green",
+        "weight":  200,
+        "height":  73,
+        "jersey":  19,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Piscataway",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5462553,
+        "homeLongitude":  -74.4660408,
+        "homeCountyFIPS":  "34023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265491",
+        "firstName":  "Quentin",
+        "lastName":  "Lewis",
+        "team":  "Bowling Green",
+        "weight":  215,
+        "height":  74,
+        "jersey":  48,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295237",
+        "firstName":  "Chris",
+        "lastName":  "McMillian",
+        "team":  "Bowling Green",
+        "weight":  190,
+        "height":  70,
+        "jersey":  4,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Fort Valley",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5537585,
+        "homeLongitude":  -83.8874084,
+        "homeCountyFIPS":  "13225",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295260",
+        "firstName":  "Treyton",
+        "lastName":  "McKee",
+        "team":  "Bowling Green",
+        "weight":  170,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Lancaster",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7136754,
+        "homeLongitude":  -82.5993294,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295261",
+        "firstName":  "Cashmire",
+        "lastName":  "Lewis",
+        "team":  "Bowling Green",
+        "weight":  225,
+        "height":  76,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Hartford",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.764582,
+        "homeLongitude":  -72.6908547,
+        "homeCountyFIPS":  "09003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295262",
+        "firstName":  "Garrison",
+        "lastName":  "Blair",
+        "team":  "Bowling Green",
+        "weight":  180,
+        "height":  70,
+        "jersey":  37,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Carrollton",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9537349,
+        "homeLongitude":  -96.8902816,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295263",
+        "firstName":  "Ashton",
+        "lastName":  "Yeager",
+        "team":  "Bowling Green",
+        "weight":  280,
+        "height":  75,
+        "jersey":  58,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Findlay",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0413873,
+        "homeLongitude":  -83.6503982,
+        "homeCountyFIPS":  "39063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295265",
+        "firstName":  "Reece",
+        "lastName":  "Little",
+        "team":  "Bowling Green",
+        "weight":  230,
+        "height":  75,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Findlay",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0413873,
+        "homeLongitude":  -83.6503982,
+        "homeCountyFIPS":  "39063",
+        "recruitIds":  [
+
+                       ]
+    }
+]

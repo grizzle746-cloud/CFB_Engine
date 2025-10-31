@@ -1,0 +1,2142 @@
+﻿[
+    {
+        "id":  "4360395",
+        "firstName":  "Reuben",
+        "lastName":  "Unije",
+        "team":  "UCLA",
+        "weight":  315,
+        "height":  78,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+                           "183903"
+                       ]
+    },
+    {
+        "id":  "4427804",
+        "firstName":  "Siale",
+        "lastName":  "Taupaki",
+        "team":  "UCLA",
+        "weight":  335,
+        "height":  76,
+        "jersey":  92,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+                           "123165"
+                       ]
+    },
+    {
+        "id":  "4429770",
+        "firstName":  "Courtland",
+        "lastName":  "Ford",
+        "team":  "UCLA",
+        "weight":  315,
+        "height":  78,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Peoria",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6938609,
+        "homeLongitude":  -89.5891008,
+        "homeCountyFIPS":  "17143",
+        "recruitIds":  [
+                           "122315"
+                       ]
+    },
+    {
+        "id":  "4430018",
+        "firstName":  "Jaylan",
+        "lastName":  "Jeffers",
+        "team":  "UCLA",
+        "weight":  315,
+        "height":  78,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "118933"
+                       ]
+    },
+    {
+        "id":  "4430843",
+        "firstName":  "Jalen",
+        "lastName":  "Berger",
+        "team":  "UCLA",
+        "weight":  215,
+        "height":  73,
+        "jersey":  0,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "118543"
+                       ]
+    },
+    {
+        "id":  "4431390",
+        "firstName":  "Gary",
+        "lastName":  "Smith III",
+        "team":  "UCLA",
+        "weight":  340,
+        "height":  74,
+        "jersey":  58,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Shelbyville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.483406,
+        "homeLongitude":  -86.4602717,
+        "homeCountyFIPS":  "47003",
+        "recruitIds":  [
+                           "119873"
+                       ]
+    },
+    {
+        "id":  "4431612",
+        "firstName":  "Keanu",
+        "lastName":  "Williams",
+        "team":  "UCLA",
+        "weight":  320,
+        "height":  77,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Clovis",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8252277,
+        "homeLongitude":  -119.7029194,
+        "homeCountyFIPS":  "06019",
+        "recruitIds":  [
+                           "183706"
+                       ]
+    },
+    {
+        "id":  "4432719",
+        "firstName":  "Jamier",
+        "lastName":  "Johnson",
+        "team":  "UCLA",
+        "weight":  190,
+        "height":  72,
+        "jersey":  19,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4569423",
+        "firstName":  "Hudson",
+        "lastName":  "Habermehl",
+        "team":  "UCLA",
+        "weight":  245,
+        "height":  79,
+        "jersey":  81,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Roseville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7521235,
+        "homeLongitude":  -121.2880059,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4586334",
+        "firstName":  "Bryon",
+        "lastName":  "Threats",
+        "team":  "UCLA",
+        "weight":  185,
+        "height":  70,
+        "jersey":  23,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Byron",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6537561,
+        "homeLongitude":  -83.7596294,
+        "homeCountyFIPS":  "13225",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4592574",
+        "firstName":  "Jaedon",
+        "lastName":  "Wilson",
+        "team":  "UCLA",
+        "weight":  185,
+        "height":  75,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "120339"
+                       ]
+    },
+    {
+        "id":  "4596357",
+        "firstName":  "Kechaun",
+        "lastName":  "Bennett",
+        "team":  "UCLA",
+        "weight":  257,
+        "height":  76,
+        "jersey":  52,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Suffield",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9816944,
+        "homeLongitude":  -72.6506604,
+        "homeCountyFIPS":  "09003",
+        "recruitIds":  [
+                           "116085"
+                       ]
+    },
+    {
+        "id":  "4597249",
+        "firstName":  "Devin",
+        "lastName":  "Aupiu",
+        "team":  "UCLA",
+        "weight":  270,
+        "height":  77,
+        "jersey":  44,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Oxnard",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1976308,
+        "homeLongitude":  -119.1803818,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+                           "116329"
+                       ]
+    },
+    {
+        "id":  "4602928",
+        "firstName":  "Ezavier",
+        "lastName":  "Staples",
+        "team":  "UCLA",
+        "weight":  205,
+        "height":  76,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "116394"
+                       ]
+    },
+    {
+        "id":  "4683149",
+        "firstName":  "Ben",
+        "lastName":  "Perry",
+        "team":  "UCLA",
+        "weight":  210,
+        "height":  75,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "116102"
+                       ]
+    },
+    {
+        "id":  "4684542",
+        "firstName":  "Garrett",
+        "lastName":  "DiGiorgio",
+        "team":  "UCLA",
+        "weight":  320,
+        "height":  79,
+        "jersey":  72,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Oak Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3997225,
+        "homeLongitude":  -117.3406015,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684551",
+        "firstName":  "Jake",
+        "lastName":  "Renda",
+        "team":  "UCLA",
+        "weight":  245,
+        "height":  77,
+        "jersey":  88,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Princeton",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3492744,
+        "homeLongitude":  -74.6592958,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685242",
+        "firstName":  "Julian",
+        "lastName":  "Armella",
+        "team":  "UCLA",
+        "weight":  320,
+        "height":  78,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "113695"
+                       ]
+    },
+    {
+        "id":  "4685304",
+        "firstName":  "Nico",
+        "lastName":  "Davillier",
+        "team":  "UCLA",
+        "weight":  255,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Maumelle",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8667565,
+        "homeLongitude":  -92.4043219,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685492",
+        "firstName":  "Jack",
+        "lastName":  "Pedersen",
+        "team":  "UCLA",
+        "weight":  240,
+        "height":  77,
+        "jersey":  28,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Murrieta",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.577752399999994,
+        "homeLongitude":  -117.18845420205307,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "113791"
+                       ]
+    },
+    {
+        "id":  "4686191",
+        "firstName":  "Jacob",
+        "lastName":  "Busic",
+        "team":  "UCLA",
+        "weight":  265,
+        "height":  76,
+        "jersey":  97,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Westminster",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5752639,
+        "homeLongitude":  -76.9959277,
+        "homeCountyFIPS":  "24013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690476",
+        "firstName":  "Noah",
+        "lastName":  "Pulealii",
+        "team":  "UCLA",
+        "weight":  320,
+        "height":  76,
+        "jersey":  68,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Marina",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.6900986,
+        "homeLongitude":  -121.80062933026213,
+        "homeCountyFIPS":  "06053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4692602",
+        "firstName":  "Key",
+        "lastName":  "Lawrence",
+        "team":  "UCLA",
+        "weight":  200,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "118488"
+                       ]
+    },
+    {
+        "id":  "4696716",
+        "firstName":  "JonJon",
+        "lastName":  "Vaughns",
+        "team":  "UCLA",
+        "weight":  225,
+        "height":  73,
+        "jersey":  6,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "118743"
+                       ]
+    },
+    {
+        "id":  "4701934",
+        "firstName":  "Jadyn",
+        "lastName":  "Marshall",
+        "team":  "UCLA",
+        "weight":  200,
+        "height":  73,
+        "jersey":  18,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Stockton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9577016,
+        "homeLongitude":  -121.2907796,
+        "homeCountyFIPS":  "06077",
+        "recruitIds":  [
+                           "113837"
+                       ]
+    },
+    {
+        "id":  "4702562",
+        "firstName":  "Jalen",
+        "lastName":  "Woods",
+        "team":  "UCLA",
+        "weight":  225,
+        "height":  73,
+        "jersey":  9,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Compton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.894927,
+        "homeLongitude":  -118.226624,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709659",
+        "firstName":  "Jalen",
+        "lastName":  "Hargrove",
+        "team":  "UCLA",
+        "weight":  310,
+        "height":  75,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Paterson",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9167654,
+        "homeLongitude":  -74.171811,
+        "homeCountyFIPS":  "34031",
+        "recruitIds":  [
+                           "118298"
+                       ]
+    },
+    {
+        "id":  "4710344",
+        "firstName":  "Titus",
+        "lastName":  "Mokiao-Atimalala",
+        "team":  "UCLA",
+        "weight":  190,
+        "height":  73,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Ewa Beach",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.315603,
+        "homeLongitude":  -158.008804,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "116056"
+                       ]
+    },
+    {
+        "id":  "4711228",
+        "firstName":  "Anthony",
+        "lastName":  "Jones",
+        "team":  "UCLA",
+        "weight":  265,
+        "height":  77,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "114169"
+                       ]
+    },
+    {
+        "id":  "4804842",
+        "firstName":  "Croix",
+        "lastName":  "Stewart",
+        "team":  "UCLA",
+        "weight":  205,
+        "height":  74,
+        "jersey":  22,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Vallejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.1040864,
+        "homeLongitude":  -122.2566367,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870636",
+        "firstName":  "Pierce",
+        "lastName":  "Clarkson",
+        "team":  "UCLA",
+        "weight":  195,
+        "height":  73,
+        "jersey":  15,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Bellflower",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8825705,
+        "homeLongitude":  -118.1167679,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111597"
+                       ]
+    },
+    {
+        "id":  "4870662",
+        "firstName":  "Isaiah",
+        "lastName":  "Carlson",
+        "team":  "UCLA",
+        "weight":  225,
+        "height":  74,
+        "jersey":  27,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Ferndale",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.8466698,
+        "homeLongitude":  -122.5897235,
+        "homeCountyFIPS":  "53073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870713",
+        "firstName":  "Rico",
+        "lastName":  "Flores Jr.",
+        "team":  "UCLA",
+        "weight":  205,
+        "height":  74,
+        "jersey":  1,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "North Highlands",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6857362,
+        "homeLongitude":  -121.3721745,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "111474"
+                       ]
+    },
+    {
+        "id":  "4870799",
+        "firstName":  "Nico",
+        "lastName":  "Iamaleava",
+        "team":  "UCLA",
+        "weight":  215,
+        "height":  78,
+        "jersey":  9,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111249"
+                       ]
+    },
+    {
+        "id":  "4870821",
+        "firstName":  "Cole",
+        "lastName":  "Martin",
+        "team":  "UCLA",
+        "weight":  190,
+        "height":  69,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111463"
+                       ]
+    },
+    {
+        "id":  "4870973",
+        "firstName":  "Rodrick",
+        "lastName":  "Pleasant",
+        "team":  "UCLA",
+        "weight":  175,
+        "height":  70,
+        "jersey":  18,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Gardena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8963593,
+        "homeLongitude":  -118.3053037,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "111336"
+                       ]
+    },
+    {
+        "id":  "4871070",
+        "firstName":  "Aaron",
+        "lastName":  "Williams",
+        "team":  "UCLA",
+        "weight":  190,
+        "height":  74,
+        "jersey":  7,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Moreno Valley",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.937517,
+        "homeLongitude":  -117.2305944,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "113723"
+                       ]
+    },
+    {
+        "id":  "4875432",
+        "firstName":  "Cash",
+        "lastName":  "Peterman",
+        "team":  "UCLA",
+        "weight":  210,
+        "height":  72,
+        "jersey":  35,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876018",
+        "firstName":  "Yutaka",
+        "lastName":  "Mahe",
+        "team":  "UCLA",
+        "weight":  325,
+        "height":  78,
+        "jersey":  67,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Hawthorne",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9188589,
+        "homeLongitude":  -118.3483256,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4889169",
+        "firstName":  "Sam",
+        "lastName":  "Yoon",
+        "team":  "UCLA",
+        "weight":  315,
+        "height":  77,
+        "jersey":  64,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4895136",
+        "firstName":  "Conor",
+        "lastName":  "Clyde",
+        "team":  "UCLA",
+        "weight":  292,
+        "height":  78,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899486",
+        "firstName":  "Robert",
+        "lastName":  "Stafford III",
+        "team":  "UCLA",
+        "weight":  185,
+        "height":  71,
+        "jersey":  3,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Melbourne",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0836269,
+        "homeLongitude":  -80.6081089,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "111394"
+                       ]
+    },
+    {
+        "id":  "4918114",
+        "firstName":  "Ashton",
+        "lastName":  "Sanders",
+        "team":  "UCLA",
+        "weight":  290,
+        "height":  74,
+        "jersey":  54,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4920137",
+        "firstName":  "Grant",
+        "lastName":  "Buckey",
+        "team":  "UCLA",
+        "weight":  255,
+        "height":  77,
+        "jersey":  88,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Bakersfield",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3738712,
+        "homeLongitude":  -119.0194639,
+        "homeCountyFIPS":  "06029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921256",
+        "firstName":  "Ty",
+        "lastName":  "Lee",
+        "team":  "UCLA",
+        "weight":  205,
+        "height":  75,
+        "jersey":  33,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Garden Grove",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7746292,
+        "homeLongitude":  -117.9463717,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921306",
+        "firstName":  "Mikey",
+        "lastName":  "Matthews",
+        "team":  "UCLA",
+        "weight":  180,
+        "height":  69,
+        "jersey":  7,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Irvine",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6856969,
+        "homeLongitude":  -117.8259819,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "111521"
+                       ]
+    },
+    {
+        "id":  "5075914",
+        "firstName":  "Isaiah",
+        "lastName":  "Chisom",
+        "team":  "UCLA",
+        "weight":  235,
+        "height":  73,
+        "jersey":  32,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Santa Clarita",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3916641,
+        "homeLongitude":  -118.542586,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "112527"
+                       ]
+    },
+    {
+        "id":  "5077500",
+        "firstName":  "Luke",
+        "lastName":  "Duncan",
+        "team":  "UCLA",
+        "weight":  210,
+        "height":  78,
+        "jersey":  12,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Orinda",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8771476,
+        "homeLongitude":  -122.1796888,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "111757"
+                       ]
+    },
+    {
+        "id":  "5079325",
+        "firstName":  "Jamir",
+        "lastName":  "Benjamin",
+        "team":  "UCLA",
+        "weight":  185,
+        "height":  70,
+        "jersey":  12,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "West Bloomfield",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5679,
+        "homeLongitude":  -83.3733,
+        "homeCountyFIPS":  "36069",
+        "recruitIds":  [
+                           "109222"
+                       ]
+    },
+    {
+        "id":  "5079722",
+        "firstName":  "Jensen",
+        "lastName":  "Somerville",
+        "team":  "UCLA",
+        "weight":  320,
+        "height":  80,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081881",
+        "firstName":  "Oluwafunto",
+        "lastName":  "Akinshilo",
+        "team":  "UCLA",
+        "weight":  325,
+        "height":  77,
+        "jersey":  69,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lagos",
+        "homeState":  null,
+        "homeCountry":  "Nigeria",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081907",
+        "firstName":  "Anthony",
+        "lastName":  "Frias II",
+        "team":  "UCLA",
+        "weight":  225,
+        "height":  70,
+        "jersey":  22,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Turlock",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4946568,
+        "homeLongitude":  -120.8465941,
+        "homeCountyFIPS":  "06099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083175",
+        "firstName":  "Anthony",
+        "lastName":  "Woods",
+        "team":  "UCLA",
+        "weight":  185,
+        "height":  71,
+        "jersey":  6,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Palmdale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5793131,
+        "homeLongitude":  -118.1171108,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084298",
+        "firstName":  "A.J.",
+        "lastName":  "Fuimaono",
+        "team":  "UCLA",
+        "weight":  311,
+        "height":  76,
+        "jersey":  55,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5102800",
+        "firstName":  "Donavyn",
+        "lastName":  "Pellot",
+        "team":  "UCLA",
+        "weight":  215,
+        "height":  74,
+        "jersey":  0,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "112119"
+                       ]
+    },
+    {
+        "id":  "5114332",
+        "firstName":  "Jaivian",
+        "lastName":  "Thomas",
+        "team":  "UCLA",
+        "weight":  195,
+        "height":  71,
+        "jersey":  21,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+                           "114179"
+                       ]
+    },
+    {
+        "id":  "5126563",
+        "firstName":  "Eugene",
+        "lastName":  "Brooks",
+        "team":  "UCLA",
+        "weight":  340,
+        "height":  76,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "108795"
+                       ]
+    },
+    {
+        "id":  "5127885",
+        "firstName":  "Kwazi",
+        "lastName":  "Gilmer",
+        "team":  "UCLA",
+        "weight":  190,
+        "height":  74,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "108935"
+                       ]
+    },
+    {
+        "id":  "5139102",
+        "firstName":  "Mark",
+        "lastName":  "Schroller",
+        "team":  "UCLA",
+        "weight":  300,
+        "height":  79,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mission Viejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5965685,
+        "homeLongitude":  -117.659405,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "109041"
+                       ]
+    },
+    {
+        "id":  "5141508",
+        "firstName":  "Jadyn",
+        "lastName":  "Hudson",
+        "team":  "UCLA",
+        "weight":  195,
+        "height":  74,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Pittsburg",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0181745,
+        "homeLongitude":  -121.8901232,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "106630"
+                       ]
+    },
+    {
+        "id":  "5141691",
+        "firstName":  "Jewelous",
+        "lastName":  "Walls",
+        "team":  "UCLA",
+        "weight":  215,
+        "height":  74,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pittsburg",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0181745,
+        "homeLongitude":  -121.8901232,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142228",
+        "firstName":  "Karson",
+        "lastName":  "Gordon",
+        "team":  "UCLA",
+        "weight":  180,
+        "height":  73,
+        "jersey":  19,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142594",
+        "firstName":  "Madden",
+        "lastName":  "Iamaleava",
+        "team":  "UCLA",
+        "weight":  195,
+        "height":  75,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146664",
+        "firstName":  "Henry",
+        "lastName":  "Hasselbeck",
+        "team":  "UCLA",
+        "weight":  180,
+        "height":  75,
+        "jersey":  18,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Weston",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3667625,
+        "homeLongitude":  -71.3031132,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148601",
+        "firstName":  "Karson",
+        "lastName":  "Cox",
+        "team":  "UCLA",
+        "weight":  215,
+        "height":  71,
+        "jersey":  33,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Victorville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5361067,
+        "homeLongitude":  -117.2911565,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "106481"
+                       ]
+    },
+    {
+        "id":  "5148612",
+        "firstName":  "LaRue",
+        "lastName":  "Zamorano III",
+        "team":  "UCLA",
+        "weight":  190,
+        "height":  74,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Corona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8752945,
+        "homeLongitude":  -117.5664449,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "106805"
+                       ]
+    },
+    {
+        "id":  "5150922",
+        "firstName":  "K.D.",
+        "lastName":  "Arnold",
+        "team":  "UCLA",
+        "weight":  300,
+        "height":  79,
+        "jersey":  63,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Atmore",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.0237921,
+        "homeLongitude":  -87.4938708,
+        "homeCountyFIPS":  "01053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152410",
+        "firstName":  "Scooter",
+        "lastName":  "Jackson",
+        "team":  "UCLA",
+        "weight":  185,
+        "height":  73,
+        "jersey":  28,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Compton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.894927,
+        "homeLongitude":  -118.226624,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "113507"
+                       ]
+    },
+    {
+        "id":  "5153611",
+        "firstName":  "Michael",
+        "lastName":  "Sullivan",
+        "team":  "UCLA",
+        "weight":  250,
+        "height":  77,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Elk Grove",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4087993,
+        "homeLongitude":  -121.3716178,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153612",
+        "firstName":  "Caleb",
+        "lastName":  "Walker",
+        "team":  "UCLA",
+        "weight":  310,
+        "height":  77,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Visalia",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3302284,
+        "homeLongitude":  -119.2920585,
+        "homeCountyFIPS":  "06107",
+        "recruitIds":  [
+                           "183292"
+                       ]
+    },
+    {
+        "id":  "5153613",
+        "firstName":  "Carter",
+        "lastName":  "Shaw",
+        "team":  "UCLA",
+        "weight":  195,
+        "height":  75,
+        "jersey":  14,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Atherton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4613272,
+        "homeLongitude":  -122.197743,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153614",
+        "firstName":  "Troy",
+        "lastName":  "Leigber",
+        "team":  "UCLA",
+        "weight":  210,
+        "height":  73,
+        "jersey":  32,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Laguna Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5948758,
+        "homeLongitude":  -117.6882067,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153615",
+        "firstName":  "Kanye",
+        "lastName":  "Clark",
+        "team":  "UCLA",
+        "weight":  190,
+        "height":  72,
+        "jersey":  1,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153616",
+        "firstName":  "Joshua",
+        "lastName":  "Dixon",
+        "team":  "UCLA",
+        "weight":  195,
+        "height":  72,
+        "jersey":  37,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Reseda",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2000784,
+        "homeLongitude":  -118.5369884,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153617",
+        "firstName":  "Mone",
+        "lastName":  "Malafu",
+        "team":  "UCLA",
+        "weight":  240,
+        "height":  74,
+        "jersey":  40,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Kapaa",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  22.0833399,
+        "homeLongitude":  -159.34635231502904,
+        "homeCountyFIPS":  "15007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153620",
+        "firstName":  "Marquise",
+        "lastName":  "Villahermosa",
+        "team":  "UCLA",
+        "weight":  175,
+        "height":  70,
+        "jersey":  29,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153622",
+        "firstName":  "Wyatt",
+        "lastName":  "Mosier",
+        "team":  "UCLA",
+        "weight":  215,
+        "height":  74,
+        "jersey":  36,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Yorba Linda",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901096,
+        "homeLongitude":  -117.8249705,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153623",
+        "firstName":  "Peter",
+        "lastName":  "Bario",
+        "team":  "UCLA",
+        "weight":  240,
+        "height":  75,
+        "jersey":  44,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Sherman Oaks",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1508718,
+        "homeLongitude":  -118.4489865,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157291",
+        "firstName":  "Andre",
+        "lastName":  "Jordan Jr.",
+        "team":  "UCLA",
+        "weight":  175,
+        "height":  73,
+        "jersey":  2,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Federal Way",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.313494,
+        "homeLongitude":  -122.3393103,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160456",
+        "firstName":  "Will",
+        "lastName":  "Karoll",
+        "team":  "UCLA",
+        "weight":  210,
+        "height":  76,
+        "jersey":  49,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Mosman",
+        "homeState":  "NSW",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161141",
+        "firstName":  "Mateen",
+        "lastName":  "Bhaghani",
+        "team":  "UCLA",
+        "weight":  175,
+        "height":  73,
+        "jersey":  94,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193494",
+        "firstName":  "Morrow",
+        "lastName":  "Evans",
+        "team":  "UCLA",
+        "weight":  220,
+        "height":  73,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5204388",
+        "firstName":  "Kuron",
+        "lastName":  "Jabari Jr.",
+        "team":  "UCLA",
+        "weight":  190,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Winchester",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7068274,
+        "homeLongitude":  -117.0843881,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209008",
+        "firstName":  "Garrison",
+        "lastName":  "Blank",
+        "team":  "UCLA",
+        "weight":  330,
+        "height":  79,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Rocklin",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7907339,
+        "homeLongitude":  -121.2357828,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+                           "106813"
+                       ]
+    },
+    {
+        "id":  "5209122",
+        "firstName":  "Jace",
+        "lastName":  "Brown",
+        "team":  "UCLA",
+        "weight":  200,
+        "height":  75,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209129",
+        "firstName":  "Scott",
+        "lastName":  "Taylor",
+        "team":  "UCLA",
+        "weight":  235,
+        "height":  76,
+        "jersey":  20,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209306",
+        "firstName":  "Shane",
+        "lastName":  "Rosenthal",
+        "team":  "UCLA",
+        "weight":  195,
+        "height":  72,
+        "jersey":  20,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Newbury Park",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.183671,
+        "homeLongitude":  -118.9118302,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+                           "107422"
+                       ]
+    },
+    {
+        "id":  "5209555",
+        "firstName":  "Chase",
+        "lastName":  "Coleman",
+        "team":  "UCLA",
+        "weight":  170,
+        "height":  75,
+        "jersey":  31,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "107437"
+                       ]
+    },
+    {
+        "id":  "5214936",
+        "firstName":  "Dylan",
+        "lastName":  "Sims",
+        "team":  "UCLA",
+        "weight":  225,
+        "height":  77,
+        "jersey":  87,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Queen Creek",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2483858,
+        "homeLongitude":  -111.6341585,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "107459"
+                       ]
+    },
+    {
+        "id":  "5215016",
+        "firstName":  "Tyler",
+        "lastName":  "Partlow",
+        "team":  "UCLA",
+        "weight":  280,
+        "height":  76,
+        "jersey":  81,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Teaneck",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8860164,
+        "homeLongitude":  -74.0072568,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+                           "107776"
+                       ]
+    },
+    {
+        "id":  "5216550",
+        "firstName":  "Lucien",
+        "lastName":  "Holland",
+        "team":  "UCLA",
+        "weight":  210,
+        "height":  76,
+        "jersey":  17,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216642",
+        "firstName":  "Cole",
+        "lastName":  "Cogshell",
+        "team":  "UCLA",
+        "weight":  245,
+        "height":  74,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "106823"
+                       ]
+    },
+    {
+        "id":  "5216847",
+        "firstName":  "Colton",
+        "lastName":  "Gumino",
+        "team":  "UCLA",
+        "weight":  190,
+        "height":  72,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Arlington Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0811563,
+        "homeLongitude":  -87.9802164,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "107606"
+                       ]
+    },
+    {
+        "id":  "5220740",
+        "firstName":  "Brett",
+        "lastName":  "Barry",
+        "team":  "UCLA",
+        "weight":  180,
+        "height":  72,
+        "jersey":  43,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220741",
+        "firstName":  "Salem",
+        "lastName":  "Abdul-Wahab",
+        "team":  "UCLA",
+        "weight":  250,
+        "height":  73,
+        "jersey":  50,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Fontana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0922335,
+        "homeLongitude":  -117.435048,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220743",
+        "firstName":  "Jacob",
+        "lastName":  "Reis",
+        "team":  "UCLA",
+        "weight":  210,
+        "height":  72,
+        "jersey":  53,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Palos Verdes",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.60579805,
+        "homeLongitude":  -104.91604275510909,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220744",
+        "firstName":  "Michael",
+        "lastName":  "Sultemeier",
+        "team":  "UCLA",
+        "weight":  290,
+        "height":  79,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Manhattan Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8915985,
+        "homeLongitude":  -118.3951241,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220746",
+        "firstName":  "Russell",
+        "lastName":  "Weir",
+        "team":  "UCLA",
+        "weight":  200,
+        "height":  73,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Corona Del Mar",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.599523,
+        "homeLongitude":  -117.8724843,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221316",
+        "firstName":  "Jalen",
+        "lastName":  "Saint Paul",
+        "team":  "UCLA",
+        "weight":  185,
+        "height":  72,
+        "jersey":  86,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Carlsbad",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1580933,
+        "homeLongitude":  -117.3505966,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222703",
+        "firstName":  "Nehemiah",
+        "lastName":  "Johnson",
+        "team":  "UCLA",
+        "weight":  340,
+        "height":  77,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Yorba Linda",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901096,
+        "homeLongitude":  -117.8249705,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "107720"
+                       ]
+    },
+    {
+        "id":  "5223775",
+        "firstName":  "Lennox",
+        "lastName":  "Miller",
+        "team":  "UCLA",
+        "weight":  210,
+        "height":  76,
+        "jersey":  97,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Sydney",
+        "homeState":  "NSW",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108543"
+                       ]
+    },
+    {
+        "id":  "5228036",
+        "firstName":  "Kyle",
+        "lastName":  "Miller",
+        "team":  "UCLA",
+        "weight":  185,
+        "height":  72,
+        "jersey":  23,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Compton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.894927,
+        "homeLongitude":  -118.226624,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5237304",
+        "firstName":  "Robert",
+        "lastName":  "James III",
+        "team":  "UCLA",
+        "weight":  290,
+        "height":  74,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Inglewood",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562003,
+        "homeLongitude":  -118.353132,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "107603"
+                       ]
+    },
+    {
+        "id":  "5295324",
+        "firstName":  "Zeke",
+        "lastName":  "Johnson",
+        "team":  "UCLA",
+        "weight":  185,
+        "height":  74,
+        "jersey":  30,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Redondo Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8455911,
+        "homeLongitude":  -118.3886766,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295325",
+        "firstName":  "Halakilangi",
+        "lastName":  "Muagututi’a",
+        "team":  "UCLA",
+        "weight":  185,
+        "height":  72,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Laie",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.647244399999998,
+        "homeLongitude":  -157.93069756074482,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295326",
+        "firstName":  "Noah",
+        "lastName":  "Fox-Flores",
+        "team":  "UCLA",
+        "weight":  245,
+        "height":  76,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Tacoma",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.2495798,
+        "homeLongitude":  -122.4398746,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306736",
+        "firstName":  "Jackson",
+        "lastName":  "Meehan",
+        "team":  "UCLA",
+        "weight":  171,
+        "height":  68,
+        "jersey":  37,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Westlake Village",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1460234,
+        "homeLongitude":  -118.8061794,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    }
+]

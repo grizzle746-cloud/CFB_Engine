@@ -1,0 +1,2062 @@
+﻿[
+    {
+        "id":  "3949586",
+        "firstName":  "Jake",
+        "lastName":  "Taylor",
+        "team":  "Duke",
+        "weight":  235,
+        "height":  77,
+        "jersey":  15,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Apex",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7325352,
+        "homeLongitude":  -78.8505516,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "114779"
+                       ]
+    },
+    {
+        "id":  "4429162",
+        "firstName":  "Jaiden",
+        "lastName":  "Francois",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  70,
+        "jersey":  2,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Florida City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.4480101,
+        "homeLongitude":  -80.479102,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "118690"
+                       ]
+    },
+    {
+        "id":  "4570706",
+        "firstName":  "Bruno",
+        "lastName":  "Fina",
+        "team":  "Duke",
+        "weight":  300,
+        "height":  77,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4587701",
+        "firstName":  "Andrel",
+        "lastName":  "Anthony",
+        "team":  "Duke",
+        "weight":  186,
+        "height":  73,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lansing",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7337712,
+        "homeLongitude":  -84.5553805,
+        "homeCountyFIPS":  "26065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4602192",
+        "firstName":  "Landen",
+        "lastName":  "King",
+        "team":  "Duke",
+        "weight":  230,
+        "height":  77,
+        "jersey":  0,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Beaumont",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0860459,
+        "homeLongitude":  -94.1018461,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+                           "116333"
+                       ]
+    },
+    {
+        "id":  "4602967",
+        "firstName":  "Aaron",
+        "lastName":  "Hall",
+        "team":  "Duke",
+        "weight":  290,
+        "height":  76,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Durham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.996653,
+        "homeLongitude":  -78.9018053,
+        "homeCountyFIPS":  "37063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4612246",
+        "firstName":  "Sahmir",
+        "lastName":  "Hagans",
+        "team":  "Duke",
+        "weight":  190,
+        "height":  70,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4612558",
+        "firstName":  "Anderson",
+        "lastName":  "Castle",
+        "team":  "Duke",
+        "weight":  220,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Boone",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.216795,
+        "homeLongitude":  -81.6745517,
+        "homeCountyFIPS":  "37189",
+        "recruitIds":  [
+                           "120789"
+                       ]
+    },
+    {
+        "id":  "4685252",
+        "firstName":  "Henry",
+        "lastName":  "Belin IV",
+        "team":  "Duke",
+        "weight":  220,
+        "height":  75,
+        "jersey":  3,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "New York",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7127281,
+        "homeLongitude":  -74.0060152,
+        "homeCountyFIPS":  "36061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4688538",
+        "firstName":  "Justin",
+        "lastName":  "Pickett",
+        "team":  "Duke",
+        "weight":  317,
+        "height":  79,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4689117",
+        "firstName":  "Brian",
+        "lastName":  "Parker II",
+        "team":  "Duke",
+        "weight":  300,
+        "height":  77,
+        "jersey":  53,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "114674"
+                       ]
+    },
+    {
+        "id":  "4694412",
+        "firstName":  "Micah",
+        "lastName":  "Sahakian",
+        "team":  "Duke",
+        "weight":  320,
+        "height":  77,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Mount Prospect",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0664167,
+        "homeLongitude":  -87.9372908,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4701953",
+        "firstName":  "Kenzy",
+        "lastName":  "Paul",
+        "team":  "Duke",
+        "weight":  215,
+        "height":  72,
+        "jersey":  9,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Laprairie",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114391"
+                       ]
+    },
+    {
+        "id":  "4702899",
+        "firstName":  "Matt",
+        "lastName":  "Craycraft",
+        "team":  "Duke",
+        "weight":  300,
+        "height":  75,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702918",
+        "firstName":  "Chandler",
+        "lastName":  "Rivers",
+        "team":  "Duke",
+        "weight":  185,
+        "height":  70,
+        "jersey":  0,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Beaumont",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0860459,
+        "homeLongitude":  -94.1018461,
+        "homeCountyFIPS":  "48245",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4707209",
+        "firstName":  "Nick",
+        "lastName":  "Morris Jr.",
+        "team":  "Duke",
+        "weight":  235,
+        "height":  75,
+        "jersey":  36,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4708487",
+        "firstName":  "Jaquez",
+        "lastName":  "Moore",
+        "team":  "Duke",
+        "weight":  205,
+        "height":  70,
+        "jersey":  9,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Live Oak",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2949457,
+        "homeLongitude":  -82.98402,
+        "homeCountyFIPS":  "12121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4804878",
+        "firstName":  "Cooper",
+        "lastName":  "Barkate",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  73,
+        "jersey":  18,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Newport Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6170092,
+        "homeLongitude":  -117.9294401,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "113983"
+                       ]
+    },
+    {
+        "id":  "4832922",
+        "firstName":  "Wesley",
+        "lastName":  "Williams",
+        "team":  "Duke",
+        "weight":  265,
+        "height":  75,
+        "jersey":  97,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Gainesville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.795479,
+        "homeLongitude":  -77.6125977,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+                           "114419"
+                       ]
+    },
+    {
+        "id":  "4837258",
+        "firstName":  "Travis",
+        "lastName":  "Bates",
+        "team":  "Duke",
+        "weight":  200,
+        "height":  71,
+        "jersey":  13,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869728",
+        "firstName":  "Jeremiah",
+        "lastName":  "Hasley",
+        "team":  "Duke",
+        "weight":  245,
+        "height":  75,
+        "jersey":  85,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Gibsonia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6300671,
+        "homeLongitude":  -79.9695004,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "114685"
+                       ]
+    },
+    {
+        "id":  "4869820",
+        "firstName":  "Terry",
+        "lastName":  "Moore",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  73,
+        "jersey":  1,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Washington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.5493702,
+        "homeLongitude":  -77.0535574,
+        "homeCountyFIPS":  "37013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870832",
+        "firstName":  "Moussa",
+        "lastName":  "Kane",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  73,
+        "jersey":  22,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Harlem",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8078786,
+        "homeLongitude":  -73.9454154,
+        "homeCountyFIPS":  "36061",
+        "recruitIds":  [
+                           "112160"
+                       ]
+    },
+    {
+        "id":  "4873284",
+        "firstName":  "Tre",
+        "lastName":  "Freeman",
+        "team":  "Duke",
+        "weight":  230,
+        "height":  72,
+        "jersey":  12,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Durham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.996653,
+        "homeLongitude":  -78.9018053,
+        "homeCountyFIPS":  "37063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875123",
+        "firstName":  "Vincent",
+        "lastName":  "Anthony Jr.",
+        "team":  "Duke",
+        "weight":  250,
+        "height":  78,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Durham",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.996653,
+        "homeLongitude":  -78.9018053,
+        "homeCountyFIPS":  "37063",
+        "recruitIds":  [
+                           "113840"
+                       ]
+    },
+    {
+        "id":  "4878213",
+        "firstName":  "Josiah",
+        "lastName":  "Green",
+        "team":  "Duke",
+        "weight":  280,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879147",
+        "firstName":  "Michael",
+        "lastName":  "Appel Jr.",
+        "team":  "Duke",
+        "weight":  225,
+        "height":  76,
+        "jersey":  14,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Springboro",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5522815,
+        "homeLongitude":  -84.2332718,
+        "homeCountyFIPS":  "39165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879997",
+        "firstName":  "Curtis",
+        "lastName":  "Cooper",
+        "team":  "Duke",
+        "weight":  225,
+        "height":  74,
+        "jersey":  57,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Huntsville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.729847,
+        "homeLongitude":  -86.5859011,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918440",
+        "firstName":  "Terry",
+        "lastName":  "Simmons Jr.",
+        "team":  "Duke",
+        "weight":  305,
+        "height":  74,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "112158"
+                       ]
+    },
+    {
+        "id":  "4920188",
+        "firstName":  "Vance",
+        "lastName":  "Bolyard",
+        "team":  "Duke",
+        "weight":  240,
+        "height":  77,
+        "jersey":  80,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923041",
+        "firstName":  "David",
+        "lastName":  "Anderson",
+        "team":  "Duke",
+        "weight":  290,
+        "height":  76,
+        "jersey":  44,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Hampton",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0520315,
+        "homeLongitude":  -76.2856365,
+        "homeCountyFIPS":  "51650",
+        "recruitIds":  [
+                           "112700"
+                       ]
+    },
+    {
+        "id":  "4923278",
+        "firstName":  "Leon",
+        "lastName":  "Griffin III",
+        "team":  "Duke",
+        "weight":  190,
+        "height":  71,
+        "jersey":  6,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "112678"
+                       ]
+    },
+    {
+        "id":  "4923294",
+        "firstName":  "Kendall",
+        "lastName":  "Johnson",
+        "team":  "Duke",
+        "weight":  225,
+        "height":  75,
+        "jersey":  42,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Gaithersburg",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1434406,
+        "homeLongitude":  -77.2013705,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923298",
+        "firstName":  "Peyton",
+        "lastName":  "Jones",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  70,
+        "jersey":  5,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4954450",
+        "firstName":  "Semaj",
+        "lastName":  "Turner",
+        "team":  "Duke",
+        "weight":  255,
+        "height":  75,
+        "jersey":  43,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Winston-Salem",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0998131,
+        "homeLongitude":  -80.2440518,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+                           "112143"
+                       ]
+    },
+    {
+        "id":  "5075473",
+        "firstName":  "Reagan",
+        "lastName":  "McCranie",
+        "team":  "Duke",
+        "weight":  325,
+        "height":  74,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Rutherfordton",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3692877,
+        "homeLongitude":  -81.9567716,
+        "homeCountyFIPS":  "37161",
+        "recruitIds":  [
+                           "112887"
+                       ]
+    },
+    {
+        "id":  "5077267",
+        "firstName":  "Luke",
+        "lastName":  "Mergott",
+        "team":  "Duke",
+        "weight":  230,
+        "height":  75,
+        "jersey":  34,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Berlin",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3226154,
+        "homeLongitude":  -75.2176892,
+        "homeCountyFIPS":  "24047",
+        "recruitIds":  [
+                           "112628"
+                       ]
+    },
+    {
+        "id":  "5077406",
+        "firstName":  "Kimari",
+        "lastName":  "Robinson",
+        "team":  "Duke",
+        "weight":  180,
+        "height":  70,
+        "jersey":  5,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Miramar",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.975911449999998,
+        "homeLongitude":  -80.33472128115224,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5077896",
+        "firstName":  "Desmond",
+        "lastName":  "Aladuge",
+        "team":  "Duke",
+        "weight":  280,
+        "height":  76,
+        "jersey":  25,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Milford",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9130453,
+        "homeLongitude":  -75.4278733,
+        "homeCountyFIPS":  "10005",
+        "recruitIds":  [
+                           "112611"
+                       ]
+    },
+    {
+        "id":  "5078065",
+        "firstName":  "Caleb",
+        "lastName":  "Dorris",
+        "team":  "Duke",
+        "weight":  305,
+        "height":  78,
+        "jersey":  66,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "White House",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.4688705,
+        "homeLongitude":  -86.6653338,
+        "homeCountyFIPS":  "47147",
+        "recruitIds":  [
+                           "112851"
+                       ]
+    },
+    {
+        "id":  "5078552",
+        "firstName":  "Kevin",
+        "lastName":  "O\u0027Connor",
+        "team":  "Duke",
+        "weight":  245,
+        "height":  76,
+        "jersey":  50,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Easton",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7744952,
+        "homeLongitude":  -76.0763065,
+        "homeCountyFIPS":  "24041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079610",
+        "firstName":  "Jayden",
+        "lastName":  "Moore",
+        "team":  "Duke",
+        "weight":  185,
+        "height":  68,
+        "jersey":  8,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Sykesville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.365992,
+        "homeLongitude":  -76.9688737,
+        "homeCountyFIPS":  "24013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083711",
+        "firstName":  "Caleb",
+        "lastName":  "Weaver",
+        "team":  "Duke",
+        "weight":  190,
+        "height":  71,
+        "jersey":  3,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086842",
+        "firstName":  "DaShawn",
+        "lastName":  "Stone",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  75,
+        "jersey":  8,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Asheville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6009498,
+        "homeLongitude":  -82.5540161,
+        "homeCountyFIPS":  "37021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088431",
+        "firstName":  "Jordan",
+        "lastName":  "Larsen",
+        "team":  "Duke",
+        "weight":  310,
+        "height":  75,
+        "jersey":  64,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Harrisburg",
+        "homeState":  "SD",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.431366,
+        "homeLongitude":  -96.69727,
+        "homeCountyFIPS":  "46083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092975",
+        "firstName":  "Jack",
+        "lastName":  "Yates",
+        "team":  "Duke",
+        "weight":  215,
+        "height":  72,
+        "jersey":  27,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Hudson",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3913088,
+        "homeLongitude":  -71.5678236,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092976",
+        "firstName":  "Todd",
+        "lastName":  "Pelino",
+        "team":  "Duke",
+        "weight":  190,
+        "height":  75,
+        "jersey":  29,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092977",
+        "firstName":  "George",
+        "lastName":  "Wright",
+        "team":  "Duke",
+        "weight":  205,
+        "height":  71,
+        "jersey":  32,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092978",
+        "firstName":  "Dawson",
+        "lastName":  "Andrew",
+        "team":  "Duke",
+        "weight":  200,
+        "height":  71,
+        "jersey":  33,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Flowery Branch",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1851017,
+        "homeLongitude":  -83.9251809,
+        "homeCountyFIPS":  "13139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092979",
+        "firstName":  "Memorable",
+        "lastName":  "Factor",
+        "team":  "Duke",
+        "weight":  220,
+        "height":  71,
+        "jersey":  38,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "London",
+        "homeState":  null,
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121169",
+        "firstName":  "Darian",
+        "lastName":  "Mensah",
+        "team":  "Duke",
+        "weight":  205,
+        "height":  75,
+        "jersey":  10,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "San Luis Obispo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2827525,
+        "homeLongitude":  -120.6596156,
+        "homeCountyFIPS":  "06079",
+        "recruitIds":  [
+                           "113522"
+                       ]
+    },
+    {
+        "id":  "5124964",
+        "firstName":  "Landan",
+        "lastName":  "Callahan",
+        "team":  "Duke",
+        "weight":  180,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Rural Hall",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126204",
+        "firstName":  "Bradley",
+        "lastName":  "Smith",
+        "team":  "Duke",
+        "weight":  300,
+        "height":  74,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Newnan",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3806716,
+        "homeLongitude":  -84.7996573,
+        "homeCountyFIPS":  "13077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5127043",
+        "firstName":  "Preston",
+        "lastName":  "Watson",
+        "team":  "Duke",
+        "weight":  295,
+        "height":  73,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Lake Mary",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.756618000000003,
+        "homeLongitude":  -81.33888382214167,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+                           "109544"
+                       ]
+    },
+    {
+        "id":  "5141404",
+        "firstName":  "Bryce",
+        "lastName":  "Davis",
+        "team":  "Duke",
+        "weight":  260,
+        "height":  75,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+                           "106264"
+                       ]
+    },
+    {
+        "id":  "5144685",
+        "firstName":  "Ma\u0027Khi",
+        "lastName":  "Jones",
+        "team":  "Duke",
+        "weight":  190,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Newark",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.735657,
+        "homeLongitude":  -74.1723667,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146267",
+        "firstName":  "Brett",
+        "lastName":  "Elliott",
+        "team":  "Duke",
+        "weight":  235,
+        "height":  75,
+        "jersey":  81,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Holliston",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2000966,
+        "homeLongitude":  -71.4245049,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146790",
+        "firstName":  "Jack",
+        "lastName":  "Small",
+        "team":  "Duke",
+        "weight":  300,
+        "height":  78,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Northvale",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0066649,
+        "homeLongitude":  -73.9490627,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146825",
+        "firstName":  "Gemyel",
+        "lastName":  "Allen",
+        "team":  "Duke",
+        "weight":  320,
+        "height":  75,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "109546"
+                       ]
+    },
+    {
+        "id":  "5146896",
+        "firstName":  "Kobe",
+        "lastName":  "Smith",
+        "team":  "Duke",
+        "weight":  225,
+        "height":  75,
+        "jersey":  18,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146906",
+        "firstName":  "Tyshon",
+        "lastName":  "Reed",
+        "team":  "Duke",
+        "weight":  235,
+        "height":  75,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Moultrie",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.179998,
+        "homeLongitude":  -83.7887928,
+        "homeCountyFIPS":  "13071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147166",
+        "firstName":  "Kyren",
+        "lastName":  "Condoll",
+        "team":  "Duke",
+        "weight":  185,
+        "height":  74,
+        "jersey":  29,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Fontana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0922335,
+        "homeLongitude":  -117.435048,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "109482"
+                       ]
+    },
+    {
+        "id":  "5147203",
+        "firstName":  "Chase",
+        "lastName":  "Tyler",
+        "team":  "Duke",
+        "weight":  200,
+        "height":  74,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Powder Springs",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8595492,
+        "homeLongitude":  -84.683824,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "109159"
+                       ]
+    },
+    {
+        "id":  "5148807",
+        "firstName":  "Derrick",
+        "lastName":  "Brown Jr.",
+        "team":  "Duke",
+        "weight":  220,
+        "height":  73,
+        "jersey":  11,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Waxhaw",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9362535,
+        "homeLongitude":  -80.75079198523316,
+        "homeCountyFIPS":  "37179",
+        "recruitIds":  [
+                           "110107"
+                       ]
+    },
+    {
+        "id":  "5150581",
+        "firstName":  "Tony",
+        "lastName":  "Boggs",
+        "team":  "Duke",
+        "weight":  290,
+        "height":  76,
+        "jersey":  46,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Wartrace",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "112525"
+                       ]
+    },
+    {
+        "id":  "5158259",
+        "firstName":  "Maliki",
+        "lastName":  "Wright",
+        "team":  "Duke",
+        "weight":  190,
+        "height":  71,
+        "jersey":  19,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161365",
+        "firstName":  "Ryan",
+        "lastName":  "Degyansky",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  71,
+        "jersey":  48,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161366",
+        "firstName":  "Jack",
+        "lastName":  "Ronilo",
+        "team":  "Duke",
+        "weight":  215,
+        "height":  73,
+        "jersey":  49,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164332",
+        "firstName":  "Nate",
+        "lastName":  "Sheppard",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Mandeville",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3582305,
+        "homeLongitude":  -90.0657477,
+        "homeCountyFIPS":  "22103",
+        "recruitIds":  [
+                           "106634"
+                       ]
+    },
+    {
+        "id":  "5166796",
+        "firstName":  "Kolbe",
+        "lastName":  "Harmon",
+        "team":  "Duke",
+        "weight":  180,
+        "height":  70,
+        "jersey":  23,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Brentwood",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0325687,
+        "homeLongitude":  -86.7825235,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167756",
+        "firstName":  "Tommy",
+        "lastName":  "Rupley",
+        "team":  "Duke",
+        "weight":  240,
+        "height":  76,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Acton",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4850931,
+        "homeLongitude":  -71.43284,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5185699",
+        "firstName":  "Dan",
+        "lastName":  "Mahan",
+        "team":  "Duke",
+        "weight":  190,
+        "height":  74,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Burlington",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0956918,
+        "homeLongitude":  -79.4377991,
+        "homeCountyFIPS":  "37001",
+        "recruitIds":  [
+                           "106988"
+                       ]
+    },
+    {
+        "id":  "5193566",
+        "firstName":  "Kade",
+        "lastName":  "Reynoldson",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  74,
+        "jersey":  41,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Queensland",
+        "homeState":  "QLD",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5195064",
+        "firstName":  "Jamin",
+        "lastName":  "Brown",
+        "team":  "Duke",
+        "weight":  295,
+        "height":  75,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gadsden",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.010929,
+        "homeLongitude":  -85.9989596,
+        "homeCountyFIPS":  "01055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5197251",
+        "firstName":  "Will",
+        "lastName":  "Felder Jr.",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  72,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Willingboro",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0278894,
+        "homeLongitude":  -74.8690542,
+        "homeCountyFIPS":  "34005",
+        "recruitIds":  [
+                           "107625"
+                       ]
+    },
+    {
+        "id":  "5200108",
+        "firstName":  "Jaivon",
+        "lastName":  "Solomon",
+        "team":  "Duke",
+        "weight":  170,
+        "height":  73,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Gray",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0095802,
+        "homeLongitude":  -83.5337816,
+        "homeCountyFIPS":  "13169",
+        "recruitIds":  [
+                           "106708"
+                       ]
+    },
+    {
+        "id":  "5200189",
+        "firstName":  "Kaleb",
+        "lastName":  "Lanier",
+        "team":  "Duke",
+        "weight":  180,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Decatur",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7737582,
+        "homeLongitude":  -84.296069,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5201874",
+        "firstName":  "Qeanu",
+        "lastName":  "Johnson",
+        "team":  "Duke",
+        "weight":  200,
+        "height":  71,
+        "jersey":  21,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hamden",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3959287,
+        "homeLongitude":  -72.8968716,
+        "homeCountyFIPS":  "09009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5208403",
+        "firstName":  "Jamien",
+        "lastName":  "Little",
+        "team":  "Duke",
+        "weight":  175,
+        "height":  74,
+        "jersey":  6,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Hickory",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7333312,
+        "homeLongitude":  -81.3442915,
+        "homeCountyFIPS":  "37035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5208567",
+        "firstName":  "Sampson",
+        "lastName":  "Onuoha",
+        "team":  "Duke",
+        "weight":  230,
+        "height":  75,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "London",
+        "homeState":  "",
+        "homeCountry":  "England",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5208949",
+        "firstName":  "Julius",
+        "lastName":  "Columbus",
+        "team":  "Duke",
+        "weight":  290,
+        "height":  73,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Gainesville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2978794,
+        "homeLongitude":  -83.8240663,
+        "homeCountyFIPS":  "13139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209010",
+        "firstName":  "Kai",
+        "lastName":  "Jacobowitz",
+        "team":  "Duke",
+        "weight":  325,
+        "height":  79,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Carlsbad",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1580933,
+        "homeLongitude":  -117.3505966,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "107859"
+                       ]
+    },
+    {
+        "id":  "5209263",
+        "firstName":  "Asher",
+        "lastName":  "Wasserman",
+        "team":  "Duke",
+        "weight":  220,
+        "height":  74,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Hamden",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3959287,
+        "homeLongitude":  -72.8968716,
+        "homeCountyFIPS":  "09009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212637",
+        "firstName":  "Evan",
+        "lastName":  "Scott",
+        "team":  "Duke",
+        "weight":  295,
+        "height":  76,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Augusta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4709714,
+        "homeLongitude":  -81.9748429,
+        "homeCountyFIPS":  "13245",
+        "recruitIds":  [
+                           "107979"
+                       ]
+    },
+    {
+        "id":  "5214461",
+        "firstName":  "Cole",
+        "lastName":  "Allen",
+        "team":  "Duke",
+        "weight":  250,
+        "height":  77,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Jackson",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2990384,
+        "homeLongitude":  -90.1847691,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+                           "107687"
+                       ]
+    },
+    {
+        "id":  "5214935",
+        "firstName":  "Elliott",
+        "lastName":  "Schaper",
+        "team":  "Duke",
+        "weight":  205,
+        "height":  75,
+        "jersey":  31,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215542",
+        "firstName":  "Bradley",
+        "lastName":  "Gompers",
+        "team":  "Duke",
+        "weight":  210,
+        "height":  77,
+        "jersey":  24,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "106380"
+                       ]
+    },
+    {
+        "id":  "5215617",
+        "firstName":  "Roman",
+        "lastName":  "Fina",
+        "team":  "Duke",
+        "weight":  250,
+        "height":  76,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Tucson",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2228765,
+        "homeLongitude":  -110.9748477,
+        "homeCountyFIPS":  "04019",
+        "recruitIds":  [
+                           "107746"
+                       ]
+    },
+    {
+        "id":  "5216844",
+        "firstName":  "Kavon",
+        "lastName":  "Simmons",
+        "team":  "Duke",
+        "weight":  170,
+        "height":  73,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Wake Forest",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9803138,
+        "homeLongitude":  -78.5103731,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+                           "107796"
+                       ]
+    },
+    {
+        "id":  "5217869",
+        "firstName":  "Bariate",
+        "lastName":  "Kara",
+        "team":  "Duke",
+        "weight":  290,
+        "height":  77,
+        "jersey":  87,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Loganville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8389977,
+        "homeLongitude":  -83.9007382,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+                           "106660"
+                       ]
+    },
+    {
+        "id":  "5218645",
+        "firstName":  "Daniel",
+        "lastName":  "Boyd",
+        "team":  "Duke",
+        "weight":  290,
+        "height":  74,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "108107"
+                       ]
+    },
+    {
+        "id":  "5218787",
+        "firstName":  "Que\u0027Sean",
+        "lastName":  "Brown",
+        "team":  "Duke",
+        "weight":  165,
+        "height":  68,
+        "jersey":  7,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Winston-Salem",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0998131,
+        "homeLongitude":  -80.2440518,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+                           "112639"
+                       ]
+    },
+    {
+        "id":  "5218789",
+        "firstName":  "Vontae",
+        "lastName":  "Floyd",
+        "team":  "Duke",
+        "weight":  180,
+        "height":  70,
+        "jersey":  17,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+                           "110204"
+                       ]
+    },
+    {
+        "id":  "5218790",
+        "firstName":  "Cole",
+        "lastName":  "Denson",
+        "team":  "Duke",
+        "weight":  200,
+        "height":  72,
+        "jersey":  28,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Rye",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9808209,
+        "homeLongitude":  -73.684294,
+        "homeCountyFIPS":  "36119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218791",
+        "firstName":  "Cosme",
+        "lastName":  "Salas",
+        "team":  "Duke",
+        "weight":  185,
+        "height":  67,
+        "jersey":  39,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218795",
+        "firstName":  "Paxon",
+        "lastName":  "Kettering",
+        "team":  "Duke",
+        "weight":  200,
+        "height":  76,
+        "jersey":  88,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Bend",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.0581728,
+        "homeLongitude":  -121.3153096,
+        "homeCountyFIPS":  "41017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218796",
+        "firstName":  "Ryan",
+        "lastName":  "Daly",
+        "team":  "Duke",
+        "weight":  275,
+        "height":  72,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Venice",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.0999188,
+        "homeLongitude":  -82.4543597,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+                           "110642"
+                       ]
+    },
+    {
+        "id":  "5218797",
+        "firstName":  "Jaylen",
+        "lastName":  "Carl",
+        "team":  "Duke",
+        "weight":  255,
+        "height":  76,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "High Point",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.9556924,
+        "homeLongitude":  -80.0053176,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+                           "109791"
+                       ]
+    },
+    {
+        "id":  "5222255",
+        "firstName":  "Nathan",
+        "lastName":  "Kutufaris",
+        "team":  "Duke",
+        "weight":  270,
+        "height":  77,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Springfield",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9306677,
+        "homeLongitude":  -75.3201879,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+                           "107916"
+                       ]
+    },
+    {
+        "id":  "5223740",
+        "firstName":  "Ashton",
+        "lastName":  "Zamani",
+        "team":  "Duke",
+        "weight":  165,
+        "height":  71,
+        "jersey":  38,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Hidden Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.164091,
+        "homeLongitude":  -118.657837,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5257397",
+        "firstName":  "Andrew",
+        "lastName":  "Pellicciotta",
+        "team":  "Duke",
+        "weight":  190,
+        "height":  71,
+        "jersey":  35,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Malvern",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.034444,
+        "homeLongitude":  -75.514444,
+        "homeCountyFIPS":  "01061",
+        "recruitIds":  [
+                           "107578"
+                       ]
+    },
+    {
+        "id":  "5297369",
+        "firstName":  "Lawrence",
+        "lastName":  "Gardner",
+        "team":  "Duke",
+        "weight":  200,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5297370",
+        "firstName":  "Brady",
+        "lastName":  "Winter",
+        "team":  "Duke",
+        "weight":  195,
+        "height":  71,
+        "jersey":  37,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "New York",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7127281,
+        "homeLongitude":  -74.0060152,
+        "homeCountyFIPS":  "36061",
+        "recruitIds":  [
+
+                       ]
+    }
+]

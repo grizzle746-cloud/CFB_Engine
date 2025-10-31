@@ -1,0 +1,2122 @@
+﻿[
+    {
+        "id":  "4430836",
+        "firstName":  "Chubba",
+        "lastName":  "Purdy",
+        "team":  "Nevada",
+        "weight":  205,
+        "height":  73,
+        "jersey":  13,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Queen Creek",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2483858,
+        "homeLongitude":  -111.6341585,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "118603"
+                       ]
+    },
+    {
+        "id":  "4430903",
+        "firstName":  "Dakota",
+        "lastName":  "Thomas",
+        "team":  "Nevada",
+        "weight":  212,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Snellville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.857328,
+        "homeLongitude":  -84.0199108,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431997",
+        "firstName":  "Nathaneal",
+        "lastName":  "Floyd",
+        "team":  "Nevada",
+        "weight":  187,
+        "height":  73,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "College Station",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.5955289,
+        "homeLongitude":  -96.3071042,
+        "homeCountyFIPS":  "48041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4433854",
+        "firstName":  "Nahji",
+        "lastName":  "Logan",
+        "team":  "Nevada",
+        "weight":  228,
+        "height":  75,
+        "jersey":  7,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Horsham",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1842455,
+        "homeLongitude":  -75.13905239078957,
+        "homeCountyFIPS":  "42091",
+        "recruitIds":  [
+                           "120693"
+                       ]
+    },
+    {
+        "id":  "4571194",
+        "firstName":  "Marcus",
+        "lastName":  "Bellon",
+        "team":  "Nevada",
+        "weight":  178,
+        "height":  67,
+        "jersey":  18,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Truckee",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.327962,
+        "homeLongitude":  -120.1832533,
+        "homeCountyFIPS":  "06057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4606902",
+        "firstName":  "Trenton",
+        "lastName":  "Scott",
+        "team":  "Nevada",
+        "weight":  365,
+        "height":  78,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Luling",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.680314,
+        "homeLongitude":  -97.6473265,
+        "homeCountyFIPS":  "48055",
+        "recruitIds":  [
+                           "121022"
+                       ]
+    },
+    {
+        "id":  "4683297",
+        "firstName":  "Gerick",
+        "lastName":  "Robinson",
+        "team":  "Nevada",
+        "weight":  178,
+        "height":  67,
+        "jersey":  14,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "117948"
+                       ]
+    },
+    {
+        "id":  "4683924",
+        "firstName":  "Andrew",
+        "lastName":  "Madrigal",
+        "team":  "Nevada",
+        "weight":  321,
+        "height":  75,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Norco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9323307,
+        "homeLongitude":  -117.5508901,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+                           "117326"
+                       ]
+    },
+    {
+        "id":  "4685175",
+        "firstName":  "Thomas",
+        "lastName":  "Witte",
+        "team":  "Nevada",
+        "weight":  275,
+        "height":  75,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Anchorage",
+        "homeState":  "AK",
+        "homeCountry":  "USA",
+        "homeLatitude":  61.2163129,
+        "homeLongitude":  -149.8948523,
+        "homeCountyFIPS":  "02020",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686373",
+        "firstName":  "Jordan",
+        "lastName":  "Brown",
+        "team":  "Nevada",
+        "weight":  193,
+        "height":  70,
+        "jersey":  1,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4687184",
+        "firstName":  "Myles",
+        "lastName":  "Williams",
+        "team":  "Nevada",
+        "weight":  242,
+        "height":  75,
+        "jersey":  92,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Mission Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.687584,
+        "homeLongitude":  -120.43901754304565,
+        "homeCountyFIPS":  "06083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690467",
+        "firstName":  "Joe",
+        "lastName":  "McFadden",
+        "team":  "Nevada",
+        "weight":  180,
+        "height":  69,
+        "jersey":  84,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Grapevine",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9337381,
+        "homeLongitude":  -97.0788754,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694468",
+        "firstName":  "Jace",
+        "lastName":  "Henry",
+        "team":  "Nevada",
+        "weight":  282,
+        "height":  75,
+        "jersey":  11,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Fairbanks",
+        "homeState":  "AK",
+        "homeCountry":  "USA",
+        "homeLatitude":  64.837845,
+        "homeLongitude":  -147.716675,
+        "homeCountyFIPS":  "02090",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4694685",
+        "firstName":  "Sam",
+        "lastName":  "Cook",
+        "team":  "Nevada",
+        "weight":  233,
+        "height":  76,
+        "jersey":  19,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Neosho",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8680861,
+        "homeLongitude":  -94.3691871,
+        "homeCountyFIPS":  "29145",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695195",
+        "firstName":  "Jett",
+        "lastName":  "Carpenter",
+        "team":  "Nevada",
+        "weight":  258,
+        "height":  75,
+        "jersey":  85,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Medford",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3264181,
+        "homeLongitude":  -122.8718605,
+        "homeCountyFIPS":  "41029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696069",
+        "firstName":  "Austin",
+        "lastName":  "Ambush",
+        "team":  "Nevada",
+        "weight":  198,
+        "height":  73,
+        "jersey":  25,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Gaithersburg",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1434406,
+        "homeLongitude":  -77.2013705,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696713",
+        "firstName":  "DJ",
+        "lastName":  "Warnell",
+        "team":  "Nevada",
+        "weight":  208,
+        "height":  74,
+        "jersey":  14,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Dickinson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.4607876,
+        "homeLongitude":  -95.0513173,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4697670",
+        "firstName":  "Kasen",
+        "lastName":  "Kinchen",
+        "team":  "Nevada",
+        "weight":  182,
+        "height":  69,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Lake Stevens",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.0197794,
+        "homeLongitude":  -122.0660914,
+        "homeCountyFIPS":  "53061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4702169",
+        "firstName":  "Dylan",
+        "lastName":  "Lopez",
+        "team":  "Nevada",
+        "weight":  303,
+        "height":  74,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Eastvale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9766799,
+        "homeLongitude":  -117.5598444,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4775197",
+        "firstName":  "Charles",
+        "lastName":  "Brown",
+        "team":  "Nevada",
+        "weight":  168,
+        "height":  70,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Grand Prairie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.657368000000005,
+        "homeLongitude":  -97.02846624175038,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "113196"
+                       ]
+    },
+    {
+        "id":  "4819250",
+        "firstName":  "AJ",
+        "lastName":  "Bianco",
+        "team":  "Nevada",
+        "weight":  217,
+        "height":  75,
+        "jersey":  10,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "115212"
+                       ]
+    },
+    {
+        "id":  "4832820",
+        "firstName":  "Jakobus",
+        "lastName":  "Seth",
+        "team":  "Nevada",
+        "weight":  291,
+        "height":  75,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lakewood",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.1714085,
+        "homeLongitude":  -122.5164,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+                           "114833"
+                       ]
+    },
+    {
+        "id":  "4833591",
+        "firstName":  "Ky",
+        "lastName":  "Woods",
+        "team":  "Nevada",
+        "weight":  173,
+        "height":  69,
+        "jersey":  25,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "League City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5074538,
+        "homeLongitude":  -95.0949303,
+        "homeCountyFIPS":  "48167",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869120",
+        "firstName":  "Ashton",
+        "lastName":  "Hayes",
+        "team":  "Nevada",
+        "weight":  200,
+        "height":  72,
+        "jersey":  26,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Reno",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5261206,
+        "homeLongitude":  -119.8126581,
+        "homeCountyFIPS":  "32031",
+        "recruitIds":  [
+                           "114167"
+                       ]
+    },
+    {
+        "id":  "4869734",
+        "firstName":  "Chris",
+        "lastName":  "Smalley",
+        "team":  "Nevada",
+        "weight":  221,
+        "height":  77,
+        "jersey":  45,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Minden",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9542487,
+        "homeLongitude":  -119.7656174,
+        "homeCountyFIPS":  "32005",
+        "recruitIds":  [
+                           "114924"
+                       ]
+    },
+    {
+        "id":  "4875882",
+        "firstName":  "AJ",
+        "lastName":  "Odums",
+        "team":  "Nevada",
+        "weight":  178,
+        "height":  70,
+        "jersey":  1,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "122031"
+                       ]
+    },
+    {
+        "id":  "4876498",
+        "firstName":  "Hayden",
+        "lastName":  "McDonald",
+        "team":  "Nevada",
+        "weight":  177,
+        "height":  68,
+        "jersey":  22,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+                           "118225"
+                       ]
+    },
+    {
+        "id":  "4880291",
+        "firstName":  "Luke",
+        "lastName":  "McEndoo",
+        "team":  "Nevada",
+        "weight":  265,
+        "height":  72,
+        "jersey":  47,
+        "year":  4,
+        "position":  "FB",
+        "homeCity":  "Stillwater",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1156306,
+        "homeLongitude":  -97.0585717,
+        "homeCountyFIPS":  "40119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912226",
+        "firstName":  "Stone",
+        "lastName":  "Combs",
+        "team":  "Nevada",
+        "weight":  227,
+        "height":  73,
+        "jersey":  33,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Park City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6460635,
+        "homeLongitude":  -111.4979741,
+        "homeCountyFIPS":  "49043",
+        "recruitIds":  [
+                           "115729"
+                       ]
+    },
+    {
+        "id":  "4917327",
+        "firstName":  "Jonathan",
+        "lastName":  "Maldonado",
+        "team":  "Nevada",
+        "weight":  233,
+        "height":  78,
+        "jersey":  9,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Monrovia",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1483499,
+        "homeLongitude":  -118.0014517,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "115137"
+                       ]
+    },
+    {
+        "id":  "4917358",
+        "firstName":  "Logologo",
+        "lastName":  "Va\u0027a",
+        "team":  "Nevada",
+        "weight":  329,
+        "height":  75,
+        "jersey":  10,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Santa Barbara",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4221319,
+        "homeLongitude":  -119.7026673,
+        "homeCountyFIPS":  "06083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081208",
+        "firstName":  "Snoop",
+        "lastName":  "Leota-Amaama",
+        "team":  "Nevada",
+        "weight":  331,
+        "height":  76,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Lehi",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3880902,
+        "homeLongitude":  -111.8491619,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082673",
+        "firstName":  "Austin",
+        "lastName":  "Harnetiaux",
+        "team":  "Nevada",
+        "weight":  228,
+        "height":  74,
+        "jersey":  44,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Seattle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.6038321,
+        "homeLongitude":  -122.3300624,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083167",
+        "firstName":  "Murvin",
+        "lastName":  "Kenion III",
+        "team":  "Nevada",
+        "weight":  202,
+        "height":  71,
+        "jersey":  5,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Vallejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.1040864,
+        "homeLongitude":  -122.2566367,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083187",
+        "firstName":  "Jack",
+        "lastName":  "Foster",
+        "team":  "Nevada",
+        "weight":  298,
+        "height":  78,
+        "jersey":  55,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Boise",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6166163,
+        "homeLongitude":  -116.200886,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083535",
+        "firstName":  "Nakian",
+        "lastName":  "Jackson",
+        "team":  "Nevada",
+        "weight":  237,
+        "height":  73,
+        "jersey":  0,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Stockton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9577016,
+        "homeLongitude":  -121.2907796,
+        "homeCountyFIPS":  "06077",
+        "recruitIds":  [
+                           "111227"
+                       ]
+    },
+    {
+        "id":  "5084703",
+        "firstName":  "Daijon",
+        "lastName":  "Calimon",
+        "team":  "Nevada",
+        "weight":  190,
+        "height":  74,
+        "jersey":  8,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Lawndale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8885217,
+        "homeLongitude":  -118.3531991,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "110477"
+                       ]
+    },
+    {
+        "id":  "5084728",
+        "firstName":  "Edward",
+        "lastName":  "Rhambo",
+        "team":  "Nevada",
+        "weight":  191,
+        "height":  73,
+        "jersey":  4,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084957",
+        "firstName":  "Marquis",
+        "lastName":  "Ashley",
+        "team":  "Nevada",
+        "weight":  175,
+        "height":  68,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Norco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9323307,
+        "homeLongitude":  -117.5508901,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084959",
+        "firstName":  "Kola",
+        "lastName":  "Babalola",
+        "team":  "Nevada",
+        "weight":  215,
+        "height":  74,
+        "jersey":  15,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Modesto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6390972,
+        "homeLongitude":  -120.9968782,
+        "homeCountyFIPS":  "06099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084964",
+        "firstName":  "Josh",
+        "lastName":  "Grabowski",
+        "team":  "Nevada",
+        "weight":  307,
+        "height":  75,
+        "jersey":  54,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Manteca",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7986184,
+        "homeLongitude":  -121.2117148,
+        "homeCountyFIPS":  "06077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085378",
+        "firstName":  "Zach",
+        "lastName":  "Cochnauer",
+        "team":  "Nevada",
+        "weight":  306,
+        "height":  77,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Farmington",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.6402434,
+        "homeLongitude":  -93.1435497,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5103836",
+        "firstName":  "Marshaun",
+        "lastName":  "Brown",
+        "team":  "Nevada",
+        "weight":  198,
+        "height":  76,
+        "jersey":  9,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Reno",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5261206,
+        "homeLongitude":  -119.8126581,
+        "homeCountyFIPS":  "32031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121696",
+        "firstName":  "Nate",
+        "lastName":  "Burleson II",
+        "team":  "Nevada",
+        "weight":  166,
+        "height":  74,
+        "jersey":  12,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Newcastle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.5395736,
+        "homeLongitude":  -122.1563331,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121704",
+        "firstName":  "RJ",
+        "lastName":  "Esmon",
+        "team":  "Nevada",
+        "weight":  303,
+        "height":  78,
+        "jersey":  67,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Santa Margarita",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3899734,
+        "homeLongitude":  -120.609057,
+        "homeCountyFIPS":  "06079",
+        "recruitIds":  [
+                           "112633"
+                       ]
+    },
+    {
+        "id":  "5121729",
+        "firstName":  "Bishop",
+        "lastName":  "Turner",
+        "team":  "Nevada",
+        "weight":  188,
+        "height":  70,
+        "jersey":  15,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Altadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1863161,
+        "homeLongitude":  -118.1352329,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146907",
+        "firstName":  "Zaiden",
+        "lastName":  "Wallace",
+        "team":  "Nevada",
+        "weight":  285,
+        "height":  76,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Ewa Beach",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.315603,
+        "homeLongitude":  -158.008804,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147723",
+        "firstName":  "Jackson",
+        "lastName":  "Barton",
+        "team":  "Nevada",
+        "weight":  185,
+        "height":  71,
+        "jersey":  11,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "111008"
+                       ]
+    },
+    {
+        "id":  "5148658",
+        "firstName":  "Carter",
+        "lastName":  "Jackson",
+        "team":  "Nevada",
+        "weight":  190,
+        "height":  69,
+        "jersey":  4,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Folsom",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6779591,
+        "homeLongitude":  -121.1760583,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "107433"
+                       ]
+    },
+    {
+        "id":  "5150541",
+        "firstName":  "Bryce",
+        "lastName":  "Echols",
+        "team":  "Nevada",
+        "weight":  273,
+        "height":  77,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151787",
+        "firstName":  "Andoni",
+        "lastName":  "Fesenmaier",
+        "team":  "Nevada",
+        "weight":  273,
+        "height":  75,
+        "jersey":  57,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Elko",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8440695,
+        "homeLongitude":  -115.7527417,
+        "homeCountyFIPS":  "32007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151790",
+        "firstName":  "John",
+        "lastName":  "Bolles",
+        "team":  "Nevada",
+        "weight":  269,
+        "height":  76,
+        "jersey":  77,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Daly City",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6904826,
+        "homeLongitude":  -122.4726708,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151791",
+        "firstName":  "Jayden",
+        "lastName":  "O\u0027Rourke",
+        "team":  "Nevada",
+        "weight":  262,
+        "height":  81,
+        "jersey":  82,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Tweed Heads",
+        "homeState":  "NSW",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151792",
+        "firstName":  "Tanner",
+        "lastName":  "Vaughan",
+        "team":  "Nevada",
+        "weight":  270,
+        "height":  75,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153512",
+        "firstName":  "Hadine",
+        "lastName":  "Diaby",
+        "team":  "Nevada",
+        "weight":  301,
+        "height":  75,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Loganville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8389977,
+        "homeLongitude":  -83.9007382,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156346",
+        "firstName":  "Jack",
+        "lastName":  "MacKinnon",
+        "team":  "Nevada",
+        "weight":  239,
+        "height":  76,
+        "jersey":  9,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156860",
+        "firstName":  "Caleb",
+        "lastName":  "Ramseur",
+        "team":  "Nevada",
+        "weight":  205,
+        "height":  69,
+        "jersey":  20,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Elk Grove",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4087993,
+        "homeLongitude":  -121.3716178,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157361",
+        "firstName":  "Tyler",
+        "lastName":  "Miller",
+        "team":  "Nevada",
+        "weight":  302,
+        "height":  74,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Reno",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5261206,
+        "homeLongitude":  -119.8126581,
+        "homeCountyFIPS":  "32031",
+        "recruitIds":  [
+                           "110879"
+                       ]
+    },
+    {
+        "id":  "5159493",
+        "firstName":  "Cooper",
+        "lastName":  "Wilson",
+        "team":  "Nevada",
+        "weight":  186,
+        "height":  74,
+        "jersey":  6,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Suquamish",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.7301145,
+        "homeLongitude":  -122.5529894,
+        "homeCountyFIPS":  "53035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5186736",
+        "firstName":  "Anthony",
+        "lastName":  "Wolter",
+        "team":  "Nevada",
+        "weight":  203,
+        "height":  71,
+        "jersey":  19,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Lancaster",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6981064,
+        "homeLongitude":  -118.1366153,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "110668"
+                       ]
+    },
+    {
+        "id":  "5196569",
+        "firstName":  "Henry",
+        "lastName":  "Sellards",
+        "team":  "Nevada",
+        "weight":  300,
+        "height":  76,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kalispell",
+        "homeState":  "MT",
+        "homeCountry":  "USA",
+        "homeLatitude":  48.2022563,
+        "homeLongitude":  -114.3167117,
+        "homeCountyFIPS":  "30029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5197096",
+        "firstName":  "Nehemiah",
+        "lastName":  "Burleson",
+        "team":  "Nevada",
+        "weight":  236,
+        "height":  76,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Newcastle",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.5395736,
+        "homeLongitude":  -122.1563331,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5205097",
+        "firstName":  "Carter",
+        "lastName":  "Jones",
+        "team":  "Nevada",
+        "weight":  197,
+        "height":  75,
+        "jersey":  6,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Lancaster",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5920798,
+        "homeLongitude":  -96.7561083,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "107740"
+                       ]
+    },
+    {
+        "id":  "5209142",
+        "firstName":  "Kameron",
+        "lastName":  "Brown",
+        "team":  "Nevada",
+        "weight":  249,
+        "height":  74,
+        "jersey":  3,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Norco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9323307,
+        "homeLongitude":  -117.5508901,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215324",
+        "firstName":  "Jake",
+        "lastName":  "Silverman",
+        "team":  "Nevada",
+        "weight":  215,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Torrance",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8358492,
+        "homeLongitude":  -118.3406288,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "108385"
+                       ]
+    },
+    {
+        "id":  "5215388",
+        "firstName":  "Cody",
+        "lastName":  "Wells",
+        "team":  "Nevada",
+        "weight":  210,
+        "height":  74,
+        "jersey":  20,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Scottsdale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4942189,
+        "homeLongitude":  -111.9260184,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "108398"
+                       ]
+    },
+    {
+        "id":  "5216313",
+        "firstName":  "Mason",
+        "lastName":  "Johnson",
+        "team":  "Nevada",
+        "weight":  195,
+        "height":  72,
+        "jersey":  88,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Roseville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7521235,
+        "homeLongitude":  -121.2880059,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+                           "108472"
+                       ]
+    },
+    {
+        "id":  "5216332",
+        "firstName":  "Colin",
+        "lastName":  "Banning",
+        "team":  "Nevada",
+        "weight":  304,
+        "height":  74,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Spring Creek",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.746719999999996,
+        "homeLongitude":  -115.57996692262284,
+        "homeCountyFIPS":  "32007",
+        "recruitIds":  [
+                           "108623"
+                       ]
+    },
+    {
+        "id":  "5216506",
+        "firstName":  "DJ",
+        "lastName":  "Asiasi",
+        "team":  "Nevada",
+        "weight":  248,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Concord",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9768525,
+        "homeLongitude":  -122.0335624,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "107772"
+                       ]
+    },
+    {
+        "id":  "5216653",
+        "firstName":  "JoJo",
+        "lastName":  "James",
+        "team":  "Nevada",
+        "weight":  265,
+        "height":  74,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Victorville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5361067,
+        "homeLongitude":  -117.2911565,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5217702",
+        "firstName":  "Tajean",
+        "lastName":  "Stallworth",
+        "team":  "Nevada",
+        "weight":  164,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Stockton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9577016,
+        "homeLongitude":  -121.2907796,
+        "homeCountyFIPS":  "06077",
+        "recruitIds":  [
+                           "108637"
+                       ]
+    },
+    {
+        "id":  "5219590",
+        "firstName":  "Dylan",
+        "lastName":  "Labarbera",
+        "team":  "Nevada",
+        "weight":  248,
+        "height":  73,
+        "jersey":  32,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Redding",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5863563,
+        "homeLongitude":  -122.3916754,
+        "homeCountyFIPS":  "06089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219591",
+        "firstName":  "Tyler",
+        "lastName":  "Manship",
+        "team":  "Nevada",
+        "weight":  187,
+        "height":  72,
+        "jersey":  37,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Incline Village",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219593",
+        "firstName":  "Nelson",
+        "lastName":  "Ropati",
+        "team":  "Nevada",
+        "weight":  291,
+        "height":  75,
+        "jersey":  43,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7790262,
+        "homeLongitude":  -122.4199061,
+        "homeCountyFIPS":  "06075",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219596",
+        "firstName":  "Ethan",
+        "lastName":  "Lowell",
+        "team":  "Nevada",
+        "weight":  282,
+        "height":  75,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Modesto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6390972,
+        "homeLongitude":  -120.9968782,
+        "homeCountyFIPS":  "06099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219598",
+        "firstName":  "Trace",
+        "lastName":  "Estes",
+        "team":  "Nevada",
+        "weight":  220,
+        "height":  76,
+        "jersey":  81,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Minden",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9542487,
+        "homeLongitude":  -119.7656174,
+        "homeCountyFIPS":  "32005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219600",
+        "firstName":  "Carter",
+        "lastName":  "Eck",
+        "team":  "Nevada",
+        "weight":  245,
+        "height":  74,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Reno",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5261206,
+        "homeLongitude":  -119.8126581,
+        "homeCountyFIPS":  "32031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219603",
+        "firstName":  "David",
+        "lastName":  "Paine Jr.",
+        "team":  "Nevada",
+        "weight":  273,
+        "height":  73,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Forney",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.747893,
+        "homeLongitude":  -96.4719289,
+        "homeCountyFIPS":  "48257",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220671",
+        "firstName":  "Herschel",
+        "lastName":  "Turner",
+        "team":  "Nevada",
+        "weight":  196,
+        "height":  69,
+        "jersey":  2,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Richmond",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9357576,
+        "homeLongitude":  -122.3477486,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221349",
+        "firstName":  "Isaiah",
+        "lastName":  "Reed",
+        "team":  "Nevada",
+        "weight":  218,
+        "height":  73,
+        "jersey":  36,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Meridian",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.6086295,
+        "homeLongitude":  -116.392326,
+        "homeCountyFIPS":  "16001",
+        "recruitIds":  [
+                           "108071"
+                       ]
+    },
+    {
+        "id":  "5222628",
+        "firstName":  "Mataio",
+        "lastName":  "Aiono",
+        "team":  "Nevada",
+        "weight":  280,
+        "height":  75,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Sparks",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5404679,
+        "homeLongitude":  -119.7487235,
+        "homeCountyFIPS":  "32031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222642",
+        "firstName":  "Keegan",
+        "lastName":  "Perea",
+        "team":  "Nevada",
+        "weight":  255,
+        "height":  73,
+        "jersey":  88,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Glendale",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "108147"
+                       ]
+    },
+    {
+        "id":  "5224459",
+        "firstName":  "Chris",
+        "lastName":  "Champion",
+        "team":  "Nevada",
+        "weight":  237,
+        "height":  73,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "West Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2032325,
+        "homeLongitude":  -118.645476,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225507",
+        "firstName":  "Cian",
+        "lastName":  "Stack",
+        "team":  "Nevada",
+        "weight":  268,
+        "height":  72,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Reno",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5261206,
+        "homeLongitude":  -119.8126581,
+        "homeCountyFIPS":  "32031",
+        "recruitIds":  [
+                           "108691"
+                       ]
+    },
+    {
+        "id":  "5229945",
+        "firstName":  "Zavien",
+        "lastName":  "Abercrombie",
+        "team":  "Nevada",
+        "weight":  166,
+        "height":  69,
+        "jersey":  17,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5231851",
+        "firstName":  "Keaton",
+        "lastName":  "Emmett",
+        "team":  "Nevada",
+        "weight":  198,
+        "height":  72,
+        "jersey":  97,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Lake Oswego",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.4206749,
+        "homeLongitude":  -122.6706498,
+        "homeCountyFIPS":  "41005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236390",
+        "firstName":  "Mykel",
+        "lastName":  "Ford",
+        "team":  "Nevada",
+        "weight":  168,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Oklahoma City",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4729886,
+        "homeLongitude":  -97.5170536,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+                           "108486"
+                       ]
+    },
+    {
+        "id":  "5255015",
+        "firstName":  "Isaiah",
+        "lastName":  "Jordan",
+        "team":  "Nevada",
+        "weight":  200,
+        "height":  72,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "108628"
+                       ]
+    },
+    {
+        "id":  "5258475",
+        "firstName":  "Mack",
+        "lastName":  "Kump",
+        "team":  "Nevada",
+        "weight":  183,
+        "height":  69,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "108161"
+                       ]
+    },
+    {
+        "id":  "5258481",
+        "firstName":  "Jackson",
+        "lastName":  "Ramsey",
+        "team":  "Nevada",
+        "weight":  305,
+        "height":  75,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Reno",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5261206,
+        "homeLongitude":  -119.8126581,
+        "homeCountyFIPS":  "32031",
+        "recruitIds":  [
+                           "108275"
+                       ]
+    },
+    {
+        "id":  "5258484",
+        "firstName":  "Aiden",
+        "lastName":  "Walker",
+        "team":  "Nevada",
+        "weight":  180,
+        "height":  70,
+        "jersey":  18,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Round Rock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.508235,
+        "homeLongitude":  -97.6788934,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265178",
+        "firstName":  "Dominic",
+        "lastName":  "Kelley",
+        "team":  "Nevada",
+        "weight":  202,
+        "height":  70,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Concord",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9768525,
+        "homeLongitude":  -122.0335624,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265408",
+        "firstName":  "Justin",
+        "lastName":  "Wyatt Jr.",
+        "team":  "Nevada",
+        "weight":  169,
+        "height":  74,
+        "jersey":  24,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Bakersfield",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3738712,
+        "homeLongitude":  -119.0194639,
+        "homeCountyFIPS":  "06029",
+        "recruitIds":  [
+                           "108693"
+                       ]
+    },
+    {
+        "id":  "5265480",
+        "firstName":  "Jason",
+        "lastName":  "Hemphill II",
+        "team":  "Nevada",
+        "weight":  325,
+        "height":  70,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Cypress",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9691116,
+        "homeLongitude":  -95.6971686,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265484",
+        "firstName":  "Dorian",
+        "lastName":  "Hoze",
+        "team":  "Nevada",
+        "weight":  205,
+        "height":  66,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Murrieta",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.577752399999994,
+        "homeLongitude":  -117.18845420205307,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5269155",
+        "firstName":  "Colson",
+        "lastName":  "Kermode",
+        "team":  "Nevada",
+        "weight":  212,
+        "height":  73,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Reno",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5261206,
+        "homeLongitude":  -119.8126581,
+        "homeCountyFIPS":  "32031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296350",
+        "firstName":  "Zedekiah",
+        "lastName":  "Anahu-Ambrosio",
+        "team":  "Nevada",
+        "weight":  176,
+        "height":  69,
+        "jersey":  86,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Provo",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2338438,
+        "homeLongitude":  -111.6585337,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "108397"
+                       ]
+    },
+    {
+        "id":  "5296351",
+        "firstName":  "Joe",
+        "lastName":  "Birnbaum",
+        "team":  "Nevada",
+        "weight":  182,
+        "height":  70,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Truckee",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.327962,
+        "homeLongitude":  -120.1832533,
+        "homeCountyFIPS":  "06057",
+        "recruitIds":  [
+                           "108495"
+                       ]
+    },
+    {
+        "id":  "5296352",
+        "firstName":  "Colin",
+        "lastName":  "Combs",
+        "team":  "Nevada",
+        "weight":  225,
+        "height":  75,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Incline Village",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296353",
+        "firstName":  "Johnathan",
+        "lastName":  "Correa",
+        "team":  "Nevada",
+        "weight":  236,
+        "height":  74,
+        "jersey":  80,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Rocklin",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7907339,
+        "homeLongitude":  -121.2357828,
+        "homeCountyFIPS":  "06061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296354",
+        "firstName":  "Drew",
+        "lastName":  "Deese",
+        "team":  "Nevada",
+        "weight":  180,
+        "height":  72,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "La Palma",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.846404,
+        "homeLongitude":  -118.0467306,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296355",
+        "firstName":  "Bailey",
+        "lastName":  "Ettridge",
+        "team":  "Nevada",
+        "weight":  207,
+        "height":  71,
+        "jersey":  39,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Geelong",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296356",
+        "firstName":  "Kaden",
+        "lastName":  "Martirano",
+        "team":  "Nevada",
+        "weight":  214,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Salem",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9391565,
+        "homeLongitude":  -123.033121,
+        "homeCountyFIPS":  "41047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296357",
+        "firstName":  "Ailama",
+        "lastName":  "Morton",
+        "team":  "Nevada",
+        "weight":  283,
+        "height":  75,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296359",
+        "firstName":  "EJ",
+        "lastName":  "Smith",
+        "team":  "Nevada",
+        "weight":  243,
+        "height":  72,
+        "jersey":  2,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Downey",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.942215,
+        "homeLongitude":  -118.1235646,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296360",
+        "firstName":  "Bryson",
+        "lastName":  "Snelling",
+        "team":  "Nevada",
+        "weight":  190,
+        "height":  74,
+        "jersey":  12,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Chico",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7284945,
+        "homeLongitude":  -121.8374777,
+        "homeCountyFIPS":  "06007",
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,2202 @@
+﻿[
+    {
+        "id":  "4429327",
+        "firstName":  "Deondre",
+        "lastName":  "Buford",
+        "team":  "Cincinnati",
+        "weight":  325,
+        "height":  76,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "118812"
+                       ]
+    },
+    {
+        "id":  "4432757",
+        "firstName":  "Evan",
+        "lastName":  "Pryor",
+        "team":  "Cincinnati",
+        "weight":  195,
+        "height":  69,
+        "jersey":  6,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Cornelius",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4817982,
+        "homeLongitude":  -80.8589501,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "115824"
+                       ]
+    },
+    {
+        "id":  "4433823",
+        "firstName":  "Gavin",
+        "lastName":  "Gerhardt",
+        "team":  "Cincinnati",
+        "weight":  310,
+        "height":  76,
+        "jersey":  53,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Xenia",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6847822,
+        "homeLongitude":  -83.9296526,
+        "homeCountyFIPS":  "39057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4565859",
+        "firstName":  "Joe",
+        "lastName":  "Royer",
+        "team":  "Cincinnati",
+        "weight":  250,
+        "height":  77,
+        "jersey":  11,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "118811"
+                       ]
+    },
+    {
+        "id":  "4569129",
+        "firstName":  "Logan",
+        "lastName":  "Wilson",
+        "team":  "Cincinnati",
+        "weight":  183,
+        "height":  69,
+        "jersey":  7,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4577189",
+        "firstName":  "Jalen",
+        "lastName":  "Hunt",
+        "team":  "Cincinnati",
+        "weight":  315,
+        "height":  74,
+        "jersey":  90,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Belleville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2048414,
+        "homeLongitude":  -83.4852106,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4590294",
+        "firstName":  "Brady",
+        "lastName":  "Lichtenberg",
+        "team":  "Cincinnati",
+        "weight":  200,
+        "height":  73,
+        "jersey":  16,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4594205",
+        "firstName":  "Dontay",
+        "lastName":  "Corleone",
+        "team":  "Cincinnati",
+        "weight":  335,
+        "height":  73,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "117359"
+                       ]
+    },
+    {
+        "id":  "4612850",
+        "firstName":  "Rob",
+        "lastName":  "Jackson",
+        "team":  "Cincinnati",
+        "weight":  277,
+        "height":  76,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4613038",
+        "firstName":  "Mikah",
+        "lastName":  "Coleman",
+        "team":  "Cincinnati",
+        "weight":  272,
+        "height":  76,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Reynoldsburg",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9547861,
+        "homeLongitude":  -82.8121191,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "121308"
+                       ]
+    },
+    {
+        "id":  "4683128",
+        "firstName":  "Jack",
+        "lastName":  "Dingle",
+        "team":  "Cincinnati",
+        "weight":  240,
+        "height":  76,
+        "jersey":  49,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685443",
+        "firstName":  "Matthew",
+        "lastName":  "McDoom",
+        "team":  "Cincinnati",
+        "weight":  180,
+        "height":  69,
+        "jersey":  0,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Winter Garden",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5656649,
+        "homeLongitude":  -81.5856742,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690209",
+        "firstName":  "Ben",
+        "lastName":  "Blevins",
+        "team":  "Cincinnati",
+        "weight":  235,
+        "height":  71,
+        "jersey":  45,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4693208",
+        "firstName":  "Patrick",
+        "lastName":  "Gurd",
+        "team":  "Cincinnati",
+        "weight":  250,
+        "height":  76,
+        "jersey":  21,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "New Albany",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0811745,
+        "homeLongitude":  -82.8087864,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4710859",
+        "firstName":  "Isaiah",
+        "lastName":  "Rogers",
+        "team":  "Cincinnati",
+        "weight":  297,
+        "height":  74,
+        "jersey":  55,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Sharon Hill",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9063027,
+        "homeLongitude":  -75.2721402,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+                           "117491"
+                       ]
+    },
+    {
+        "id":  "4726128",
+        "firstName":  "Ethan",
+        "lastName":  "Green",
+        "team":  "Cincinnati",
+        "weight":  313,
+        "height":  78,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Fremont",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3503303,
+        "homeLongitude":  -83.1218634,
+        "homeCountyFIPS":  "39143",
+        "recruitIds":  [
+                           "114400"
+                       ]
+    },
+    {
+        "id":  "4808990",
+        "firstName":  "Cincear",
+        "lastName":  "Lewis",
+        "team":  "Cincinnati",
+        "weight":  218,
+        "height":  73,
+        "jersey":  39,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Kalamazoo",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.291707,
+        "homeLongitude":  -85.5872286,
+        "homeCountyFIPS":  "26077",
+        "recruitIds":  [
+                           "114670"
+                       ]
+    },
+    {
+        "id":  "4831962",
+        "firstName":  "Kye",
+        "lastName":  "Stokes",
+        "team":  "Cincinnati",
+        "weight":  194,
+        "height":  73,
+        "jersey":  3,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Seffner",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.998541000000003,
+        "homeLongitude":  -82.27488400114905,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "113894"
+                       ]
+    },
+    {
+        "id":  "4833027",
+        "firstName":  "Drew",
+        "lastName":  "Logan",
+        "team":  "Cincinnati",
+        "weight":  275,
+        "height":  76,
+        "jersey":  91,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "North Canton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.875891,
+        "homeLongitude":  -81.4023356,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869444",
+        "firstName":  "Eli",
+        "lastName":  "Stein",
+        "team":  "Cincinnati",
+        "weight":  225,
+        "height":  75,
+        "jersey":  48,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Cambridge",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115673"
+                       ]
+    },
+    {
+        "id":  "4869607",
+        "firstName":  "Taran",
+        "lastName":  "Tyo",
+        "team":  "Cincinnati",
+        "weight":  325,
+        "height":  75,
+        "jersey":  77,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Greenville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1028264,
+        "homeLongitude":  -84.6330115,
+        "homeCountyFIPS":  "39037",
+        "recruitIds":  [
+                           "115339"
+                       ]
+    },
+    {
+        "id":  "4874349",
+        "firstName":  "CJ",
+        "lastName":  "McCray",
+        "team":  "Cincinnati",
+        "weight":  260,
+        "height":  75,
+        "jersey":  21,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Lumberton",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.6183433,
+        "homeLongitude":  -79.0083993,
+        "homeCountyFIPS":  "37155",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877321",
+        "firstName":  "Harris",
+        "lastName":  "Adams",
+        "team":  "Cincinnati",
+        "weight":  305,
+        "height":  75,
+        "jersey":  93,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Dickson",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0766534,
+        "homeLongitude":  -87.3870096,
+        "homeCountyFIPS":  "47043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877652",
+        "firstName":  "Jake",
+        "lastName":  "Golday",
+        "team":  "Cincinnati",
+        "weight":  240,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Arlington",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2964487,
+        "homeLongitude":  -89.6617313,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880207",
+        "firstName":  "Stephen",
+        "lastName":  "Rusnak",
+        "team":  "Cincinnati",
+        "weight":  200,
+        "height":  72,
+        "jersey":  99,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Clarkston",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.735863,
+        "homeLongitude":  -83.4188304,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880275",
+        "firstName":  "Jonathan",
+        "lastName":  "Thompson",
+        "team":  "Cincinnati",
+        "weight":  230,
+        "height":  74,
+        "jersey":  22,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "114694"
+                       ]
+    },
+    {
+        "id":  "4885466",
+        "firstName":  "Jeff",
+        "lastName":  "Caldwell",
+        "team":  "Cincinnati",
+        "weight":  215,
+        "height":  77,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Louisville",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2542376,
+        "homeLongitude":  -85.759407,
+        "homeCountyFIPS":  "21111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899046",
+        "firstName":  "Brendan",
+        "lastName":  "Sorsby",
+        "team":  "Cincinnati",
+        "weight":  235,
+        "height":  75,
+        "jersey":  2,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Corinth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1540091,
+        "homeLongitude":  -97.0647322,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899342",
+        "firstName":  "Max",
+        "lastName":  "Fletcher",
+        "team":  "Cincinnati",
+        "weight":  190,
+        "height":  78,
+        "jersey":  31,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115416"
+                       ]
+    },
+    {
+        "id":  "4910957",
+        "firstName":  "Evan",
+        "lastName":  "Tengesdahl",
+        "team":  "Cincinnati",
+        "weight":  320,
+        "height":  75,
+        "jersey":  50,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "111967"
+                       ]
+    },
+    {
+        "id":  "4912218",
+        "firstName":  "Cyrus",
+        "lastName":  "Allen",
+        "team":  "Cincinnati",
+        "weight":  180,
+        "height":  71,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4922983",
+        "firstName":  "Manny",
+        "lastName":  "Covey",
+        "team":  "Cincinnati",
+        "weight":  192,
+        "height":  71,
+        "jersey":  29,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Starke",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9443488,
+        "homeLongitude":  -82.1101137,
+        "homeCountyFIPS":  "12007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923288",
+        "firstName":  "Barry",
+        "lastName":  "Jackson Jr.",
+        "team":  "Cincinnati",
+        "weight":  195,
+        "height":  71,
+        "jersey":  14,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Ellenwood",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6101096,
+        "homeLongitude":  -84.287978,
+        "homeCountyFIPS":  "13063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4950554",
+        "firstName":  "Brian",
+        "lastName":  "Simms III",
+        "team":  "Cincinnati",
+        "weight":  235,
+        "height":  75,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "112183"
+                       ]
+    },
+    {
+        "id":  "5075706",
+        "firstName":  "Kamari",
+        "lastName":  "Burns",
+        "team":  "Cincinnati",
+        "weight":  300,
+        "height":  75,
+        "jersey":  40,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079429",
+        "firstName":  "Gavin",
+        "lastName":  "Grover",
+        "team":  "Cincinnati",
+        "weight":  255,
+        "height":  78,
+        "jersey":  87,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Lewis Center",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1983958,
+        "homeLongitude":  -83.0101843,
+        "homeCountyFIPS":  "39041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079474",
+        "firstName":  "Elijah",
+        "lastName":  "Jones",
+        "team":  "Cincinnati",
+        "weight":  195,
+        "height":  71,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Norristown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.121497,
+        "homeLongitude":  -75.3399048,
+        "homeCountyFIPS":  "42091",
+        "recruitIds":  [
+                           "110324"
+                       ]
+    },
+    {
+        "id":  "5079527",
+        "firstName":  "Daniel",
+        "lastName":  "James",
+        "team":  "Cincinnati",
+        "weight":  185,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Powder Springs",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8595492,
+        "homeLongitude":  -84.683824,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "109218"
+                       ]
+    },
+    {
+        "id":  "5081387",
+        "firstName":  "Christian",
+        "lastName":  "Harrison",
+        "team":  "Cincinnati",
+        "weight":  195,
+        "height":  72,
+        "jersey":  5,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "114667"
+                       ]
+    },
+    {
+        "id":  "5081926",
+        "firstName":  "Tawee",
+        "lastName":  "Walker",
+        "team":  "Cincinnati",
+        "weight":  218,
+        "height":  68,
+        "jersey":  3,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "North Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.2005843,
+        "homeLongitude":  -115.1215844,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082428",
+        "firstName":  "Jaylon",
+        "lastName":  "White-McClain",
+        "team":  "Cincinnati",
+        "weight":  273,
+        "height":  76,
+        "jersey":  16,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+                           "115591"
+                       ]
+    },
+    {
+        "id":  "5082595",
+        "firstName":  "Dino",
+        "lastName":  "Beslagic",
+        "team":  "Cincinnati",
+        "weight":  207,
+        "height":  76,
+        "jersey":  35,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Santa Clara",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3541132,
+        "homeLongitude":  -121.9551744,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083172",
+        "firstName":  "Ormanie",
+        "lastName":  "Arnold",
+        "team":  "Cincinnati",
+        "weight":  183,
+        "height":  68,
+        "jersey":  8,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084332",
+        "firstName":  "Cam",
+        "lastName":  "Roetherford",
+        "team":  "Cincinnati",
+        "weight":  300,
+        "height":  75,
+        "jersey":  26,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084657",
+        "firstName":  "Dakarai",
+        "lastName":  "Anderson",
+        "team":  "Cincinnati",
+        "weight":  183,
+        "height":  68,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Perry",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4586695,
+        "homeLongitude":  -83.7319658,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+                           "109800"
+                       ]
+    },
+    {
+        "id":  "5088429",
+        "firstName":  "Joe",
+        "lastName":  "Cotton",
+        "team":  "Cincinnati",
+        "weight":  317,
+        "height":  78,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Sioux Falls",
+        "homeState":  "SD",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.5499749,
+        "homeLongitude":  -96.700327,
+        "homeCountyFIPS":  "46099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089327",
+        "firstName":  "Samaj",
+        "lastName":  "Jones",
+        "team":  "Cincinnati",
+        "weight":  207,
+        "height":  71,
+        "jersey":  5,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "109170"
+                       ]
+    },
+    {
+        "id":  "5089860",
+        "firstName":  "Chance",
+        "lastName":  "Williams",
+        "team":  "Cincinnati",
+        "weight":  190,
+        "height":  67,
+        "jersey":  7,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+                           "115289"
+                       ]
+    },
+    {
+        "id":  "5091774",
+        "firstName":  "Antwan",
+        "lastName":  "Peek Jr.",
+        "team":  "Cincinnati",
+        "weight":  214,
+        "height":  73,
+        "jersey":  46,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5101127",
+        "firstName":  "Simeon",
+        "lastName":  "Coleman",
+        "team":  "Cincinnati",
+        "weight":  225,
+        "height":  71,
+        "jersey":  31,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Seat Pleasant",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8962231,
+        "homeLongitude":  -76.9066399,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "109788"
+                       ]
+    },
+    {
+        "id":  "5120454",
+        "firstName":  "Caleb",
+        "lastName":  "Goodie",
+        "team":  "Cincinnati",
+        "weight":  178,
+        "height":  73,
+        "jersey":  10,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Breaux Bridge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2735323,
+        "homeLongitude":  -91.8992837,
+        "homeCountyFIPS":  "22099",
+        "recruitIds":  [
+                           "112974"
+                       ]
+    },
+    {
+        "id":  "5126524",
+        "firstName":  "Jakorion",
+        "lastName":  "Caffey",
+        "team":  "Cincinnati",
+        "weight":  212,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Avon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4516512,
+        "homeLongitude":  -82.0350598,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+                           "110046"
+                       ]
+    },
+    {
+        "id":  "5132643",
+        "firstName":  "Kale",
+        "lastName":  "Woodburn",
+        "team":  "Cincinnati",
+        "weight":  165,
+        "height":  68,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Warner Robins",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6200973,
+        "homeLongitude":  -83.606568,
+        "homeCountyFIPS":  "13153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5135203",
+        "firstName":  "Montay",
+        "lastName":  "Weedon",
+        "team":  "Cincinnati",
+        "weight":  220,
+        "height":  72,
+        "jersey":  44,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Silver Spring",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9959461,
+        "homeLongitude":  -77.0276231,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "109542"
+                       ]
+    },
+    {
+        "id":  "5139189",
+        "firstName":  "Jake",
+        "lastName":  "Wheelock",
+        "team":  "Cincinnati",
+        "weight":  303,
+        "height":  76,
+        "jersey":  59,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141488",
+        "firstName":  "Zion",
+        "lastName":  "Johnson",
+        "team":  "Cincinnati",
+        "weight":  185,
+        "height":  68,
+        "jersey":  13,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146966",
+        "firstName":  "Willie",
+        "lastName":  "Goodwyn",
+        "team":  "Cincinnati",
+        "weight":  185,
+        "height":  71,
+        "jersey":  23,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146995",
+        "firstName":  "Devyn",
+        "lastName":  "Zahursky",
+        "team":  "Cincinnati",
+        "weight":  250,
+        "height":  76,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Berea",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3661614,
+        "homeLongitude":  -81.8543026,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147195",
+        "firstName":  "Jiquan",
+        "lastName":  "Sanks",
+        "team":  "Cincinnati",
+        "weight":  195,
+        "height":  70,
+        "jersey":  9,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+                           "110022"
+                       ]
+    },
+    {
+        "id":  "5147238",
+        "firstName":  "Marqavious",
+        "lastName":  "Saboor",
+        "team":  "Cincinnati",
+        "weight":  185,
+        "height":  71,
+        "jersey":  18,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Decatur",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7737582,
+        "homeLongitude":  -84.296069,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+                           "109360"
+                       ]
+    },
+    {
+        "id":  "5148785",
+        "firstName":  "Aiden",
+        "lastName":  "Pastoriza",
+        "team":  "Cincinnati",
+        "weight":  315,
+        "height":  78,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Jackson",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2465036,
+        "homeLongitude":  -84.4016963,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148853",
+        "firstName":  "Zac",
+        "lastName":  "Clarke",
+        "team":  "Cincinnati",
+        "weight":  310,
+        "height":  78,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Plainfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6086711,
+        "homeLongitude":  -88.2054345,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "109996"
+                       ]
+    },
+    {
+        "id":  "5149912",
+        "firstName":  "Marquaze",
+        "lastName":  "Parker",
+        "team":  "Cincinnati",
+        "weight":  285,
+        "height":  74,
+        "jersey":  98,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "West Memphis",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.1464797,
+        "homeLongitude":  -90.1845388,
+        "homeCountyFIPS":  "05035",
+        "recruitIds":  [
+                           "110156"
+                       ]
+    },
+    {
+        "id":  "5153832",
+        "firstName":  "Xavier",
+        "lastName":  "Lozowicki",
+        "team":  "Cincinnati",
+        "weight":  315,
+        "height":  77,
+        "jersey":  66,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Ridley Park",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8812236,
+        "homeLongitude":  -75.3237993,
+        "homeCountyFIPS":  "42045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154786",
+        "firstName":  "Elijah",
+        "lastName":  "Gunn",
+        "team":  "Cincinnati",
+        "weight":  310,
+        "height":  72,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "LaGrange",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.039291,
+        "homeLongitude":  -85.0313269,
+        "homeCountyFIPS":  "13285",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156978",
+        "firstName":  "Nolan",
+        "lastName":  "Latulippe",
+        "team":  "Cincinnati",
+        "weight":  315,
+        "height":  80,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Aylmer",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5158813",
+        "firstName":  "Ronan",
+        "lastName":  "Casanova",
+        "team":  "Cincinnati",
+        "weight":  225,
+        "height":  70,
+        "jersey":  52,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Middletown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5150576,
+        "homeLongitude":  -84.3982763,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159136",
+        "firstName":  "Tayden",
+        "lastName":  "Barnes",
+        "team":  "Cincinnati",
+        "weight":  185,
+        "height":  68,
+        "jersey":  10,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Amarillo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2072185,
+        "homeLongitude":  -101.8338246,
+        "homeCountyFIPS":  "48375",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160014",
+        "firstName":  "Trevon",
+        "lastName":  "Gola-Callard",
+        "team":  "Cincinnati",
+        "weight":  195,
+        "height":  72,
+        "jersey":  6,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161679",
+        "firstName":  "Will",
+        "lastName":  "Kocher",
+        "team":  "Cincinnati",
+        "weight":  205,
+        "height":  74,
+        "jersey":  15,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Kings Mills",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3556146,
+        "homeLongitude":  -84.2485483,
+        "homeCountyFIPS":  "39165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161684",
+        "firstName":  "Quinn",
+        "lastName":  "Staten",
+        "team":  "Cincinnati",
+        "weight":  225,
+        "height":  73,
+        "jersey":  41,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161685",
+        "firstName":  "Weston",
+        "lastName":  "Simmons",
+        "team":  "Cincinnati",
+        "weight":  225,
+        "height":  71,
+        "jersey":  37,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Mason",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3600586,
+        "homeLongitude":  -84.309939,
+        "homeCountyFIPS":  "39165",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161688",
+        "firstName":  "Judea",
+        "lastName":  "Milon",
+        "team":  "Cincinnati",
+        "weight":  312,
+        "height":  76,
+        "jersey":  71,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Killeen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.1171441,
+        "homeLongitude":  -97.727796,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+                           "183357"
+                       ]
+    },
+    {
+        "id":  "5161689",
+        "firstName":  "Grant",
+        "lastName":  "Edgington",
+        "team":  "Cincinnati",
+        "weight":  305,
+        "height":  76,
+        "jersey":  78,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Madeira",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1908926,
+        "homeLongitude":  -84.3635507,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161691",
+        "firstName":  "Keilan",
+        "lastName":  "Smith",
+        "team":  "Cincinnati",
+        "weight":  330,
+        "height":  74,
+        "jersey":  94,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164749",
+        "firstName":  "Noah",
+        "lastName":  "Jennings",
+        "team":  "Cincinnati",
+        "weight":  190,
+        "height":  72,
+        "jersey":  8,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164887",
+        "firstName":  "Xavier",
+        "lastName":  "Williams",
+        "team":  "Cincinnati",
+        "weight":  220,
+        "height":  74,
+        "jersey":  36,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5179116",
+        "firstName":  "Lendric",
+        "lastName":  "Barber",
+        "team":  "Cincinnati",
+        "weight":  310,
+        "height":  75,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Mcdonough",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4473361,
+        "homeLongitude":  -84.1468616,
+        "homeCountyFIPS":  "13151",
+        "recruitIds":  [
+                           "110784"
+                       ]
+    },
+    {
+        "id":  "5180026",
+        "firstName":  "Stanley",
+        "lastName":  "Clyne",
+        "team":  "Cincinnati",
+        "weight":  180,
+        "height":  74,
+        "jersey":  29,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Tipp City",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9583892,
+        "homeLongitude":  -84.1721638,
+        "homeCountyFIPS":  "39109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5186365",
+        "firstName":  "Zebulin",
+        "lastName":  "Kinsey",
+        "team":  "Cincinnati",
+        "weight":  222,
+        "height":  75,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Wellsville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107254"
+                       ]
+    },
+    {
+        "id":  "5193833",
+        "firstName":  "Patrick",
+        "lastName":  "Williams",
+        "team":  "Cincinnati",
+        "weight":  168,
+        "height":  70,
+        "jersey":  13,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Greenville",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.851354,
+        "homeLongitude":  -82.3984882,
+        "homeCountyFIPS":  "45045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211434",
+        "firstName":  "Terrell",
+        "lastName":  "Holcomb",
+        "team":  "Cincinnati",
+        "weight":  220,
+        "height":  73,
+        "jersey":  24,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Gahanna",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0195625,
+        "homeLongitude":  -82.8791363,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "107679"
+                       ]
+    },
+    {
+        "id":  "5214495",
+        "firstName":  "CJ",
+        "lastName":  "Crite",
+        "team":  "Cincinnati",
+        "weight":  202,
+        "height":  73,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Lincolnton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7923477,
+        "homeLongitude":  -82.479018,
+        "homeCountyFIPS":  "13181",
+        "recruitIds":  [
+                           "107143"
+                       ]
+    },
+    {
+        "id":  "5214496",
+        "firstName":  "James",
+        "lastName":  "Early",
+        "team":  "Cincinnati",
+        "weight":  230,
+        "height":  75,
+        "jersey":  82,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+                           "107460"
+                       ]
+    },
+    {
+        "id":  "5216802",
+        "firstName":  "Myles",
+        "lastName":  "Harrison",
+        "team":  "Cincinnati",
+        "weight":  227,
+        "height":  74,
+        "jersey":  34,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+                           "108404"
+                       ]
+    },
+    {
+        "id":  "5219179",
+        "firstName":  "Zay",
+        "lastName":  "Johnson",
+        "team":  "Cincinnati",
+        "weight":  175,
+        "height":  74,
+        "jersey":  14,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Clinton",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.4726277,
+        "homeLongitude":  -81.8806562,
+        "homeCountyFIPS":  "45059",
+        "recruitIds":  [
+                           "110117"
+                       ]
+    },
+    {
+        "id":  "5219180",
+        "firstName":  "Zane",
+        "lastName":  "Kinsey",
+        "team":  "Cincinnati",
+        "weight":  190,
+        "height":  70,
+        "jersey":  22,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Wellsville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219184",
+        "firstName":  "Drew",
+        "lastName":  "Robinson",
+        "team":  "Cincinnati",
+        "weight":  195,
+        "height":  74,
+        "jersey":  35,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Clarksville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4014502,
+        "homeLongitude":  -83.9813202,
+        "homeCountyFIPS":  "39027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219186",
+        "firstName":  "Nathan",
+        "lastName":  "Nunn",
+        "team":  "Cincinnati",
+        "weight":  280,
+        "height":  74,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Medina",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1383878,
+        "homeLongitude":  -81.8637474,
+        "homeCountyFIPS":  "39103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219187",
+        "firstName":  "George",
+        "lastName":  "Leibold",
+        "team":  "Cincinnati",
+        "weight":  225,
+        "height":  73,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219189",
+        "firstName":  "JP",
+        "lastName":  "Schrieber",
+        "team":  "Cincinnati",
+        "weight":  305,
+        "height":  74,
+        "jersey":  69,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Berwyn",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0448306,
+        "homeLongitude":  -75.4388053,
+        "homeCountyFIPS":  "42029",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219190",
+        "firstName":  "Lyviel",
+        "lastName":  "Waters",
+        "team":  "Cincinnati",
+        "weight":  240,
+        "height":  74,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219191",
+        "firstName":  "Max",
+        "lastName":  "Lemasters",
+        "team":  "Cincinnati",
+        "weight":  175,
+        "height":  66,
+        "jersey":  93,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222568",
+        "firstName":  "Ka\u0027Maurri",
+        "lastName":  "Smith",
+        "team":  "Cincinnati",
+        "weight":  245,
+        "height":  77,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Dayton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7589478,
+        "homeLongitude":  -84.1916069,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "107816"
+                       ]
+    },
+    {
+        "id":  "5222638",
+        "firstName":  "Marcus",
+        "lastName":  "McGregor",
+        "team":  "Cincinnati",
+        "weight":  295,
+        "height":  75,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "West Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5645337,
+        "homeLongitude":  -93.7595281,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "108422"
+                       ]
+    },
+    {
+        "id":  "5222664",
+        "firstName":  "Jamari",
+        "lastName":  "Johnson",
+        "team":  "Cincinnati",
+        "weight":  170,
+        "height":  70,
+        "jersey":  15,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "108029"
+                       ]
+    },
+    {
+        "id":  "5224061",
+        "firstName":  "Darrell",
+        "lastName":  "Gipson",
+        "team":  "Cincinnati",
+        "weight":  242,
+        "height":  73,
+        "jersey":  33,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Lacey",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.0263876,
+        "homeLongitude":  -122.8072257,
+        "homeCountyFIPS":  "53067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5225509",
+        "firstName":  "Isaiah",
+        "lastName":  "Johnson",
+        "team":  "Cincinnati",
+        "weight":  185,
+        "height":  70,
+        "jersey":  0,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Fort Walton Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4057552,
+        "homeLongitude":  -86.618842,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5235917",
+        "firstName":  "CD",
+        "lastName":  "McFee",
+        "team":  "Cincinnati",
+        "weight":  310,
+        "height":  76,
+        "jersey":  88,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Elkhart",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6819935,
+        "homeLongitude":  -85.9766671,
+        "homeCountyFIPS":  "18039",
+        "recruitIds":  [
+                           "107490"
+                       ]
+    },
+    {
+        "id":  "5236218",
+        "firstName":  "Tim",
+        "lastName":  "Griffin",
+        "team":  "Cincinnati",
+        "weight":  275,
+        "height":  77,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+                           "107062"
+                       ]
+    },
+    {
+        "id":  "5252198",
+        "firstName":  "Kamron",
+        "lastName":  "Neal",
+        "team":  "Cincinnati",
+        "weight":  268,
+        "height":  74,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+                           "107560"
+                       ]
+    },
+    {
+        "id":  "5257986",
+        "firstName":  "Zach",
+        "lastName":  "Taylor",
+        "team":  "Cincinnati",
+        "weight":  318,
+        "height":  75,
+        "jersey":  76,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kingsland",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7999563,
+        "homeLongitude":  -81.6898261,
+        "homeCountyFIPS":  "13039",
+        "recruitIds":  [
+                           "107042"
+                       ]
+    },
+    {
+        "id":  "5257987",
+        "firstName":  "DaMari",
+        "lastName":  "Witherspoon",
+        "team":  "Cincinnati",
+        "weight":  240,
+        "height":  77,
+        "jersey":  88,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Dallas",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9237141,
+        "homeLongitude":  -84.8407732,
+        "homeCountyFIPS":  "13223",
+        "recruitIds":  [
+                           "107229"
+                       ]
+    },
+    {
+        "id":  "5296155",
+        "firstName":  "Giyahni",
+        "lastName":  "Kontosis",
+        "team":  "Cincinnati",
+        "weight":  210,
+        "height":  73,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Beltsville",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0299081,
+        "homeLongitude":  -76.9149547,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "106728"
+                       ]
+    },
+    {
+        "id":  "5296156",
+        "firstName":  "CJ",
+        "lastName":  "Jones",
+        "team":  "Cincinnati",
+        "weight":  190,
+        "height":  69,
+        "jersey":  19,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296157",
+        "firstName":  "Taizaun",
+        "lastName":  "Burns",
+        "team":  "Cincinnati",
+        "weight":  170,
+        "height":  70,
+        "jersey":  27,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296158",
+        "firstName":  "Cray",
+        "lastName":  "Paich",
+        "team":  "Cincinnati",
+        "weight":  315,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Northbrook",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.128704,
+        "homeLongitude":  -87.8265089,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "107485"
+                       ]
+    },
+    {
+        "id":  "5296159",
+        "firstName":  "Kellen",
+        "lastName":  "Davis",
+        "team":  "Cincinnati",
+        "weight":  250,
+        "height":  75,
+        "jersey":  86,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Middletown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.5150576,
+        "homeLongitude":  -84.3982763,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296160",
+        "firstName":  "Nash",
+        "lastName":  "Biglin",
+        "team":  "Cincinnati",
+        "weight":  205,
+        "height":  75,
+        "jersey":  89,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Worthington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0930945,
+        "homeLongitude":  -83.0179593,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5305884",
+        "firstName":  "Landen",
+        "lastName":  "Schaefer",
+        "team":  "Cincinnati",
+        "weight":  195,
+        "height":  72,
+        "jersey":  32,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+
+                       ]
+    }
+]

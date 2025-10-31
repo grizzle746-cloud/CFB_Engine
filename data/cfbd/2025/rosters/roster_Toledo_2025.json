@@ -1,0 +1,2382 @@
+﻿[
+    {
+        "id":  "4429129",
+        "firstName":  "Mike",
+        "lastName":  "Drennen II",
+        "team":  "Toledo",
+        "weight":  208,
+        "height":  71,
+        "jersey":  25,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Hilltop",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.16454895,
+        "homeLongitude":  -80.7431666127483,
+        "homeCountyFIPS":  "39155",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429801",
+        "firstName":  "Tucker",
+        "lastName":  "Gleason",
+        "team":  "Toledo",
+        "weight":  245,
+        "height":  75,
+        "jersey":  4,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430857",
+        "firstName":  "Jaden",
+        "lastName":  "Dottin",
+        "team":  "Toledo",
+        "weight":  200,
+        "height":  74,
+        "jersey":  5,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Cambridge",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3750997,
+        "homeLongitude":  -71.1056157,
+        "homeCountyFIPS":  "25017",
+        "recruitIds":  [
+                           "118726"
+                       ]
+    },
+    {
+        "id":  "4430893",
+        "firstName":  "Chip",
+        "lastName":  "Trayanum",
+        "team":  "Toledo",
+        "weight":  227,
+        "height":  71,
+        "jersey":  1,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "118702"
+                       ]
+    },
+    {
+        "id":  "4431337",
+        "firstName":  "Martez",
+        "lastName":  "Poynter",
+        "team":  "Toledo",
+        "weight":  290,
+        "height":  76,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "119849"
+                       ]
+    },
+    {
+        "id":  "4432593",
+        "firstName":  "Ibrahim",
+        "lastName":  "Traore",
+        "team":  "Toledo",
+        "weight":  297,
+        "height":  77,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Bronx",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.85048545,
+        "homeLongitude":  -73.84040355802088,
+        "homeCountyFIPS":  "36005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432701",
+        "firstName":  "Travion",
+        "lastName":  "Ford",
+        "team":  "Toledo",
+        "weight":  250,
+        "height":  76,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "115958"
+                       ]
+    },
+    {
+        "id":  "4433906",
+        "firstName":  "Trayvon",
+        "lastName":  "Rudolph",
+        "team":  "Toledo",
+        "weight":  187,
+        "height":  70,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Crete",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4445334,
+        "homeLongitude":  -87.6313829,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "120096"
+                       ]
+    },
+    {
+        "id":  "4570678",
+        "firstName":  "Matthew",
+        "lastName":  "Bailey",
+        "team":  "Toledo",
+        "weight":  220,
+        "height":  74,
+        "jersey":  47,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Deland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.0283213,
+        "homeLongitude":  -81.3031098,
+        "homeCountyFIPS":  "12127",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4587719",
+        "firstName":  "Esean",
+        "lastName":  "Carter",
+        "team":  "Toledo",
+        "weight":  285,
+        "height":  74,
+        "jersey":  12,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "117500"
+                       ]
+    },
+    {
+        "id":  "4590295",
+        "firstName":  "Thomas",
+        "lastName":  "Zsiros",
+        "team":  "Toledo",
+        "weight":  222,
+        "height":  75,
+        "jersey":  84,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Maumee",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5628294,
+        "homeLongitude":  -83.6538244,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+                           "117373"
+                       ]
+    },
+    {
+        "id":  "4603084",
+        "firstName":  "Damon",
+        "lastName":  "Ollison II",
+        "team":  "Toledo",
+        "weight":  224,
+        "height":  72,
+        "jersey":  37,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4603086",
+        "firstName":  "Andrew",
+        "lastName":  "Wilson-Lamp",
+        "team":  "Toledo",
+        "weight":  186,
+        "height":  75,
+        "jersey":  13,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "116203"
+                       ]
+    },
+    {
+        "id":  "4604319",
+        "firstName":  "Avery",
+        "lastName":  "Dunn",
+        "team":  "Toledo",
+        "weight":  250,
+        "height":  76,
+        "jersey":  97,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Shaker Heights",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4739419,
+        "homeLongitude":  -81.5370671,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4677297",
+        "firstName":  "Langston",
+        "lastName":  "Long",
+        "team":  "Toledo",
+        "weight":  225,
+        "height":  75,
+        "jersey":  20,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Woodbridge",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6581723,
+        "homeLongitude":  -77.2497049,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683013",
+        "firstName":  "Doran",
+        "lastName":  "Ray Jr.",
+        "team":  "Toledo",
+        "weight":  286,
+        "height":  74,
+        "jersey":  55,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "117270"
+                       ]
+    },
+    {
+        "id":  "4683166",
+        "firstName":  "Jeremiah",
+        "lastName":  "Peters",
+        "team":  "Toledo",
+        "weight":  226,
+        "height":  76,
+        "jersey":  46,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "117212"
+                       ]
+    },
+    {
+        "id":  "4683272",
+        "firstName":  "Willie",
+        "lastName":  "Shaw III",
+        "team":  "Toledo",
+        "weight":  202,
+        "height":  71,
+        "jersey":  32,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4689529",
+        "firstName":  "Kenji",
+        "lastName":  "Christian",
+        "team":  "Toledo",
+        "weight":  207,
+        "height":  74,
+        "jersey":  10,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4693934",
+        "firstName":  "Andre",
+        "lastName":  "Fuller",
+        "team":  "Toledo",
+        "weight":  202,
+        "height":  74,
+        "jersey":  3,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "Loxahatchee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8116033,
+        "homeLongitude":  -80.1567274,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4705085",
+        "firstName":  "Louce",
+        "lastName":  "Julien",
+        "team":  "Toledo",
+        "weight":  260,
+        "height":  74,
+        "jersey":  9,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.77117355,
+        "homeLongitude":  -74.23102475098881,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+                           "117945"
+                       ]
+    },
+    {
+        "id":  "4710848",
+        "firstName":  "Connor",
+        "lastName":  "Jones",
+        "team":  "Toledo",
+        "weight":  235,
+        "height":  74,
+        "jersey":  34,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Hilliard",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.033814,
+        "homeLongitude":  -83.1596108,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "117674"
+                       ]
+    },
+    {
+        "id":  "4782660",
+        "firstName":  "Nasir",
+        "lastName":  "Bowers",
+        "team":  "Toledo",
+        "weight":  182,
+        "height":  69,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "114671"
+                       ]
+    },
+    {
+        "id":  "4789223",
+        "firstName":  "Malachi",
+        "lastName":  "Davis",
+        "team":  "Toledo",
+        "weight":  255,
+        "height":  76,
+        "jersey":  93,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Holt",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.63656105,
+        "homeLongitude":  -84.52253151254968,
+        "homeCountyFIPS":  "27089",
+        "recruitIds":  [
+                           "114911"
+                       ]
+    },
+    {
+        "id":  "4812374",
+        "firstName":  "Terrell",
+        "lastName":  "Crosby Jr.",
+        "team":  "Toledo",
+        "weight":  182,
+        "height":  70,
+        "jersey":  5,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Saint Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "114895"
+                       ]
+    },
+    {
+        "id":  "4833021",
+        "firstName":  "Jonathan",
+        "lastName":  "Harder",
+        "team":  "Toledo",
+        "weight":  330,
+        "height":  76,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Delaware",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2986724,
+        "homeLongitude":  -83.067965,
+        "homeCountyFIPS":  "39041",
+        "recruitIds":  [
+                           "114803"
+                       ]
+    },
+    {
+        "id":  "4837186",
+        "firstName":  "Emmanuel",
+        "lastName":  "McNeil-Warren",
+        "team":  "Toledo",
+        "weight":  202,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Saint Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "114880"
+                       ]
+    },
+    {
+        "id":  "4837200",
+        "firstName":  "Junior",
+        "lastName":  "Vandeross III",
+        "team":  "Toledo",
+        "weight":  182,
+        "height":  68,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "115010"
+                       ]
+    },
+    {
+        "id":  "4873929",
+        "firstName":  "Terrence",
+        "lastName":  "Moore",
+        "team":  "Toledo",
+        "weight":  305,
+        "height":  77,
+        "jersey":  58,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879073",
+        "firstName":  "Jacob",
+        "lastName":  "Petersen",
+        "team":  "Toledo",
+        "weight":  250,
+        "height":  76,
+        "jersey":  89,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Spring Grove",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4436308,
+        "homeLongitude":  -88.2364775,
+        "homeCountyFIPS":  "17111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879810",
+        "firstName":  "Eric",
+        "lastName":  "Holley III",
+        "team":  "Toledo",
+        "weight":  210,
+        "height":  74,
+        "jersey":  81,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "115413"
+                       ]
+    },
+    {
+        "id":  "4880478",
+        "firstName":  "Anthony",
+        "lastName":  "Dunn Jr.",
+        "team":  "Toledo",
+        "weight":  262,
+        "height":  76,
+        "jersey":  58,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Sanford",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.8117297,
+        "homeLongitude":  -81.2680345,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912564",
+        "firstName":  "Carter",
+        "lastName":  "Fouty",
+        "team":  "Toledo",
+        "weight":  294,
+        "height":  76,
+        "jersey":  66,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Oregon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6436603,
+        "homeLongitude":  -83.4868768,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4918447",
+        "firstName":  "Amare",
+        "lastName":  "Snowden",
+        "team":  "Toledo",
+        "weight":  210,
+        "height":  76,
+        "jersey":  17,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Roseville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4972583,
+        "homeLongitude":  -82.9371409,
+        "homeCountyFIPS":  "26099",
+        "recruitIds":  [
+                           "111692"
+                       ]
+    },
+    {
+        "id":  "4921112",
+        "firstName":  "Braedyn",
+        "lastName":  "Moore",
+        "team":  "Toledo",
+        "weight":  204,
+        "height":  74,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Hamilton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3995067,
+        "homeLongitude":  -84.5613428,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+                           "111571"
+                       ]
+    },
+    {
+        "id":  "4921153",
+        "firstName":  "Sam",
+        "lastName":  "Smith Jr.",
+        "team":  "Toledo",
+        "weight":  223,
+        "height":  76,
+        "jersey":  28,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Delta",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921448",
+        "firstName":  "Dominic",
+        "lastName":  "Rivera",
+        "team":  "Toledo",
+        "weight":  325,
+        "height":  80,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Olmsted Falls",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.375049,
+        "homeLongitude":  -81.9081937,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5000969",
+        "firstName":  "Grant",
+        "lastName":  "Zimmerly",
+        "team":  "Toledo",
+        "weight":  292,
+        "height":  76,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Perrysburg",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5571178,
+        "homeLongitude":  -83.6279321,
+        "homeCountyFIPS":  "39173",
+        "recruitIds":  [
+                           "113419"
+                       ]
+    },
+    {
+        "id":  "5024333",
+        "firstName":  "Laith",
+        "lastName":  "Shamma",
+        "team":  "Toledo",
+        "weight":  280,
+        "height":  78,
+        "jersey":  91,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Ann Arbor",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2681569,
+        "homeLongitude":  -83.7312291,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+                           "112719"
+                       ]
+    },
+    {
+        "id":  "5075704",
+        "firstName":  "Braden",
+        "lastName":  "Awls",
+        "team":  "Toledo",
+        "weight":  196,
+        "height":  72,
+        "jersey":  6,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Sylvania",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7189392,
+        "homeLongitude":  -83.7129935,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+                           "113108"
+                       ]
+    },
+    {
+        "id":  "5076049",
+        "firstName":  "Nicholas",
+        "lastName":  "Thompson",
+        "team":  "Toledo",
+        "weight":  206,
+        "height":  74,
+        "jersey":  22,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+                           "113183"
+                       ]
+    },
+    {
+        "id":  "5078063",
+        "firstName":  "Connor",
+        "lastName":  "Walendzak",
+        "team":  "Toledo",
+        "weight":  208,
+        "height":  71,
+        "jersey":  24,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Perrysburg",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5571178,
+        "homeLongitude":  -83.6279321,
+        "homeCountyFIPS":  "39173",
+        "recruitIds":  [
+                           "113336"
+                       ]
+    },
+    {
+        "id":  "5079486",
+        "firstName":  "Zy\u0027marion",
+        "lastName":  "Lang",
+        "team":  "Toledo",
+        "weight":  180,
+        "height":  75,
+        "jersey":  8,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+                           "109383"
+                       ]
+    },
+    {
+        "id":  "5079619",
+        "firstName":  "Kalieb",
+        "lastName":  "Osborne",
+        "team":  "Toledo",
+        "weight":  204,
+        "height":  75,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Pontiac",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6389216,
+        "homeLongitude":  -83.2910468,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "110062"
+                       ]
+    },
+    {
+        "id":  "5082330",
+        "firstName":  "John Alan",
+        "lastName":  "Richter",
+        "team":  "Toledo",
+        "weight":  225,
+        "height":  75,
+        "jersey":  6,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Gray",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0095802,
+        "homeLongitude":  -83.5337816,
+        "homeCountyFIPS":  "13169",
+        "recruitIds":  [
+                           "115538"
+                       ]
+    },
+    {
+        "id":  "5082331",
+        "firstName":  "Avery",
+        "lastName":  "Smith",
+        "team":  "Toledo",
+        "weight":  185,
+        "height":  70,
+        "jersey":  4,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "East Point",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6795531,
+        "homeLongitude":  -84.4393724,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "115346"
+                       ]
+    },
+    {
+        "id":  "5082332",
+        "firstName":  "Ethan",
+        "lastName":  "Spoth",
+        "team":  "Toledo",
+        "weight":  302,
+        "height":  76,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Eastlake",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.659241,
+        "homeLongitude":  -81.43220925,
+        "homeCountyFIPS":  "39085",
+        "recruitIds":  [
+                           "118209"
+                       ]
+    },
+    {
+        "id":  "5084698",
+        "firstName":  "Tashi",
+        "lastName":  "Braceful",
+        "team":  "Toledo",
+        "weight":  187,
+        "height":  74,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Southfield",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.4733689,
+        "homeLongitude":  -83.2218731,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092238",
+        "firstName":  "Chris",
+        "lastName":  "D\u0027Appolonia",
+        "team":  "Toledo",
+        "weight":  240,
+        "height":  75,
+        "jersey":  49,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Cranberry Township",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7099343,
+        "homeLongitude":  -80.1060506,
+        "homeCountyFIPS":  "42019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092256",
+        "firstName":  "Cole",
+        "lastName":  "Rhett",
+        "team":  "Toledo",
+        "weight":  301,
+        "height":  79,
+        "jersey":  74,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "112973"
+                       ]
+    },
+    {
+        "id":  "5092668",
+        "firstName":  "Hudson",
+        "lastName":  "Miller",
+        "team":  "Toledo",
+        "weight":  235,
+        "height":  72,
+        "jersey":  40,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5109506",
+        "firstName":  "Stephen",
+        "lastName":  "Gales",
+        "team":  "Toledo",
+        "weight":  290,
+        "height":  78,
+        "jersey":  65,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Alliance",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9153362,
+        "homeLongitude":  -81.1059309,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "115051"
+                       ]
+    },
+    {
+        "id":  "5109508",
+        "firstName":  "Brian",
+        "lastName":  "Keane",
+        "team":  "Toledo",
+        "weight":  289,
+        "height":  77,
+        "jersey":  64,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5109511",
+        "firstName":  "Cooper",
+        "lastName":  "Rusk",
+        "team":  "Toledo",
+        "weight":  190,
+        "height":  70,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Macedonia",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.313667,
+        "homeLongitude":  -81.50845,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125554",
+        "firstName":  "Chamberlain",
+        "lastName":  "Campbell",
+        "team":  "Toledo",
+        "weight":  240,
+        "height":  78,
+        "jersey":  94,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125726",
+        "firstName":  "CC",
+        "lastName":  "Ezirim",
+        "team":  "Toledo",
+        "weight":  242,
+        "height":  79,
+        "jersey":  85,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Dublin",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0992294,
+        "homeLongitude":  -83.1140771,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125746",
+        "firstName":  "Donivon",
+        "lastName":  "Thomas",
+        "team":  "Toledo",
+        "weight":  222,
+        "height":  77,
+        "jersey":  86,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125750",
+        "firstName":  "Jediyah",
+        "lastName":  "Willoughby",
+        "team":  "Toledo",
+        "weight":  202,
+        "height":  73,
+        "jersey":  15,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Fairburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5670562,
+        "homeLongitude":  -84.5810418,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5138635",
+        "firstName":  "Jacob",
+        "lastName":  "Kropchak",
+        "team":  "Toledo",
+        "weight":  296,
+        "height":  76,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Rochester Hills",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6583661,
+        "homeLongitude":  -83.1499322,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+                           "110858"
+                       ]
+    },
+    {
+        "id":  "5138637",
+        "firstName":  "Hyajah",
+        "lastName":  "Miller",
+        "team":  "Toledo",
+        "weight":  175,
+        "height":  74,
+        "jersey":  11,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "North Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.2094962,
+        "homeLongitude":  -80.21792615233777,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "110208"
+                       ]
+    },
+    {
+        "id":  "5141448",
+        "firstName":  "Kamren",
+        "lastName":  "Flowers",
+        "team":  "Toledo",
+        "weight":  170,
+        "height":  72,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141805",
+        "firstName":  "Matt",
+        "lastName":  "Hofer",
+        "team":  "Toledo",
+        "weight":  288,
+        "height":  77,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Valparaiso",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4730948,
+        "homeLongitude":  -87.0611412,
+        "homeCountyFIPS":  "18127",
+        "recruitIds":  [
+                           "110459"
+                       ]
+    },
+    {
+        "id":  "5144684",
+        "firstName":  "Maddox",
+        "lastName":  "Arnold",
+        "team":  "Toledo",
+        "weight":  225,
+        "height":  74,
+        "jersey":  31,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "108051"
+                       ]
+    },
+    {
+        "id":  "5146976",
+        "firstName":  "Tyler",
+        "lastName":  "McKinstry",
+        "team":  "Toledo",
+        "weight":  182,
+        "height":  69,
+        "jersey":  23,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "110817"
+                       ]
+    },
+    {
+        "id":  "5147933",
+        "firstName":  "Rickey",
+        "lastName":  "Williams",
+        "team":  "Toledo",
+        "weight":  230,
+        "height":  74,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "112020"
+                       ]
+    },
+    {
+        "id":  "5148878",
+        "firstName":  "Jake",
+        "lastName":  "Grimm",
+        "team":  "Toledo",
+        "weight":  295,
+        "height":  76,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Gahanna",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0195625,
+        "homeLongitude":  -82.8791363,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "110371"
+                       ]
+    },
+    {
+        "id":  "5151512",
+        "firstName":  "Christian",
+        "lastName":  "Medlock",
+        "team":  "Toledo",
+        "weight":  304,
+        "height":  77,
+        "jersey":  62,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Homewood",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5573283,
+        "homeLongitude":  -87.6654739,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151689",
+        "firstName":  "Julian",
+        "lastName":  "Allen",
+        "team":  "Toledo",
+        "weight":  188,
+        "height":  73,
+        "jersey":  21,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Clearwater",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9658533,
+        "homeLongitude":  -82.8001026,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "113031"
+                       ]
+    },
+    {
+        "id":  "5151692",
+        "firstName":  "Jake",
+        "lastName":  "DeHaan",
+        "team":  "Toledo",
+        "weight":  203,
+        "height":  74,
+        "jersey":  13,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Byron Center",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.81928795,
+        "homeLongitude":  -85.72791602258194,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151693",
+        "firstName":  "Emilio",
+        "lastName":  "Duran",
+        "team":  "Toledo",
+        "weight":  195,
+        "height":  72,
+        "jersey":  36,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Ottawa Hills",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151695",
+        "firstName":  "Tommy",
+        "lastName":  "Huss",
+        "team":  "Toledo",
+        "weight":  227,
+        "height":  75,
+        "jersey":  92,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Bedford",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151827",
+        "firstName":  "Robert",
+        "lastName":  "Hammond III",
+        "team":  "Toledo",
+        "weight":  175,
+        "height":  73,
+        "jersey":  37,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "West Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.715364,
+        "homeLongitude":  -80.0532942,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5153289",
+        "firstName":  "Lucas",
+        "lastName":  "Lambert-Pipkin",
+        "team":  "Toledo",
+        "weight":  285,
+        "height":  74,
+        "jersey":  52,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Cranberry Township",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7099343,
+        "homeLongitude":  -80.1060506,
+        "homeCountyFIPS":  "42019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162858",
+        "firstName":  "Bryson",
+        "lastName":  "Hammer",
+        "team":  "Toledo",
+        "weight":  180,
+        "height":  71,
+        "jersey":  12,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Fremont",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3503303,
+        "homeLongitude":  -83.1218634,
+        "homeCountyFIPS":  "39143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162859",
+        "firstName":  "Dylan",
+        "lastName":  "Hohler",
+        "team":  "Toledo",
+        "weight":  196,
+        "height":  76,
+        "jersey":  39,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Huron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.400803499999995,
+        "homeLongitude":  -82.56245634211697,
+        "homeCountyFIPS":  "39043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5162860",
+        "firstName":  "Eric",
+        "lastName":  "Williams",
+        "team":  "Toledo",
+        "weight":  193,
+        "height":  71,
+        "jersey":  36,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "East Liverpool",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5165982",
+        "firstName":  "Nate",
+        "lastName":  "Chandler",
+        "team":  "Toledo",
+        "weight":  269,
+        "height":  76,
+        "jersey":  96,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Smyrna",
+        "homeState":  "DE",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2998339,
+        "homeLongitude":  -75.6046494,
+        "homeCountyFIPS":  "10001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167697",
+        "firstName":  "John",
+        "lastName":  "Baker IV",
+        "team":  "Toledo",
+        "weight":  220,
+        "height":  77,
+        "jersey":  56,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Clinton Township",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5869,
+        "homeLongitude":  -82.9196,
+        "homeCountyFIPS":  "34019",
+        "recruitIds":  [
+                           "107611"
+                       ]
+    },
+    {
+        "id":  "5192908",
+        "firstName":  "Carlos",
+        "lastName":  "Hazelwood",
+        "team":  "Toledo",
+        "weight":  270,
+        "height":  76,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Markham",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5936453,
+        "homeLongitude":  -87.6947699,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "110426"
+                       ]
+    },
+    {
+        "id":  "5193114",
+        "firstName":  "Michael-Arinze",
+        "lastName":  "Ezirim",
+        "team":  "Toledo",
+        "weight":  183,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Dublin",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0992294,
+        "homeLongitude":  -83.1140771,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "110282"
+                       ]
+    },
+    {
+        "id":  "5193720",
+        "firstName":  "Javon",
+        "lastName":  "Brown",
+        "team":  "Toledo",
+        "weight":  198,
+        "height":  76,
+        "jersey":  87,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Williston",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.3880028,
+        "homeLongitude":  -82.4481694,
+        "homeCountyFIPS":  "12075",
+        "recruitIds":  [
+                           "111100"
+                       ]
+    },
+    {
+        "id":  "5200190",
+        "firstName":  "Walter",
+        "lastName":  "Moses",
+        "team":  "Toledo",
+        "weight":  190,
+        "height":  76,
+        "jersey":  11,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Perry",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.760326,
+        "homeLongitude":  -81.140932,
+        "homeCountyFIPS":  "39085",
+        "recruitIds":  [
+                           "108233"
+                       ]
+    },
+    {
+        "id":  "5203601",
+        "firstName":  "Shawn",
+        "lastName":  "Simeon",
+        "team":  "Toledo",
+        "weight":  180,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+                           "107532"
+                       ]
+    },
+    {
+        "id":  "5208169",
+        "firstName":  "Ameer",
+        "lastName":  "Yasin",
+        "team":  "Toledo",
+        "weight":  305,
+        "height":  77,
+        "jersey":  61,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Tallmadge",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1014616,
+        "homeLongitude":  -81.4417989,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "107993"
+                       ]
+    },
+    {
+        "id":  "5211431",
+        "firstName":  "Jordin",
+        "lastName":  "Farrow",
+        "team":  "Toledo",
+        "weight":  292,
+        "height":  75,
+        "jersey":  48,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Inkster",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2942045,
+        "homeLongitude":  -83.3099303,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "107842"
+                       ]
+    },
+    {
+        "id":  "5211696",
+        "firstName":  "Noah",
+        "lastName":  "Sanders",
+        "team":  "Toledo",
+        "weight":  170,
+        "height":  71,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Franklin",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5222567,
+        "homeLongitude":  -83.3060432,
+        "homeCountyFIPS":  "26125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211771",
+        "firstName":  "Kadale",
+        "lastName":  "Williams",
+        "team":  "Toledo",
+        "weight":  180,
+        "height":  73,
+        "jersey":  null,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Jackson",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2465036,
+        "homeLongitude":  -84.4016963,
+        "homeCountyFIPS":  "28049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214521",
+        "firstName":  "Cade",
+        "lastName":  "Wilhelmi",
+        "team":  "Toledo",
+        "weight":  290,
+        "height":  77,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Berkley",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5030909,
+        "homeLongitude":  -83.1835389,
+        "homeCountyFIPS":  "19015",
+        "recruitIds":  [
+                           "107820"
+                       ]
+    },
+    {
+        "id":  "5216911",
+        "firstName":  "Bryant",
+        "lastName":  "Weatherspoon Jr.",
+        "team":  "Toledo",
+        "weight":  250,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+                           "108352"
+                       ]
+    },
+    {
+        "id":  "5219097",
+        "firstName":  "Anthony",
+        "lastName":  "Boswell",
+        "team":  "Toledo",
+        "weight":  293,
+        "height":  74,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220121",
+        "firstName":  "Dylan",
+        "lastName":  "Cunanan",
+        "team":  "Toledo",
+        "weight":  168,
+        "height":  69,
+        "jersey":  45,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220123",
+        "firstName":  "Lucas",
+        "lastName":  "Laroche",
+        "team":  "Toledo",
+        "weight":  193,
+        "height":  70,
+        "jersey":  22,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Paris",
+        "homeState":  null,
+        "homeCountry":  "France",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220125",
+        "firstName":  "Dane",
+        "lastName":  "Nauman",
+        "team":  "Toledo",
+        "weight":  210,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Marengo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220126",
+        "firstName":  "James",
+        "lastName":  "Roe",
+        "team":  "Toledo",
+        "weight":  194,
+        "height":  71,
+        "jersey":  40,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220127",
+        "firstName":  "Trey",
+        "lastName":  "Whirley",
+        "team":  "Toledo",
+        "weight":  200,
+        "height":  71,
+        "jersey":  17,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "St. Petersburg",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.7703796,
+        "homeLongitude":  -82.6695085,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220128",
+        "firstName":  "Isaac",
+        "lastName":  "Zay",
+        "team":  "Toledo",
+        "weight":  225,
+        "height":  75,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220131",
+        "firstName":  "K\u0027Von",
+        "lastName":  "Sherman",
+        "team":  "Toledo",
+        "weight":  236,
+        "height":  74,
+        "jersey":  38,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Pearland",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.5639758,
+        "homeLongitude":  -95.2864299,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+                           "183067"
+                       ]
+    },
+    {
+        "id":  "5220133",
+        "firstName":  "Sam",
+        "lastName":  "Lee",
+        "team":  "Toledo",
+        "weight":  238,
+        "height":  78,
+        "jersey":  43,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220135",
+        "firstName":  "Owen",
+        "lastName":  "Gibbs",
+        "team":  "Toledo",
+        "weight":  212,
+        "height":  72,
+        "jersey":  51,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Oregon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6436603,
+        "homeLongitude":  -83.4868768,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220136",
+        "firstName":  "Maddox",
+        "lastName":  "Marcotte",
+        "team":  "Toledo",
+        "weight":  304,
+        "height":  75,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+                           "183155"
+                       ]
+    },
+    {
+        "id":  "5220137",
+        "firstName":  "Josh",
+        "lastName":  "Lee",
+        "team":  "Toledo",
+        "weight":  238,
+        "height":  78,
+        "jersey":  85,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220138",
+        "firstName":  "Wayne",
+        "lastName":  "Peart II",
+        "team":  "Toledo",
+        "weight":  265,
+        "height":  76,
+        "jersey":  95,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Pembroke Pines",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.02322025,
+        "homeLongitude":  -80.34123906625615,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "112684"
+                       ]
+    },
+    {
+        "id":  "5222597",
+        "firstName":  "Tyler",
+        "lastName":  "Hackenbracht",
+        "team":  "Toledo",
+        "weight":  210,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Massillon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7967244,
+        "homeLongitude":  -81.5215093,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+                           "108287"
+                       ]
+    },
+    {
+        "id":  "5222609",
+        "firstName":  "Tyrell",
+        "lastName":  "Russell",
+        "team":  "Toledo",
+        "weight":  175,
+        "height":  71,
+        "jersey":  25,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222645",
+        "firstName":  "Jayden",
+        "lastName":  "Price",
+        "team":  "Toledo",
+        "weight":  185,
+        "height":  75,
+        "jersey":  24,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Seven Fields",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107948"
+                       ]
+    },
+    {
+        "id":  "5228882",
+        "firstName":  "Ryder",
+        "lastName":  "Treadway",
+        "team":  "Toledo",
+        "weight":  193,
+        "height":  75,
+        "jersey":  11,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "107610"
+                       ]
+    },
+    {
+        "id":  "5230932",
+        "firstName":  "Daryl",
+        "lastName":  "Barnett Jr.",
+        "team":  "Toledo",
+        "weight":  195,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Toledo",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6786754,
+        "homeLongitude":  -83.5127283,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5257269",
+        "firstName":  "Omar",
+        "lastName":  "Mims Jr.",
+        "team":  "Toledo",
+        "weight":  165,
+        "height":  72,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "East St. Louis",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6244952,
+        "homeLongitude":  -90.1509429,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+                           "106817"
+                       ]
+    },
+    {
+        "id":  "5258294",
+        "firstName":  "Isiah",
+        "lastName":  "Switzer",
+        "team":  "Toledo",
+        "weight":  285,
+        "height":  78,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+                           "108477"
+                       ]
+    },
+    {
+        "id":  "5265296",
+        "firstName":  "Samuel",
+        "lastName":  "Toniolo",
+        "team":  "Toledo",
+        "weight":  245,
+        "height":  76,
+        "jersey":  53,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Avon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4516512,
+        "homeLongitude":  -82.0350598,
+        "homeCountyFIPS":  "39093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295444",
+        "firstName":  "Andrew",
+        "lastName":  "Fineske",
+        "team":  "Toledo",
+        "weight":  190,
+        "height":  73,
+        "jersey":  33,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Sylvania",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7189392,
+        "homeLongitude":  -83.7129935,
+        "homeCountyFIPS":  "39095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295445",
+        "firstName":  "Maximus",
+        "lastName":  "Howard",
+        "team":  "Toledo",
+        "weight":  215,
+        "height":  78,
+        "jersey":  90,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Tipp City",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9583892,
+        "homeLongitude":  -84.1721638,
+        "homeCountyFIPS":  "39109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295446",
+        "firstName":  "Raphael",
+        "lastName":  "Greene-Nyarko",
+        "team":  "Toledo",
+        "weight":  340,
+        "height":  78,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "107903"
+                       ]
+    },
+    {
+        "id":  "5295447",
+        "firstName":  "Cameron",
+        "lastName":  "Gwinn",
+        "team":  "Toledo",
+        "weight":  256,
+        "height":  74,
+        "jersey":  41,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295448",
+        "firstName":  "DJ",
+        "lastName":  "Kelly",
+        "team":  "Toledo",
+        "weight":  185,
+        "height":  73,
+        "jersey":  27,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Allentown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6022059,
+        "homeLongitude":  -75.4712794,
+        "homeCountyFIPS":  "42077",
+        "recruitIds":  [
+                           "107794"
+                       ]
+    },
+    {
+        "id":  "5295450",
+        "firstName":  "Sean",
+        "lastName":  "Persson",
+        "team":  "Toledo",
+        "weight":  235,
+        "height":  78,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Mapleton",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295451",
+        "firstName":  "Anthony",
+        "lastName":  "Ruggles",
+        "team":  "Toledo",
+        "weight":  170,
+        "height":  69,
+        "jersey":  39,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Youngstown",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1035786,
+        "homeLongitude":  -80.6520161,
+        "homeCountyFIPS":  "39099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295452",
+        "firstName":  "Deshaun",
+        "lastName":  "Williams",
+        "team":  "Toledo",
+        "weight":  205,
+        "height":  74,
+        "jersey":  28,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Naperville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7728699,
+        "homeLongitude":  -88.1479278,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304415",
+        "firstName":  "Tanner",
+        "lastName":  "Rubinstein",
+        "team":  "Toledo",
+        "weight":  235,
+        "height":  75,
+        "jersey":  null,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Napoleon",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3922726,
+        "homeLongitude":  -84.1252243,
+        "homeCountyFIPS":  "39069",
+        "recruitIds":  [
+
+                       ]
+    }
+]

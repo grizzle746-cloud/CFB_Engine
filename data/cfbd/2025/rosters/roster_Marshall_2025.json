@@ -1,0 +1,2122 @@
+﻿[
+    {
+        "id":  "4427916",
+        "firstName":  "Tony",
+        "lastName":  "Mathis Jr.",
+        "team":  "Marshall",
+        "weight":  225,
+        "height":  73,
+        "jersey":  24,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "123199"
+                       ]
+    },
+    {
+        "id":  "4430232",
+        "firstName":  "Marvae",
+        "lastName":  "Myers",
+        "team":  "Marshall",
+        "weight":  200,
+        "height":  73,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "125015"
+                       ]
+    },
+    {
+        "id":  "4430746",
+        "firstName":  "Daytione",
+        "lastName":  "Smith",
+        "team":  "Marshall",
+        "weight":  182,
+        "height":  72,
+        "jersey":  17,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Highland Springs",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5460121,
+        "homeLongitude":  -77.3278441,
+        "homeCountyFIPS":  "51087",
+        "recruitIds":  [
+                           "124020"
+                       ]
+    },
+    {
+        "id":  "4431322",
+        "firstName":  "Josh",
+        "lastName":  "Pierre-Louis",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  71,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "West Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.715364,
+        "homeLongitude":  -80.0532942,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432691",
+        "firstName":  "Carlos",
+        "lastName":  "Del Rio-Wilson",
+        "team":  "Marshall",
+        "weight":  215,
+        "height":  74,
+        "jersey":  7,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4432697",
+        "firstName":  "Katron",
+        "lastName":  "Evans",
+        "team":  "Marshall",
+        "weight":  335,
+        "height":  75,
+        "jersey":  5,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+                           "115941"
+                       ]
+    },
+    {
+        "id":  "4432706",
+        "firstName":  "Antonio",
+        "lastName":  "Harmon",
+        "team":  "Marshall",
+        "weight":  200,
+        "height":  75,
+        "jersey":  8,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Kosciusko",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0576295,
+        "homeLongitude":  -89.5875764,
+        "homeCountyFIPS":  "28007",
+        "recruitIds":  [
+                           "116042"
+                       ]
+    },
+    {
+        "id":  "4565858",
+        "firstName":  "Jayland",
+        "lastName":  "Parker",
+        "team":  "Marshall",
+        "weight":  225,
+        "height":  73,
+        "jersey":  7,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Macon",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8406946,
+        "homeLongitude":  -83.6324022,
+        "homeCountyFIPS":  "13021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4575883",
+        "firstName":  "Kerion",
+        "lastName":  "Martin",
+        "team":  "Marshall",
+        "weight":  220,
+        "height":  73,
+        "jersey":  22,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Charleston",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3505995,
+        "homeLongitude":  -81.6332812,
+        "homeCountyFIPS":  "54039",
+        "recruitIds":  [
+                           "120627"
+                       ]
+    },
+    {
+        "id":  "4602981",
+        "firstName":  "Jakolbe",
+        "lastName":  "Baldwin",
+        "team":  "Marshall",
+        "weight":  200,
+        "height":  72,
+        "jersey":  11,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Hamlet",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.8848775,
+        "homeLongitude":  -79.6942222,
+        "homeCountyFIPS":  "37153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4612624",
+        "firstName":  "Antwan",
+        "lastName":  "Roberts",
+        "team":  "Marshall",
+        "weight":  202,
+        "height":  73,
+        "jersey":  44,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4682862",
+        "firstName":  "Tyas",
+        "lastName":  "Martin",
+        "team":  "Marshall",
+        "weight":  330,
+        "height":  76,
+        "jersey":  21,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Helena",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5291,
+        "homeLongitude":  -90.59,
+        "homeCountyFIPS":  "05107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684939",
+        "firstName":  "Bryan",
+        "lastName":  "Robinson",
+        "team":  "Marshall",
+        "weight":  200,
+        "height":  73,
+        "jersey":  3,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Boynton Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.5256179,
+        "homeLongitude":  -80.0666026,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684942",
+        "firstName":  "Jadarius",
+        "lastName":  "Green-McKnight",
+        "team":  "Marshall",
+        "weight":  198,
+        "height":  71,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Fort Myers",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.640628,
+        "homeLongitude":  -81.8723084,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+                           "118630"
+                       ]
+    },
+    {
+        "id":  "4685237",
+        "firstName":  "Michael",
+        "lastName":  "Allen",
+        "team":  "Marshall",
+        "weight":  206,
+        "height":  71,
+        "jersey":  2,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Greenville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.612661,
+        "homeLongitude":  -77.3663538,
+        "homeCountyFIPS":  "37147",
+        "recruitIds":  [
+                           "113835"
+                       ]
+    },
+    {
+        "id":  "4685318",
+        "firstName":  "Jacarius",
+        "lastName":  "Clayton",
+        "team":  "Marshall",
+        "weight":  240,
+        "height":  76,
+        "jersey":  24,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Tupelo",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2576067,
+        "homeLongitude":  -88.7033859,
+        "homeCountyFIPS":  "28081",
+        "recruitIds":  [
+                           "113910"
+                       ]
+    },
+    {
+        "id":  "4685697",
+        "firstName":  "Zion",
+        "lastName":  "Turner",
+        "team":  "Marshall",
+        "weight":  205,
+        "height":  73,
+        "jersey":  1,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "117171"
+                       ]
+    },
+    {
+        "id":  "4686203",
+        "firstName":  "Ajani",
+        "lastName":  "Cuevas-Gillis",
+        "team":  "Marshall",
+        "weight":  188,
+        "height":  72,
+        "jersey":  39,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690019",
+        "firstName":  "Zane",
+        "lastName":  "Porter",
+        "team":  "Marshall",
+        "weight":  210,
+        "height":  75,
+        "jersey":  15,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Ceredo",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.393883,
+        "homeLongitude":  -82.55635740354492,
+        "homeCountyFIPS":  "54099",
+        "recruitIds":  [
+                           "124142"
+                       ]
+    },
+    {
+        "id":  "4691879",
+        "firstName":  "Al",
+        "lastName":  "Ashford III",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  72,
+        "jersey":  25,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Denver",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7392364,
+        "homeLongitude":  -104.9848623,
+        "homeCountyFIPS":  "08031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4700140",
+        "firstName":  "Bryce",
+        "lastName":  "Biggs",
+        "team":  "Marshall",
+        "weight":  310,
+        "height":  76,
+        "jersey":  63,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Ashland",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4784144,
+        "homeLongitude":  -82.6379387,
+        "homeCountyFIPS":  "21019",
+        "recruitIds":  [
+                           "117320"
+                       ]
+    },
+    {
+        "id":  "4700141",
+        "firstName":  "Eric",
+        "lastName":  "Meeks",
+        "team":  "Marshall",
+        "weight":  307,
+        "height":  75,
+        "jersey":  57,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "118067"
+                       ]
+    },
+    {
+        "id":  "4702750",
+        "firstName":  "Javae",
+        "lastName":  "Gilmore",
+        "team":  "Marshall",
+        "weight":  235,
+        "height":  76,
+        "jersey":  9,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Amite",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.7265747,
+        "homeLongitude":  -90.5089815,
+        "homeCountyFIPS":  "22105",
+        "recruitIds":  [
+                           "113981"
+                       ]
+    },
+    {
+        "id":  "4709779",
+        "firstName":  "Cam",
+        "lastName":  "Smith",
+        "team":  "Marshall",
+        "weight":  196,
+        "height":  74,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Cleveland",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5051613,
+        "homeLongitude":  -81.6934446,
+        "homeCountyFIPS":  "39035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4808747",
+        "firstName":  "Jamaal",
+        "lastName":  "Whyce Jr.",
+        "team":  "Marshall",
+        "weight":  303,
+        "height":  76,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4869602",
+        "firstName":  "Toby",
+        "lastName":  "Payne",
+        "team":  "Marshall",
+        "weight":  232,
+        "height":  76,
+        "jersey":  81,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Poca",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4723137,
+        "homeLongitude":  -81.8142977,
+        "homeCountyFIPS":  "54079",
+        "recruitIds":  [
+                           "118172"
+                       ]
+    },
+    {
+        "id":  "4869733",
+        "firstName":  "Zavier",
+        "lastName":  "Short",
+        "team":  "Marshall",
+        "weight":  210,
+        "height":  74,
+        "jersey":  15,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Chapin",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1659795,
+        "homeLongitude":  -81.3498212,
+        "homeCountyFIPS":  "45063",
+        "recruitIds":  [
+                           "115016"
+                       ]
+    },
+    {
+        "id":  "4870138",
+        "firstName":  "Tariq",
+        "lastName":  "Montgomery",
+        "team":  "Marshall",
+        "weight":  316,
+        "height":  77,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Akron",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.083064,
+        "homeLongitude":  -81.518485,
+        "homeCountyFIPS":  "39153",
+        "recruitIds":  [
+                           "115561"
+                       ]
+    },
+    {
+        "id":  "4870751",
+        "firstName":  "Daniel",
+        "lastName":  "Harris",
+        "team":  "Marshall",
+        "weight":  205,
+        "height":  76,
+        "jersey":  18,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Melbourne",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0836269,
+        "homeLongitude":  -80.6081089,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "112177"
+                       ]
+    },
+    {
+        "id":  "4880840",
+        "firstName":  "Jayden",
+        "lastName":  "Johnson",
+        "team":  "Marshall",
+        "weight":  210,
+        "height":  73,
+        "jersey":  41,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Dunbar",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3606509,
+        "homeLongitude":  -81.7373485,
+        "homeCountyFIPS":  "54039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4884415",
+        "firstName":  "Tyler",
+        "lastName":  "McDuffie",
+        "team":  "Marshall",
+        "weight":  365,
+        "height":  81,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Danville",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.5859718,
+        "homeLongitude":  -79.3950228,
+        "homeCountyFIPS":  "51590",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4888146",
+        "firstName":  "Shunmarkus",
+        "lastName":  "Adams",
+        "team":  "Marshall",
+        "weight":  348,
+        "height":  75,
+        "jersey":  60,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Jasper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.9201995,
+        "homeLongitude":  -93.9965759,
+        "homeCountyFIPS":  "48241",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899669",
+        "firstName":  "Jalen",
+        "lastName":  "Slappy",
+        "team":  "Marshall",
+        "weight":  302,
+        "height":  76,
+        "jersey":  70,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+                           "115308"
+                       ]
+    },
+    {
+        "id":  "4916954",
+        "firstName":  "Jibreel",
+        "lastName":  "Al-Amin",
+        "team":  "Marshall",
+        "weight":  215,
+        "height":  75,
+        "jersey":  8,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Woodbridge",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6581723,
+        "homeLongitude":  -77.2497049,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4917177",
+        "firstName":  "Jalil",
+        "lastName":  "Rivera-Harvey",
+        "team":  "Marshall",
+        "weight":  300,
+        "height":  75,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Buffalo",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.8867166,
+        "homeLongitude":  -78.8783922,
+        "homeCountyFIPS":  "36029",
+        "recruitIds":  [
+                           "183507"
+                       ]
+    },
+    {
+        "id":  "4921503",
+        "firstName":  "Rashawn",
+        "lastName":  "Carr",
+        "team":  "Marshall",
+        "weight":  210,
+        "height":  72,
+        "jersey":  33,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Lawndale",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8885217,
+        "homeLongitude":  -118.3531991,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "112979"
+                       ]
+    },
+    {
+        "id":  "5057358",
+        "firstName":  "Tony",
+        "lastName":  "Martin",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  71,
+        "jersey":  87,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Pahokee",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.8200607,
+        "homeLongitude":  -80.6653351,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "113328"
+                       ]
+    },
+    {
+        "id":  "5077339",
+        "firstName":  "Caleb",
+        "lastName":  "Clark-Glover",
+        "team":  "Marshall",
+        "weight":  188,
+        "height":  69,
+        "jersey":  26,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Springdale",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.287002,
+        "homeLongitude":  -84.4852213,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "113151"
+                       ]
+    },
+    {
+        "id":  "5078469",
+        "firstName":  "Darrell",
+        "lastName":  "Sweeting",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  72,
+        "jersey":  2,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "West Palm Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.715364,
+        "homeLongitude":  -80.0532942,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+                           "112937"
+                       ]
+    },
+    {
+        "id":  "5078815",
+        "firstName":  "TaShawn",
+        "lastName":  "Jeter",
+        "team":  "Marshall",
+        "weight":  177,
+        "height":  73,
+        "jersey":  20,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Winston-Salem",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0998131,
+        "homeLongitude":  -80.2440518,
+        "homeCountyFIPS":  "37067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081172",
+        "firstName":  "Xayvion",
+        "lastName":  "Turner-Bradshaw",
+        "team":  "Marshall",
+        "weight":  180,
+        "height":  70,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Bluefield",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2526133,
+        "homeLongitude":  -81.2713436,
+        "homeCountyFIPS":  "51185",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081363",
+        "firstName":  "Justin",
+        "lastName":  "Williams-Thomas",
+        "team":  "Marshall",
+        "weight":  220,
+        "height":  72,
+        "jersey":  9,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Dallas",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9237141,
+        "homeLongitude":  -84.8407732,
+        "homeCountyFIPS":  "13223",
+        "recruitIds":  [
+                           "113813"
+                       ]
+    },
+    {
+        "id":  "5081929",
+        "firstName":  "Pete",
+        "lastName":  "Schuh",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  70,
+        "jersey":  32,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Montvale",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0467635,
+        "homeLongitude":  -74.0229173,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082071",
+        "firstName":  "Morgan",
+        "lastName":  "Scott",
+        "team":  "Marshall",
+        "weight":  300,
+        "height":  77,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Germantown",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0867577,
+        "homeLongitude":  -89.8100858,
+        "homeCountyFIPS":  "47157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083885",
+        "firstName":  "Christian",
+        "lastName":  "Richter",
+        "team":  "Marshall",
+        "weight":  309,
+        "height":  78,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084210",
+        "firstName":  "Jo\u0027Shon",
+        "lastName":  "Barbie",
+        "team":  "Marshall",
+        "weight":  190,
+        "height":  69,
+        "jersey":  5,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Harvey",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9035387,
+        "homeLongitude":  -90.0772944,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084528",
+        "firstName":  "Jalen",
+        "lastName":  "Marshall",
+        "team":  "Marshall",
+        "weight":  225,
+        "height":  74,
+        "jersey":  16,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Hiram",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8756601,
+        "homeLongitude":  -84.7621592,
+        "homeCountyFIPS":  "13223",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086070",
+        "firstName":  "Paul",
+        "lastName":  "Hutson III",
+        "team":  "Marshall",
+        "weight":  275,
+        "height":  73,
+        "jersey":  55,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+                           "114854"
+                       ]
+    },
+    {
+        "id":  "5089545",
+        "firstName":  "De\u0027Andre",
+        "lastName":  "Tamarez",
+        "team":  "Marshall",
+        "weight":  175,
+        "height":  71,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Overtown",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7809166,
+        "homeLongitude":  -80.1962822,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092695",
+        "firstName":  "Shawn",
+        "lastName":  "Rouse",
+        "team":  "Marshall",
+        "weight":  265,
+        "height":  75,
+        "jersey":  80,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Milton",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4345321,
+        "homeLongitude":  -82.1323637,
+        "homeCountyFIPS":  "54011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093183",
+        "firstName":  "Demarcus",
+        "lastName":  "Lacey",
+        "team":  "Marshall",
+        "weight":  190,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Birmingham",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5206824,
+        "homeLongitude":  -86.8024326,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093980",
+        "firstName":  "Peyton",
+        "lastName":  "Ellis",
+        "team":  "Marshall",
+        "weight":  315,
+        "height":  76,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bullard",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1403019,
+        "homeLongitude":  -95.3221898,
+        "homeCountyFIPS":  "48423",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5095091",
+        "firstName":  "Evan",
+        "lastName":  "Ferguson",
+        "team":  "Marshall",
+        "weight":  300,
+        "height":  75,
+        "jersey":  59,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Huntington",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4192496,
+        "homeLongitude":  -82.445154,
+        "homeCountyFIPS":  "54011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5098514",
+        "firstName":  "Boogie",
+        "lastName":  "Trotter",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  70,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110040",
+        "firstName":  "Cannon",
+        "lastName":  "Lewis",
+        "team":  "Marshall",
+        "weight":  225,
+        "height":  74,
+        "jersey":  27,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Barboursville",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4095298,
+        "homeLongitude":  -82.2945923,
+        "homeCountyFIPS":  "54011",
+        "recruitIds":  [
+                           "110220"
+                       ]
+    },
+    {
+        "id":  "5119234",
+        "firstName":  "Sid",
+        "lastName":  "Kaba",
+        "team":  "Marshall",
+        "weight":  275,
+        "height":  75,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Columbus",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9622601,
+        "homeLongitude":  -83.0007065,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5120142",
+        "firstName":  "Tracy",
+        "lastName":  "Stephens",
+        "team":  "Marshall",
+        "weight":  245,
+        "height":  76,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5122108",
+        "firstName":  "Brock",
+        "lastName":  "Walters",
+        "team":  "Marshall",
+        "weight":  235,
+        "height":  73,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Kailua Kona",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  19.641941,
+        "homeLongitude":  -155.996933,
+        "homeCountyFIPS":  "15001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125762",
+        "firstName":  "Philipp",
+        "lastName":  "Davis",
+        "team":  "Marshall",
+        "weight":  200,
+        "height":  73,
+        "jersey":  14,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Lake Wales",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9014133,
+        "homeLongitude":  -81.5859099,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126472",
+        "firstName":  "JacQai",
+        "lastName":  "Long",
+        "team":  "Marshall",
+        "weight":  200,
+        "height":  74,
+        "jersey":  6,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Hurricane",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4325896,
+        "homeLongitude":  -82.0201368,
+        "homeCountyFIPS":  "54079",
+        "recruitIds":  [
+                           "110502"
+                       ]
+    },
+    {
+        "id":  "5147142",
+        "firstName":  "Chason",
+        "lastName":  "Clark",
+        "team":  "Marshall",
+        "weight":  197,
+        "height":  73,
+        "jersey":  10,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Starke",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9443488,
+        "homeLongitude":  -82.1101137,
+        "homeCountyFIPS":  "12007",
+        "recruitIds":  [
+                           "110554"
+                       ]
+    },
+    {
+        "id":  "5151831",
+        "firstName":  "Justin",
+        "lastName":  "Haggerty",
+        "team":  "Marshall",
+        "weight":  169,
+        "height":  69,
+        "jersey":  23,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Welch",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151834",
+        "firstName":  "Jason",
+        "lastName":  "Haggerty",
+        "team":  "Marshall",
+        "weight":  170,
+        "height":  70,
+        "jersey":  29,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Welch",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155044",
+        "firstName":  "Jack",
+        "lastName":  "Clougherty",
+        "team":  "Marshall",
+        "weight":  190,
+        "height":  71,
+        "jersey":  17,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Pasadena",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1476452,
+        "homeLongitude":  -118.1444779,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5157331",
+        "firstName":  "Adrian",
+        "lastName":  "Norton",
+        "team":  "Marshall",
+        "weight":  190,
+        "height":  72,
+        "jersey":  13,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Huber Heights",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.85902405,
+        "homeLongitude":  -84.11136295364687,
+        "homeCountyFIPS":  "39113",
+        "recruitIds":  [
+                           "113177"
+                       ]
+    },
+    {
+        "id":  "5161548",
+        "firstName":  "Ali",
+        "lastName":  "Abbasi",
+        "team":  "Marshall",
+        "weight":  285,
+        "height":  75,
+        "jersey":  94,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Woodbridge",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6581723,
+        "homeLongitude":  -77.2497049,
+        "homeCountyFIPS":  "51153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5161776",
+        "firstName":  "Judah",
+        "lastName":  "Price",
+        "team":  "Marshall",
+        "weight":  180,
+        "height":  69,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Sophia",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163076",
+        "firstName":  "K.J.",
+        "lastName":  "Jones",
+        "team":  "Marshall",
+        "weight":  184,
+        "height":  71,
+        "jersey":  38,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Beckley",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7781702,
+        "homeLongitude":  -81.1881557,
+        "homeCountyFIPS":  "54081",
+        "recruitIds":  [
+                           "115039"
+                       ]
+    },
+    {
+        "id":  "5163082",
+        "firstName":  "Mikailin",
+        "lastName":  "Warren",
+        "team":  "Marshall",
+        "weight":  352,
+        "height":  74,
+        "jersey":  52,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163083",
+        "firstName":  "Braydin",
+        "lastName":  "Ward",
+        "team":  "Marshall",
+        "weight":  237,
+        "height":  78,
+        "jersey":  58,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Montgomery",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163086",
+        "firstName":  "Isaac",
+        "lastName":  "Clary",
+        "team":  "Marshall",
+        "weight":  343,
+        "height":  79,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Gallipolis",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.809803,
+        "homeLongitude":  -82.2023691,
+        "homeCountyFIPS":  "39053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5163088",
+        "firstName":  "Nathan",
+        "lastName":  "Totten",
+        "team":  "Marshall",
+        "weight":  211,
+        "height":  73,
+        "jersey":  93,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Ashland",
+        "homeState":  "KY",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4784144,
+        "homeLongitude":  -82.6379387,
+        "homeCountyFIPS":  "21019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193337",
+        "firstName":  "Cam",
+        "lastName":  "Chmura",
+        "team":  "Marshall",
+        "weight":  291,
+        "height":  75,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Wexford",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6264561,
+        "homeLongitude":  -80.055891,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+                           "111072"
+                       ]
+    },
+    {
+        "id":  "5198248",
+        "firstName":  "Sammy",
+        "lastName":  "Etienne",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  71,
+        "jersey":  23,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209175",
+        "firstName":  "Zah",
+        "lastName":  "Jackson",
+        "team":  "Marshall",
+        "weight":  200,
+        "height":  70,
+        "jersey":  19,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Huntington",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4192496,
+        "homeLongitude":  -82.445154,
+        "homeCountyFIPS":  "54011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211697",
+        "firstName":  "Sherone",
+        "lastName":  "White Jr.",
+        "team":  "Marshall",
+        "weight":  170,
+        "height":  68,
+        "jersey":  14,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pickerington",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.896277299999994,
+        "homeLongitude":  -82.77319049748806,
+        "homeCountyFIPS":  "39045",
+        "recruitIds":  [
+                           "108235"
+                       ]
+    },
+    {
+        "id":  "5211761",
+        "firstName":  "Eahjay",
+        "lastName":  "McAdams",
+        "team":  "Marshall",
+        "weight":  205,
+        "height":  73,
+        "jersey":  47,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "East Orange",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.767323,
+        "homeLongitude":  -74.2048677,
+        "homeCountyFIPS":  "34013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5213121",
+        "firstName":  "Parker",
+        "lastName":  "Brault",
+        "team":  "Marshall",
+        "weight":  285,
+        "height":  75,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Palatine",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1105779,
+        "homeLongitude":  -88.0336888,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "108678"
+                       ]
+    },
+    {
+        "id":  "5218180",
+        "firstName":  "Mekhi",
+        "lastName":  "Lockhart",
+        "team":  "Marshall",
+        "weight":  290,
+        "height":  76,
+        "jersey":  49,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Winter Park",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.13784445,
+        "homeLongitude":  -81.75399813758739,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+                           "108559"
+                       ]
+    },
+    {
+        "id":  "5220408",
+        "firstName":  "Jaxson",
+        "lastName":  "Cunningham",
+        "team":  "Marshall",
+        "weight":  246,
+        "height":  72,
+        "jersey":  51,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Winfield",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5331448,
+        "homeLongitude":  -81.8934676,
+        "homeCountyFIPS":  "54079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220409",
+        "firstName":  "Donovan",
+        "lastName":  "Garrett",
+        "team":  "Marshall",
+        "weight":  213,
+        "height":  74,
+        "jersey":  95,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Huntington",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4192496,
+        "homeLongitude":  -82.445154,
+        "homeCountyFIPS":  "54011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5221336",
+        "firstName":  "Chase",
+        "lastName":  "Massey",
+        "team":  "Marshall",
+        "weight":  165,
+        "height":  74,
+        "jersey":  19,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Winfield",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5331448,
+        "homeLongitude":  -81.8934676,
+        "homeCountyFIPS":  "54079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222670",
+        "firstName":  "Eli",
+        "lastName":  "Kaufman",
+        "team":  "Marshall",
+        "weight":  280,
+        "height":  76,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Wadsworth",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0256101,
+        "homeLongitude":  -81.7298519,
+        "homeCountyFIPS":  "39103",
+        "recruitIds":  [
+                           "108417"
+                       ]
+    },
+    {
+        "id":  "5222704",
+        "firstName":  "Jack",
+        "lastName":  "Laird",
+        "team":  "Marshall",
+        "weight":  280,
+        "height":  77,
+        "jersey":  67,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Columbia",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0007493,
+        "homeLongitude":  -81.0343313,
+        "homeCountyFIPS":  "45079",
+        "recruitIds":  [
+                           "108553"
+                       ]
+    },
+    {
+        "id":  "5222707",
+        "firstName":  "Jaasai",
+        "lastName":  "Simmons",
+        "team":  "Marshall",
+        "weight":  230,
+        "height":  74,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "108444"
+                       ]
+    },
+    {
+        "id":  "5222975",
+        "firstName":  "Anthony",
+        "lastName":  "Quinn Jr.",
+        "team":  "Marshall",
+        "weight":  200,
+        "height":  72,
+        "jersey":  21,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0525759,
+        "homeLongitude":  -78.878292,
+        "homeCountyFIPS":  "37051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236394",
+        "firstName":  "Rhett",
+        "lastName":  "McGrew",
+        "team":  "Marshall",
+        "weight":  225,
+        "height":  74,
+        "jersey":  83,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Hurricane",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4325896,
+        "homeLongitude":  -82.0201368,
+        "homeCountyFIPS":  "54079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236396",
+        "firstName":  "Camron",
+        "lastName":  "Nti",
+        "team":  "Marshall",
+        "weight":  175,
+        "height":  74,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Germantown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1731621,
+        "homeLongitude":  -77.2716502,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+                           "107949"
+                       ]
+    },
+    {
+        "id":  "5260415",
+        "firstName":  "Andrew",
+        "lastName":  "Dudley",
+        "team":  "Marshall",
+        "weight":  300,
+        "height":  75,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Tempe",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4255056,
+        "homeLongitude":  -111.9400125,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265562",
+        "firstName":  "Koi",
+        "lastName":  "Fagan",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  73,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Martinsburg",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4562528,
+        "homeLongitude":  -77.9639604,
+        "homeCountyFIPS":  "54003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295946",
+        "firstName":  "Ben",
+        "lastName":  "Turner",
+        "team":  "Marshall",
+        "weight":  180,
+        "height":  70,
+        "jersey":  10,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Huntington",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4192496,
+        "homeLongitude":  -82.445154,
+        "homeCountyFIPS":  "54011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295947",
+        "firstName":  "Louikenzy",
+        "lastName":  "Jules",
+        "team":  "Marshall",
+        "weight":  190,
+        "height":  72,
+        "jersey":  12,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Union",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6976019,
+        "homeLongitude":  -74.2632024,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295948",
+        "firstName":  "Jalyn",
+        "lastName":  "Abercrombie",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  71,
+        "jersey":  16,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Huntington",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4192496,
+        "homeLongitude":  -82.445154,
+        "homeCountyFIPS":  "54011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295950",
+        "firstName":  "Aden",
+        "lastName":  "Willis",
+        "team":  "Marshall",
+        "weight":  180,
+        "height":  71,
+        "jersey":  28,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Germantown",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1731621,
+        "homeLongitude":  -77.2716502,
+        "homeCountyFIPS":  "24031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295951",
+        "firstName":  "Gavin",
+        "lastName":  "Magorien",
+        "team":  "Marshall",
+        "weight":  210,
+        "height":  72,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Erie",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1294712,
+        "homeLongitude":  -80.0852695,
+        "homeCountyFIPS":  "42049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295952",
+        "firstName":  "Henry",
+        "lastName":  "Harden",
+        "team":  "Marshall",
+        "weight":  290,
+        "height":  75,
+        "jersey":  50,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295953",
+        "firstName":  "Drake",
+        "lastName":  "Lanham",
+        "team":  "Marshall",
+        "weight":  265,
+        "height":  75,
+        "jersey":  54,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Hurricane",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4325896,
+        "homeLongitude":  -82.0201368,
+        "homeCountyFIPS":  "54079",
+        "recruitIds":  [
+                           "108572"
+                       ]
+    },
+    {
+        "id":  "5295954",
+        "firstName":  "Naquan",
+        "lastName":  "Crowder",
+        "team":  "Marshall",
+        "weight":  320,
+        "height":  75,
+        "jersey":  70,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Aliquippa",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6102386,
+        "homeLongitude":  -80.267726,
+        "homeCountyFIPS":  "42007",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295955",
+        "firstName":  "Nico",
+        "lastName":  "Weidmann",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  74,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Stuttgart",
+        "homeState":  "",
+        "homeCountry":  "Germany",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295956",
+        "firstName":  "Brandon",
+        "lastName":  "Hettwer",
+        "team":  "Marshall",
+        "weight":  220,
+        "height":  76,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295957",
+        "firstName":  "Atley",
+        "lastName":  "Cowan",
+        "team":  "Marshall",
+        "weight":  185,
+        "height":  74,
+        "jersey":  89,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Wheeling",
+        "homeState":  "WV",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0639616,
+        "homeLongitude":  -80.7209149,
+        "homeCountyFIPS":  "54069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295958",
+        "firstName":  "Lorcan",
+        "lastName":  "Quinn",
+        "team":  "Marshall",
+        "weight":  190,
+        "height":  73,
+        "jersey":  90,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Donaghmore",
+        "homeState":  "",
+        "homeCountry":  "Northern Ireland",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295959",
+        "firstName":  "Ty",
+        "lastName":  "Powell",
+        "team":  "Marshall",
+        "weight":  175,
+        "height":  72,
+        "jersey":  96,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Thibodaux",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7957633,
+        "homeLongitude":  -90.822871,
+        "homeCountyFIPS":  "22057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304178",
+        "firstName":  "Marwan",
+        "lastName":  "Diab",
+        "team":  "Marshall",
+        "weight":  280,
+        "height":  78,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Burke",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7771321,
+        "homeLongitude":  -77.2754691,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306268",
+        "firstName":  "Ryan",
+        "lastName":  "Ayers",
+        "team":  "Marshall",
+        "weight":  195,
+        "height":  74,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Richmond",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306269",
+        "firstName":  "Carlito",
+        "lastName":  "Hall",
+        "team":  "Marshall",
+        "weight":  220,
+        "height":  74,
+        "jersey":  34,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Canton",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7989522,
+        "homeLongitude":  -81.3784445,
+        "homeCountyFIPS":  "39151",
+        "recruitIds":  [
+
+                       ]
+    }
+]

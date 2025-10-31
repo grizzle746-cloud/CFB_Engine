@@ -1,0 +1,2122 @@
+﻿[
+    {
+        "id":  "4366640",
+        "firstName":  "Solomon",
+        "lastName":  "Vanhorse",
+        "team":  "Indiana",
+        "weight":  185,
+        "height":  68,
+        "jersey":  18,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430955",
+        "firstName":  "Bryson",
+        "lastName":  "Bonds",
+        "team":  "Indiana",
+        "weight":  199,
+        "height":  72,
+        "jersey":  24,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Crowley",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5782835,
+        "homeLongitude":  -97.3609829,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430961",
+        "firstName":  "Devan",
+        "lastName":  "Boykin",
+        "team":  "Indiana",
+        "weight":  195,
+        "height":  70,
+        "jersey":  12,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Greensboro",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0726355,
+        "homeLongitude":  -79.7919754,
+        "homeCountyFIPS":  "37081",
+        "recruitIds":  [
+                           "119232"
+                       ]
+    },
+    {
+        "id":  "4565651",
+        "firstName":  "Dominique",
+        "lastName":  "Ratcliff",
+        "team":  "Indiana",
+        "weight":  295,
+        "height":  75,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Conroe",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3118769,
+        "homeLongitude":  -95.4560512,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "120618"
+                       ]
+    },
+    {
+        "id":  "4565878",
+        "firstName":  "James",
+        "lastName":  "Bomba",
+        "team":  "Indiana",
+        "weight":  253,
+        "height":  78,
+        "jersey":  48,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Bloomington",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1670396,
+        "homeLongitude":  -86.5342881,
+        "homeCountyFIPS":  "18105",
+        "recruitIds":  [
+                           "120100"
+                       ]
+    },
+    {
+        "id":  "4566190",
+        "firstName":  "Kahlil",
+        "lastName":  "Benson",
+        "team":  "Indiana",
+        "weight":  305,
+        "height":  78,
+        "jersey":  67,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Southaven",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9889818,
+        "homeLongitude":  -90.0125913,
+        "homeCountyFIPS":  "28033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4596542",
+        "firstName":  "Pat",
+        "lastName":  "Coogan",
+        "team":  "Indiana",
+        "weight":  310,
+        "height":  77,
+        "jersey":  78,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Palos Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6681632,
+        "homeLongitude":  -87.7962812,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683131",
+        "firstName":  "Zen",
+        "lastName":  "Michalski",
+        "team":  "Indiana",
+        "weight":  319,
+        "height":  78,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Floyds Knobs",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3243841,
+        "homeLongitude":  -85.8735251,
+        "homeCountyFIPS":  "18043",
+        "recruitIds":  [
+                           "116047"
+                       ]
+    },
+    {
+        "id":  "4685464",
+        "firstName":  "Tyler",
+        "lastName":  "Morris",
+        "team":  "Indiana",
+        "weight":  185,
+        "height":  71,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Bolingbrook",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7003302,
+        "homeLongitude":  -88.0717708,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "113676"
+                       ]
+    },
+    {
+        "id":  "4685573",
+        "firstName":  "Holden",
+        "lastName":  "Staes",
+        "team":  "Indiana",
+        "weight":  248,
+        "height":  76,
+        "jersey":  19,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "113831"
+                       ]
+    },
+    {
+        "id":  "4686093",
+        "firstName":  "E.J.",
+        "lastName":  "Williams Jr.",
+        "team":  "Indiana",
+        "weight":  203,
+        "height":  76,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Phenix City",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4709761,
+        "homeLongitude":  -85.0007653,
+        "homeCountyFIPS":  "01113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4688835",
+        "firstName":  "Roman",
+        "lastName":  "Hemby",
+        "team":  "Indiana",
+        "weight":  208,
+        "height":  72,
+        "jersey":  1,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Edgewood",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4187194,
+        "homeLongitude":  -76.2944016,
+        "homeCountyFIPS":  "24025",
+        "recruitIds":  [
+                           "117455"
+                       ]
+    },
+    {
+        "id":  "4693370",
+        "firstName":  "Riley",
+        "lastName":  "Nowakowski",
+        "team":  "Indiana",
+        "weight":  243,
+        "height":  74,
+        "jersey":  37,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Milwaukee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0349931,
+        "homeLongitude":  -87.922497,
+        "homeCountyFIPS":  "55079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695703",
+        "firstName":  "Kellan",
+        "lastName":  "Wyatt",
+        "team":  "Indiana",
+        "weight":  262,
+        "height":  74,
+        "jersey":  13,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Glen Burnie",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1626298,
+        "homeLongitude":  -76.6250756,
+        "homeCountyFIPS":  "24003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4695867",
+        "firstName":  "Grant",
+        "lastName":  "Wilson",
+        "team":  "Indiana",
+        "weight":  217,
+        "height":  75,
+        "jersey":  5,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Arlington",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8903961,
+        "homeLongitude":  -77.0841585,
+        "homeCountyFIPS":  "51013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696044",
+        "firstName":  "Kaelon",
+        "lastName":  "Black",
+        "team":  "Indiana",
+        "weight":  210,
+        "height":  70,
+        "jersey":  8,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696051",
+        "firstName":  "Mikail",
+        "lastName":  "Kamara",
+        "team":  "Indiana",
+        "weight":  265,
+        "height":  73,
+        "jersey":  6,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696109",
+        "firstName":  "Mark",
+        "lastName":  "Langston",
+        "team":  "Indiana",
+        "weight":  225,
+        "height":  72,
+        "jersey":  47,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4723820",
+        "firstName":  "Omar",
+        "lastName":  "Cooper Jr.",
+        "team":  "Indiana",
+        "weight":  201,
+        "height":  72,
+        "jersey":  3,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "113842"
+                       ]
+    },
+    {
+        "id":  "4751685",
+        "firstName":  "Kaiden",
+        "lastName":  "Turner",
+        "team":  "Indiana",
+        "weight":  228,
+        "height":  72,
+        "jersey":  14,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0625843,
+        "homeLongitude":  -94.1574328,
+        "homeCountyFIPS":  "05143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4819232",
+        "firstName":  "Isaiah",
+        "lastName":  "Jones",
+        "team":  "Indiana",
+        "weight":  230,
+        "height":  74,
+        "jersey":  46,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "London",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8864493,
+        "homeLongitude":  -83.448253,
+        "homeCountyFIPS":  "39097",
+        "recruitIds":  [
+                           "116209"
+                       ]
+    },
+    {
+        "id":  "4819239",
+        "firstName":  "Carter",
+        "lastName":  "Smith",
+        "team":  "Indiana",
+        "weight":  308,
+        "height":  77,
+        "jersey":  65,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Powell",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1578403,
+        "homeLongitude":  -83.0751869,
+        "homeCountyFIPS":  "39041",
+        "recruitIds":  [
+                           "116016"
+                       ]
+    },
+    {
+        "id":  "4832806",
+        "firstName":  "Jonathan",
+        "lastName":  "Brady",
+        "team":  "Indiana",
+        "weight":  180,
+        "height":  70,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "115715"
+                       ]
+    },
+    {
+        "id":  "4833364",
+        "firstName":  "Bray",
+        "lastName":  "Lynch",
+        "team":  "Indiana",
+        "weight":  307,
+        "height":  77,
+        "jersey":  74,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Austin",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.2711286,
+        "homeLongitude":  -97.7436995,
+        "homeCountyFIPS":  "48453",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837248",
+        "firstName":  "Fernando",
+        "lastName":  "Mendoza",
+        "team":  "Indiana",
+        "weight":  225,
+        "height":  77,
+        "jersey":  15,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "115666"
+                       ]
+    },
+    {
+        "id":  "4837465",
+        "firstName":  "Ryland",
+        "lastName":  "Gandy",
+        "team":  "Indiana",
+        "weight":  180,
+        "height":  72,
+        "jersey":  10,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Buford",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1206564,
+        "homeLongitude":  -84.0043513,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870693",
+        "firstName":  "Andrew",
+        "lastName":  "Depaepe",
+        "team":  "Indiana",
+        "weight":  260,
+        "height":  77,
+        "jersey":  42,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Bettendorf",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5252761,
+        "homeLongitude":  -90.5096386,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+                           "111392"
+                       ]
+    },
+    {
+        "id":  "4870711",
+        "firstName":  "Amare",
+        "lastName":  "Ferrell",
+        "team":  "Indiana",
+        "weight":  200,
+        "height":  74,
+        "jersey":  1,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Lake City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1896756,
+        "homeLongitude":  -82.6392899,
+        "homeCountyFIPS":  "12023",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880098",
+        "firstName":  "Andrew",
+        "lastName":  "Turvy",
+        "team":  "Indiana",
+        "weight":  252,
+        "height":  74,
+        "jersey":  18,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880416",
+        "firstName":  "Brendan",
+        "lastName":  "Franke",
+        "team":  "Indiana",
+        "weight":  230,
+        "height":  75,
+        "jersey":  35,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Gretna",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1469269,
+        "homeLongitude":  -96.2390053,
+        "homeCountyFIPS":  "31153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4881031",
+        "firstName":  "Jamari",
+        "lastName":  "Sharpe",
+        "team":  "Indiana",
+        "weight":  187,
+        "height":  73,
+        "jersey":  22,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4893102",
+        "firstName":  "Amariyun",
+        "lastName":  "Knighten",
+        "team":  "Indiana",
+        "weight":  174,
+        "height":  72,
+        "jersey":  23,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Hollywood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.0112014,
+        "homeLongitude":  -80.1494901,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "115524"
+                       ]
+    },
+    {
+        "id":  "4912338",
+        "firstName":  "Aiden",
+        "lastName":  "Fisher",
+        "team":  "Indiana",
+        "weight":  233,
+        "height":  73,
+        "jersey":  4,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Fredericksburg",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3031837,
+        "homeLongitude":  -77.4605399,
+        "homeCountyFIPS":  "51630",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912358",
+        "firstName":  "Tyrique",
+        "lastName":  "Tucker",
+        "team":  "Indiana",
+        "weight":  298,
+        "height":  72,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912558",
+        "firstName":  "Stephen",
+        "lastName":  "Daley",
+        "team":  "Indiana",
+        "weight":  260,
+        "height":  73,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Winchester",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1852184,
+        "homeLongitude":  -78.1652404,
+        "homeCountyFIPS":  "51840",
+        "recruitIds":  [
+                           "115511"
+                       ]
+    },
+    {
+        "id":  "4917378",
+        "firstName":  "J\u0027mari",
+        "lastName":  "Monette",
+        "team":  "Indiana",
+        "weight":  285,
+        "height":  75,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Alexandria",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.311248,
+        "homeLongitude":  -92.4449087,
+        "homeCountyFIPS":  "27041",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078315",
+        "firstName":  "Nico",
+        "lastName":  "Radicic",
+        "team":  "Indiana",
+        "weight":  193,
+        "height":  71,
+        "jersey":  15,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Coppell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9552598,
+        "homeLongitude":  -97.0155703,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "113273"
+                       ]
+    },
+    {
+        "id":  "5081323",
+        "firstName":  "Louis",
+        "lastName":  "Moore",
+        "team":  "Indiana",
+        "weight":  200,
+        "height":  71,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Mesquite",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7666103,
+        "homeLongitude":  -96.599472,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085397",
+        "firstName":  "Mitch",
+        "lastName":  "McCarthy",
+        "team":  "Indiana",
+        "weight":  230,
+        "height":  77,
+        "jersey":  44,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085436",
+        "firstName":  "Hosea",
+        "lastName":  "Wheeler",
+        "team":  "Indiana",
+        "weight":  300,
+        "height":  75,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088336",
+        "firstName":  "Makai",
+        "lastName":  "Jackson",
+        "team":  "Indiana",
+        "weight":  200,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Levittown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1541257,
+        "homeLongitude":  -74.8408768,
+        "homeCountyFIPS":  "42017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088338",
+        "firstName":  "Elijah",
+        "lastName":  "Sarratt",
+        "team":  "Indiana",
+        "weight":  209,
+        "height":  74,
+        "jersey":  13,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Stafford",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4222681,
+        "homeLongitude":  -77.4084067,
+        "homeCountyFIPS":  "51179",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089187",
+        "firstName":  "Drew",
+        "lastName":  "Evans",
+        "team":  "Indiana",
+        "weight":  306,
+        "height":  76,
+        "jersey":  62,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Fort Atkinson",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9288944,
+        "homeLongitude":  -88.8370509,
+        "homeCountyFIPS":  "55055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091725",
+        "firstName":  "Lee",
+        "lastName":  "Beebe Jr.",
+        "team":  "Indiana",
+        "weight":  220,
+        "height":  70,
+        "jersey":  29,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5092927",
+        "firstName":  "Jack",
+        "lastName":  "Greer",
+        "team":  "Indiana",
+        "weight":  311,
+        "height":  75,
+        "jersey":  54,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5099480",
+        "firstName":  "Olubade",
+        "lastName":  "Baker",
+        "team":  "Indiana",
+        "weight":  180,
+        "height":  73,
+        "jersey":  49,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5104815",
+        "firstName":  "Jeff",
+        "lastName":  "Utzinger",
+        "team":  "Indiana",
+        "weight":  230,
+        "height":  75,
+        "jersey":  34,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5104817",
+        "firstName":  "Jackson",
+        "lastName":  "Wasserstrom",
+        "team":  "Indiana",
+        "weight":  175,
+        "height":  71,
+        "jersey":  17,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Westfield",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0428151,
+        "homeLongitude":  -86.1274888,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5104819",
+        "firstName":  "Aden",
+        "lastName":  "Cannon",
+        "team":  "Indiana",
+        "weight":  268,
+        "height":  78,
+        "jersey":  58,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5104822",
+        "firstName":  "Camden",
+        "lastName":  "Jordan",
+        "team":  "Indiana",
+        "weight":  180,
+        "height":  72,
+        "jersey":  89,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5118340",
+        "firstName":  "D\u0027Angelo",
+        "lastName":  "Ponds",
+        "team":  "Indiana",
+        "weight":  170,
+        "height":  69,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "West Park",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.979051,
+        "homeLongitude":  -80.18285910604826,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "113199"
+                       ]
+    },
+    {
+        "id":  "5123274",
+        "firstName":  "Jah Jah",
+        "lastName":  "Boyd",
+        "team":  "Indiana",
+        "weight":  173,
+        "height":  71,
+        "jersey":  16,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+                           "109976"
+                       ]
+    },
+    {
+        "id":  "5141379",
+        "firstName":  "Jaylen",
+        "lastName":  "Bell",
+        "team":  "Indiana",
+        "weight":  179,
+        "height":  70,
+        "jersey":  3,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Union",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6976019,
+        "homeLongitude":  -74.2632024,
+        "homeCountyFIPS":  "34039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142140",
+        "firstName":  "Khobie",
+        "lastName":  "Martin",
+        "team":  "Indiana",
+        "weight":  207,
+        "height":  72,
+        "jersey":  28,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+                           "110142"
+                       ]
+    },
+    {
+        "id":  "5144022",
+        "firstName":  "Mitch",
+        "lastName":  "Verstegen",
+        "team":  "Indiana",
+        "weight":  290,
+        "height":  76,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Kaukauna",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.2780432,
+        "homeLongitude":  -88.2720503,
+        "homeCountyFIPS":  "55087",
+        "recruitIds":  [
+                           "110349"
+                       ]
+    },
+    {
+        "id":  "5145222",
+        "firstName":  "William",
+        "lastName":  "Depaepe",
+        "team":  "Indiana",
+        "weight":  244,
+        "height":  78,
+        "jersey":  98,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Moline",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5067003,
+        "homeLongitude":  -90.5151342,
+        "homeCountyFIPS":  "17161",
+        "recruitIds":  [
+                           "109835"
+                       ]
+    },
+    {
+        "id":  "5146665",
+        "firstName":  "Evan",
+        "lastName":  "Lawrence",
+        "team":  "Indiana",
+        "weight":  281,
+        "height":  78,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Danville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7606013,
+        "homeLongitude":  -86.5263879,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+                           "110035"
+                       ]
+    },
+    {
+        "id":  "5146680",
+        "firstName":  "Adedamola",
+        "lastName":  "Ajani",
+        "team":  "Indiana",
+        "weight":  301,
+        "height":  76,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Speedway",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8022653,
+        "homeLongitude":  -86.2672127,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146735",
+        "firstName":  "Charlie",
+        "lastName":  "Becker",
+        "team":  "Indiana",
+        "weight":  204,
+        "height":  76,
+        "jersey":  80,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146886",
+        "firstName":  "Daniel",
+        "lastName":  "Ndukwe",
+        "team":  "Indiana",
+        "weight":  239,
+        "height":  75,
+        "jersey":  17,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Lithonia",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7123305,
+        "homeLongitude":  -84.1051939,
+        "homeCountyFIPS":  "13089",
+        "recruitIds":  [
+                           "110416"
+                       ]
+    },
+    {
+        "id":  "5148417",
+        "firstName":  "Dontrae",
+        "lastName":  "Henderson",
+        "team":  "Indiana",
+        "weight":  180,
+        "height":  71,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+                           "110923"
+                       ]
+    },
+    {
+        "id":  "5148994",
+        "firstName":  "Quentin",
+        "lastName":  "Clark",
+        "team":  "Indiana",
+        "weight":  212,
+        "height":  73,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Dexter",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4323909,
+        "homeLongitude":  -83.0612597,
+        "homeCountyFIPS":  "13175",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149301",
+        "firstName":  "Mario",
+        "lastName":  "Landino",
+        "team":  "Indiana",
+        "weight":  275,
+        "height":  76,
+        "jersey":  97,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Macungie",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5159304,
+        "homeLongitude":  -75.5551858,
+        "homeCountyFIPS":  "42077",
+        "recruitIds":  [
+                           "111079"
+                       ]
+    },
+    {
+        "id":  "5151227",
+        "firstName":  "Austin",
+        "lastName":  "Leibfried",
+        "team":  "Indiana",
+        "weight":  288,
+        "height":  78,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Mount Horeb",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.008665,
+        "homeLongitude":  -89.7384145,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156043",
+        "firstName":  "Reece",
+        "lastName":  "Bellin",
+        "team":  "Indiana",
+        "weight":  200,
+        "height":  73,
+        "jersey":  27,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156044",
+        "firstName":  "Anthony",
+        "lastName":  "Chung",
+        "team":  "Indiana",
+        "weight":  193,
+        "height":  73,
+        "jersey":  31,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Mequon",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.2219088,
+        "homeLongitude":  -87.9822969,
+        "homeCountyFIPS":  "55089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156045",
+        "firstName":  "Clay",
+        "lastName":  "Conner",
+        "team":  "Indiana",
+        "weight":  209,
+        "height":  76,
+        "jersey":  36,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Boonville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0493288,
+        "homeLongitude":  -87.2746568,
+        "homeCountyFIPS":  "18173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5156047",
+        "firstName":  "Finn",
+        "lastName":  "Walters",
+        "team":  "Indiana",
+        "weight":  247,
+        "height":  76,
+        "jersey":  47,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164320",
+        "firstName":  "Sean",
+        "lastName":  "Cuono",
+        "team":  "Indiana",
+        "weight":  208,
+        "height":  70,
+        "jersey":  20,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Clearwater",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9658533,
+        "homeLongitude":  -82.8001026,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167186",
+        "firstName":  "PJ",
+        "lastName":  "Nelson",
+        "team":  "Indiana",
+        "weight":  212,
+        "height":  73,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "107294"
+                       ]
+    },
+    {
+        "id":  "5167699",
+        "firstName":  "Tyrone",
+        "lastName":  "Burrus Jr.",
+        "team":  "Indiana",
+        "weight":  245,
+        "height":  76,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167749",
+        "firstName":  "Jhrevious",
+        "lastName":  "Hall",
+        "team":  "Indiana",
+        "weight":  310,
+        "height":  74,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Columbia",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6150716,
+        "homeLongitude":  -87.0352831,
+        "homeCountyFIPS":  "47119",
+        "recruitIds":  [
+                           "107267"
+                       ]
+    },
+    {
+        "id":  "5179537",
+        "firstName":  "Sam",
+        "lastName":  "Lindsey",
+        "team":  "Indiana",
+        "weight":  186,
+        "height":  72,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Lilburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901036,
+        "homeLongitude":  -84.1429719,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5191162",
+        "firstName":  "Alberto",
+        "lastName":  "Mendoza",
+        "team":  "Indiana",
+        "weight":  203,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "110225"
+                       ]
+    },
+    {
+        "id":  "5196574",
+        "firstName":  "Matt",
+        "lastName":  "Marek",
+        "team":  "Indiana",
+        "weight":  298,
+        "height":  75,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Orland Park",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.602686500000004,
+        "homeLongitude":  -87.85572251521427,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "107511"
+                       ]
+    },
+    {
+        "id":  "5196892",
+        "firstName":  "Evan",
+        "lastName":  "Parker",
+        "team":  "Indiana",
+        "weight":  302,
+        "height":  76,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+                           "107628"
+                       ]
+    },
+    {
+        "id":  "5199277",
+        "firstName":  "Garrett",
+        "lastName":  "Reese",
+        "team":  "Indiana",
+        "weight":  190,
+        "height":  74,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "107737"
+                       ]
+    },
+    {
+        "id":  "5201882",
+        "firstName":  "Blake",
+        "lastName":  "Thiry",
+        "team":  "Indiana",
+        "weight":  228,
+        "height":  76,
+        "jersey":  84,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Prairie Du Chien",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5205460",
+        "firstName":  "Davion",
+        "lastName":  "Chandler",
+        "team":  "Indiana",
+        "weight":  180,
+        "height":  71,
+        "jersey":  4,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "106818"
+                       ]
+    },
+    {
+        "id":  "5209424",
+        "firstName":  "LeBron",
+        "lastName":  "Bond",
+        "team":  "Indiana",
+        "weight":  175,
+        "height":  69,
+        "jersey":  6,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Norfolk",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8462923,
+        "homeLongitude":  -76.2929252,
+        "homeCountyFIPS":  "51710",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209926",
+        "firstName":  "Triston",
+        "lastName":  "Abram",
+        "team":  "Indiana",
+        "weight":  230,
+        "height":  75,
+        "jersey":  96,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209933",
+        "firstName":  "Kyler",
+        "lastName":  "Garcia",
+        "team":  "Indiana",
+        "weight":  293,
+        "height":  76,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "107557"
+                       ]
+    },
+    {
+        "id":  "5210001",
+        "firstName":  "Byron",
+        "lastName":  "Baldwin Jr.",
+        "team":  "Indiana",
+        "weight":  195,
+        "height":  74,
+        "jersey":  2,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+                           "106449"
+                       ]
+    },
+    {
+        "id":  "5211198",
+        "firstName":  "Chance",
+        "lastName":  "Johnson",
+        "team":  "Indiana",
+        "weight":  278,
+        "height":  77,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Jeffersonville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2770227,
+        "homeLongitude":  -85.7371604,
+        "homeCountyFIPS":  "18019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211476",
+        "firstName":  "Jacob",
+        "lastName":  "Bell",
+        "team":  "Indiana",
+        "weight":  202,
+        "height":  74,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Naperville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7728699,
+        "homeLongitude":  -88.1479278,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+                           "108234"
+                       ]
+    },
+    {
+        "id":  "5211767",
+        "firstName":  "Seaonta",
+        "lastName":  "Stewart Jr.",
+        "team":  "Indiana",
+        "weight":  195,
+        "height":  73,
+        "jersey":  9,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Cincinnati",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1014537,
+        "homeLongitude":  -84.5124602,
+        "homeCountyFIPS":  "39061",
+        "recruitIds":  [
+                           "107058"
+                       ]
+    },
+    {
+        "id":  "5212941",
+        "firstName":  "Rolijah",
+        "lastName":  "Hardy",
+        "team":  "Indiana",
+        "weight":  225,
+        "height":  71,
+        "jersey":  21,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5215421",
+        "firstName":  "Bryce",
+        "lastName":  "Taylor",
+        "team":  "Indiana",
+        "weight":  193,
+        "height":  70,
+        "jersey":  43,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Bloomington",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1670396,
+        "homeLongitude":  -86.5342881,
+        "homeCountyFIPS":  "18105",
+        "recruitIds":  [
+                           "108621"
+                       ]
+    },
+    {
+        "id":  "5216334",
+        "firstName":  "Zacharey",
+        "lastName":  "Smith",
+        "team":  "Indiana",
+        "weight":  161,
+        "height":  71,
+        "jersey":  19,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Union City",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5870558,
+        "homeLongitude":  -84.5424299,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "107242"
+                       ]
+    },
+    {
+        "id":  "5216342",
+        "firstName":  "Keishaun",
+        "lastName":  "Calhoun",
+        "team":  "Indiana",
+        "weight":  260,
+        "height":  74,
+        "jersey":  41,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Groveport",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8522449,
+        "homeLongitude":  -82.8868636,
+        "homeCountyFIPS":  "39049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216524",
+        "firstName":  "Andrew",
+        "lastName":  "Barker",
+        "team":  "Indiana",
+        "weight":  240,
+        "height":  76,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Kokomo",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4864444,
+        "homeLongitude":  -86.1336351,
+        "homeCountyFIPS":  "18067",
+        "recruitIds":  [
+                           "107933"
+                       ]
+    },
+    {
+        "id":  "5216964",
+        "firstName":  "Myles",
+        "lastName":  "Kendrick",
+        "team":  "Indiana",
+        "weight":  181,
+        "height":  72,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "107555"
+                       ]
+    },
+    {
+        "id":  "5218915",
+        "firstName":  "Kyler",
+        "lastName":  "Kropp",
+        "team":  "Indiana",
+        "weight":  194,
+        "height":  74,
+        "jersey":  30,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "New Palestine",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7219882,
+        "homeLongitude":  -85.8891471,
+        "homeCountyFIPS":  "18059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218916",
+        "firstName":  "Heath",
+        "lastName":  "Kizer",
+        "team":  "Indiana",
+        "weight":  202,
+        "height":  73,
+        "jersey":  37,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218917",
+        "firstName":  "Kaden",
+        "lastName":  "McConnell",
+        "team":  "Indiana",
+        "weight":  222,
+        "height":  74,
+        "jersey":  38,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Greenwood",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6136578,
+        "homeLongitude":  -86.1066526,
+        "homeCountyFIPS":  "18081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218919",
+        "firstName":  "Lincoln",
+        "lastName":  "Murff",
+        "team":  "Indiana",
+        "weight":  180,
+        "height":  70,
+        "jersey":  45,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218920",
+        "firstName":  "Clayton",
+        "lastName":  "Allen",
+        "team":  "Indiana",
+        "weight":  215,
+        "height":  74,
+        "jersey":  52,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Fishers",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9555928,
+        "homeLongitude":  -86.0138729,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218922",
+        "firstName":  "Josh",
+        "lastName":  "Placzek",
+        "team":  "Indiana",
+        "weight":  201,
+        "height":  71,
+        "jersey":  90,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Carmel",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9788017,
+        "homeLongitude":  -86.1189257,
+        "homeCountyFIPS":  "18057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218923",
+        "firstName":  "Quinn",
+        "lastName":  "Warren",
+        "team":  "Indiana",
+        "weight":  222,
+        "height":  78,
+        "jersey":  93,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222259",
+        "firstName":  "Baylor",
+        "lastName":  "Wilkin",
+        "team":  "Indiana",
+        "weight":  268,
+        "height":  77,
+        "jersey":  61,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Van Buren",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "107661"
+                       ]
+    },
+    {
+        "id":  "5265488",
+        "firstName":  "Amari",
+        "lastName":  "Kamara",
+        "team":  "Indiana",
+        "weight":  195,
+        "height":  71,
+        "jersey":  44,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Ashburn",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0437192,
+        "homeLongitude":  -77.4874899,
+        "homeCountyFIPS":  "51107",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295266",
+        "firstName":  "Maverick",
+        "lastName":  "Geske",
+        "team":  "Indiana",
+        "weight":  195,
+        "height":  72,
+        "jersey":  14,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295267",
+        "firstName":  "Ace",
+        "lastName":  "Ciongoli",
+        "team":  "Indiana",
+        "weight":  190,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Needham",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.283431,
+        "homeLongitude":  -71.2328329,
+        "homeCountyFIPS":  "25021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295268",
+        "firstName":  "Cade",
+        "lastName":  "Kaiser",
+        "team":  "Indiana",
+        "weight":  200,
+        "height":  77,
+        "jersey":  26,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Batesville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3000065,
+        "homeLongitude":  -85.222184,
+        "homeCountyFIPS":  "18137",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295269",
+        "firstName":  "Hunter",
+        "lastName":  "Stroud",
+        "team":  "Indiana",
+        "weight":  175,
+        "height":  72,
+        "jersey":  83,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Martinsville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.4278253,
+        "homeLongitude":  -86.428328,
+        "homeCountyFIPS":  "18109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295270",
+        "firstName":  "Bruno",
+        "lastName":  "Massel IV",
+        "team":  "Indiana",
+        "weight":  190,
+        "height":  71,
+        "jersey":  86,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Elmhurst",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8994745,
+        "homeLongitude":  -87.9403418,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    }
+]

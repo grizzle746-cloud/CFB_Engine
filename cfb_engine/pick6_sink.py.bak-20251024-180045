@@ -1,0 +1,44 @@
+﻿# --- config ---
+$RepoRoot = "C:\CFB_Engine"
+$VenvPy   = Join-Path $RepoRoot ".venv\Scripts\python.exe"
+$DBPath   = Join-Path $RepoRoot "data\pick6.db"
+$Target   = Join-Path $RepoRoot "cfb_engine\pick6_sink.py"
+
+$ErrorActionPreference = "Stop"
+
+# 1) Ensure folders exist
+$null = New-Item -ItemType Directory -Force -Path (Split-Path $Target), (Split-Path $DBPath)
+
+# 2) Backup any existing file
+if (Test-Path $Target) {
+  $bak = "$Target.bak-$(Get-Date -Format 'yyyyMMdd-HHmmss')"
+  Copy-Item $Target $bak
+  Write-Host "Backed up previous file to: $bak"
+}
+
+# 3) Pull Python code from the clipboard (make sure you copied from the canvas file)
+$clip = Get-Clipboard -Raw
+if ([string]::IsNullOrWhiteSpace($clip)) { throw "Clipboard is empty. Copy the pick6_sink.py content from canvas first." }
+if ($clip -notmatch "Pick6 SQLite sink \(updated\)" -or $clip -notmatch "def ensure_sink_schema") {
+  Write-Warning "Clipboard content doesn't look like the updated Python file. Re-copy from the canvas and rerun."
+}
+$clip | Set-Content -Path $Target -Encoding utf8 -NoNewline
+Write-Host "Wrote file: $Target"
+
+# 4) Quick visual sanity check (first lines)
+(Get-Content -Path $Target -TotalCount 8) -join "`n" | Write-Host
+
+# 5) Validate with Python (set PYTHONPATH so the package 'cfb_engine' resolves)
+if (-not (Test-Path $VenvPy)) { throw "Python venv not found at: $VenvPy" }
+$env:PYTHONPATH = $RepoRoot
+$env:DB_PATH    = $DBPath
+
+# 5a) Syntax check
+& $VenvPy -c "import py_compile; py_compile.compile(r'$Target', doraise=True); print('syntax ok')" 
+if ($LASTEXITCODE -ne 0) { throw "Syntax check failed." }
+
+# 5b) Ensure schema (import the module through package path)
+& $VenvPy -c "import sys; sys.path.insert(0, r'$RepoRoot'); from cfb_engine.pick6_sink import ensure_sink_schema; print(ensure_sink_schema())" 
+if ($LASTEXITCODE -ne 0) { throw "Schema ensure failed." }
+
+Write-Host "`nAll good. pick6_sink is saved and validated." -ForegroundColor Green

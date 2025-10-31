@@ -1,0 +1,189 @@
+﻿# file: cfb_engine/pick6_sink.py
+from __future__ import annotations
+
+import os
+import sqlite3
+from typing import Any, Dict, Iterable, List, Mapping, Sequence, Tuple
+
+# --- Connection helper ---------------------------------------------------------
+def _get_conn(db_path: str | None = None) -> sqlite3.Connection:
+    """
+    Opens a SQLite connection. Uses env PICK6_DB or provided path.
+    Why: keep this module self-contained/compilable without external deps.
+    """
+    path = db_path or os.environ.get("PICK6_DB", "pick6.db")
+    con = sqlite3.connect(path, detect_types=sqlite3.PARSE_DECLTYPES)
+    con.row_factory = sqlite3.Row
+    con.execute("PRAGMA foreign_keys = ON;")
+    return con
+
+
+# --- Schema (idempotent) -------------------------------------------------------
+CREATE_SQL = """
+CREATE TABLE IF NOT EXISTS pick6_rows (
+    id           INTEGER PRIMARY KEY AUTOINCREMENT,
+    league       TEXT    NOT NULL,
+    offer_id     TEXT    NOT NULL,     -- canonical: cfb:player:prop:threshold
+    player_name  TEXT    NOT NULL,
+    prop         TEXT    NOT NULL,     -- e.g., 'Passing Yards'
+    stat_name    TEXT    NOT NULL,     -- e.g., 'pass_yds'
+    threshold    REAL    NOT NULL,
+    team         TEXT    NOT NULL DEFAULT '',
+    opponent     TEXT    NOT NULL DEFAULT '',
+    kickoff_et   TEXT    NOT NULL DEFAULT '',
+    source       TEXT    NOT NULL DEFAULT 'pick6_net',   -- 'pick6_net' | 'pick6_dom' | ...
+    last_updated TEXT    NOT NULL DEFAULT (strftime('%Y-%m-%d %H:%M:%S','now')),
+    created_at   TEXT    NOT NULL DEFAULT (strftime('%Y-%m-%d %H:%M:%S','now')),
+    UNIQUE(league, offer_id)
+);
+CREATE INDEX IF NOT EXISTS ix_pick6_rows_recent
+  ON pick6_rows (league, last_updated DESC);
+"""
+
+def ensure_sink_schema(con: sqlite3.Connection | None = None) -> dict[str, int]:
+    """
+    Ensures table/indexes exist and adds missing columns if needed.
+    Why: tolerate older DBs created without created_at.
+    """
+    own = False
+    if con is None:
+        con, own = _get_conn(), True
+    try:
+        with con:
+            con.executescript(CREATE_SQL)
+            # Backfill created_at if an older DB exists without it.
+            cols = {r["name"] for r in con.execute("PRAGMA table_info(pick6_rows)")}  # type: ignore[index]
+            if "created_at" not in cols:
+                con.execute("ALTER TABLE pick6_rows ADD COLUMN created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%d %H:%M:%S','now'))")
+    finally:
+        if own:
+            con.close()
+    return {"ok": 1}
+
+
+# --- Upsert --------------------------------------------------------------------
+REQUIRED_KEYS: Tuple[str, ...] = (
+    "league",
+    "offer_id",
+    "player_name",
+    "prop",
+    "stat_name",
+    "threshold",
+)
+
+OPTIONAL_DEFAULTS: Dict[str, Any] = {
+    "team": "",
+    "opponent": "",
+    "kickoff_et": "",
+    "source": "pick6_net",
+    "last_updated": None,  # populated by SQL if None
+}
+
+UPSERT_SQL = """
+INSERT INTO pick6_rows (
+    league, offer_id, player_name, prop, stat_name, threshold,
+    team, opponent, kickoff_et, source, last_updated
+)
+VALUES (
+    :league, :offer_id, :player_name, :prop, :stat_name, :threshold,
+    :team, :opponent, :kickoff_et,
+    COALESCE(:source, 'pick6_net'),
+    COALESCE(:last_updated, strftime('%Y-%m-%d %H:%M:%S','now'))
+)
+ON CONFLICT(league, offer_id) DO UPDATE SET
+    player_name = excluded.player_name,
+    prop        = excluded.prop,
+    stat_name   = excluded.stat_name,
+    threshold   = excluded.threshold,
+    team        = excluded.team,
+    opponent    = excluded.opponent,
+    kickoff_et  = excluded.kickoff_et,
+    source      = excluded.source,
+    last_updated= excluded.last_updated
+-- Avoid no-op writes; allow update if incoming last_updated is newer.
+WHERE pick6_rows.player_name != excluded.player_name
+   OR pick6_rows.prop        != excluded.prop
+   OR pick6_rows.stat_name   != excluded.stat_name
+   OR pick6_rows.threshold   != excluded.threshold
+   OR pick6_rows.team        != excluded.team
+   OR pick6_rows.opponent    != excluded.opponent
+   OR pick6_rows.kickoff_et  != excluded.kickoff_et
+   OR pick6_rows.source      != excluded.source
+   OR (
+        excluded.last_updated IS NOT NULL
+        AND pick6_rows.last_updated < excluded.last_updated
+      )
+;
+"""
+
+def _normalize_row(row: Mapping[str, Any]) -> Dict[str, Any]:
+    """Coerces missing optional keys and checks required ones."""
+    for k in REQUIRED_KEYS:
+        if k not in row:
+            raise ValueError(f"missing required field: {k}")
+    normalized = dict(row)
+    for k, v in OPTIONAL_DEFAULTS.items():
+        normalized.setdefault(k, v)
+    return normalized
+
+
+def upsert_pick6_rows(rows: List[Dict[str, Any]]) -> int:
+    """
+    Inserts or updates rows keyed by (league, offer_id).
+    Returns number of rows inserted or actually updated (no-ops excluded).
+    """
+    if not rows:
+        return 0
+
+    # Normalize/bounds-check inputs before touching the DB.
+    batch = [_normalize_row(r) for r in rows]
+
+    con = _get_conn()
+    ensure_sink_schema(con)
+
+    before = con.total_changes
+    with con:  # single transaction
+        con.executemany(UPSERT_SQL, batch)
+    return con.total_changes - before
+
+
+# --- Smoke test ---------------------------------------------------------------
+if __name__ == "__main__":
+    os.environ["PICK6_DB"] = ":memory:"
+    con = _get_conn()
+    ensure_sink_schema(con)
+
+    sample = [
+        {
+            "league": "cfb",
+            "offer_id": "cfb:john_doe:pass_yds:275.5",
+            "player_name": "John Doe",
+            "prop": "Passing Yards",
+            "stat_name": "pass_yds",
+            "threshold": 275.5,
+            "team": "ABC",
+            "opponent": "XYZ",
+            "kickoff_et": "2025-10-31 19:00:00",
+            "source": "pick6_net",
+            "last_updated": "2025-10-24 10:00:00",
+        }
+    ]
+
+    n1 = upsert_pick6_rows(sample)
+    assert n1 == 1, f"expected 1 insert, got {n1}"
+
+    # No-op update (same payload) should not bump changes.
+    n2 = upsert_pick6_rows(sample)
+    assert n2 == 0, f"expected 0 changes, got {n2}"
+
+    # Real update.
+    sample2 = [dict(sample[0], threshold=300.0)]
+    n3 = upsert_pick6_rows(sample2)
+    assert n3 == 1, f"expected 1 update, got {n3}"
+
+    # Newer last_updated forces update even if other fields equal.
+    sample3 = [dict(sample[0], last_updated="2025-10-24 12:00:00")]
+    n4 = upsert_pick6_rows(sample3)
+    assert n4 == 1, f"expected 1 update by last_updated, got {n4}"
+
+    print("OK")

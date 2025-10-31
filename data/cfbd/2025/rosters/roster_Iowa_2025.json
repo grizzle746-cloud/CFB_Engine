@@ -1,0 +1,2182 @@
+﻿[
+    {
+        "id":  "4429965",
+        "firstName":  "Ethan",
+        "lastName":  "Hurkett",
+        "team":  "Iowa",
+        "weight":  259,
+        "height":  75,
+        "jersey":  49,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Cedar Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9758872,
+        "homeLongitude":  -91.6704053,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+                           "119240"
+                       ]
+    },
+    {
+        "id":  "4431258",
+        "firstName":  "Gennings",
+        "lastName":  "Dunker",
+        "team":  "Iowa",
+        "weight":  315,
+        "height":  77,
+        "jersey":  67,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lena",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4568722",
+        "firstName":  "Jaden",
+        "lastName":  "Harrell",
+        "team":  "Iowa",
+        "weight":  237,
+        "height":  74,
+        "jersey":  41,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Urbandale",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6274552,
+        "homeLongitude":  -93.7380624,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "116314"
+                       ]
+    },
+    {
+        "id":  "4568726",
+        "firstName":  "Zach",
+        "lastName":  "Twedt",
+        "team":  "Iowa",
+        "weight":  242,
+        "height":  74,
+        "jersey":  42,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Story City",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1872062,
+        "homeLongitude":  -93.5957713,
+        "homeCountyFIPS":  "19169",
+        "recruitIds":  [
+                           "116491"
+                       ]
+    },
+    {
+        "id":  "4592823",
+        "firstName":  "Beau",
+        "lastName":  "Stephens",
+        "team":  "Iowa",
+        "weight":  315,
+        "height":  77,
+        "jersey":  70,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Blue Springs",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.017316,
+        "homeLongitude":  -94.282265,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "116094"
+                       ]
+    },
+    {
+        "id":  "4602966",
+        "firstName":  "Jacob",
+        "lastName":  "Gill",
+        "team":  "Iowa",
+        "weight":  185,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Raleigh",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7803977,
+        "homeLongitude":  -78.6390989,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683101",
+        "firstName":  "Max",
+        "lastName":  "Llewellyn",
+        "team":  "Iowa",
+        "weight":  263,
+        "height":  77,
+        "jersey":  48,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Urbandale",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6274552,
+        "homeLongitude":  -93.7380624,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "116178"
+                       ]
+    },
+    {
+        "id":  "4683253",
+        "firstName":  "Jonah",
+        "lastName":  "Pace",
+        "team":  "Iowa",
+        "weight":  285,
+        "height":  77,
+        "jersey":  91,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Marengo",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2525476,
+        "homeLongitude":  -88.6078921,
+        "homeCountyFIPS":  "17111",
+        "recruitIds":  [
+                           "118155"
+                       ]
+    },
+    {
+        "id":  "4683436",
+        "firstName":  "Jeremiah",
+        "lastName":  "Pittman",
+        "team":  "Iowa",
+        "weight":  285,
+        "height":  74,
+        "jersey":  55,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Palatine",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.1105779,
+        "homeLongitude":  -88.0336888,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685355",
+        "firstName":  "Aaron",
+        "lastName":  "Graves",
+        "team":  "Iowa",
+        "weight":  295,
+        "height":  77,
+        "jersey":  95,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Dayton",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "113671"
+                       ]
+    },
+    {
+        "id":  "4685491",
+        "firstName":  "Xavier",
+        "lastName":  "Nwankpa",
+        "team":  "Iowa",
+        "weight":  213,
+        "height":  74,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Pleasant Hill",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5964843,
+        "homeLongitude":  -93.5148963,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+                           "113596"
+                       ]
+    },
+    {
+        "id":  "4685822",
+        "firstName":  "Michael",
+        "lastName":  "Myslinski",
+        "team":  "Iowa",
+        "weight":  290,
+        "height":  74,
+        "jersey":  53,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4686907",
+        "firstName":  "Logan",
+        "lastName":  "Jones",
+        "team":  "Iowa",
+        "weight":  302,
+        "height":  75,
+        "jersey":  65,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Council Bluffs",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2621283,
+        "homeLongitude":  -95.8613912,
+        "homeCountyFIPS":  "19155",
+        "recruitIds":  [
+                           "118649"
+                       ]
+    },
+    {
+        "id":  "4695400",
+        "firstName":  "Mark",
+        "lastName":  "Gronowski",
+        "team":  "Iowa",
+        "weight":  235,
+        "height":  74,
+        "jersey":  11,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Naperville",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7728699,
+        "homeLongitude":  -88.1479278,
+        "homeCountyFIPS":  "17043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4709695",
+        "firstName":  "Karson",
+        "lastName":  "Sharar",
+        "team":  "Iowa",
+        "weight":  235,
+        "height":  74,
+        "jersey":  43,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Iowa Falls",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5210019,
+        "homeLongitude":  -93.2636705,
+        "homeCountyFIPS":  "19083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4831986",
+        "firstName":  "Deshaun",
+        "lastName":  "Lee",
+        "team":  "Iowa",
+        "weight":  189,
+        "height":  70,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Belleville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2048414,
+        "homeLongitude":  -83.4852106,
+        "homeCountyFIPS":  "17163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4836471",
+        "firstName":  "Jackson",
+        "lastName":  "Stratton",
+        "team":  "Iowa",
+        "weight":  205,
+        "height":  76,
+        "jersey":  19,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4868039",
+        "firstName":  "Jack",
+        "lastName":  "Dotzler",
+        "team":  "Iowa",
+        "weight":  312,
+        "height":  78,
+        "jersey":  71,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Waunakee",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1919373,
+        "homeLongitude":  -89.4556749,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4868407",
+        "firstName":  "Jayden",
+        "lastName":  "Montgomery",
+        "team":  "Iowa",
+        "weight":  225,
+        "height":  70,
+        "jersey":  36,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Suamico",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114966"
+                       ]
+    },
+    {
+        "id":  "4868927",
+        "firstName":  "Kale",
+        "lastName":  "Krogh",
+        "team":  "Iowa",
+        "weight":  305,
+        "height":  77,
+        "jersey":  72,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Huxley",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8962164,
+        "homeLongitude":  -93.6062631,
+        "homeCountyFIPS":  "19169",
+        "recruitIds":  [
+                           "114390"
+                       ]
+    },
+    {
+        "id":  "4869698",
+        "firstName":  "Koen",
+        "lastName":  "Entringer",
+        "team":  "Iowa",
+        "weight":  211,
+        "height":  73,
+        "jersey":  4,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Ypsilanti",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.24253,
+        "homeLongitude":  -83.6171426940706,
+        "homeCountyFIPS":  "26161",
+        "recruitIds":  [
+                           "114161"
+                       ]
+    },
+    {
+        "id":  "4872726",
+        "firstName":  "Maddux",
+        "lastName":  "Borcherding-Johnson",
+        "team":  "Iowa",
+        "weight":  292,
+        "height":  75,
+        "jersey":  56,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Norwalk",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4755461,
+        "homeLongitude":  -93.6788304,
+        "homeCountyFIPS":  "19181",
+        "recruitIds":  [
+                           "112278"
+                       ]
+    },
+    {
+        "id":  "4873075",
+        "firstName":  "TJ",
+        "lastName":  "Hall",
+        "team":  "Iowa",
+        "weight":  190,
+        "height":  72,
+        "jersey":  2,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Fresno",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.7295295,
+        "homeLongitude":  -119.70886126075588,
+        "homeCountyFIPS":  "06019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873456",
+        "firstName":  "Addison",
+        "lastName":  "Ostrenga",
+        "team":  "Iowa",
+        "weight":  248,
+        "height":  76,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Sun Prairie",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1834579,
+        "homeLongitude":  -89.2134359,
+        "homeCountyFIPS":  "55025",
+        "recruitIds":  [
+                           "114713"
+                       ]
+    },
+    {
+        "id":  "4873474",
+        "firstName":  "Jaxon",
+        "lastName":  "Rexroth",
+        "team":  "Iowa",
+        "weight":  230,
+        "height":  73,
+        "jersey":  12,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Cedar Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9758872,
+        "homeLongitude":  -91.6704053,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4873477",
+        "firstName":  "Kelby",
+        "lastName":  "Telander",
+        "team":  "Iowa",
+        "weight":  240,
+        "height":  76,
+        "jersey":  25,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "North Liberty",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.748868,
+        "homeLongitude":  -91.5972564,
+        "homeCountyFIPS":  "19103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4876598",
+        "firstName":  "Seth",
+        "lastName":  "Anderson",
+        "team":  "Iowa",
+        "weight":  187,
+        "height":  72,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Suwanee",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0514898,
+        "homeLongitude":  -84.0712997,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4877024",
+        "firstName":  "Sam",
+        "lastName":  "Phillips",
+        "team":  "Iowa",
+        "weight":  183,
+        "height":  67,
+        "jersey":  2,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Cartersville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1650972,
+        "homeLongitude":  -84.7999383,
+        "homeCountyFIPS":  "13015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4878857",
+        "firstName":  "Shahid",
+        "lastName":  "Barros",
+        "team":  "Iowa",
+        "weight":  185,
+        "height":  72,
+        "jersey":  5,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "New Bedford",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6362152,
+        "homeLongitude":  -70.934205,
+        "homeCountyFIPS":  "25005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4881838",
+        "firstName":  "Brian",
+        "lastName":  "Allen",
+        "team":  "Iowa",
+        "weight":  264,
+        "height":  75,
+        "jersey":  90,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Lake In The H",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4911519",
+        "firstName":  "Bryce",
+        "lastName":  "George",
+        "team":  "Iowa",
+        "weight":  312,
+        "height":  77,
+        "jersey":  79,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4912171",
+        "firstName":  "Landyn",
+        "lastName":  "Van Kekerix",
+        "team":  "Iowa",
+        "weight":  236,
+        "height":  74,
+        "jersey":  23,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Rock Valley",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.205241,
+        "homeLongitude":  -96.294843,
+        "homeCountyFIPS":  "19167",
+        "recruitIds":  [
+                           "114805"
+                       ]
+    },
+    {
+        "id":  "4918097",
+        "firstName":  "Alex",
+        "lastName":  "Mota",
+        "team":  "Iowa",
+        "weight":  193,
+        "height":  72,
+        "jersey":  14,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Marion",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0341658,
+        "homeLongitude":  -91.5976773,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4920139",
+        "firstName":  "Trevor",
+        "lastName":  "Lauck",
+        "team":  "Iowa",
+        "weight":  310,
+        "height":  77,
+        "jersey":  59,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+                           "111684"
+                       ]
+    },
+    {
+        "id":  "4921115",
+        "firstName":  "Kenneth",
+        "lastName":  "Merrieweather",
+        "team":  "Iowa",
+        "weight":  263,
+        "height":  75,
+        "jersey":  44,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4923297",
+        "firstName":  "Leighton",
+        "lastName":  "Jones",
+        "team":  "Iowa",
+        "weight":  288,
+        "height":  74,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Brownsburg",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.8433769,
+        "homeLongitude":  -86.3977736,
+        "homeCountyFIPS":  "18063",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4950379",
+        "firstName":  "Zach",
+        "lastName":  "Ortwerth",
+        "team":  "Iowa",
+        "weight":  245,
+        "height":  76,
+        "jersey":  48,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "112034"
+                       ]
+    },
+    {
+        "id":  "5067875",
+        "firstName":  "Zach",
+        "lastName":  "Lutmer",
+        "team":  "Iowa",
+        "weight":  205,
+        "height":  72,
+        "jersey":  6,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Rock Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.427195,
+        "homeLongitude":  -96.17586,
+        "homeCountyFIPS":  "19119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5075920",
+        "firstName":  "Jarriett",
+        "lastName":  "Buie",
+        "team":  "Iowa",
+        "weight":  203,
+        "height":  73,
+        "jersey":  0,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "112563"
+                       ]
+    },
+    {
+        "id":  "5076584",
+        "firstName":  "Terrell",
+        "lastName":  "Washington Jr.",
+        "team":  "Iowa",
+        "weight":  208,
+        "height":  70,
+        "jersey":  8,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Wylie",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0151201,
+        "homeLongitude":  -96.5388789,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "112262"
+                       ]
+    },
+    {
+        "id":  "5077405",
+        "firstName":  "Cannon",
+        "lastName":  "Leonard",
+        "team":  "Iowa",
+        "weight":  309,
+        "height":  81,
+        "jersey":  75,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Gilman",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.7667015,
+        "homeLongitude":  -87.992262,
+        "homeCountyFIPS":  "19127",
+        "recruitIds":  [
+                           "112515"
+                       ]
+    },
+    {
+        "id":  "5079353",
+        "firstName":  "Cam",
+        "lastName":  "Buffington",
+        "team":  "Iowa",
+        "weight":  239,
+        "height":  75,
+        "jersey":  33,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Winfield",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "109094"
+                       ]
+    },
+    {
+        "id":  "5079690",
+        "firstName":  "Preston",
+        "lastName":  "Ries",
+        "team":  "Iowa",
+        "weight":  225,
+        "height":  73,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Monticello",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.2382752,
+        "homeLongitude":  -91.1869428,
+        "homeCountyFIPS":  "19105",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079761",
+        "firstName":  "Derek",
+        "lastName":  "Weisskopf",
+        "team":  "Iowa",
+        "weight":  235,
+        "height":  75,
+        "jersey":  22,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Victor",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "109095"
+                       ]
+    },
+    {
+        "id":  "5081332",
+        "firstName":  "Jaziun",
+        "lastName":  "Patterson",
+        "team":  "Iowa",
+        "weight":  210,
+        "height":  70,
+        "jersey":  4,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Pompano Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.2378597,
+        "homeLongitude":  -80.1247667,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081335",
+        "firstName":  "Drew",
+        "lastName":  "Stevens",
+        "team":  "Iowa",
+        "weight":  205,
+        "height":  73,
+        "jersey":  18,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "North Augusta",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.520849999999996,
+        "homeLongitude":  -81.96696923114902,
+        "homeCountyFIPS":  "45003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081337",
+        "firstName":  "Kael",
+        "lastName":  "Kolarik",
+        "team":  "Iowa",
+        "weight":  210,
+        "height":  72,
+        "jersey":  26,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Indianola",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.3605271,
+        "homeLongitude":  -93.5599632,
+        "homeCountyFIPS":  "19181",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081338",
+        "firstName":  "Kaden",
+        "lastName":  "Wetjen",
+        "team":  "Iowa",
+        "weight":  196,
+        "height":  69,
+        "jersey":  21,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Williamsburg",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.661228,
+        "homeLongitude":  -92.0095064,
+        "homeCountyFIPS":  "19095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081341",
+        "firstName":  "Luke",
+        "lastName":  "Gaffney",
+        "team":  "Iowa",
+        "weight":  285,
+        "height":  74,
+        "jersey":  51,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Robins",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081343",
+        "firstName":  "Will",
+        "lastName":  "Hubert",
+        "team":  "Iowa",
+        "weight":  287,
+        "height":  75,
+        "jersey":  57,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "115261"
+                       ]
+    },
+    {
+        "id":  "5081345",
+        "firstName":  "Alex",
+        "lastName":  "Eichmann",
+        "team":  "Iowa",
+        "weight":  210,
+        "height":  74,
+        "jersey":  17,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Sussex",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1339001,
+        "homeLongitude":  -88.2220372,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084300",
+        "firstName":  "KJ",
+        "lastName":  "Parker",
+        "team":  "Iowa",
+        "weight":  184,
+        "height":  70,
+        "jersey":  1,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bellwood",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8814197,
+        "homeLongitude":  -87.883117,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "109684"
+                       ]
+    },
+    {
+        "id":  "5089314",
+        "firstName":  "Hank",
+        "lastName":  "Brown",
+        "team":  "Iowa",
+        "weight":  215,
+        "height":  76,
+        "jersey":  9,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Nashville",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1622296,
+        "homeLongitude":  -86.7743531,
+        "homeCountyFIPS":  "47037",
+        "recruitIds":  [
+                           "113980"
+                       ]
+    },
+    {
+        "id":  "5093886",
+        "firstName":  "Kamari",
+        "lastName":  "Moulton",
+        "team":  "Iowa",
+        "weight":  205,
+        "height":  69,
+        "jersey":  28,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "112686"
+                       ]
+    },
+    {
+        "id":  "5112633",
+        "firstName":  "Kade",
+        "lastName":  "Pieper",
+        "team":  "Iowa",
+        "weight":  290,
+        "height":  76,
+        "jersey":  58,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Norfolk",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0283379,
+        "homeLongitude":  -97.4169964,
+        "homeCountyFIPS":  "31119",
+        "recruitIds":  [
+                           "112990"
+                       ]
+    },
+    {
+        "id":  "5119233",
+        "firstName":  "Dayton",
+        "lastName":  "Howard",
+        "team":  "Iowa",
+        "weight":  215,
+        "height":  77,
+        "jersey":  7,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121030",
+        "firstName":  "Jeremy",
+        "lastName":  "Hecklinski",
+        "team":  "Iowa",
+        "weight":  188,
+        "height":  71,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Marietta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9528472,
+        "homeLongitude":  -84.5496148,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+                           "109341"
+                       ]
+    },
+    {
+        "id":  "5121528",
+        "firstName":  "Teegan",
+        "lastName":  "Davis",
+        "team":  "Iowa",
+        "weight":  160,
+        "height":  72,
+        "jersey":  17,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Princeton",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.368092,
+        "homeLongitude":  -89.4648145,
+        "homeCountyFIPS":  "34021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5125553",
+        "firstName":  "Josh",
+        "lastName":  "Janowski",
+        "team":  "Iowa",
+        "weight":  292,
+        "height":  74,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Frankfort",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4958665,
+        "homeLongitude":  -87.8486613,
+        "homeCountyFIPS":  "17197",
+        "recruitIds":  [
+                           "109834"
+                       ]
+    },
+    {
+        "id":  "5126538",
+        "firstName":  "Jaylen",
+        "lastName":  "Watson",
+        "team":  "Iowa",
+        "weight":  185,
+        "height":  71,
+        "jersey":  3,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Detroit",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3315509,
+        "homeLongitude":  -83.0466403,
+        "homeCountyFIPS":  "26163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126570",
+        "firstName":  "Bodey",
+        "lastName":  "McCaslin",
+        "team":  "Iowa",
+        "weight":  299,
+        "height":  78,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "St. Charles",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9139509,
+        "homeLongitude":  -88.31253,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+                           "109309"
+                       ]
+    },
+    {
+        "id":  "5138293",
+        "firstName":  "Reece",
+        "lastName":  "Vander Zee",
+        "team":  "Iowa",
+        "weight":  215,
+        "height":  76,
+        "jersey":  15,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Rock Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.427195,
+        "homeLongitude":  -96.17586,
+        "homeCountyFIPS":  "19119",
+        "recruitIds":  [
+                           "109689"
+                       ]
+    },
+    {
+        "id":  "5139095",
+        "firstName":  "Drew",
+        "lastName":  "Campbell",
+        "team":  "Iowa",
+        "weight":  248,
+        "height":  76,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Cedar Falls",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.5274123,
+        "homeLongitude":  -92.4453179,
+        "homeCountyFIPS":  "19013",
+        "recruitIds":  [
+                           "109460"
+                       ]
+    },
+    {
+        "id":  "5141425",
+        "firstName":  "Iose",
+        "lastName":  "Epenesa",
+        "team":  "Iowa",
+        "weight":  260,
+        "height":  75,
+        "jersey":  97,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Glen Carbon",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.7483814,
+        "homeLongitude":  -89.983158,
+        "homeCountyFIPS":  "17119",
+        "recruitIds":  [
+                           "106227"
+                       ]
+    },
+    {
+        "id":  "5142226",
+        "firstName":  "Xavier",
+        "lastName":  "Williams",
+        "team":  "Iowa",
+        "weight":  225,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Schererville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4789246,
+        "homeLongitude":  -87.4547605,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+                           "109693"
+                       ]
+    },
+    {
+        "id":  "5142261",
+        "firstName":  "Brevin",
+        "lastName":  "Doll",
+        "team":  "Iowa",
+        "weight":  211,
+        "height":  72,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Adel",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6175278,
+        "homeLongitude":  -94.0183875,
+        "homeCountyFIPS":  "19049",
+        "recruitIds":  [
+                           "109459"
+                       ]
+    },
+    {
+        "id":  "5142597",
+        "firstName":  "Thomas",
+        "lastName":  "Meyer",
+        "team":  "Iowa",
+        "weight":  232,
+        "height":  76,
+        "jersey":  85,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Clear Lake",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1380915,
+        "homeLongitude":  -93.3792003,
+        "homeCountyFIPS":  "19033",
+        "recruitIds":  [
+                           "106460"
+                       ]
+    },
+    {
+        "id":  "5144447",
+        "firstName":  "Will",
+        "lastName":  "Nolan",
+        "team":  "Iowa",
+        "weight":  310,
+        "height":  78,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Arlington Heights",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0811563,
+        "homeLongitude":  -87.9802164,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "108946"
+                       ]
+    },
+    {
+        "id":  "5146845",
+        "firstName":  "Joseph",
+        "lastName":  "Anderson",
+        "team":  "Iowa",
+        "weight":  241,
+        "height":  78,
+        "jersey":  84,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "109162"
+                       ]
+    },
+    {
+        "id":  "5146846",
+        "firstName":  "Chima",
+        "lastName":  "Chineke",
+        "team":  "Iowa",
+        "weight":  260,
+        "height":  76,
+        "jersey":  40,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Plano",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0136764,
+        "homeLongitude":  -96.6925096,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "109232"
+                       ]
+    },
+    {
+        "id":  "5147228",
+        "firstName":  "Ty",
+        "lastName":  "Hudkins",
+        "team":  "Iowa",
+        "weight":  194,
+        "height":  72,
+        "jersey":  20,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Grand Rapids",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.9632405,
+        "homeLongitude":  -85.6678639,
+        "homeCountyFIPS":  "26081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148412",
+        "firstName":  "Michael",
+        "lastName":  "Burt",
+        "team":  "Iowa",
+        "weight":  249,
+        "height":  77,
+        "jersey":  80,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5148880",
+        "firstName":  "Devan",
+        "lastName":  "Kennedy",
+        "team":  "Iowa",
+        "weight":  275,
+        "height":  75,
+        "jersey":  99,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Glendale",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5386858,
+        "homeLongitude":  -112.1859941,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "109787"
+                       ]
+    },
+    {
+        "id":  "5149911",
+        "firstName":  "Rashad",
+        "lastName":  "Godfrey Jr.",
+        "team":  "Iowa",
+        "weight":  195,
+        "height":  72,
+        "jersey":  7,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Plant City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.01806015,
+        "homeLongitude":  -82.11848198507127,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150652",
+        "firstName":  "Watts",
+        "lastName":  "McBride",
+        "team":  "Iowa",
+        "weight":  205,
+        "height":  72,
+        "jersey":  21,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Cedar Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9758872,
+        "homeLongitude":  -91.6704053,
+        "homeCountyFIPS":  "19113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150656",
+        "firstName":  "Nolan",
+        "lastName":  "DeLong",
+        "team":  "Iowa",
+        "weight":  233,
+        "height":  72,
+        "jersey":  31,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Durant",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5997498,
+        "homeLongitude":  -90.9107038,
+        "homeCountyFIPS":  "19031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150659",
+        "firstName":  "Jack",
+        "lastName":  "Laughlin",
+        "team":  "Iowa",
+        "weight":  225,
+        "height":  73,
+        "jersey":  47,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Carlisle",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150661",
+        "firstName":  "Cael",
+        "lastName":  "Winter",
+        "team":  "Iowa",
+        "weight":  290,
+        "height":  75,
+        "jersey":  61,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Waukee",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6118485,
+        "homeLongitude":  -93.8845129,
+        "homeCountyFIPS":  "19049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150662",
+        "firstName":  "Hayden",
+        "lastName":  "Large",
+        "team":  "Iowa",
+        "weight":  250,
+        "height":  76,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Hudsonville",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.870889,
+        "homeLongitude":  -85.865235,
+        "homeCountyFIPS":  "26139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150703",
+        "firstName":  "George",
+        "lastName":  "Nahas",
+        "team":  "Iowa",
+        "weight":  289,
+        "height":  75,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "West Des Moines",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5645337,
+        "homeLongitude":  -93.7595281,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5154717",
+        "firstName":  "Bryce",
+        "lastName":  "Hawthorne",
+        "team":  "Iowa",
+        "weight":  296,
+        "height":  75,
+        "jersey":  96,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Osseo",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.11715785,
+        "homeLongitude":  -93.39877096552499,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5168606",
+        "firstName":  "Ty",
+        "lastName":  "Nissen",
+        "team":  "Iowa",
+        "weight":  195,
+        "height":  72,
+        "jersey":  99,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Carroll",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0651587,
+        "homeLongitude":  -94.8666162,
+        "homeCountyFIPS":  "19027",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5177825",
+        "firstName":  "Burke",
+        "lastName":  "Gautcher",
+        "team":  "Iowa",
+        "weight":  232,
+        "height":  75,
+        "jersey":  10,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Sycamore",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.9889173,
+        "homeLongitude":  -88.6867538,
+        "homeCountyFIPS":  "17037",
+        "recruitIds":  [
+                           "106443"
+                       ]
+    },
+    {
+        "id":  "5178088",
+        "firstName":  "Jacob",
+        "lastName":  "Wallace",
+        "team":  "Iowa",
+        "weight":  178,
+        "height":  70,
+        "jersey":  11,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Upper Marlboro",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8165274,
+        "homeLongitude":  -76.7519753,
+        "homeCountyFIPS":  "24033",
+        "recruitIds":  [
+                           "107982"
+                       ]
+    },
+    {
+        "id":  "5192909",
+        "firstName":  "Jimmy",
+        "lastName":  "Sullivan",
+        "team":  "Iowa",
+        "weight":  197,
+        "height":  73,
+        "jersey":  3,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+                           "107465"
+                       ]
+    },
+    {
+        "id":  "5192953",
+        "firstName":  "Rhys",
+        "lastName":  "Dakin",
+        "team":  "Iowa",
+        "weight":  223,
+        "height":  76,
+        "jersey":  9,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Melbourne",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "111116"
+                       ]
+    },
+    {
+        "id":  "5196816",
+        "firstName":  "Carson",
+        "lastName":  "Cooney",
+        "team":  "Iowa",
+        "weight":  230,
+        "height":  75,
+        "jersey":  15,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Oswego",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6789932,
+        "homeLongitude":  -88.3550216,
+        "homeCountyFIPS":  "17093",
+        "recruitIds":  [
+                           "106484"
+                       ]
+    },
+    {
+        "id":  "5198313",
+        "firstName":  "O\u0027Lontae",
+        "lastName":  "Dean",
+        "team":  "Iowa",
+        "weight":  210,
+        "height":  72,
+        "jersey":  16,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Plant City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.01806015,
+        "homeLongitude":  -82.11848198507127,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5203722",
+        "firstName":  "Eli",
+        "lastName":  "Johnson",
+        "team":  "Iowa",
+        "weight":  245,
+        "height":  77,
+        "jersey":  86,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "River Falls",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8595111,
+        "homeLongitude":  -92.6265897,
+        "homeCountyFIPS":  "55093",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5211199",
+        "firstName":  "Terrence",
+        "lastName":  "Smith",
+        "team":  "Iowa",
+        "weight":  187,
+        "height":  75,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Aurora",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7571701,
+        "homeLongitude":  -88.3147539,
+        "homeCountyFIPS":  "17089",
+        "recruitIds":  [
+                           "106729"
+                       ]
+    },
+    {
+        "id":  "5212237",
+        "firstName":  "Drew",
+        "lastName":  "MacPherson",
+        "team":  "Iowa",
+        "weight":  197,
+        "height":  73,
+        "jersey":  34,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Glenview",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0700662,
+        "homeLongitude":  -87.8114044,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "107517"
+                       ]
+    },
+    {
+        "id":  "5214460",
+        "firstName":  "Lucas",
+        "lastName":  "Allgeyer",
+        "team":  "Iowa",
+        "weight":  300,
+        "height":  77,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "106814"
+                       ]
+    },
+    {
+        "id":  "5214549",
+        "firstName":  "Mason",
+        "lastName":  "Woods",
+        "team":  "Iowa",
+        "weight":  217,
+        "height":  74,
+        "jersey":  14,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Coralville",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6764044,
+        "homeLongitude":  -91.5804475,
+        "homeCountyFIPS":  "19103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5216680",
+        "firstName":  "Brad",
+        "lastName":  "Fitzgibbon",
+        "team":  "Iowa",
+        "weight":  295,
+        "height":  75,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "107051"
+                       ]
+    },
+    {
+        "id":  "5218925",
+        "firstName":  "Kyler",
+        "lastName":  "Gerardy",
+        "team":  "Iowa",
+        "weight":  198,
+        "height":  72,
+        "jersey":  19,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Eldridge",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6580864,
+        "homeLongitude":  -90.5845823,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218931",
+        "firstName":  "DJ",
+        "lastName":  "Vonnahme",
+        "team":  "Iowa",
+        "weight":  240,
+        "height":  76,
+        "jersey":  81,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Breda",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218934",
+        "firstName":  "Ike",
+        "lastName":  "Speltz",
+        "team":  "Iowa",
+        "weight":  235,
+        "height":  72,
+        "jersey":  97,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Van Meter",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5319334,
+        "homeLongitude":  -93.9541171,
+        "homeCountyFIPS":  "19049",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222684",
+        "firstName":  "Bryant",
+        "lastName":  "Worrell",
+        "team":  "Iowa",
+        "weight":  225,
+        "height":  74,
+        "jersey":  45,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Dublin",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.1056784,
+        "homeLongitude":  -80.6853435,
+        "homeCountyFIPS":  "51155",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5246572",
+        "firstName":  "Nathan",
+        "lastName":  "McNeil",
+        "team":  "Iowa",
+        "weight":  203,
+        "height":  71,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5265585",
+        "firstName":  "Dylan",
+        "lastName":  "Stecker",
+        "team":  "Iowa",
+        "weight":  210,
+        "height":  76,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Spirit Lake",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.4221843,
+        "homeLongitude":  -95.1022169,
+        "homeCountyFIPS":  "19059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295537",
+        "firstName":  "Ryan",
+        "lastName":  "Fitzgerald",
+        "team":  "Iowa",
+        "weight":  218,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Northfield",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.09975,
+        "homeLongitude":  -87.7808967,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "107681"
+                       ]
+    },
+    {
+        "id":  "5295538",
+        "firstName":  "CJ",
+        "lastName":  "Bell Jr.",
+        "team":  "Iowa",
+        "weight":  186,
+        "height":  73,
+        "jersey":  18,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Mansfield",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0334326,
+        "homeLongitude":  -71.2189405,
+        "homeCountyFIPS":  "25005",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295539",
+        "firstName":  "Braeden",
+        "lastName":  "Jackson",
+        "team":  "Iowa",
+        "weight":  196,
+        "height":  71,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Ankeny",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.7318715,
+        "homeLongitude":  -93.6003837,
+        "homeCountyFIPS":  "19153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295540",
+        "firstName":  "Rayce",
+        "lastName":  "Heitman",
+        "team":  "Iowa",
+        "weight":  185,
+        "height":  73,
+        "jersey":  30,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Williamsburg",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.661228,
+        "homeLongitude":  -92.0095064,
+        "homeCountyFIPS":  "19095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295542",
+        "firstName":  "Will",
+        "lastName":  "Lockhart",
+        "team":  "Iowa",
+        "weight":  230,
+        "height":  76,
+        "jersey":  50,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Denver",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.6713719,
+        "homeLongitude":  -92.3374045,
+        "homeCountyFIPS":  "19017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295543",
+        "firstName":  "Jackson",
+        "lastName":  "Naeve",
+        "team":  "Iowa",
+        "weight":  195,
+        "height":  72,
+        "jersey":  83,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Iowa City",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.6612561,
+        "homeLongitude":  -91.5299106,
+        "homeCountyFIPS":  "19103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295544",
+        "firstName":  "Apollo",
+        "lastName":  "Payne",
+        "team":  "Iowa",
+        "weight":  210,
+        "height":  75,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Swisher",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.845563,
+        "homeLongitude":  -91.6929542,
+        "homeCountyFIPS":  "19103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295545",
+        "firstName":  "Caden",
+        "lastName":  "Buhr",
+        "team":  "Iowa",
+        "weight":  200,
+        "height":  70,
+        "jersey":  92,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Bettendorf",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.5252761,
+        "homeLongitude":  -90.5096386,
+        "homeCountyFIPS":  "19163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5302939",
+        "firstName":  "Will",
+        "lastName":  "Hahn",
+        "team":  "Iowa",
+        "weight":  270,
+        "height":  74,
+        "jersey":  52,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Decorah",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.3033056,
+        "homeLongitude":  -91.7857092,
+        "homeCountyFIPS":  "19191",
+        "recruitIds":  [
+
+                       ]
+    }
+]

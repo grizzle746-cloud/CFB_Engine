@@ -1,0 +1,388 @@
+#!/usr/bin/env python3
+"""
+Preflight validator for Pick-6 slates (CFB-focused)
+
+What it checks
+- Normalizes team aliases (Power-5 + G5 included)
+- Whitelists allowed stat names; flags fantasy/garbage stats
+- Detects team/opponent flips between projections & menu
+- Surfaces duplicate menu rows per (player, team, stat)
+- Shows join coverage (proj ↔ menu) by common keys
+- Prints a concise summary and exits non‑zero on problems (unless --warn-only)
+
+Usage
+  python tools/preflight.py --projections path/to/proj.csv --menu path/to/menu.json
+  python tools/preflight.py --projections PROJ.csv --menu MENU.json --warn-only
+"""
+
+from __future__ import annotations
+import csv, json, sys, argparse, unicodedata
+from pathlib import Path
+from collections import defaultdict, Counter
+
+# ---------- CONFIG ----------
+# Align these to your engine's stat keys
+STAT_WHITELIST = {
+    "pass_yds", "rush_yds", "rec_yds",
+    "rec",                    # receptions
+    "pass_cmp", "pass_att", "rush_att",
+    "pass_td", "rush_td", "rec_td",
+    "pass_int",
+    "pass_rush_yds", "rush_rec_yds",
+}
+
+# Stats to auto-flag as junk if they show up in menu
+STAT_IGNORE = {
+    "fp", "fd", "dk", "tds",      # fantasy/ambiguous
+    "passyd", "ry", "ryds", "recyds",
+    "points", "yards",
+}
+
+# --- Base aliases (augment below) ---
+TEAM_ALIASES: dict[str, list[str]] = {
+    # Examples; kept for clarity
+    "TEX": ["tex", "texas", "ut", "longhorns"],
+    "UF":  ["uf", "florida", "gators"],
+}
+
+# (Former) Power‑5 alias pack — canonical keys on the left; flexible aliases on the right
+POWER5_ALIASES = {
+    # ===== SEC =====
+    "BAMA": ["alabama", "crimson tide", "ua", "bama"],
+    "AUB":  ["auburn", "tigers", "au"],
+    "UGA":  ["georgia", "bulldogs", "uga"],
+    "UF":   ["florida", "gators", "uf"],
+    "LSU":  ["lsu", "louisiana state", "tigers", "la state"],
+    "TEX":  ["texas", "ut", "longhorns", "univ of texas"],
+    "OU":   ["oklahoma", "sooners", "ou"],
+    "A&M":  ["texas a&m", "tamu", "aggies", "a&m"],
+    "MISS": ["ole miss", "mississippi", "rebels", "um"],
+    "MSST": ["mississippi state", "msu", "bulldogs", "miss state", "msst"],
+    "ARK":  ["arkansas", "razorbacks", "ark"],
+    "MIZZ": ["missouri", "mizzou", "tigers", "missou", "miz"],
+    "UK":   ["kentucky", "wildcats", "uk"],
+    "SCAR": ["south carolina", "gamecocks", "sc", "s carolina"],
+    "TENN": ["tennessee", "vols", "volunteers", "utk"],
+    "VAND": ["vanderbilt", "dores", "commodores", "vu"],
+
+    # ===== Big Ten =====
+    "OHIOST": ["ohio state", "buckeyes", "osu (ohio)", "tosu", "osu-oh", "ohst"],
+    "MICH":   ["michigan", "wolverines", "umich", "um"],
+    "MSU":    ["michigan state", "spartans", "msu (mich)", "msu"],
+    "PSU":    ["penn state", "nittany lions", "psu"],
+    "WISC":   ["wisconsin", "badgers", "uw", "uw-madison"],
+    "IOWA":   ["iowa", "hawkeyes", "uiowa", "ui"],
+    "NEB":    ["nebraska", "cornhuskers", "huskers", "unl"],
+    "MINN":   ["minnesota", "gophers", "umn", "minn"],
+    "ILL":    ["illinois", "fighting illini", "illini", "uiuc", "u of i"],
+    "NW":     ["northwestern", "wildcats", "nu", "northwestern u"],
+    "IND":    ["indiana", "hoosiers", "iu"],
+    "PUR":    ["purdue", "boilermakers", "pu"],
+    "MD":     ["maryland", "terps", "umd"],
+    "RUT":    ["rutgers", "scarlet knights", "ru"],
+    "USC":    ["usc", "southern cal", "trojans", "southern california"],
+    "UCLA":   ["ucla", "bruins"],
+    "ORE":    ["oregon", "ducks", "uo", "u of o"],
+    "WASH":   ["washington", "huskies", "uw (wash)", "uw-seattle"],
+
+    # ===== ACC (+ 2024 adds) =====
+    "CLEM": ["clemson", "tigers", "cu"],
+    "FSU":  ["florida state", "seminoles", "fsu"],
+    "MIA":  ["miami", "miami fl", "hurricanes", "the u", "um (fl)"],
+    "UNC":  ["north carolina", "tar heels", "unc", "unc-ch"],
+    "NCST": ["nc state", "north carolina state", "wolfpack", "ncsu"],
+    "DUKE": ["duke", "blue devils"],
+    "WAKE": ["wake forest", "demon deacons", "wf"],
+    "UVA":  ["virginia", "cavaliers", "uva"],
+    "VT":   ["virginia tech", "hokies", "vt"],
+    "GT":   ["georgia tech", "yellow jackets", "gatech", "gt"],
+    "LOU":  ["louisville", "cards", "cardinals", "ul"],
+    "PITT": ["pittsburgh", "pitt panthers", "pitt"],
+    "SYR":  ["syracuse", "orange", "cuse"],
+    "BC":   ["boston college", "eagles", "bc"],
+    "CAL":  ["cal", "cal berkeley", "golden bears", "berkeley", "uc berkeley"],
+    "STAN": ["stanford", "cardinal"],
+    "SMU":  ["smu", "southern methodist", "mustangs"],
+
+    # ===== Big 12 (post‑realignment) =====
+    "BAY":  ["baylor", "bears", "bu"],
+    "TTU":  ["texas tech", "red raiders", "ttu", "tech"],
+    "TCU":  ["tcu", "horned frogs", "tx christian", "texas christian"],
+    "OKST": ["oklahoma state", "cowboys", "osu (okla)", "ok state", "okst"],
+    "WVU":  ["west virginia", "mountaineers", "wvu"],
+    "KU":   ["kansas", "jayhawks", "ku"],
+    "KSU":  ["kansas state", "wildcats", "ksu"],
+    "IAST": ["iowa state", "cyclones", "isu (iowa)", "iast"],
+    "BYU":  ["byu", "brigham young", "cougars"],
+    "UCF":  ["ucf", "central florida", "knights"],
+    "CIN":  ["cincinnati", "bearcats", "uc"],
+    "HOU":  ["houston", "cougars", "uh"],
+    "ARIZ": ["arizona", "wildcats", "uofa", "ua (az)"],
+    "ASU":  ["arizona state", "sun devils", "asu"],
+    "UTAH": ["utah", "utes", "uu", "u of u"],
+    "COLO": ["colorado", "buffaloes", "cu (colo)", "cu-boulder"],
+}
+
+# --- Group of 5 alias pack (AAC, Sun Belt, MWC, MAC, C‑USA) ---
+G5_ALIASES = {
+    # ===== American Athletic (AAC) =====
+    "MEM":  ["memphis", "tigers", "uofm"],
+    "TULN": ["tulane", "green wave", "tu (la)", "tuln"],
+    "UTSA": ["utsa", "texas san antonio", "roadrunners", "u tsa"],
+    "UAB":  ["uab", "alabama birmingham", "blazers"],
+    "UNT":  ["north texas", "mean green", "unt"],
+    "RICE": ["rice", "owls"],
+    "TULS": ["tulsa", "golden hurricane", "tuls"],
+    "TEM":  ["temple", "owls", "tu (pa)"],
+    "ECU":  ["east carolina", "pirates", "ecu"],
+    "NAVY": ["navy", "midshipmen", "usna"],
+    "FAU":  ["fau", "florida atlantic", "owls"],
+    "USF":  ["usf", "south florida", "bulls", "usf (fl)"],
+    "CLT":  ["charlotte", "49ers", "uncc", "charlotte 49ers"],
+    "ARMY": ["army", "black knights", "usma"],
+
+    # ===== Sun Belt =====
+    "APP":  ["app state", "appalachian state", "mountaineers", "app"],
+    "GSOU": ["georgia southern", "eagles", "gsu (southern)", "gsou"],
+    "GST":  ["georgia state", "panthers", "gsu (atl)", "gstate", "gst"],
+    "CCU":  ["coastal carolina", "chanticleers", "coastal", "ccu"],
+    "JMU":  ["james madison", "dukes", "jmu"],
+    "MRSH": ["marshall", "thundering herd", "mrsh"],
+    "ODU":  ["old dominion", "monarchs", "odu"],
+    "USA":  ["south alabama", "jaguars", "usa (sb)"],
+    "USM":  ["southern miss", "southern mississippi", "golden eagles", "usm"],
+    "TROY": ["troy", "trojans"],
+    "TXST": ["texas state", "bobcats", "txst", "tx state"],
+    "ULL":  ["louisiana", "ul lafayette", "louisiana lafayette", "ragin cajuns", "ull", "la (ull)"],
+    "ULM":  ["ul monroe", "louisiana monroe", "warhawks", "ulm"],
+    "ARST": ["arkansas state", "red wolves", "arst"],
+
+    # ===== Mountain West =====
+    "AF":   ["air force", "falcons", "usafa", "airforce"],
+    "BOISE":["boise state", "broncos", "bsu (id)", "boise"],
+    "CSU":  ["colorado state", "rams", "csu (co)", "col state"],
+    "FRES": ["fresno state", "bulldogs", "fres"],
+    "HAW":  ["hawaii", "hawai'i", "rainbow warriors", "uh (haw)", "haw"],
+    "NEV":  ["nevada", "wolf pack", "unr", "nev"],
+    "UNM":  ["new mexico", "lobos", "unm"],
+    "SDSU": ["san diego state", "aztecs", "sdsu (ca)"],
+    "SJSU": ["san jose state", "spartans", "sjsu"],
+    "UNLV": ["unlv", "nevada las vegas", "rebels"],
+    "USU":  ["utah state", "aggies", "usu"],
+    "WYO":  ["wyoming", "cowboys", "wyo"],
+
+    # ===== Mid‑American (MAC) =====
+    "AKR":  ["akron", "zips", "uakron"],
+    "BALL": ["ball state", "cardinals", "ball st"],
+    "BGSU": ["bowling green", "falcons", "bgsu"],
+    "BUFF": ["buffalo", "bulls", "ub"],
+    "CMU":  ["central michigan", "chippewas", "cmu (mi)"],
+    "EMU":  ["eastern michigan", "eagles", "emu (mi)"],
+    "KENT": ["kent state", "golden flashes", "kent"],
+    "MIOH": ["miami oh", "miami (oh)", "redhawks", "miami ohio", "mioh"],
+    "NIU":  ["northern illinois", "huskies", "niu"],
+    "OHIO": ["ohio", "ohio bobcats", "bobcats", "ou (ohio)"],
+    "TOL":  ["toledo", "rockets", "ut (toledo)"],
+    "WMU":  ["western michigan", "broncos", "wmu"],
+
+    # ===== Conference USA (C‑USA) =====
+    "FIU":  ["fiu", "florida international", "panthers"],
+    "JSU":  ["jacksonville state", "gamecocks", "jsu (ala)"],
+    "KENN": ["kennesaw state", "owls", "ksu (kennesaw)", "kennesaw"],
+    "LIB":  ["liberty", "flames", "lu"],
+    "LAT":  ["louisiana tech", "la tech", "bulldogs", "lat"],
+    "MTSU": ["middle tennessee", "blue raiders", "mtsu", "middle tenn"],
+    "NMSU": ["new mexico state", "aggies", "nmsu"],
+    "SHSU": ["sam houston", "bearkats", "sam houston state", "shsu"],
+    "UTEP": ["utep", "texas el paso", "miners"],
+    "WKU":  ["western kentucky", "hilltoppers", "wku"],
+}
+
+# Merge packs into the master alias map
+TEAM_ALIASES.update(POWER5_ALIASES)
+TEAM_ALIASES.update(G5_ALIASES)
+
+# ---------- HELPERS ----------
+
+def norm(s: str) -> str:
+    """Lowercase, strip, collapse spaces, remove accents."""
+    s = unicodedata.normalize("NFKD", (s or "")).encode("ascii", "ignore").decode("ascii")
+    return " ".join(s.strip().lower().split())
+
+# Prebuild a set of all known lowercase tokens for quick membership checks
+_ALIAS_LOOKUP = set()
+for canon, aliases in TEAM_ALIASES.items():
+    _ALIAS_LOOKUP.add(norm(canon))
+    for a in aliases:
+        _ALIAS_LOOKUP.add(norm(a))
+
+def canon_team(s: str) -> str:
+    k = norm(s)
+    for canon, aliases in TEAM_ALIASES.items():
+        if k == norm(canon) or k in {norm(a) for a in aliases}:
+            return canon
+    # return original token (unmodified) if unknown; we'll flag later
+    return (s or "").strip()
+
+# ---------- LOADERS ----------
+
+def load_proj_csv(path: str):
+    p = Path(path)
+    if not p.exists():
+        print(f"❌ projections not found: {path}")
+        sys.exit(3)
+    rows = []
+    with p.open(newline="", encoding="utf-8") as f:
+        r = csv.DictReader(f)
+        for row in r:
+            row["_player_key"] = norm(row.get("player_name", ""))
+            row["_team_raw"]   = (row.get("team", "") or "").strip()
+            row["_opp_raw"]    = (row.get("opponent", "") or "").strip()
+            row["_stat_norm"]  = norm(row.get("stat_name", ""))
+            row["_team_canon"] = canon_team(row["_team_raw"]) if row["_team_raw"] else ""
+            row["_opp_canon"]  = canon_team(row["_opp_raw"])  if row["_opp_raw"]  else ""
+            rows.append(row)
+    return rows
+
+def load_menu_json(path: str):
+    p = Path(path)
+    if not p.exists():
+        print(f"❌ menu not found: {path}")
+        sys.exit(3)
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        print(f"❌ bad JSON in menu: {path}\n   {e}")
+        sys.exit(3)
+    # Expect an array of dicts
+    if isinstance(data, dict) and "items" in data:
+        data = data["items"]
+    if not isinstance(data, list):
+        print("❌ menu JSON should be an array of rows")
+        sys.exit(3)
+    rows = []
+    for row in data:
+        row = dict(row)
+        row["_player_key"] = norm(row.get("player_name", ""))
+        row["_team_raw"]   = (row.get("team", "") or "").strip()
+        row["_opp_raw"]    = (row.get("opponent", "") or "").strip()
+        row["_stat_norm"]  = norm(row.get("stat_name", ""))
+        row["_team_canon"] = canon_team(row["_team_raw"]) if row["_team_raw"] else ""
+        row["_opp_canon"]  = canon_team(row["_opp_raw"])  if row["_opp_raw"]  else ""
+        rows.append(row)
+    return rows
+
+# ---------- MAIN CHECKS ----------
+
+def main():
+    ap = argparse.ArgumentParser(description="Preflight validator for projections + menu.")
+    ap.add_argument("--projections", required=True, help="path to projections CSV")
+    ap.add_argument("--menu", required=True, help="path to menu JSON")
+    ap.add_argument("--warn-only", action="store_true", help="exit 0 even if problems are found")
+    args = ap.parse_args()
+
+    proj = load_proj_csv(args.projections)
+    menu = load_menu_json(args.menu)
+
+    problems: list[str] = []
+    warnings: list[str] = []
+
+    # 0) Basic counts
+    print(f"PROJ rows: {len(proj)}  |  MENU rows: {len(menu)}")
+
+    # 1) Unknown team tokens (aliases we don't know about yet)
+    for src, rows in (("projections", proj), ("menu", menu)):
+        for r in rows:
+            t_raw, o_raw = r.get("_team_raw", ""), r.get("_opp_raw", "")
+            if t_raw and norm(t_raw) not in _ALIAS_LOOKUP:
+                problems.append(f"[{src}] Unknown team alias: '{t_raw}' for {r.get('player_name','')}")
+            if o_raw and norm(o_raw) not in _ALIAS_LOOKUP:
+                problems.append(f"[{src}] Unknown opponent alias: '{o_raw}' for {r.get('player_name','')}")
+
+    # 2) Stat whitelist / ignore (menu side)
+    ignore_norm = {norm(s) for s in STAT_IGNORE}
+    for r in menu:
+        stat = (r.get("stat_name", "") or "").strip()
+        n = norm(stat)
+        if n in ignore_norm:
+            problems.append(f"[menu] Ignored stat present: {stat} ({r.get('player_name')})")
+        elif stat and stat not in STAT_WHITELIST:
+            problems.append(f"[menu] Non-whitelisted stat: {stat} ({r.get('player_name')})")
+
+    # 3) Cross‑file player/team mismatches & opponent flips
+    proj_index = defaultdict(set)  # player_key -> set(canon teams)
+    for r in proj:
+        if r["_player_key"]:
+            proj_index[r["_player_key"]].add(r.get("_team_canon") or r.get("_team_raw") or "")
+
+    for r in menu:
+        pk = r["_player_key"]
+        if not pk:
+            problems.append("[menu] Missing player_name")
+            continue
+        m_team = r.get("_team_canon") or r.get("_team_raw") or ""
+        m_opp  = r.get("_opp_canon")  or r.get("_opp_raw")  or ""
+
+        if pk in proj_index and m_team and m_team not in proj_index[pk]:
+            problems.append(
+                f"[cross] Team mismatch for {r.get('player_name')}: menu={m_team} vs proj={sorted(proj_index[pk])}"
+            )
+        # Opponent flip heuristic: if menu.opponent equals a known team value for this player in proj
+        if pk in proj_index and m_opp and m_opp in proj_index[pk]:
+            problems.append(
+                f"[cross] Possible team/opponent flip for {r.get('player_name')} (team={m_team}, opp={m_opp})"
+            )
+
+    # 4) Duplicates in menu by (player, team, stat)
+    dup_counter = Counter()
+    for r in menu:
+        key = (r.get("_player_key"), r.get("_team_canon") or r.get("_team_raw"), (r.get("stat_name") or "").strip())
+        dup_counter[key] += 1
+    for key, cnt in dup_counter.items():
+        if cnt > 1:
+            player_key, team_key, stat = key
+            problems.append(f"[menu] Duplicate rows: player='{player_key}' team='{team_key}' stat='{stat}' x{cnt}")
+
+    # 5) Join coverage diagnostics
+    def NK(n,t,o,s):
+        return "|".join([
+            (n or "").strip().lower(),
+            (t or "").strip().upper(),
+            (o or "").strip().upper(),
+            (s or "").strip().lower(),
+        ])
+
+    P = {
+        NK(r.get("player_name"), r.get("_team_canon") or r.get("_team_raw"), r.get("_opp_canon") or r.get("_opp_raw"), r.get("_stat_norm"))
+        for r in proj
+    }
+    M = {
+        NK(r.get("player_name"), r.get("_team_canon") or r.get("_team_raw"), r.get("_opp_canon") or r.get("_opp_raw"), r.get("_stat_norm"))
+        for r in menu
+    }
+    inter = len(P & M)
+    print(f"Join keys (player|team|opp|stat) — PROJ: {len(P)}  MENU: {len(M)}  INTERSECT: {inter}")
+    if inter == 0:
+        warnings.append("No overlapping join keys — board will be empty. Align slate/teams/stats or run snapping step.")
+
+    # ---------- REPORT ----------
+    if problems:
+        print("\n❌ Preflight found issues:")
+        for p in sorted(set(problems)):
+            print(" -", p)
+        if warnings:
+            print("\nWarnings:")
+            for w in sorted(set(warnings)):
+                print(" -", w)
+        print(f"\nTotal issues: {len(set(problems))}")
+        sys.exit(0 if args.warn_only else 2)
+    else:
+        print("\n✅ Preflight OK — projections & menu look aligned.")
+        if warnings:
+            print("(with warnings)")
+            for w in sorted(set(warnings)):
+                print(" -", w)
+        sys.exit(0)
+
+if __name__ == "__main__":
+    main()

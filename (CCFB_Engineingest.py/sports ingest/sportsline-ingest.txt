@@ -1,0 +1,34 @@
+from fastapi import FastAPI, Header, HTTPException
+from pydantic import BaseModel, Field
+from typing import List, Optional
+import os
+
+API_KEY = os.getenv("API_KEY", "")  # set in hosting later
+
+class Row(BaseModel):
+    player_name: str
+    pos: Optional[str] = ""
+    team: str
+    opponent: str
+    game: str
+    game_date: str  # YYYY-MM-DD
+    kickoff_et: Optional[str] = ""
+    stat_name: str
+    projection: float = Field(..., ge=0)
+    league: str = "nfl"
+    source: str = "Sportsline"
+
+app = FastAPI(title="Engine Ingest", version="1.0.0")
+
+@app.get("/health")
+def health():
+    return {"ok": True}
+
+@app.post("/v1/ingest/sportsline")
+def ingest(rows: List[Row], authorization: str = Header(default="")):
+    if not API_KEY:
+        raise HTTPException(500, "Server not configured (API_KEY missing)")
+    if authorization != f"Bearer {API_KEY}":
+        raise HTTPException(401, "Unauthorized")
+    # TODO: persist to DB/queue later
+    return {"ok": True, "rows": len(rows)}

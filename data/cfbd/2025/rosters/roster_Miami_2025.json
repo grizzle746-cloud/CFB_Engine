@@ -1,0 +1,2442 @@
+﻿[
+    {
+        "id":  "4426453",
+        "firstName":  "Briton",
+        "lastName":  "Allen",
+        "team":  "Miami",
+        "weight":  190,
+        "height":  72,
+        "jersey":  40,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "122709"
+                       ]
+    },
+    {
+        "id":  "4429190",
+        "firstName":  "Akheem",
+        "lastName":  "Mesidor",
+        "team":  "Miami",
+        "weight":  280,
+        "height":  75,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Ottawa",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430604",
+        "firstName":  "Mohamed",
+        "lastName":  "Toure",
+        "team":  "Miami",
+        "weight":  236,
+        "height":  74,
+        "jersey":  1,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Pleasantville",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3898388,
+        "homeLongitude":  -74.5240422,
+        "homeCountyFIPS":  "34001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430841",
+        "firstName":  "Carson",
+        "lastName":  "Beck",
+        "team":  "Miami",
+        "weight":  220,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "118661"
+                       ]
+    },
+    {
+        "id":  "4431626",
+        "firstName":  "Charles",
+        "lastName":  "Brantley",
+        "team":  "Miami",
+        "weight":  170,
+        "height":  72,
+        "jersey":  19,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Venice",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.0999188,
+        "homeLongitude":  -82.4543597,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4567783",
+        "firstName":  "James",
+        "lastName":  "Brockermeyer",
+        "team":  "Miami",
+        "weight":  295,
+        "height":  75,
+        "jersey":  52,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "115935"
+                       ]
+    },
+    {
+        "id":  "4604004",
+        "firstName":  "Keelan",
+        "lastName":  "Marion",
+        "team":  "Miami",
+        "weight":  195,
+        "height":  72,
+        "jersey":  0,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "190093"
+                       ]
+    },
+    {
+        "id":  "4605951",
+        "firstName":  "CJ",
+        "lastName":  "Daniels",
+        "team":  "Miami",
+        "weight":  205,
+        "height":  74,
+        "jersey":  7,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Lilburn",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8901036,
+        "homeLongitude":  -84.1429719,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "120799"
+                       ]
+    },
+    {
+        "id":  "4682490",
+        "firstName":  "Chase",
+        "lastName":  "Smith",
+        "team":  "Miami",
+        "weight":  210,
+        "height":  74,
+        "jersey":  41,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Palm Bay",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0330075,
+        "homeLongitude":  -80.6433552,
+        "homeCountyFIPS":  "12009",
+        "recruitIds":  [
+                           "116019"
+                       ]
+    },
+    {
+        "id":  "4682510",
+        "firstName":  "Ryan",
+        "lastName":  "Rodriguez",
+        "team":  "Miami",
+        "weight":  275,
+        "height":  74,
+        "jersey":  76,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "116149"
+                       ]
+    },
+    {
+        "id":  "4685113",
+        "firstName":  "Jaylin",
+        "lastName":  "Alderman",
+        "team":  "Miami",
+        "weight":  230,
+        "height":  73,
+        "jersey":  21,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Valdosta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8327022,
+        "homeLongitude":  -83.2784851,
+        "homeCountyFIPS":  "13185",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685275",
+        "firstName":  "Wesley",
+        "lastName":  "Bissainthe",
+        "team":  "Miami",
+        "weight":  205,
+        "height":  73,
+        "jersey":  31,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "113731"
+                       ]
+    },
+    {
+        "id":  "4685484",
+        "firstName":  "Jack",
+        "lastName":  "Nickel",
+        "team":  "Miami",
+        "weight":  260,
+        "height":  76,
+        "jersey":  84,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Milton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1321631,
+        "homeLongitude":  -84.300666,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "114069"
+                       ]
+    },
+    {
+        "id":  "4685588",
+        "firstName":  "Markeith",
+        "lastName":  "Williams",
+        "team":  "Miami",
+        "weight":  175,
+        "height":  74,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "115756"
+                       ]
+    },
+    {
+        "id":  "4710865",
+        "firstName":  "Jakobe",
+        "lastName":  "Thomas",
+        "team":  "Miami",
+        "weight":  200,
+        "height":  74,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Tullahoma",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3620235,
+        "homeLongitude":  -86.2094342,
+        "homeCountyFIPS":  "47031",
+        "recruitIds":  [
+                           "117737"
+                       ]
+    },
+    {
+        "id":  "4712326",
+        "firstName":  "Isaiah",
+        "lastName":  "Taylor",
+        "team":  "Miami",
+        "weight":  200,
+        "height":  71,
+        "jersey":  28,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "117250"
+                       ]
+    },
+    {
+        "id":  "4832029",
+        "firstName":  "Alex",
+        "lastName":  "Bauman",
+        "team":  "Miami",
+        "weight":  245,
+        "height":  77,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Red Bank",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.3470543,
+        "homeLongitude":  -74.0643065,
+        "homeCountyFIPS":  "34025",
+        "recruitIds":  [
+                           "115287"
+                       ]
+    },
+    {
+        "id":  "4840127",
+        "firstName":  "Tyler",
+        "lastName":  "Rowe",
+        "team":  "Miami",
+        "weight":  175,
+        "height":  71,
+        "jersey":  43,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Loganville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8389977,
+        "homeLongitude":  -83.9007382,
+        "homeCountyFIPS":  "13297",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870590",
+        "firstName":  "Raul",
+        "lastName":  "Aguirre Jr.",
+        "team":  "Miami",
+        "weight":  233,
+        "height":  74,
+        "jersey":  10,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4487257,
+        "homeLongitude":  -84.4549262,
+        "homeCountyFIPS":  "13113",
+        "recruitIds":  [
+                           "111450"
+                       ]
+    },
+    {
+        "id":  "4870617",
+        "firstName":  "Rueben",
+        "lastName":  "Bain Jr.",
+        "team":  "Miami",
+        "weight":  275,
+        "height":  75,
+        "jersey":  4,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111308"
+                       ]
+    },
+    {
+        "id":  "4870623",
+        "firstName":  "Malik",
+        "lastName":  "Bryant",
+        "team":  "Miami",
+        "weight":  225,
+        "height":  74,
+        "jersey":  9,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "111415"
+                       ]
+    },
+    {
+        "id":  "4870650",
+        "firstName":  "Damari",
+        "lastName":  "Brown",
+        "team":  "Miami",
+        "weight":  195,
+        "height":  74,
+        "jersey":  2,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Plantation",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1265258,
+        "homeLongitude":  -80.25786123765101,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870736",
+        "firstName":  "Mark",
+        "lastName":  "Fletcher Jr.",
+        "team":  "Miami",
+        "weight":  225,
+        "height":  74,
+        "jersey":  4,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "111395"
+                       ]
+    },
+    {
+        "id":  "4870770",
+        "firstName":  "Ray Ray",
+        "lastName":  "Joseph",
+        "team":  "Miami",
+        "weight":  175,
+        "height":  70,
+        "jersey":  5,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111381"
+                       ]
+    },
+    {
+        "id":  "4870782",
+        "firstName":  "Tommy",
+        "lastName":  "Kinsler IV",
+        "team":  "Miami",
+        "weight":  340,
+        "height":  78,
+        "jersey":  62,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870875",
+        "firstName":  "Samson",
+        "lastName":  "Okunlola",
+        "team":  "Miami",
+        "weight":  300,
+        "height":  78,
+        "jersey":  63,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Brockton",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0834335,
+        "homeLongitude":  -71.0183787,
+        "homeCountyFIPS":  "25023",
+        "recruitIds":  [
+                           "111269"
+                       ]
+    },
+    {
+        "id":  "4870914",
+        "firstName":  "Francis",
+        "lastName":  "Mauigoa",
+        "team":  "Miami",
+        "weight":  315,
+        "height":  78,
+        "jersey":  61,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "ILI\u0027ILI",
+        "homeState":  null,
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875982",
+        "firstName":  "Michael",
+        "lastName":  "Donovan",
+        "team":  "Miami",
+        "weight":  225,
+        "height":  75,
+        "jersey":  54,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Beverly Hills",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0696501,
+        "homeLongitude":  -118.3963062,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879499",
+        "firstName":  "Tony",
+        "lastName":  "Johnson",
+        "team":  "Miami",
+        "weight":  187,
+        "height":  70,
+        "jersey":  17,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Ocala",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1871986,
+        "homeLongitude":  -82.1400923,
+        "homeCountyFIPS":  "12083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4880347",
+        "firstName":  "Bert",
+        "lastName":  "Auburn",
+        "team":  "Miami",
+        "weight":  185,
+        "height":  72,
+        "jersey":  45,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Flower Mound",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0283854,
+        "homeLongitude":  -97.0867203,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4896339",
+        "firstName":  "Matthew",
+        "lastName":  "McCoy",
+        "team":  "Miami",
+        "weight":  290,
+        "height":  78,
+        "jersey":  78,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Saint Augustine",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.8946952,
+        "homeLongitude":  -81.3145395,
+        "homeCountyFIPS":  "12109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4905597",
+        "firstName":  "Anez",
+        "lastName":  "Cooper",
+        "team":  "Miami",
+        "weight":  350,
+        "height":  78,
+        "jersey":  73,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Pleasant Grove",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4909405,
+        "homeLongitude":  -86.9702714,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "114672"
+                       ]
+    },
+    {
+        "id":  "4916996",
+        "firstName":  "Ahmad",
+        "lastName":  "Moten Sr.",
+        "team":  "Miami",
+        "weight":  325,
+        "height":  75,
+        "jersey":  99,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4919038",
+        "firstName":  "Ethan",
+        "lastName":  "O\u0027Connor",
+        "team":  "Miami",
+        "weight":  172,
+        "height":  73,
+        "jersey":  24,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Irvine",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6856969,
+        "homeLongitude":  -117.8259819,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921109",
+        "firstName":  "Jackson",
+        "lastName":  "Carver",
+        "team":  "Miami",
+        "weight":  220,
+        "height":  78,
+        "jersey":  85,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Woodbury",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.92317,
+        "homeLongitude":  -92.9588282,
+        "homeCountyFIPS":  "27163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5001149",
+        "firstName":  "Bobby",
+        "lastName":  "Washington Jr.",
+        "team":  "Miami",
+        "weight":  220,
+        "height":  75,
+        "jersey":  17,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111683"
+                       ]
+    },
+    {
+        "id":  "5075800",
+        "firstName":  "Emory",
+        "lastName":  "Williams",
+        "team":  "Miami",
+        "weight":  220,
+        "height":  77,
+        "jersey":  8,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Milton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6324149,
+        "homeLongitude":  -87.0396881,
+        "homeCountyFIPS":  "12113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078098",
+        "firstName":  "Kamal",
+        "lastName":  "Bonner",
+        "team":  "Miami",
+        "weight":  195,
+        "height":  74,
+        "jersey":  32,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Moultrie",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.179998,
+        "homeLongitude":  -83.7887928,
+        "homeCountyFIPS":  "13071",
+        "recruitIds":  [
+                           "112259"
+                       ]
+    },
+    {
+        "id":  "5079374",
+        "firstName":  "Ny",
+        "lastName":  "Carr",
+        "team":  "Miami",
+        "weight":  175,
+        "height":  72,
+        "jersey":  12,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Moultrie",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.179998,
+        "homeLongitude":  -83.7887928,
+        "homeCountyFIPS":  "13071",
+        "recruitIds":  [
+                           "108765"
+                       ]
+    },
+    {
+        "id":  "5079440",
+        "firstName":  "Adarius",
+        "lastName":  "Hayes",
+        "team":  "Miami",
+        "weight":  230,
+        "height":  76,
+        "jersey":  34,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Largo",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9094665,
+        "homeLongitude":  -82.7873244,
+        "homeCountyFIPS":  "12103",
+        "recruitIds":  [
+                           "108821"
+                       ]
+    },
+    {
+        "id":  "5079503",
+        "firstName":  "Elija",
+        "lastName":  "Lofton",
+        "team":  "Miami",
+        "weight":  230,
+        "height":  75,
+        "jersey":  9,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "108972"
+                       ]
+    },
+    {
+        "id":  "5079564",
+        "firstName":  "Ryan",
+        "lastName":  "Mack",
+        "team":  "Miami",
+        "weight":  170,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "109029"
+                       ]
+    },
+    {
+        "id":  "5079565",
+        "firstName":  "Booker",
+        "lastName":  "Pickett",
+        "team":  "Miami",
+        "weight":  210,
+        "height":  76,
+        "jersey":  33,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "108770"
+                       ]
+    },
+    {
+        "id":  "5079591",
+        "firstName":  "Jordan",
+        "lastName":  "Lyle",
+        "team":  "Miami",
+        "weight":  190,
+        "height":  72,
+        "jersey":  2,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "108831"
+                       ]
+    },
+    {
+        "id":  "5079661",
+        "firstName":  "Chance",
+        "lastName":  "Robinson",
+        "team":  "Miami",
+        "weight":  190,
+        "height":  74,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "108879"
+                       ]
+    },
+    {
+        "id":  "5079678",
+        "firstName":  "Justin",
+        "lastName":  "Scott",
+        "team":  "Miami",
+        "weight":  298,
+        "height":  76,
+        "jersey":  5,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "108708"
+                       ]
+    },
+    {
+        "id":  "5079745",
+        "firstName":  "Joshisa",
+        "lastName":  "Trader",
+        "team":  "Miami",
+        "weight":  180,
+        "height":  73,
+        "jersey":  1,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Hollywood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.0112014,
+        "homeLongitude":  -80.1494901,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "108740"
+                       ]
+    },
+    {
+        "id":  "5081246",
+        "firstName":  "Adam",
+        "lastName":  "Booker",
+        "team":  "Miami",
+        "weight":  205,
+        "height":  76,
+        "jersey":  46,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Holly Springs",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6512655,
+        "homeLongitude":  -78.8336218,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082015",
+        "firstName":  "Carter",
+        "lastName":  "Davis",
+        "team":  "Miami",
+        "weight":  210,
+        "height":  72,
+        "jersey":  38,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082923",
+        "firstName":  "Nick",
+        "lastName":  "Kelly",
+        "team":  "Miami",
+        "weight":  189,
+        "height":  71,
+        "jersey":  36,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Santa Rosa",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4404925,
+        "homeLongitude":  -122.7141049,
+        "homeCountyFIPS":  "06097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089172",
+        "firstName":  "Jadais",
+        "lastName":  "Richard",
+        "team":  "Miami",
+        "weight":  195,
+        "height":  73,
+        "jersey":  25,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "West Monroe",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5184775,
+        "homeLongitude":  -92.1476353,
+        "homeCountyFIPS":  "22073",
+        "recruitIds":  [
+                           "113911"
+                       ]
+    },
+    {
+        "id":  "5093694",
+        "firstName":  "Keionte",
+        "lastName":  "Scott",
+        "team":  "Miami",
+        "weight":  192,
+        "height":  72,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5096912",
+        "firstName":  "Jack",
+        "lastName":  "McManus",
+        "team":  "Miami",
+        "weight":  235,
+        "height":  74,
+        "jersey":  52,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Wallingford",
+        "homeState":  "CT",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4570418,
+        "homeLongitude":  -72.8231552,
+        "homeCountyFIPS":  "09009",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5098610",
+        "firstName":  "Terrell",
+        "lastName":  "Walden II",
+        "team":  "Miami",
+        "weight":  180,
+        "height":  69,
+        "jersey":  20,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Winter Garden",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5656649,
+        "homeLongitude":  -81.5856742,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5099873",
+        "firstName":  "Ian",
+        "lastName":  "Johnson",
+        "team":  "Miami",
+        "weight":  280,
+        "height":  70,
+        "jersey":  68,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110100",
+        "firstName":  "Judd",
+        "lastName":  "Anderson",
+        "team":  "Miami",
+        "weight":  220,
+        "height":  78,
+        "jersey":  15,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Gray",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0095802,
+        "homeLongitude":  -83.5337816,
+        "homeCountyFIPS":  "13169",
+        "recruitIds":  [
+                           "109391"
+                       ]
+    },
+    {
+        "id":  "5121892",
+        "firstName":  "Dylan",
+        "lastName":  "Joyce",
+        "team":  "Miami",
+        "weight":  215,
+        "height":  74,
+        "jersey":  94,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "Kyabram",
+        "homeState":  "VIC",
+        "homeCountry":  "Australia",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5126999",
+        "firstName":  "Marquise",
+        "lastName":  "Lightfoot",
+        "team":  "Miami",
+        "weight":  230,
+        "height":  77,
+        "jersey":  12,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Chicago",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8755616,
+        "homeLongitude":  -87.6244212,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+                           "108729"
+                       ]
+    },
+    {
+        "id":  "5127735",
+        "firstName":  "Xavier",
+        "lastName":  "Lucas",
+        "team":  "Miami",
+        "weight":  198,
+        "height":  74,
+        "jersey":  6,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Pompano Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.2378597,
+        "homeLongitude":  -80.1247667,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "109070"
+                       ]
+    },
+    {
+        "id":  "5132631",
+        "firstName":  "Cam",
+        "lastName":  "Pruitt",
+        "team":  "Miami",
+        "weight":  200,
+        "height":  74,
+        "jersey":  22,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Theodore",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.547295,
+        "homeLongitude":  -88.18020367595204,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "109189"
+                       ]
+    },
+    {
+        "id":  "5139099",
+        "firstName":  "Artavius",
+        "lastName":  "Jones",
+        "team":  "Miami",
+        "weight":  310,
+        "height":  75,
+        "jersey":  42,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Blountstown",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4435293,
+        "homeLongitude":  -85.0451953,
+        "homeCountyFIPS":  "12013",
+        "recruitIds":  [
+                           "108891"
+                       ]
+    },
+    {
+        "id":  "5141356",
+        "firstName":  "Seuseu",
+        "lastName":  "Alofaituli",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  74,
+        "jersey":  65,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "106315"
+                       ]
+    },
+    {
+        "id":  "5141368",
+        "firstName":  "Ja\u0027Boree",
+        "lastName":  "Antoine",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "New Iberia",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0035365,
+        "homeLongitude":  -91.8187285,
+        "homeCountyFIPS":  "22045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141370",
+        "firstName":  "Armondo",
+        "lastName":  "Blount",
+        "team":  "Miami",
+        "weight":  260,
+        "height":  76,
+        "jersey":  18,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "108726"
+                       ]
+    },
+    {
+        "id":  "5141389",
+        "firstName":  "Max",
+        "lastName":  "Buchanan",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  76,
+        "jersey":  66,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Sanford",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.8117297,
+        "homeLongitude":  -81.2680345,
+        "homeCountyFIPS":  "12117",
+        "recruitIds":  [
+                           "106548"
+                       ]
+    },
+    {
+        "id":  "5141467",
+        "firstName":  "Luka",
+        "lastName":  "Gilbert",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  79,
+        "jersey":  88,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "West Chester",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.3303357,
+        "homeLongitude":  -84.408275,
+        "homeCountyFIPS":  "39017",
+        "recruitIds":  [
+                           "106543"
+                       ]
+    },
+    {
+        "id":  "5141569",
+        "firstName":  "Ezekiel",
+        "lastName":  "Marcelin Jr.",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  71,
+        "jersey":  54,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "106722"
+                       ]
+    },
+    {
+        "id":  "5141593",
+        "firstName":  "Joshua",
+        "lastName":  "Moore",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  76,
+        "jersey":  3,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "106316"
+                       ]
+    },
+    {
+        "id":  "5141605",
+        "firstName":  "Luke",
+        "lastName":  "Nickel",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  74,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "106423"
+                       ]
+    },
+    {
+        "id":  "5141685",
+        "firstName":  "Amari",
+        "lastName":  "Wallace",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  70,
+        "jersey":  26,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "106594"
+                       ]
+    },
+    {
+        "id":  "5142262",
+        "firstName":  "Dylan",
+        "lastName":  "Day",
+        "team":  "Miami",
+        "weight":  200,
+        "height":  74,
+        "jersey":  23,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Baton Rouge",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4459596,
+        "homeLongitude":  -91.18738,
+        "homeCountyFIPS":  "22033",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142321",
+        "firstName":  "Chris",
+        "lastName":  "Wheatley-Humphrey",
+        "team":  "Miami",
+        "weight":  180,
+        "height":  72,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Dania Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.050783950000003,
+        "homeLongitude":  -80.14612392627231,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "109485"
+                       ]
+    },
+    {
+        "id":  "5142325",
+        "firstName":  "Juan",
+        "lastName":  "Minaya",
+        "team":  "Miami",
+        "weight":  330,
+        "height":  78,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Paramus",
+        "homeState":  "NJ",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.9452911,
+        "homeLongitude":  -74.0735899,
+        "homeCountyFIPS":  "34003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5142604",
+        "firstName":  "Brock",
+        "lastName":  "Schott",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  75,
+        "jersey":  19,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Leo",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8334972,
+        "homeLongitude":  -79.6150625,
+        "homeCountyFIPS":  "45041",
+        "recruitIds":  [
+                           "106456"
+                       ]
+    },
+    {
+        "id":  "5146111",
+        "firstName":  "Daylen",
+        "lastName":  "Russell",
+        "team":  "Miami",
+        "weight":  275,
+        "height":  75,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146424",
+        "firstName":  "Deryc",
+        "lastName":  "Plazz",
+        "team":  "Miami",
+        "weight":  275,
+        "height":  76,
+        "jersey":  79,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146893",
+        "firstName":  "Cole",
+        "lastName":  "McConathy II",
+        "team":  "Miami",
+        "weight":  225,
+        "height":  77,
+        "jersey":  44,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Spanish Fort",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6749127,
+        "homeLongitude":  -87.9152724,
+        "homeCountyFIPS":  "01003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5149474",
+        "firstName":  "Hayden",
+        "lastName":  "Lowe",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  77,
+        "jersey":  14,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "106266"
+                       ]
+    },
+    {
+        "id":  "5150903",
+        "firstName":  "Zechariah",
+        "lastName":  "Poyser",
+        "team":  "Miami",
+        "weight":  190,
+        "height":  74,
+        "jersey":  7,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Wildwood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.865264,
+        "homeLongitude":  -82.0389743,
+        "homeCountyFIPS":  "12119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150999",
+        "firstName":  "David",
+        "lastName":  "Blay Jr.",
+        "team":  "Miami",
+        "weight":  303,
+        "height":  76,
+        "jersey":  11,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Levittown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.1541257,
+        "homeLongitude":  -74.8408768,
+        "homeCountyFIPS":  "42017",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155865",
+        "firstName":  "Nino",
+        "lastName":  "Francavilla",
+        "team":  "Miami",
+        "weight":  295,
+        "height":  75,
+        "jersey":  55,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Toronto",
+        "homeState":  "ON",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "110743"
+                       ]
+    },
+    {
+        "id":  "5156998",
+        "firstName":  "CharMar",
+        "lastName":  "Brown",
+        "team":  "Miami",
+        "weight":  214,
+        "height":  71,
+        "jersey":  6,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159175",
+        "firstName":  "Malachi",
+        "lastName":  "Toney",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  71,
+        "jersey":  10,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "106549"
+                       ]
+    },
+    {
+        "id":  "5159947",
+        "firstName":  "Riply",
+        "lastName":  "Luna",
+        "team":  "Miami",
+        "weight":  205,
+        "height":  74,
+        "jersey":  81,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Kellogg",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159950",
+        "firstName":  "Kolby",
+        "lastName":  "Luna",
+        "team":  "Miami",
+        "weight":  205,
+        "height":  74,
+        "jersey":  86,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Kellogg",
+        "homeState":  "ID",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164331",
+        "firstName":  "Girard",
+        "lastName":  "Pringle Jr.",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  70,
+        "jersey":  22,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "106340"
+                       ]
+    },
+    {
+        "id":  "5164365",
+        "firstName":  "Daylyn",
+        "lastName":  "Upshaw",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  72,
+        "jersey":  13,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Columbus",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4609764,
+        "homeLongitude":  -84.9877094,
+        "homeCountyFIPS":  "13215",
+        "recruitIds":  [
+                           "106665"
+                       ]
+    },
+    {
+        "id":  "5168278",
+        "firstName":  "Joe",
+        "lastName":  "Borchers",
+        "team":  "Miami",
+        "weight":  210,
+        "height":  75,
+        "jersey":  18,
+        "year":  2,
+        "position":  "QB",
+        "homeCity":  "Sarasota",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.3364347,
+        "homeLongitude":  -82.5306527,
+        "homeCountyFIPS":  "12115",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5168282",
+        "firstName":  "Samuel",
+        "lastName":  "Coufal",
+        "team":  "Miami",
+        "weight":  250,
+        "height":  74,
+        "jersey":  92,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Wales",
+        "homeState":  "WI",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.0044549,
+        "homeLongitude":  -88.3767626,
+        "homeCountyFIPS":  "55133",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5168290",
+        "firstName":  "Cooper",
+        "lastName":  "Ricks",
+        "team":  "Miami",
+        "weight":  230,
+        "height":  75,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Davidson",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.4993031,
+        "homeLongitude":  -80.8486846,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5168292",
+        "firstName":  "Owen",
+        "lastName":  "Ruskavich",
+        "team":  "Miami",
+        "weight":  228,
+        "height":  79,
+        "jersey":  44,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Great Falls",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9981653,
+        "homeLongitude":  -77.2883157,
+        "homeCountyFIPS":  "51059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5168310",
+        "firstName":  "Braylon",
+        "lastName":  "Lamar",
+        "team":  "Miami",
+        "weight":  203,
+        "height":  72,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Cary",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.7883046,
+        "homeLongitude":  -78.7811964,
+        "homeCountyFIPS":  "37183",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5170143",
+        "firstName":  "Will",
+        "lastName":  "Rocha",
+        "team":  "Miami",
+        "weight":  175,
+        "height":  71,
+        "jersey":  97,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Mandeville",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3582305,
+        "homeLongitude":  -90.0657477,
+        "homeCountyFIPS":  "22103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5172033",
+        "firstName":  "Donta",
+        "lastName":  "Simpson",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  75,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Hollywood",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.0112014,
+        "homeLongitude":  -80.1494901,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "106802"
+                       ]
+    },
+    {
+        "id":  "5198250",
+        "firstName":  "Demetrius",
+        "lastName":  "Campbell",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  78,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "107271"
+                       ]
+    },
+    {
+        "id":  "5198284",
+        "firstName":  "Jaden",
+        "lastName":  "Wilkerson",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  78,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "107536"
+                       ]
+    },
+    {
+        "id":  "5198317",
+        "firstName":  "Mykah",
+        "lastName":  "Newton",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Gainesville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6519684,
+        "homeLongitude":  -82.3249846,
+        "homeCountyFIPS":  "12001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214513",
+        "firstName":  "Herbert",
+        "lastName":  "Scroggins III",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+                           "106429"
+                       ]
+    },
+    {
+        "id":  "5219831",
+        "firstName":  "Markel",
+        "lastName":  "Bell",
+        "team":  "Miami",
+        "weight":  340,
+        "height":  81,
+        "jersey":  70,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Cleveland",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7440023,
+        "homeLongitude":  -90.7248187,
+        "homeCountyFIPS":  "28011",
+        "recruitIds":  [
+                           "183036"
+                       ]
+    },
+    {
+        "id":  "5226970",
+        "firstName":  "Brennan",
+        "lastName":  "Burton",
+        "team":  "Miami",
+        "weight":  205,
+        "height":  72,
+        "jersey":  40,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Virginia Beach",
+        "homeState":  "VA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.8529841,
+        "homeLongitude":  -75.9774183,
+        "homeCountyFIPS":  "51810",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226971",
+        "firstName":  "Hunter",
+        "lastName":  "Carver",
+        "team":  "Miami",
+        "weight":  230,
+        "height":  76,
+        "jersey":  80,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Woodbury",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.92317,
+        "homeLongitude":  -92.9588282,
+        "homeCountyFIPS":  "27163",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226972",
+        "firstName":  "Andrew",
+        "lastName":  "Cohen",
+        "team":  "Miami",
+        "weight":  205,
+        "height":  74,
+        "jersey":  43,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Mahopac",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.371217,
+        "homeLongitude":  -73.73224142636172,
+        "homeCountyFIPS":  "36079",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226973",
+        "firstName":  "John",
+        "lastName":  "Connelly",
+        "team":  "Miami",
+        "weight":  220,
+        "height":  75,
+        "jersey":  74,
+        "year":  1,
+        "position":  "LS",
+        "homeCity":  "Huntsville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.729847,
+        "homeLongitude":  -86.5859011,
+        "homeCountyFIPS":  "01089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226974",
+        "firstName":  "Luke",
+        "lastName":  "D\u0027Alise",
+        "team":  "Miami",
+        "weight":  200,
+        "height":  72,
+        "jersey":  51,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Oak Park",
+        "homeState":  "IL",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.8878145,
+        "homeLongitude":  -87.7887615,
+        "homeCountyFIPS":  "17031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226976",
+        "firstName":  "OJ",
+        "lastName":  "Frederique Jr.",
+        "team":  "Miami",
+        "weight":  180,
+        "height":  72,
+        "jersey":  29,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Fort Lauderdale",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1223084,
+        "homeLongitude":  -80.1433786,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "109486"
+                       ]
+    },
+    {
+        "id":  "5226978",
+        "firstName":  "Dylan",
+        "lastName":  "Reiman",
+        "team":  "Miami",
+        "weight":  245,
+        "height":  78,
+        "jersey":  46,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Jupiter",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.9260832,
+        "homeLongitude":  -80.12108914060954,
+        "homeCountyFIPS":  "12099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226979",
+        "firstName":  "Casey",
+        "lastName":  "Rizzi",
+        "team":  "Miami",
+        "weight":  210,
+        "height":  72,
+        "jersey":  39,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Metairie",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.001852,
+        "homeLongitude":  -90.1767149159888,
+        "homeCountyFIPS":  "22051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226981",
+        "firstName":  "Stone",
+        "lastName":  "Stroud",
+        "team":  "Miami",
+        "weight":  160,
+        "height":  68,
+        "jersey":  47,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Coral Gables",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.72149,
+        "homeLongitude":  -80.2683838,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226982",
+        "firstName":  "Tucker",
+        "lastName":  "Tevepaugh",
+        "team":  "Miami",
+        "weight":  188,
+        "height":  71,
+        "jersey":  96,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Bluffton",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2371465,
+        "homeLongitude":  -80.8603868,
+        "homeCountyFIPS":  "45013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226983",
+        "firstName":  "Nick",
+        "lastName":  "Thomas",
+        "team":  "Miami",
+        "weight":  170,
+        "height":  68,
+        "jersey":  33,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Missouri City",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.6185669,
+        "homeLongitude":  -95.5377215,
+        "homeCountyFIPS":  "48157",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226984",
+        "firstName":  "Yerovi",
+        "lastName":  "Valdes Alfonso",
+        "team":  "Miami",
+        "weight":  350,
+        "height":  79,
+        "jersey":  74,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cape Coral",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.6059432,
+        "homeLongitude":  -81.9806771,
+        "homeCountyFIPS":  "12071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226985",
+        "firstName":  "Jack",
+        "lastName":  "Whitehouse",
+        "team":  "Miami",
+        "weight":  195,
+        "height":  70,
+        "jersey":  35,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5226986",
+        "firstName":  "Andres",
+        "lastName":  "Williams",
+        "team":  "Miami",
+        "weight":  175,
+        "height":  70,
+        "jersey":  48,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111352"
+                       ]
+    },
+    {
+        "id":  "5236220",
+        "firstName":  "Kellen",
+        "lastName":  "Wiley Jr.",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  76,
+        "jersey":  30,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "106438"
+                       ]
+    },
+    {
+        "id":  "5295127",
+        "firstName":  "Chris",
+        "lastName":  "Ewald Jr.",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  73,
+        "jersey":  20,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Sunrise",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1482449,
+        "homeLongitude":  -80.32888594100868,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "106433"
+                       ]
+    },
+    {
+        "id":  "5295128",
+        "firstName":  "Henry",
+        "lastName":  "Pikus",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  74,
+        "jersey":  37,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295129",
+        "firstName":  "Luke",
+        "lastName":  "Hoaglund",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  72,
+        "jersey":  48,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5295130",
+        "firstName":  "Bear",
+        "lastName":  "Cortes",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  74,
+        "jersey":  59,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Chattanooga",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0457219,
+        "homeLongitude":  -85.3094883,
+        "homeCountyFIPS":  "47065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5298737",
+        "firstName":  "Bryce",
+        "lastName":  "Fitzgerald",
+        "team":  "Miami",
+        "weight":  172,
+        "height":  73,
+        "jersey":  13,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5304420",
+        "firstName":  "Ralph",
+        "lastName":  "Scroggins",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  73,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Savannah",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.0809263,
+        "homeLongitude":  -81.0911768,
+        "homeCountyFIPS":  "13051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306780",
+        "firstName":  "Vinny",
+        "lastName":  "Gonzalez",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "",
+        "homeState":  "",
+        "homeCountry":  "",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5308136",
+        "firstName":  "Jr.",
+        "lastName":  "Donta Simpson",
+        "team":  "Miami",
+        "weight":  null,
+        "height":  null,
+        "jersey":  null,
+        "year":  2025,
+        "position":  null,
+        "homeCity":  null,
+        "homeState":  null,
+        "homeCountry":  null,
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    }
+]

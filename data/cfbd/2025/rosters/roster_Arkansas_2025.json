@@ -1,0 +1,2302 @@
+﻿[
+    {
+        "id":  "3116099",
+        "firstName":  "Monte",
+        "lastName":  "Harrison",
+        "team":  "Arkansas",
+        "weight":  230,
+        "height":  75,
+        "jersey":  11,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Lee\u0027s Summit",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9107156,
+        "homeLongitude":  -94.3821295,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4429039",
+        "firstName":  "Marcus",
+        "lastName":  "Dumervil",
+        "team":  "Arkansas",
+        "weight":  298,
+        "height":  77,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Lauderdale Lakes",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1667184,
+        "homeLongitude":  -80.2085565,
+        "homeCountyFIPS":  "12011",
+        "recruitIds":  [
+                           "118517"
+                       ]
+    },
+    {
+        "id":  "4430883",
+        "firstName":  "Stephen",
+        "lastName":  "Dix Jr.",
+        "team":  "Arkansas",
+        "weight":  240,
+        "height":  73,
+        "jersey":  14,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "118651"
+                       ]
+    },
+    {
+        "id":  "4431325",
+        "firstName":  "Taylen",
+        "lastName":  "Green",
+        "team":  "Arkansas",
+        "weight":  224,
+        "height":  78,
+        "jersey":  10,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Lewisville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.046233,
+        "homeLongitude":  -96.994174,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431570",
+        "firstName":  "Xavian",
+        "lastName":  "Sorey Jr.",
+        "team":  "Arkansas",
+        "weight":  231,
+        "height":  75,
+        "jersey":  10,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Campbellton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "115767"
+                       ]
+    },
+    {
+        "id":  "4596362",
+        "firstName":  "Justus",
+        "lastName":  "Boone",
+        "team":  "Arkansas",
+        "weight":  266,
+        "height":  76,
+        "jersey":  0,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Sumter",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9204354,
+        "homeLongitude":  -80.3414693,
+        "homeCountyFIPS":  "45085",
+        "recruitIds":  [
+                           "116066"
+                       ]
+    },
+    {
+        "id":  "4596437",
+        "firstName":  "AJ",
+        "lastName":  "Green",
+        "team":  "Arkansas",
+        "weight":  210,
+        "height":  70,
+        "jersey":  20,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "115931"
+                       ]
+    },
+    {
+        "id":  "4596541",
+        "firstName":  "Jordan",
+        "lastName":  "Young",
+        "team":  "Arkansas",
+        "weight":  203,
+        "height":  72,
+        "jersey":  4,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "116133"
+                       ]
+    },
+    {
+        "id":  "4682749",
+        "firstName":  "Kani",
+        "lastName":  "Walker",
+        "team":  "Arkansas",
+        "weight":  201,
+        "height":  74,
+        "jersey":  13,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684086",
+        "firstName":  "Phillip",
+        "lastName":  "Lee",
+        "team":  "Arkansas",
+        "weight":  240,
+        "height":  76,
+        "jersey":  1,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684173",
+        "firstName":  "O\u0027Mega",
+        "lastName":  "Blake",
+        "team":  "Arkansas",
+        "weight":  182,
+        "height":  74,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Rock Hill",
+        "homeState":  "SC",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.9248667,
+        "homeLongitude":  -81.0250784,
+        "homeCountyFIPS":  "45091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4684543",
+        "firstName":  "Julian",
+        "lastName":  "Neal",
+        "team":  "Arkansas",
+        "weight":  200,
+        "height":  74,
+        "jersey":  23,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7790262,
+        "homeLongitude":  -122.4199061,
+        "homeCountyFIPS":  "06075",
+        "recruitIds":  [
+                           "117305"
+                       ]
+    },
+    {
+        "id":  "4685374",
+        "firstName":  "Rodney",
+        "lastName":  "Hill",
+        "team":  "Arkansas",
+        "weight":  195,
+        "height":  70,
+        "jersey":  1,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Statesboro",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4490141,
+        "homeLongitude":  -81.7832912,
+        "homeCountyFIPS":  "13031",
+        "recruitIds":  [
+                           "115854"
+                       ]
+    },
+    {
+        "id":  "4685378",
+        "firstName":  "E\u0027Marion",
+        "lastName":  "Harris",
+        "team":  "Arkansas",
+        "weight":  300,
+        "height":  79,
+        "jersey":  76,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "113834"
+                       ]
+    },
+    {
+        "id":  "4685525",
+        "firstName":  "Jaheim",
+        "lastName":  "Singletary",
+        "team":  "Arkansas",
+        "weight":  196,
+        "height":  74,
+        "jersey":  15,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+                           "113570"
+                       ]
+    },
+    {
+        "id":  "4686658",
+        "firstName":  "Mike",
+        "lastName":  "Washington Jr.",
+        "team":  "Arkansas",
+        "weight":  223,
+        "height":  74,
+        "jersey":  4,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Utica",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.1009031,
+        "homeLongitude":  -75.2326641,
+        "homeCountyFIPS":  "36065",
+        "recruitIds":  [
+                           "118198"
+                       ]
+    },
+    {
+        "id":  "4691878",
+        "firstName":  "Cameron",
+        "lastName":  "Ball",
+        "team":  "Arkansas",
+        "weight":  326,
+        "height":  77,
+        "jersey":  5,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4696076",
+        "firstName":  "Shakur",
+        "lastName":  "Smalls",
+        "team":  "Arkansas",
+        "weight":  205,
+        "height":  72,
+        "jersey":  19,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4698435",
+        "firstName":  "Trent",
+        "lastName":  "Whalen",
+        "team":  "Arkansas",
+        "weight":  235,
+        "height":  75,
+        "jersey":  26,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4705561",
+        "firstName":  "Corey",
+        "lastName":  "Robinson II",
+        "team":  "Arkansas",
+        "weight":  307,
+        "height":  77,
+        "jersey":  51,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Roswell",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.02332,
+        "homeLongitude":  -84.360022,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "117242"
+                       ]
+    },
+    {
+        "id":  "4709774",
+        "firstName":  "Quentavius",
+        "lastName":  "Scandrett",
+        "team":  "Arkansas",
+        "weight":  201,
+        "height":  75,
+        "jersey":  8,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Clayton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "117478"
+                       ]
+    },
+    {
+        "id":  "4710000",
+        "firstName":  "Fernando",
+        "lastName":  "Carmona",
+        "team":  "Arkansas",
+        "weight":  325,
+        "height":  77,
+        "jersey":  55,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "117796"
+                       ]
+    },
+    {
+        "id":  "4710718",
+        "firstName":  "Andreas",
+        "lastName":  "Paaske",
+        "team":  "Arkansas",
+        "weight":  265,
+        "height":  78,
+        "jersey":  81,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Copenhagen",
+        "homeState":  null,
+        "homeCountry":  "Denmark",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "117901"
+                       ]
+    },
+    {
+        "id":  "4751465",
+        "firstName":  "Tim",
+        "lastName":  "Dawn",
+        "team":  "Arkansas",
+        "weight":  316,
+        "height":  74,
+        "jersey":  58,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Camden",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5845582,
+        "homeLongitude":  -92.8343294,
+        "homeCountyFIPS":  "05103",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4833237",
+        "firstName":  "Blake",
+        "lastName":  "Ford",
+        "team":  "Arkansas",
+        "weight":  222,
+        "height":  73,
+        "jersey":  40,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Arlington",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.701938999999996,
+        "homeLongitude":  -97.10562379033699,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4833606",
+        "firstName":  "David",
+        "lastName":  "Oke",
+        "team":  "Arkansas",
+        "weight":  312,
+        "height":  74,
+        "jersey":  92,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Lagos",
+        "homeState":  "",
+        "homeCountry":  "Nigeria",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4833623",
+        "firstName":  "Caden",
+        "lastName":  "Kitler",
+        "team":  "Arkansas",
+        "weight":  306,
+        "height":  75,
+        "jersey":  52,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "The Colony",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.0890094,
+        "homeLongitude":  -96.8863922,
+        "homeCountyFIPS":  "48121",
+        "recruitIds":  [
+                           "114933"
+                       ]
+    },
+    {
+        "id":  "4833624",
+        "firstName":  "Brayson",
+        "lastName":  "McHenry",
+        "team":  "Arkansas",
+        "weight":  202,
+        "height":  72,
+        "jersey":  21,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Texarkana",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.44628645,
+        "homeLongitude":  -94.07638067493534,
+        "homeCountyFIPS":  "48037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4834815",
+        "firstName":  "Kyle",
+        "lastName":  "Thompson",
+        "team":  "Arkansas",
+        "weight":  255,
+        "height":  75,
+        "jersey":  41,
+        "year":  3,
+        "position":  "FB",
+        "homeCity":  "Aledo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.69900905,
+        "homeLongitude":  -97.60396629774493,
+        "homeCountyFIPS":  "48367",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4837476",
+        "firstName":  "Caleb",
+        "lastName":  "Wooden",
+        "team":  "Arkansas",
+        "weight":  195,
+        "height":  73,
+        "jersey":  22,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Lawrenceville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9562149,
+        "homeLongitude":  -83.9879625,
+        "homeCountyFIPS":  "13135",
+        "recruitIds":  [
+                           "114394"
+                       ]
+    },
+    {
+        "id":  "4870071",
+        "firstName":  "Miguel",
+        "lastName":  "Mitchell",
+        "team":  "Arkansas",
+        "weight":  220,
+        "height":  73,
+        "jersey":  16,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Oxford",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5853695,
+        "homeLongitude":  -85.91428175037092,
+        "homeCountyFIPS":  "01121",
+        "recruitIds":  [
+                           "116204"
+                       ]
+    },
+    {
+        "id":  "4870619",
+        "firstName":  "Jalen",
+        "lastName":  "Brown",
+        "team":  "Arkansas",
+        "weight":  174,
+        "height":  73,
+        "jersey":  17,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870748",
+        "firstName":  "Andrew",
+        "lastName":  "Harris",
+        "team":  "Arkansas",
+        "weight":  223,
+        "height":  75,
+        "jersey":  24,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Orlando",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5421109,
+        "homeLongitude":  -81.3790304,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "111526"
+                       ]
+    },
+    {
+        "id":  "4870759",
+        "firstName":  "Ian",
+        "lastName":  "Geffrard",
+        "team":  "Arkansas",
+        "weight":  389,
+        "height":  77,
+        "jersey":  95,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Mableton",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8188333,
+        "homeLongitude":  -84.5822632,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4870761",
+        "firstName":  "Kaleb",
+        "lastName":  "James",
+        "team":  "Arkansas",
+        "weight":  265,
+        "height":  76,
+        "jersey":  99,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Mansfield",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5631924,
+        "homeLongitude":  -97.1416768,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "111943"
+                       ]
+    },
+    {
+        "id":  "4870844",
+        "firstName":  "Andy",
+        "lastName":  "Jean",
+        "team":  "Arkansas",
+        "weight":  184,
+        "height":  73,
+        "jersey":  14,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Miami",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  25.7742658,
+        "homeLongitude":  -80.1936589,
+        "homeCountyFIPS":  "12086",
+        "recruitIds":  [
+                           "111627"
+                       ]
+    },
+    {
+        "id":  "4872957",
+        "firstName":  "Raylen",
+        "lastName":  "Sharpe",
+        "team":  "Arkansas",
+        "weight":  165,
+        "height":  69,
+        "jersey":  6,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Allen",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1031744,
+        "homeLongitude":  -96.6705503,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+                           "120169"
+                       ]
+    },
+    {
+        "id":  "4876282",
+        "firstName":  "Devin",
+        "lastName":  "Bale",
+        "team":  "Arkansas",
+        "weight":  204,
+        "height":  75,
+        "jersey":  37,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "La Jolla",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.83259,
+        "homeLongitude":  -117.2716839,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4899360",
+        "firstName":  "Jaden",
+        "lastName":  "Platt",
+        "team":  "Arkansas",
+        "weight":  260,
+        "height":  77,
+        "jersey":  83,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Haslet",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.96116000000001,
+        "homeLongitude":  -97.34228157049023,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "111504"
+                       ]
+    },
+    {
+        "id":  "4918136",
+        "firstName":  "Quincy",
+        "lastName":  "Rhodes Jr.",
+        "team":  "Arkansas",
+        "weight":  276,
+        "height":  78,
+        "jersey":  97,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "North Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.769536,
+        "homeLongitude":  -92.2670941,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "111604"
+                       ]
+    },
+    {
+        "id":  "5079292",
+        "firstName":  "Jaden",
+        "lastName":  "Allen",
+        "team":  "Arkansas",
+        "weight":  165,
+        "height":  70,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Aledo",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.69900905,
+        "homeLongitude":  -97.60396629774493,
+        "homeCountyFIPS":  "48367",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079380",
+        "firstName":  "Charlie",
+        "lastName":  "Collins",
+        "team":  "Arkansas",
+        "weight":  255,
+        "height":  77,
+        "jersey":  9,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Pine Bluff",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2157064,
+        "homeLongitude":  -92.0140402,
+        "homeCountyFIPS":  "05069",
+        "recruitIds":  [
+                           "108780"
+                       ]
+    },
+    {
+        "id":  "5079476",
+        "firstName":  "Kavion",
+        "lastName":  "Henderson",
+        "team":  "Arkansas",
+        "weight":  257,
+        "height":  74,
+        "jersey":  6,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Leeds",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.506102,
+        "homeLongitude":  -86.61711816402307,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "109014"
+                       ]
+    },
+    {
+        "id":  "5079516",
+        "firstName":  "KJ",
+        "lastName":  "Jackson",
+        "team":  "Arkansas",
+        "weight":  220,
+        "height":  76,
+        "jersey":  7,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Montgomery",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.3669656,
+        "homeLongitude":  -86.3006485,
+        "homeCountyFIPS":  "01101",
+        "recruitIds":  [
+                           "109156"
+                       ]
+    },
+    {
+        "id":  "5079586",
+        "firstName":  "JacQawn",
+        "lastName":  "McRoy",
+        "team":  "Arkansas",
+        "weight":  344,
+        "height":  80,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Pinson",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.706205,
+        "homeLongitude":  -86.67007895992774,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "108854"
+                       ]
+    },
+    {
+        "id":  "5079589",
+        "firstName":  "Braylen",
+        "lastName":  "Russell",
+        "team":  "Arkansas",
+        "weight":  238,
+        "height":  73,
+        "jersey":  0,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Benton",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5645372,
+        "homeLongitude":  -92.586828,
+        "homeCountyFIPS":  "05125",
+        "recruitIds":  [
+                           "109052"
+                       ]
+    },
+    {
+        "id":  "5079715",
+        "firstName":  "Bradley",
+        "lastName":  "Shaw",
+        "team":  "Arkansas",
+        "weight":  235,
+        "height":  73,
+        "jersey":  7,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Hoover",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3848933,
+        "homeLongitude":  -86.8070484,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+                           "108934"
+                       ]
+    },
+    {
+        "id":  "5080704",
+        "firstName":  "Rykar",
+        "lastName":  "Acebo",
+        "team":  "Arkansas",
+        "weight":  201,
+        "height":  76,
+        "jersey":  80,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Jonesboro",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.8428646,
+        "homeLongitude":  -90.7034522,
+        "homeCountyFIPS":  "05031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5080706",
+        "firstName":  "Landon",
+        "lastName":  "Phipps",
+        "team":  "Arkansas",
+        "weight":  183,
+        "height":  72,
+        "jersey":  32,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Springdale",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1867442,
+        "homeLongitude":  -94.1288142,
+        "homeCountyFIPS":  "05143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5080708",
+        "firstName":  "Mason",
+        "lastName":  "Schueck",
+        "team":  "Arkansas",
+        "weight":  223,
+        "height":  74,
+        "jersey":  57,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5080713",
+        "firstName":  "Brooks",
+        "lastName":  "Edmonson",
+        "team":  "Arkansas",
+        "weight":  316,
+        "height":  76,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Bryant",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.5959265,
+        "homeLongitude":  -92.4890469,
+        "homeCountyFIPS":  "05125",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5083509",
+        "firstName":  "Rohan",
+        "lastName":  "Jones",
+        "team":  "Arkansas",
+        "weight":  236,
+        "height":  75,
+        "jersey":  88,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Montreal",
+        "homeState":  "PQ",
+        "homeCountry":  "Canada",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084223",
+        "firstName":  "Payton",
+        "lastName":  "Parks-Smith",
+        "team":  "Arkansas",
+        "weight":  208,
+        "height":  77,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Sterlington",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6944321,
+        "homeLongitude":  -92.0760295,
+        "homeCountyFIPS":  "36087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5085268",
+        "firstName":  "Larry",
+        "lastName":  "Worth III",
+        "team":  "Arkansas",
+        "weight":  225,
+        "height":  76,
+        "jersey":  3,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Baldwin",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3027384,
+        "homeLongitude":  -81.9753865,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5091017",
+        "firstName":  "Walker",
+        "lastName":  "Catsavis",
+        "team":  "Arkansas",
+        "weight":  176,
+        "height":  76,
+        "jersey":  86,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Fort Smith",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3872218,
+        "homeLongitude":  -94.4248983,
+        "homeCountyFIPS":  "05131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5103176",
+        "firstName":  "Ken",
+        "lastName":  "Talley",
+        "team":  "Arkansas",
+        "weight":  257,
+        "height":  75,
+        "jersey":  11,
+        "year":  3,
+        "position":  "DL",
+        "homeCity":  "Philadelphia",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.9527237,
+        "homeLongitude":  -75.1635262,
+        "homeCountyFIPS":  "42101",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5104279",
+        "firstName":  "Kavion",
+        "lastName":  "Broussard",
+        "team":  "Arkansas",
+        "weight":  306,
+        "height":  78,
+        "jersey":  75,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "New Iberia",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0035365,
+        "homeLongitude":  -91.8187285,
+        "homeCountyFIPS":  "22045",
+        "recruitIds":  [
+                           "109362"
+                       ]
+    },
+    {
+        "id":  "5107937",
+        "firstName":  "Selman",
+        "lastName":  "Bridges",
+        "team":  "Arkansas",
+        "weight":  181,
+        "height":  74,
+        "jersey":  2,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Temple",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.098207,
+        "homeLongitude":  -97.3427847,
+        "homeCountyFIPS":  "48027",
+        "recruitIds":  [
+                           "108835"
+                       ]
+    },
+    {
+        "id":  "5120970",
+        "firstName":  "Ismael",
+        "lastName":  "Cisse",
+        "team":  "Arkansas",
+        "weight":  198,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Denver",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7392364,
+        "homeLongitude":  -104.9848623,
+        "homeCountyFIPS":  "08031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5121666",
+        "firstName":  "Kam",
+        "lastName":  "Shanks",
+        "team":  "Arkansas",
+        "weight":  170,
+        "height":  68,
+        "jersey":  15,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Prattville",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.4640245,
+        "homeLongitude":  -86.4596966,
+        "homeCountyFIPS":  "01001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5123477",
+        "firstName":  "Courtney",
+        "lastName":  "Crutchfield",
+        "team":  "Arkansas",
+        "weight":  195,
+        "height":  74,
+        "jersey":  2,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Pine Bluff",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2157064,
+        "homeLongitude":  -92.0140402,
+        "homeCountyFIPS":  "05069",
+        "recruitIds":  [
+                           "108798"
+                       ]
+    },
+    {
+        "id":  "5126470",
+        "firstName":  "Trever",
+        "lastName":  "Jackson",
+        "team":  "Arkansas",
+        "weight":  187,
+        "height":  75,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Winter Garden",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.5656649,
+        "homeLongitude":  -81.5856742,
+        "homeCountyFIPS":  "12095",
+        "recruitIds":  [
+                           "109089"
+                       ]
+    },
+    {
+        "id":  "5141369",
+        "firstName":  "Markeylin",
+        "lastName":  "Batton",
+        "team":  "Arkansas",
+        "weight":  180,
+        "height":  70,
+        "jersey":  25,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Atlanta",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1162131,
+        "homeLongitude":  -94.1663493,
+        "homeCountyFIPS":  "48067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141449",
+        "firstName":  "Ja\u0027Kayden",
+        "lastName":  "Ferguson",
+        "team":  "Arkansas",
+        "weight":  182,
+        "height":  74,
+        "jersey":  5,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141579",
+        "firstName":  "Kevin",
+        "lastName":  "Oatis",
+        "team":  "Arkansas",
+        "weight":  288,
+        "height":  75,
+        "jersey":  91,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Hattiesburg",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.3271189,
+        "homeLongitude":  -89.2903392,
+        "homeCountyFIPS":  "28035",
+        "recruitIds":  [
+                           "106517"
+                       ]
+    },
+    {
+        "id":  "5141679",
+        "firstName":  "Reginald",
+        "lastName":  "Vaughn",
+        "team":  "Arkansas",
+        "weight":  286,
+        "height":  74,
+        "jersey":  94,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Brandon",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.2731475,
+        "homeLongitude":  -89.9868058,
+        "homeCountyFIPS":  "28121",
+        "recruitIds":  [
+                           "106740"
+                       ]
+    },
+    {
+        "id":  "5141745",
+        "firstName":  "Tavion",
+        "lastName":  "Wallace",
+        "team":  "Arkansas",
+        "weight":  228,
+        "height":  73,
+        "jersey":  25,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Jesup",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.6074365,
+        "homeLongitude":  -81.8853924,
+        "homeCountyFIPS":  "13305",
+        "recruitIds":  [
+                           "106371"
+                       ]
+    },
+    {
+        "id":  "5142236",
+        "firstName":  "Grayson",
+        "lastName":  "Wilson",
+        "team":  "Arkansas",
+        "weight":  211,
+        "height":  75,
+        "jersey":  8,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "North Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.769536,
+        "homeLongitude":  -92.2670941,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "106703"
+                       ]
+    },
+    {
+        "id":  "5146719",
+        "firstName":  "CJ",
+        "lastName":  "Brown",
+        "team":  "Arkansas",
+        "weight":  194,
+        "height":  73,
+        "jersey":  3,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Bentonville",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3728538,
+        "homeLongitude":  -94.2088172,
+        "homeCountyFIPS":  "05007",
+        "recruitIds":  [
+                           "109445"
+                       ]
+    },
+    {
+        "id":  "5146871",
+        "firstName":  "Kobe",
+        "lastName":  "Branham",
+        "team":  "Arkansas",
+        "weight":  326,
+        "height":  77,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Fort Smith",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.3872218,
+        "homeLongitude":  -94.4248983,
+        "homeCountyFIPS":  "05131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147148",
+        "firstName":  "Justin",
+        "lastName":  "Logan",
+        "team":  "Arkansas",
+        "weight":  232,
+        "height":  74,
+        "jersey":  28,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Kennesaw",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0234337,
+        "homeLongitude":  -84.6154897,
+        "homeCountyFIPS":  "13067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147153",
+        "firstName":  "Wyatt",
+        "lastName":  "Simmons",
+        "team":  "Arkansas",
+        "weight":  230,
+        "height":  73,
+        "jersey":  42,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Searcy",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2506406,
+        "homeLongitude":  -91.7362488,
+        "homeCountyFIPS":  "05145",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147383",
+        "firstName":  "Ahkhari",
+        "lastName":  "Johnson",
+        "team":  "Arkansas",
+        "weight":  185,
+        "height":  71,
+        "jersey":  27,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Texarkana",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.44628645,
+        "homeLongitude":  -94.07638067493534,
+        "homeCountyFIPS":  "48037",
+        "recruitIds":  [
+                           "109453"
+                       ]
+    },
+    {
+        "id":  "5150260",
+        "firstName":  "Ashton",
+        "lastName":  "Ngo",
+        "team":  "Arkansas",
+        "weight":  233,
+        "height":  71,
+        "jersey":  30,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Andover",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7139041,
+        "homeLongitude":  -97.1364294,
+        "homeCountyFIPS":  "20015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150261",
+        "firstName":  "Jabrae",
+        "lastName":  "Shaw",
+        "team":  "Arkansas",
+        "weight":  195,
+        "height":  70,
+        "jersey":  34,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Pine Bluff",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2157064,
+        "homeLongitude":  -92.0140402,
+        "homeCountyFIPS":  "05069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150263",
+        "firstName":  "Anton",
+        "lastName":  "Pierce",
+        "team":  "Arkansas",
+        "weight":  208,
+        "height":  74,
+        "jersey":  38,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150266",
+        "firstName":  "Maddox",
+        "lastName":  "Lassiter",
+        "team":  "Arkansas",
+        "weight":  246,
+        "height":  75,
+        "jersey":  47,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Warren",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6126086,
+        "homeLongitude":  -92.0645831,
+        "homeCountyFIPS":  "05011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150267",
+        "firstName":  "Braylon",
+        "lastName":  "Watson",
+        "team":  "Arkansas",
+        "weight":  213,
+        "height":  74,
+        "jersey":  47,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Malvern",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3623149,
+        "homeLongitude":  -92.8129463,
+        "homeCountyFIPS":  "05059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150269",
+        "firstName":  "Max",
+        "lastName":  "Schmidly",
+        "team":  "Arkansas",
+        "weight":  219,
+        "height":  75,
+        "jersey":  45,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Charlotte",
+        "homeState":  "NC",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2272,
+        "homeLongitude":  -80.843083,
+        "homeCountyFIPS":  "37119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150270",
+        "firstName":  "Donovan",
+        "lastName":  "Whitten",
+        "team":  "Arkansas",
+        "weight":  252,
+        "height":  75,
+        "jersey":  52,
+        "year":  2,
+        "position":  "DL",
+        "homeCity":  "Arkadelphia",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1209292,
+        "homeLongitude":  -93.053784,
+        "homeCountyFIPS":  "05019",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150273",
+        "firstName":  "Aaron",
+        "lastName":  "Smith",
+        "team":  "Arkansas",
+        "weight":  300,
+        "height":  78,
+        "jersey":  65,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Conway",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.0886963,
+        "homeLongitude":  -92.4421011,
+        "homeCountyFIPS":  "05045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5150277",
+        "firstName":  "Jace",
+        "lastName":  "Petty",
+        "team":  "Arkansas",
+        "weight":  172,
+        "height":  68,
+        "jersey":  85,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Frisco",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1506744,
+        "homeLongitude":  -96.8236116,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155167",
+        "firstName":  "Keyshawn",
+        "lastName":  "Blackstock",
+        "team":  "Arkansas",
+        "weight":  320,
+        "height":  77,
+        "jersey":  54,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Covington",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5967815,
+        "homeLongitude":  -83.8601827,
+        "homeCountyFIPS":  "13217",
+        "recruitIds":  [
+                           "183223"
+                       ]
+    },
+    {
+        "id":  "5159142",
+        "firstName":  "Zach",
+        "lastName":  "Haber",
+        "team":  "Arkansas",
+        "weight":  200,
+        "height":  70,
+        "jersey":  49,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Durango",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.2713951,
+        "homeLongitude":  -107.8815978,
+        "homeCountyFIPS":  "08067",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167190",
+        "firstName":  "JJ",
+        "lastName":  "Shelton",
+        "team":  "Arkansas",
+        "weight":  202,
+        "height":  73,
+        "jersey":  20,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Dallas",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7762719,
+        "homeLongitude":  -96.7968559,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5180487",
+        "firstName":  "Kash",
+        "lastName":  "Courtney",
+        "team":  "Arkansas",
+        "weight":  285,
+        "height":  76,
+        "jersey":  53,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Carthage",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1570412,
+        "homeLongitude":  -94.338114,
+        "homeCountyFIPS":  "48365",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193351",
+        "firstName":  "Krosse",
+        "lastName":  "Johnson",
+        "team":  "Arkansas",
+        "weight":  176,
+        "height":  70,
+        "jersey":  18,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "New Orleans",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9499323,
+        "homeLongitude":  -90.0701156,
+        "homeCountyFIPS":  "22071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5195482",
+        "firstName":  "Keiundre",
+        "lastName":  "Johnson",
+        "team":  "Arkansas",
+        "weight":  263,
+        "height":  75,
+        "jersey":  93,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Terrell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7359626,
+        "homeLongitude":  -96.2752569,
+        "homeCountyFIPS":  "48257",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5199942",
+        "firstName":  "Caleb",
+        "lastName":  "Bell",
+        "team":  "Arkansas",
+        "weight":  287,
+        "height":  75,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Alpharetta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0709576,
+        "homeLongitude":  -84.2747329,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "106702"
+                       ]
+    },
+    {
+        "id":  "5201871",
+        "firstName":  "Antonio",
+        "lastName":  "Jordan",
+        "team":  "Arkansas",
+        "weight":  230,
+        "height":  78,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Warren",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6126086,
+        "homeLongitude":  -92.0645831,
+        "homeCountyFIPS":  "05011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5214472",
+        "firstName":  "LJ",
+        "lastName":  "Prudhomme",
+        "team":  "Arkansas",
+        "weight":  295,
+        "height":  75,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+                           "107038"
+                       ]
+    },
+    {
+        "id":  "5214818",
+        "firstName":  "Blake",
+        "lastName":  "Cherry",
+        "team":  "Arkansas",
+        "weight":  309,
+        "height":  77,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Claremore",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.3126005,
+        "homeLongitude":  -95.6160686,
+        "homeCountyFIPS":  "40131",
+        "recruitIds":  [
+                           "107456"
+                       ]
+    },
+    {
+        "id":  "5216560",
+        "firstName":  "Trent",
+        "lastName":  "Sellers",
+        "team":  "Arkansas",
+        "weight":  245,
+        "height":  76,
+        "jersey":  43,
+        "year":  1,
+        "position":  "DL",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "106803"
+                       ]
+    },
+    {
+        "id":  "5218698",
+        "firstName":  "Zach",
+        "lastName":  "Taylor",
+        "team":  "Arkansas",
+        "weight":  173,
+        "height":  76,
+        "jersey":  82,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Yoakum",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.289352,
+        "homeLongitude":  -97.1492978,
+        "homeCountyFIPS":  "48123",
+        "recruitIds":  [
+                           "110985"
+                       ]
+    },
+    {
+        "id":  "5218699",
+        "firstName":  "Cade",
+        "lastName":  "Fields",
+        "team":  "Arkansas",
+        "weight":  210,
+        "height":  73,
+        "jersey":  36,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Fayetteville",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0625843,
+        "homeLongitude":  -94.1574328,
+        "homeCountyFIPS":  "05143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218701",
+        "firstName":  "Preston",
+        "lastName":  "Davis",
+        "team":  "Arkansas",
+        "weight":  218,
+        "height":  71,
+        "jersey":  45,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218702",
+        "firstName":  "Charlie",
+        "lastName":  "Von Der Meden",
+        "team":  "Arkansas",
+        "weight":  182,
+        "height":  72,
+        "jersey":  46,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "Tomball",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0971621,
+        "homeLongitude":  -95.6160549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218703",
+        "firstName":  "Joseph",
+        "lastName":  "Whitt",
+        "team":  "Arkansas",
+        "weight":  206,
+        "height":  72,
+        "jersey":  48,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Prosper",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.2385763,
+        "homeLongitude":  -96.7866058,
+        "homeCountyFIPS":  "48085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218704",
+        "firstName":  "Jonas",
+        "lastName":  "Nantze",
+        "team":  "Arkansas",
+        "weight":  298,
+        "height":  77,
+        "jersey":  60,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Springdale",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1867442,
+        "homeLongitude":  -94.1288142,
+        "homeCountyFIPS":  "05143",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218705",
+        "firstName":  "Alex",
+        "lastName":  "Johnson",
+        "team":  "Arkansas",
+        "weight":  299,
+        "height":  75,
+        "jersey":  62,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5218708",
+        "firstName":  "Danny",
+        "lastName":  "Saili",
+        "team":  "Arkansas",
+        "weight":  325,
+        "height":  75,
+        "jersey":  88,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Topeka",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.049011,
+        "homeLongitude":  -95.677556,
+        "homeCountyFIPS":  "20177",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219533",
+        "firstName":  "Scott",
+        "lastName":  "Starzyk",
+        "team":  "Arkansas",
+        "weight":  171,
+        "height":  70,
+        "jersey":  80,
+        "year":  1,
+        "position":  "PK",
+        "homeCity":  "The Woodlands",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.1734194,
+        "homeLongitude":  -95.504686,
+        "homeCountyFIPS":  "48339",
+        "recruitIds":  [
+                           "108454"
+                       ]
+    },
+    {
+        "id":  "5220589",
+        "firstName":  "Nigel",
+        "lastName":  "Pringle",
+        "team":  "Arkansas",
+        "weight":  178,
+        "height":  74,
+        "jersey":  17,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "107297"
+                       ]
+    },
+    {
+        "id":  "5222256",
+        "firstName":  "Taijh",
+        "lastName":  "Overton",
+        "team":  "Arkansas",
+        "weight":  190,
+        "height":  74,
+        "jersey":  18,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Mobile",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.6943566,
+        "homeLongitude":  -88.0430541,
+        "homeCountyFIPS":  "01097",
+        "recruitIds":  [
+                           "107130"
+                       ]
+    },
+    {
+        "id":  "5222564",
+        "firstName":  "Cam",
+        "lastName":  "Settles",
+        "team":  "Arkansas",
+        "weight":  204,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5236182",
+        "firstName":  "Gavin",
+        "lastName":  "Garretson",
+        "team":  "Arkansas",
+        "weight":  254,
+        "height":  79,
+        "jersey":  89,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Chico",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7284945,
+        "homeLongitude":  -121.8374777,
+        "homeCountyFIPS":  "06007",
+        "recruitIds":  [
+                           "107879"
+                       ]
+    },
+    {
+        "id":  "5257399",
+        "firstName":  "Gavin",
+        "lastName":  "Rush",
+        "team":  "Arkansas",
+        "weight":  194,
+        "height":  75,
+        "jersey":  36,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Franklin",
+        "homeState":  "TN",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.925193,
+        "homeLongitude":  -86.8689365,
+        "homeCountyFIPS":  "47187",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293670",
+        "firstName":  "Keshawn",
+        "lastName":  "Davila",
+        "team":  "Arkansas",
+        "weight":  165,
+        "height":  73,
+        "jersey":  21,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Tampa",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.9477595,
+        "homeLongitude":  -82.458444,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "182928"
+                       ]
+    },
+    {
+        "id":  "5293671",
+        "firstName":  "Jeremiah",
+        "lastName":  "Beck Jr.",
+        "team":  "Arkansas",
+        "weight":  232,
+        "height":  76,
+        "jersey":  33,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Fontana",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0922335,
+        "homeLongitude":  -117.435048,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293672",
+        "firstName":  "Hutson",
+        "lastName":  "Hendrix",
+        "team":  "Arkansas",
+        "weight":  215,
+        "height":  70,
+        "jersey":  35,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Boerne",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7946641,
+        "homeLongitude":  -98.7319703,
+        "homeCountyFIPS":  "48259",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293673",
+        "firstName":  "Frank",
+        "lastName":  "Mulipola",
+        "team":  "Arkansas",
+        "weight":  275,
+        "height":  76,
+        "jersey":  44,
+        "year":  4,
+        "position":  "DL",
+        "homeCity":  "Pago Pago",
+        "homeState":  "",
+        "homeCountry":  "American Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293674",
+        "firstName":  "Shaq",
+        "lastName":  "McRoy",
+        "team":  "Arkansas",
+        "weight":  362,
+        "height":  80,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Bessemer",
+        "homeState":  "AL",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3823635,
+        "homeLongitude":  -86.91720475,
+        "homeCountyFIPS":  "01073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5293675",
+        "firstName":  "Bubba",
+        "lastName":  "Craig",
+        "team":  "Arkansas",
+        "weight":  307,
+        "height":  80,
+        "jersey":  78,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Fort Wayne",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.0799898,
+        "homeLongitude":  -85.1386015,
+        "homeCountyFIPS":  "18003",
+        "recruitIds":  [
+                           "182950"
+                       ]
+    },
+    {
+        "id":  "5293676",
+        "firstName":  "Grant",
+        "lastName":  "Karnes",
+        "team":  "Arkansas",
+        "weight":  180,
+        "height":  73,
+        "jersey":  84,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Greenwood",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.2156489,
+        "homeLongitude":  -94.2557663,
+        "homeCountyFIPS":  "05131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5306454",
+        "firstName":  "Lionel",
+        "lastName":  "Prudhomme Jr",
+        "team":  "Arkansas",
+        "weight":  318,
+        "height":  75,
+        "jersey":  56,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Shreveport",
+        "homeState":  "LA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.5221828,
+        "homeLongitude":  -93.7651944,
+        "homeCountyFIPS":  "22017",
+        "recruitIds":  [
+
+                       ]
+    }
+]

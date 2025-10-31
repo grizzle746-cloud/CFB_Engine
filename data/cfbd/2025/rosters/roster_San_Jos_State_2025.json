@@ -1,0 +1,2062 @@
+﻿[
+    {
+        "id":  "4613196",
+        "firstName":  "Mata",
+        "lastName":  "Hola",
+        "team":  "San José State",
+        "weight":  265,
+        "height":  74,
+        "jersey":  94,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Sandy",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5664878,
+        "homeLongitude":  -111.838904,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4683867",
+        "firstName":  "Xavier",
+        "lastName":  "Ward",
+        "team":  "San José State",
+        "weight":  211,
+        "height":  72,
+        "jersey":  7,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Corona",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8752945,
+        "homeLongitude":  -117.5664449,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4685254",
+        "firstName":  "Jabari",
+        "lastName":  "Bates",
+        "team":  "San José State",
+        "weight":  179,
+        "height":  67,
+        "jersey":  6,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Compton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.894927,
+        "homeLongitude":  -118.226624,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "114700"
+                       ]
+    },
+    {
+        "id":  "4685536",
+        "firstName":  "Dejon",
+        "lastName":  "Roney",
+        "team":  "San José State",
+        "weight":  271,
+        "height":  73,
+        "jersey":  48,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Rancho Cucamonga",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1033192,
+        "homeLongitude":  -117.5751735,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "114066"
+                       ]
+    },
+    {
+        "id":  "4685591",
+        "firstName":  "Larry",
+        "lastName":  "Turner-Gooden",
+        "team":  "San José State",
+        "weight":  212,
+        "height":  71,
+        "jersey":  3,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "113826"
+                       ]
+    },
+    {
+        "id":  "4687017",
+        "firstName":  "Jackson",
+        "lastName":  "Canaan",
+        "team":  "San José State",
+        "weight":  227,
+        "height":  74,
+        "jersey":  85,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "125280"
+                       ]
+    },
+    {
+        "id":  "4694149",
+        "firstName":  "Walker",
+        "lastName":  "Eget",
+        "team":  "San José State",
+        "weight":  223,
+        "height":  75,
+        "jersey":  5,
+        "year":  4,
+        "position":  "QB",
+        "homeCity":  "Santa Clarita",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3916641,
+        "homeLongitude":  -118.542586,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "117120"
+                       ]
+    },
+    {
+        "id":  "4696726",
+        "firstName":  "Grant",
+        "lastName":  "Norberg",
+        "team":  "San José State",
+        "weight":  242,
+        "height":  79,
+        "jersey":  87,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4701313",
+        "firstName":  "Nate",
+        "lastName":  "Lewis",
+        "team":  "San José State",
+        "weight":  254,
+        "height":  77,
+        "jersey":  99,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Carmichael",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.62709845,
+        "homeLongitude":  -121.32224222755409,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "120416"
+                       ]
+    },
+    {
+        "id":  "4819254",
+        "firstName":  "Laakea",
+        "lastName":  "Kapoi",
+        "team":  "San José State",
+        "weight":  295,
+        "height":  75,
+        "jersey":  73,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Makakilo",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "114737"
+                       ]
+    },
+    {
+        "id":  "4870677",
+        "firstName":  "Maliki",
+        "lastName":  "Crawford",
+        "team":  "San José State",
+        "weight":  185,
+        "height":  76,
+        "jersey":  2,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Oxnard",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1976308,
+        "homeLongitude":  -119.1803818,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+                           "111585"
+                       ]
+    },
+    {
+        "id":  "4870905",
+        "firstName":  "Caleb",
+        "lastName":  "Presley",
+        "team":  "San José State",
+        "weight":  177,
+        "height":  72,
+        "jersey":  0,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Federal Way",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.313494,
+        "homeLongitude":  -122.3393103,
+        "homeCountyFIPS":  "53033",
+        "recruitIds":  [
+                           "111461"
+                       ]
+    },
+    {
+        "id":  "4870994",
+        "firstName":  "Malachi",
+        "lastName":  "Riley",
+        "team":  "San José State",
+        "weight":  168,
+        "height":  73,
+        "jersey":  11,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Moreno Valley",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.937517,
+        "homeLongitude":  -117.2305944,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4871099",
+        "firstName":  "Denaris",
+        "lastName":  "DeRosa Jr.",
+        "team":  "San José State",
+        "weight":  281,
+        "height":  74,
+        "jersey":  65,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Redwood City",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4863239,
+        "homeLongitude":  -122.2325233,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "115477"
+                       ]
+    },
+    {
+        "id":  "4875309",
+        "firstName":  "Denis",
+        "lastName":  "Lynch",
+        "team":  "San José State",
+        "weight":  190,
+        "height":  67,
+        "jersey":  48,
+        "year":  4,
+        "position":  "PK",
+        "homeCity":  "Newbury Park",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.183671,
+        "homeLongitude":  -118.9118302,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4875542",
+        "firstName":  "Justin",
+        "lastName":  "Stearns",
+        "team":  "San José State",
+        "weight":  250,
+        "height":  74,
+        "jersey":  57,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "114965"
+                       ]
+    },
+    {
+        "id":  "4875646",
+        "firstName":  "Jalen",
+        "lastName":  "Bainer",
+        "team":  "San José State",
+        "weight":  186,
+        "height":  70,
+        "jersey":  15,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "San Marcos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1433723,
+        "homeLongitude":  -117.1661449,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "120996"
+                       ]
+    },
+    {
+        "id":  "4875647",
+        "firstName":  "Jalen",
+        "lastName":  "Apalit-Williams",
+        "team":  "San José State",
+        "weight":  193,
+        "height":  73,
+        "jersey":  7,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Martinez",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0138934,
+        "homeLongitude":  -122.1338674,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "119860"
+                       ]
+    },
+    {
+        "id":  "4875654",
+        "firstName":  "Hudson",
+        "lastName":  "Mesa",
+        "team":  "San José State",
+        "weight":  293,
+        "height":  73,
+        "jersey":  60,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Mountain View",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3893889,
+        "homeLongitude":  -122.0832101,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4906882",
+        "firstName":  "Kejuan",
+        "lastName":  "Bullard Jr.",
+        "team":  "San José State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  5,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Watts",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.9405674,
+        "homeLongitude":  -118.2428485,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "115332"
+                       ]
+    },
+    {
+        "id":  "4911964",
+        "firstName":  "Uluakinofo",
+        "lastName":  "Taliauli",
+        "team":  "San José State",
+        "weight":  294,
+        "height":  75,
+        "jersey":  69,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Millbrae",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5985468,
+        "homeLongitude":  -122.3871942,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "114877"
+                       ]
+    },
+    {
+        "id":  "4917332",
+        "firstName":  "Jordan",
+        "lastName":  "Pollard",
+        "team":  "San José State",
+        "weight":  202,
+        "height":  73,
+        "jersey":  1,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "115668"
+                       ]
+    },
+    {
+        "id":  "5079641",
+        "firstName":  "Lamar",
+        "lastName":  "Radcliffe",
+        "team":  "San José State",
+        "weight":  220,
+        "height":  73,
+        "jersey":  2,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "109345"
+                       ]
+    },
+    {
+        "id":  "5079685",
+        "firstName":  "Manuel",
+        "lastName":  "Serna",
+        "team":  "San José State",
+        "weight":  282,
+        "height":  77,
+        "jersey":  76,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Pittsburg",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.0181745,
+        "homeLongitude":  -121.8901232,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+                           "110745"
+                       ]
+    },
+    {
+        "id":  "5082587",
+        "firstName":  "Matthew",
+        "lastName":  "Coleman",
+        "team":  "San José State",
+        "weight":  171,
+        "height":  72,
+        "jersey":  14,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Carson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8322043,
+        "homeLongitude":  -118.2517547,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082592",
+        "firstName":  "Ethan",
+        "lastName":  "Powell",
+        "team":  "San José State",
+        "weight":  216,
+        "height":  74,
+        "jersey":  26,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "San Bernardino",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1083449,
+        "homeLongitude":  -117.2897652,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082598",
+        "firstName":  "Joseph",
+        "lastName":  "Harbert",
+        "team":  "San José State",
+        "weight":  288,
+        "height":  75,
+        "jersey":  75,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "San Francisco",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7790262,
+        "homeLongitude":  -122.4199061,
+        "homeCountyFIPS":  "06075",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5082652",
+        "firstName":  "Mason",
+        "lastName":  "Starling",
+        "team":  "San José State",
+        "weight":  200,
+        "height":  76,
+        "jersey":  9,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Tacoma",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  47.2495798,
+        "homeLongitude":  -122.4398746,
+        "homeCountyFIPS":  "53053",
+        "recruitIds":  [
+                           "183493"
+                       ]
+    },
+    {
+        "id":  "5083701",
+        "firstName":  "Joseph",
+        "lastName":  "Bey",
+        "team":  "San José State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  27,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "110183"
+                       ]
+    },
+    {
+        "id":  "5085193",
+        "firstName":  "Trent",
+        "lastName":  "Carrizosa",
+        "team":  "San José State",
+        "weight":  232,
+        "height":  76,
+        "jersey":  49,
+        "year":  3,
+        "position":  "P",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5088325",
+        "firstName":  "Blake",
+        "lastName":  "Tabaracci",
+        "team":  "San José State",
+        "weight":  232,
+        "height":  73,
+        "jersey":  40,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Park City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.6460635,
+        "homeLongitude":  -111.4979741,
+        "homeCountyFIPS":  "49043",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5089217",
+        "firstName":  "Hunter",
+        "lastName":  "Nowell",
+        "team":  "San José State",
+        "weight":  206,
+        "height":  73,
+        "jersey":  31,
+        "year":  2,
+        "position":  "DB",
+        "homeCity":  "Huntington Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6783336,
+        "homeLongitude":  -118.0000166,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "113444"
+                       ]
+    },
+    {
+        "id":  "5089859",
+        "firstName":  "Floyd",
+        "lastName":  "Chalk IV",
+        "team":  "San José State",
+        "weight":  192,
+        "height":  67,
+        "jersey":  3,
+        "year":  4,
+        "position":  "RB",
+        "homeCity":  "Mission Hills",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.687584,
+        "homeLongitude":  -120.43901754304565,
+        "homeCountyFIPS":  "06083",
+        "recruitIds":  [
+                           "114986"
+                       ]
+    },
+    {
+        "id":  "5097714",
+        "firstName":  "Peseti",
+        "lastName":  "Lapuaho",
+        "team":  "San José State",
+        "weight":  285,
+        "height":  76,
+        "jersey":  79,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "West Valley City",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.696629,
+        "homeLongitude":  -111.9867271,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5102181",
+        "firstName":  "AJ",
+        "lastName":  "Campos",
+        "team":  "San José State",
+        "weight":  238,
+        "height":  73,
+        "jersey":  44,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Upland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.09751,
+        "homeLongitude":  -117.6483876,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5113020",
+        "firstName":  "John",
+        "lastName":  "Norwood",
+        "team":  "San José State",
+        "weight":  218,
+        "height":  75,
+        "jersey":  97,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Milpitas",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4282724,
+        "homeLongitude":  -121.9066238,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5113022",
+        "firstName":  "Caleb",
+        "lastName":  "Womack",
+        "team":  "San José State",
+        "weight":  180,
+        "height":  70,
+        "jersey":  32,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Santa Cruz",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.9749416,
+        "homeLongitude":  -122.0285259,
+        "homeCountyFIPS":  "06087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5124331",
+        "firstName":  "Nate",
+        "lastName":  "Hale",
+        "team":  "San José State",
+        "weight":  295,
+        "height":  77,
+        "jersey":  72,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Orange",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7872568,
+        "homeLongitude":  -117.8503088,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "113525"
+                       ]
+    },
+    {
+        "id":  "5125470",
+        "firstName":  "Dylan",
+        "lastName":  "Lee",
+        "team":  "San José State",
+        "weight":  219,
+        "height":  73,
+        "jersey":  18,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "French Camp",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151335",
+        "firstName":  "Noah",
+        "lastName":  "McNeal-Franklin",
+        "team":  "San José State",
+        "weight":  210,
+        "height":  72,
+        "jersey":  9,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Vallejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.1040864,
+        "homeLongitude":  -122.2566367,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+                           "183373"
+                       ]
+    },
+    {
+        "id":  "5151337",
+        "firstName":  "Isiah",
+        "lastName":  "Revis",
+        "team":  "San José State",
+        "weight":  194,
+        "height":  70,
+        "jersey":  20,
+        "year":  4,
+        "position":  "DB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "183401"
+                       ]
+    },
+    {
+        "id":  "5151338",
+        "firstName":  "Viliami",
+        "lastName":  "Teu",
+        "team":  "San José State",
+        "weight":  212,
+        "height":  70,
+        "jersey":  34,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "East Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4688273,
+        "homeLongitude":  -122.1410751,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "115620"
+                       ]
+    },
+    {
+        "id":  "5151341",
+        "firstName":  "Gafa",
+        "lastName":  "Faga",
+        "team":  "San José State",
+        "weight":  304,
+        "height":  74,
+        "jersey":  50,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "American Samoa",
+        "homeState":  null,
+        "homeCountry":  "Samoa",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151342",
+        "firstName":  "Cooper",
+        "lastName":  "Hoch",
+        "team":  "San José State",
+        "weight":  196,
+        "height":  75,
+        "jersey":  13,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Costa Mesa",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.6633386,
+        "homeLongitude":  -117.903317,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151343",
+        "firstName":  "Quincy",
+        "lastName":  "Likio",
+        "team":  "San José State",
+        "weight":  282,
+        "height":  74,
+        "jersey":  91,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Honolulu",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.304547,
+        "homeLongitude":  -157.8556764,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151344",
+        "firstName":  "Tangata",
+        "lastName":  "Tuitupou",
+        "team":  "San José State",
+        "weight":  236,
+        "height":  76,
+        "jersey":  95,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Los Banos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0592253,
+        "homeLongitude":  -120.8505342,
+        "homeCountyFIPS":  "06047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151346",
+        "firstName":  "Brady",
+        "lastName":  "Van Bennekum",
+        "team":  "San José State",
+        "weight":  217,
+        "height":  74,
+        "jersey":  53,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Santa Clarita",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3916641,
+        "homeLongitude":  -118.542586,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151349",
+        "firstName":  "Taniela",
+        "lastName":  "Latu",
+        "team":  "San José State",
+        "weight":  231,
+        "height":  74,
+        "jersey":  4,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "San Mateo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5439684,
+        "homeLongitude":  -122.3066789,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151350",
+        "firstName":  "Kamaehu",
+        "lastName":  "Kopa-Kaawalauole",
+        "team":  "San José State",
+        "weight":  224,
+        "height":  76,
+        "jersey":  83,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Ewa Beach",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.315603,
+        "homeLongitude":  -158.008804,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "113326"
+                       ]
+    },
+    {
+        "id":  "5151351",
+        "firstName":  "Nathan",
+        "lastName":  "Balestrieri",
+        "team":  "San José State",
+        "weight":  294,
+        "height":  73,
+        "jersey":  64,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Walnut Creek",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9020731,
+        "homeLongitude":  -122.0618702,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152429",
+        "firstName":  "Tyler",
+        "lastName":  "Chen",
+        "team":  "San José State",
+        "weight":  278,
+        "height":  74,
+        "jersey":  62,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Rancho Cucamonga",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1033192,
+        "homeLongitude":  -117.5751735,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5152815",
+        "firstName":  "Danny",
+        "lastName":  "Scudero",
+        "team":  "San José State",
+        "weight":  174,
+        "height":  69,
+        "jersey":  10,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5155561",
+        "firstName":  "Noa",
+        "lastName":  "Siaosi",
+        "team":  "San José State",
+        "weight":  268,
+        "height":  74,
+        "jersey":  92,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Vacaville",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3565773,
+        "homeLongitude":  -121.9877444,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+                           "110958"
+                       ]
+    },
+    {
+        "id":  "5156034",
+        "firstName":  "Mohammad",
+        "lastName":  "Othman",
+        "team":  "San José State",
+        "weight":  300,
+        "height":  77,
+        "jersey":  63,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Elk Grove",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.4087993,
+        "homeLongitude":  -121.3716178,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "110889"
+                       ]
+    },
+    {
+        "id":  "5158177",
+        "firstName":  "Makoni",
+        "lastName":  "Manukainiu",
+        "team":  "San José State",
+        "weight":  319,
+        "height":  77,
+        "jersey":  71,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Shoreview",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0449417,
+        "homeLongitude":  -122.0319311,
+        "homeCountyFIPS":  "06087",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5159122",
+        "firstName":  "Reggie",
+        "lastName":  "Jones Jr.",
+        "team":  "San José State",
+        "weight":  297,
+        "height":  72,
+        "jersey":  96,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Chatsworth",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2595715,
+        "homeLongitude":  -118.6023247,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5160961",
+        "firstName":  "Naseri",
+        "lastName":  "Danielson",
+        "team":  "San José State",
+        "weight":  217,
+        "height":  72,
+        "jersey":  16,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Stockton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9577016,
+        "homeLongitude":  -121.2907796,
+        "homeCountyFIPS":  "06077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5167315",
+        "firstName":  "Champ",
+        "lastName":  "Kapanui",
+        "team":  "San José State",
+        "weight":  205,
+        "height":  73,
+        "jersey":  11,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Henderson",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.0301134,
+        "homeLongitude":  -114.9826194,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "108594"
+                       ]
+    },
+    {
+        "id":  "5172582",
+        "firstName":  "Sione",
+        "lastName":  "Nomani",
+        "team":  "San José State",
+        "weight":  284,
+        "height":  74,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Portland",
+        "homeState":  "OR",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.5202471,
+        "homeLongitude":  -122.6741949,
+        "homeCountyFIPS":  "41051",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5178688",
+        "firstName":  "Gregory",
+        "lastName":  "McClendon III",
+        "team":  "San José State",
+        "weight":  221,
+        "height":  74,
+        "jersey":  33,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Los Angeles",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0536909,
+        "homeLongitude":  -118.2427666,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5193813",
+        "firstName":  "Vili",
+        "lastName":  "Taufatofua",
+        "team":  "San José State",
+        "weight":  259,
+        "height":  75,
+        "jersey":  45,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Auckland",
+        "homeState":  "",
+        "homeCountry":  "New Zealand",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183228"
+                       ]
+    },
+    {
+        "id":  "5195683",
+        "firstName":  "Jordan",
+        "lastName":  "Tonga",
+        "team":  "San José State",
+        "weight":  309,
+        "height":  74,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Ontario",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.065846,
+        "homeLongitude":  -117.6484304,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "107880"
+                       ]
+    },
+    {
+        "id":  "5205684",
+        "firstName":  "Robert",
+        "lastName":  "McDaniel",
+        "team":  "San José State",
+        "weight":  200,
+        "height":  74,
+        "jersey":  12,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Hughson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209194",
+        "firstName":  "Sirr",
+        "lastName":  "Bible",
+        "team":  "San José State",
+        "weight":  220,
+        "height":  74,
+        "jersey":  56,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "108349"
+                       ]
+    },
+    {
+        "id":  "5210485",
+        "firstName":  "Braiden",
+        "lastName":  "Bachich-Dixon",
+        "team":  "San José State",
+        "weight":  220,
+        "height":  76,
+        "jersey":  82,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "San Rafael",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9735346,
+        "homeLongitude":  -122.5310874,
+        "homeCountyFIPS":  "06041",
+        "recruitIds":  [
+                           "108036"
+                       ]
+    },
+    {
+        "id":  "5214408",
+        "firstName":  "Jase",
+        "lastName":  "Nix",
+        "team":  "San José State",
+        "weight":  165,
+        "height":  69,
+        "jersey":  19,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "San Marcos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1433723,
+        "homeLongitude":  -117.1661449,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "107981"
+                       ]
+    },
+    {
+        "id":  "5215636",
+        "firstName":  "Jireh",
+        "lastName":  "Moe",
+        "team":  "San José State",
+        "weight":  280,
+        "height":  72,
+        "jersey":  90,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Westminster",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7578725,
+        "homeLongitude":  -117.9859054,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+                           "108135"
+                       ]
+    },
+    {
+        "id":  "5216343",
+        "firstName":  "Daniel",
+        "lastName":  "Tuliau",
+        "team":  "San José State",
+        "weight":  305,
+        "height":  75,
+        "jersey":  77,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Long Beach",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7690164,
+        "homeLongitude":  -118.1916048,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+                           "108514"
+                       ]
+    },
+    {
+        "id":  "5219086",
+        "firstName":  "Leland",
+        "lastName":  "Smith",
+        "team":  "San José State",
+        "weight":  215,
+        "height":  76,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "183034"
+                       ]
+    },
+    {
+        "id":  "5220596",
+        "firstName":  "Kyri",
+        "lastName":  "Shoels",
+        "team":  "San José State",
+        "weight":  182,
+        "height":  72,
+        "jersey":  4,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220597",
+        "firstName":  "Greco",
+        "lastName":  "Carrillo",
+        "team":  "San José State",
+        "weight":  166,
+        "height":  69,
+        "jersey":  12,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "113502"
+                       ]
+    },
+    {
+        "id":  "5220598",
+        "firstName":  "CJ",
+        "lastName":  "Lee",
+        "team":  "San José State",
+        "weight":  169,
+        "height":  73,
+        "jersey":  16,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Sacramento",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.5815719,
+        "homeLongitude":  -121.4943996,
+        "homeCountyFIPS":  "06067",
+        "recruitIds":  [
+                           "113368"
+                       ]
+    },
+    {
+        "id":  "5220599",
+        "firstName":  "David",
+        "lastName":  "Tuihalangingie",
+        "team":  "San José State",
+        "weight":  185,
+        "height":  70,
+        "jersey":  19,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Humble",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.9988312,
+        "homeLongitude":  -95.2621553,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "183142"
+                       ]
+    },
+    {
+        "id":  "5220601",
+        "firstName":  "Roy",
+        "lastName":  "Gardner",
+        "team":  "San José State",
+        "weight":  166,
+        "height":  69,
+        "jersey":  23,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Mountain House",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7832614,
+        "homeLongitude":  -121.5427262,
+        "homeCountyFIPS":  "06077",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220602",
+        "firstName":  "Malakai",
+        "lastName":  "Hoeft",
+        "team":  "San José State",
+        "weight":  224,
+        "height":  74,
+        "jersey":  24,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Belmont",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5202145,
+        "homeLongitude":  -122.2758008,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+                           "183210"
+                       ]
+    },
+    {
+        "id":  "5220604",
+        "firstName":  "Jaylen",
+        "lastName":  "Thomas",
+        "team":  "San José State",
+        "weight":  186,
+        "height":  72,
+        "jersey":  29,
+        "year":  1,
+        "position":  "DB",
+        "homeCity":  "Los Gatos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.226611,
+        "homeLongitude":  -121.9746797,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "111236"
+                       ]
+    },
+    {
+        "id":  "5220605",
+        "firstName":  "Luke",
+        "lastName":  "Richey",
+        "team":  "San José State",
+        "weight":  209,
+        "height":  75,
+        "jersey":  35,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Morgan Hill",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.130408,
+        "homeLongitude":  -121.6544974,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220606",
+        "firstName":  "Nassir",
+        "lastName":  "Pitters",
+        "team":  "San José State",
+        "weight":  209,
+        "height":  73,
+        "jersey":  38,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Vallejo",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.1040864,
+        "homeLongitude":  -122.2566367,
+        "homeCountyFIPS":  "06095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220610",
+        "firstName":  "Matthew",
+        "lastName":  "Fadelli",
+        "team":  "San José State",
+        "weight":  216,
+        "height":  68,
+        "jersey":  46,
+        "year":  3,
+        "position":  "LS",
+        "homeCity":  "Belmont",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5202145,
+        "homeLongitude":  -122.2758008,
+        "homeCountyFIPS":  "06081",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220611",
+        "firstName":  "Daniel",
+        "lastName":  "Moleni",
+        "team":  "San José State",
+        "weight":  268,
+        "height":  74,
+        "jersey":  54,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Sandy",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5664878,
+        "homeLongitude":  -111.838904,
+        "homeCountyFIPS":  "49035",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220612",
+        "firstName":  "Mitchell",
+        "lastName":  "Brown",
+        "team":  "San José State",
+        "weight":  272,
+        "height":  75,
+        "jersey":  68,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "San Jose",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3361905,
+        "homeLongitude":  -121.8905833,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220613",
+        "firstName":  "David",
+        "lastName":  "Perez",
+        "team":  "San José State",
+        "weight":  284,
+        "height":  74,
+        "jersey":  78,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Downey",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.942215,
+        "homeLongitude":  -118.1235646,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5220616",
+        "firstName":  "Mathias",
+        "lastName":  "Brown",
+        "team":  "San José State",
+        "weight":  166,
+        "height":  72,
+        "jersey":  99,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Fullerton",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.8708215,
+        "homeLongitude":  -117.9294165,
+        "homeCountyFIPS":  "06059",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5222674",
+        "firstName":  "Ryan",
+        "lastName":  "Boultwood",
+        "team":  "San José State",
+        "weight":  232,
+        "height":  75,
+        "jersey":  88,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Upland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.09751,
+        "homeLongitude":  -117.6483876,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+                           "183096"
+                       ]
+    },
+    {
+        "id":  "5225443",
+        "firstName":  "Cayden",
+        "lastName":  "Woolwine",
+        "team":  "San José State",
+        "weight":  205,
+        "height":  73,
+        "jersey":  59,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "San Marcos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1433723,
+        "homeLongitude":  -117.1661449,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228809",
+        "firstName":  "Adrian",
+        "lastName":  "Melesio",
+        "team":  "San José State",
+        "weight":  200,
+        "height":  70,
+        "jersey":  37,
+        "year":  4,
+        "position":  "P",
+        "homeCity":  "Patterson",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.471623,
+        "homeLongitude":  -121.1296949,
+        "homeCountyFIPS":  "06099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5228911",
+        "firstName":  "Sir",
+        "lastName":  "Autry",
+        "team":  "San José State",
+        "weight":  165,
+        "height":  70,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "San Diego",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.7174209,
+        "homeLongitude":  -117.1627714,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+                           "108531"
+                       ]
+    },
+    {
+        "id":  "5231018",
+        "firstName":  "Etu",
+        "lastName":  "Finau",
+        "team":  "San José State",
+        "weight":  238,
+        "height":  76,
+        "jersey":  89,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Oakland",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.8044557,
+        "homeLongitude":  -122.2713563,
+        "homeCountyFIPS":  "06001",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5263731",
+        "firstName":  "Zane",
+        "lastName":  "Carter",
+        "team":  "San José State",
+        "weight":  230,
+        "height":  76,
+        "jersey":  25,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Ventura",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3435092,
+        "homeLongitude":  -119.29560423163717,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5264249",
+        "firstName":  "Marzeal",
+        "lastName":  "Smith",
+        "team":  "San José State",
+        "weight":  203,
+        "height":  72,
+        "jersey":  22,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296608",
+        "firstName":  "Jahari",
+        "lastName":  "Johnson",
+        "team":  "San José State",
+        "weight":  198,
+        "height":  73,
+        "jersey":  0,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Redding",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.5863563,
+        "homeLongitude":  -122.3916754,
+        "homeCountyFIPS":  "06089",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296609",
+        "firstName":  "Runye",
+        "lastName":  "Norton",
+        "team":  "San José State",
+        "weight":  168,
+        "height":  70,
+        "jersey":  8,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296610",
+        "firstName":  "Tama",
+        "lastName":  "Amisone",
+        "team":  "San José State",
+        "weight":  184,
+        "height":  71,
+        "jersey":  8,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Kapolei",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.3340079,
+        "homeLongitude":  -158.0778491,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+                           "108002"
+                       ]
+    },
+    {
+        "id":  "5296611",
+        "firstName":  "JT",
+        "lastName":  "Taylor",
+        "team":  "San José State",
+        "weight":  159,
+        "height":  71,
+        "jersey":  13,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Oxnard",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.1976308,
+        "homeLongitude":  -119.1803818,
+        "homeCountyFIPS":  "06111",
+        "recruitIds":  [
+                           "108192"
+                       ]
+    },
+    {
+        "id":  "5296612",
+        "firstName":  "Steve",
+        "lastName":  "Chavez-Soto",
+        "team":  "San José State",
+        "weight":  205,
+        "height":  72,
+        "jersey":  15,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Chino",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.0133561,
+        "homeLongitude":  -117.690075,
+        "homeCountyFIPS":  "06071",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296613",
+        "firstName":  "Ryker",
+        "lastName":  "Ruelas",
+        "team":  "San José State",
+        "weight":  194,
+        "height":  75,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Vancouver",
+        "homeState":  "WA",
+        "homeCountry":  "USA",
+        "homeLatitude":  45.6306954,
+        "homeLongitude":  -122.6744557,
+        "homeCountyFIPS":  "53011",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296614",
+        "firstName":  "Trace",
+        "lastName":  "Hernandez",
+        "team":  "San José State",
+        "weight":  175,
+        "height":  70,
+        "jersey":  18,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Los Banos",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.0592253,
+        "homeLongitude":  -120.8505342,
+        "homeCountyFIPS":  "06047",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296615",
+        "firstName":  "Charles",
+        "lastName":  "Cox III",
+        "team":  "San José State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  21,
+        "year":  3,
+        "position":  "DB",
+        "homeCity":  "Concord",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.9768525,
+        "homeLongitude":  -122.0335624,
+        "homeCountyFIPS":  "06013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296616",
+        "firstName":  "Tuli",
+        "lastName":  "Tagovailoa-Amosa",
+        "team":  "San José State",
+        "weight":  186,
+        "height":  70,
+        "jersey":  39,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Ewa Beach",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  21.315603,
+        "homeLongitude":  -158.008804,
+        "homeCountyFIPS":  "15003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296617",
+        "firstName":  "Solomone",
+        "lastName":  "Langi",
+        "team":  "San José State",
+        "weight":  285,
+        "height":  72,
+        "jersey":  51,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Provo",
+        "homeState":  "UT",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2338438,
+        "homeLongitude":  -111.6585337,
+        "homeCountyFIPS":  "49049",
+        "recruitIds":  [
+                           "183020"
+                       ]
+    },
+    {
+        "id":  "5296618",
+        "firstName":  "Simeon",
+        "lastName":  "Afalava",
+        "team":  "San José State",
+        "weight":  311,
+        "height":  75,
+        "jersey":  56,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Moreno Valley",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.937517,
+        "homeLongitude":  -117.2305944,
+        "homeCountyFIPS":  "06065",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296620",
+        "firstName":  "Jeremiah",
+        "lastName":  "Fung",
+        "team":  "San José State",
+        "weight":  205,
+        "height":  75,
+        "jersey":  80,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Palo Alto",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.4443293,
+        "homeLongitude":  -122.1598465,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5296621",
+        "firstName":  "Colton",
+        "lastName":  "Thomas",
+        "team":  "San José State",
+        "weight":  260,
+        "height":  73,
+        "jersey":  93,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Carlsbad",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.1580933,
+        "homeLongitude":  -117.3505966,
+        "homeCountyFIPS":  "06073",
+        "recruitIds":  [
+
+                       ]
+    }
+]

@@ -1,0 +1,2202 @@
+﻿[
+    {
+        "id":  "4430322",
+        "firstName":  "Taylor",
+        "lastName":  "Poitier",
+        "team":  "Kansas State",
+        "weight":  302,
+        "height":  75,
+        "jersey":  69,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Shawnee",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0416718,
+        "homeLongitude":  -94.7202376,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4430850",
+        "firstName":  "Cody",
+        "lastName":  "Stufflebean",
+        "team":  "Kansas State",
+        "weight":  260,
+        "height":  76,
+        "jersey":  47,
+        "year":  4,
+        "position":  "DE",
+        "homeCity":  "Mcpherson",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3708415,
+        "homeLongitude":  -97.6642087,
+        "homeCountyFIPS":  "20113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4431239",
+        "firstName":  "Gunner",
+        "lastName":  "Maldonado",
+        "team":  "Kansas State",
+        "weight":  193,
+        "height":  71,
+        "jersey":  3,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Chandler",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.3062223,
+        "homeLongitude":  -111.8413317,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4433871",
+        "firstName":  "Caleb",
+        "lastName":  "Medford",
+        "team":  "Kansas State",
+        "weight":  211,
+        "height":  72,
+        "jersey":  88,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Henderson",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.1532157,
+        "homeLongitude":  -94.7993802,
+        "homeCountyFIPS":  "48401",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4565183",
+        "firstName":  "Will",
+        "lastName":  "Swanson",
+        "team":  "Kansas State",
+        "weight":  244,
+        "height":  77,
+        "jersey":  83,
+        "year":  4,
+        "position":  "TE",
+        "homeCity":  "Papillion",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.1544433,
+        "homeLongitude":  -96.0422378,
+        "homeCountyFIPS":  "31153",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4565184",
+        "firstName":  "Jerand",
+        "lastName":  "Bradley",
+        "team":  "Kansas State",
+        "weight":  223,
+        "height":  77,
+        "jersey":  5,
+        "year":  4,
+        "position":  "WR",
+        "homeCity":  "Desoto",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.6061241,
+        "homeLongitude":  -96.865612653687,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+                           "116161"
+                       ]
+    },
+    {
+        "id":  "4597240",
+        "firstName":  "Terrence",
+        "lastName":  "Enos Jr.",
+        "team":  "Kansas State",
+        "weight":  310,
+        "height":  77,
+        "jersey":  74,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Redford",
+        "homeState":  "MI",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.3944,
+        "homeLongitude":  -83.2974,
+        "homeCountyFIPS":  "29179",
+        "recruitIds":  [
+                           "116508"
+                       ]
+    },
+    {
+        "id":  "4685436",
+        "firstName":  "Antonio",
+        "lastName":  "Martin Jr.",
+        "team":  "Kansas State",
+        "weight":  222,
+        "height":  69,
+        "jersey":  22,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Atlanta",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.7490987,
+        "homeLongitude":  -84.3901849,
+        "homeCountyFIPS":  "13121",
+        "recruitIds":  [
+                           "113892"
+                       ]
+    },
+    {
+        "id":  "4685511",
+        "firstName":  "Gabe",
+        "lastName":  "Powers",
+        "team":  "Kansas State",
+        "weight":  237,
+        "height":  75,
+        "jersey":  35,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Marysville",
+        "homeState":  "OH",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.2364486,
+        "homeLongitude":  -83.3671432,
+        "homeCountyFIPS":  "39159",
+        "recruitIds":  [
+                           "113644"
+                       ]
+    },
+    {
+        "id":  "4686934",
+        "firstName":  "Damian",
+        "lastName":  "Ilalio",
+        "team":  "Kansas State",
+        "weight":  300,
+        "height":  74,
+        "jersey":  56,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Manhattan",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.1836082,
+        "homeLongitude":  -96.5716694,
+        "homeCountyFIPS":  "20161",
+        "recruitIds":  [
+                           "117453"
+                       ]
+    },
+    {
+        "id":  "4689074",
+        "firstName":  "Andrew",
+        "lastName":  "Leingang",
+        "team":  "Kansas State",
+        "weight":  304,
+        "height":  78,
+        "jersey":  56,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Bismarck",
+        "homeState":  "ND",
+        "homeCountry":  "USA",
+        "homeLatitude":  46.808327,
+        "homeLongitude":  -100.783739,
+        "homeCountyFIPS":  "38015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4690919",
+        "firstName":  "Beau",
+        "lastName":  "Palmer",
+        "team":  "Kansas State",
+        "weight":  226,
+        "height":  74,
+        "jersey":  57,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Overland Park",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9742502,
+        "homeLongitude":  -94.6851702,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "121993"
+                       ]
+    },
+    {
+        "id":  "4702557",
+        "firstName":  "George",
+        "lastName":  "Fitzpatrick",
+        "team":  "Kansas State",
+        "weight":  309,
+        "height":  78,
+        "jersey":  59,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Englewood",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.6482059,
+        "homeLongitude":  -104.9879641,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+                           "113787"
+                       ]
+    },
+    {
+        "id":  "4705978",
+        "firstName":  "Desmond",
+        "lastName":  "Purnell",
+        "team":  "Kansas State",
+        "weight":  232,
+        "height":  72,
+        "jersey":  32,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "Topeka",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.049011,
+        "homeLongitude":  -95.677556,
+        "homeCountyFIPS":  "20177",
+        "recruitIds":  [
+                           "117125"
+                       ]
+    },
+    {
+        "id":  "4736246",
+        "firstName":  "Jacob",
+        "lastName":  "Knuth",
+        "team":  "Kansas State",
+        "weight":  219,
+        "height":  76,
+        "jersey":  7,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Harrisburg",
+        "homeState":  "SD",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.431366,
+        "homeLongitude":  -96.69727,
+        "homeCountyFIPS":  "46083",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4804882",
+        "firstName":  "Garrett",
+        "lastName":  "Oakley",
+        "team":  "Kansas State",
+        "weight":  248,
+        "height":  77,
+        "jersey":  86,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Columbus",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4296258,
+        "homeLongitude":  -97.3684294,
+        "homeCountyFIPS":  "31141",
+        "recruitIds":  [
+                           "115071"
+                       ]
+    },
+    {
+        "id":  "4816073",
+        "firstName":  "Colby",
+        "lastName":  "McCalister",
+        "team":  "Kansas State",
+        "weight":  198,
+        "height":  70,
+        "jersey":  2,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Houston",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.7589382,
+        "homeLongitude":  -95.3676974,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+                           "114946"
+                       ]
+    },
+    {
+        "id":  "4820583",
+        "firstName":  "Jayden",
+        "lastName":  "Rowe",
+        "team":  "Kansas State",
+        "weight":  227,
+        "height":  73,
+        "jersey":  1,
+        "year":  3,
+        "position":  "CB",
+        "homeCity":  "Tulsa",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1556805,
+        "homeLongitude":  -95.9929113,
+        "homeCountyFIPS":  "40143",
+        "recruitIds":  [
+                           "113841"
+                       ]
+    },
+    {
+        "id":  "4837388",
+        "firstName":  "VJ",
+        "lastName":  "Payne",
+        "team":  "Kansas State",
+        "weight":  208,
+        "height":  75,
+        "jersey":  7,
+        "year":  4,
+        "position":  "S",
+        "homeCity":  "Gainesville",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2978794,
+        "homeLongitude":  -83.8240663,
+        "homeCountyFIPS":  "13139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4857878",
+        "firstName":  "Tobi",
+        "lastName":  "Osunsanmi",
+        "team":  "Kansas State",
+        "weight":  250,
+        "height":  75,
+        "jersey":  44,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+                           "114398"
+                       ]
+    },
+    {
+        "id":  "4869442",
+        "firstName":  "Brayden",
+        "lastName":  "Loftin",
+        "team":  "Kansas State",
+        "weight":  230,
+        "height":  77,
+        "jersey":  87,
+        "year":  3,
+        "position":  "TE",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+                           "114683"
+                       ]
+    },
+    {
+        "id":  "4869697",
+        "firstName":  "Drake",
+        "lastName":  "Bequeaith",
+        "team":  "Kansas State",
+        "weight":  294,
+        "height":  78,
+        "jersey":  53,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Colleyville",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8809603,
+        "homeLongitude":  -97.155012,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "114781"
+                       ]
+    },
+    {
+        "id":  "4870857",
+        "firstName":  "Avery",
+        "lastName":  "Johnson",
+        "team":  "Kansas State",
+        "weight":  196,
+        "height":  75,
+        "jersey":  2,
+        "year":  3,
+        "position":  "QB",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+                           "111350"
+                       ]
+    },
+    {
+        "id":  "4874515",
+        "firstName":  "Sam",
+        "lastName":  "Hecht",
+        "team":  "Kansas State",
+        "weight":  300,
+        "height":  76,
+        "jersey":  75,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Shawnee",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0416718,
+        "homeLongitude":  -94.7202376,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4879782",
+        "firstName":  "John",
+        "lastName":  "Pastore",
+        "team":  "Kansas State",
+        "weight":  300,
+        "height":  78,
+        "jersey":  78,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Erie",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0146297,
+        "homeLongitude":  -105.10395109684542,
+        "homeCountyFIPS":  "08013",
+        "recruitIds":  [
+                           "114757"
+                       ]
+    },
+    {
+        "id":  "4899440",
+        "firstName":  "Asa",
+        "lastName":  "Newsom",
+        "team":  "Kansas State",
+        "weight":  228,
+        "height":  75,
+        "jersey":  23,
+        "year":  2,
+        "position":  "LB",
+        "homeCity":  "Waverly",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.7258142,
+        "homeLongitude":  -92.4754626,
+        "homeCountyFIPS":  "19017",
+        "recruitIds":  [
+                           "111673"
+                       ]
+    },
+    {
+        "id":  "4911861",
+        "firstName":  "Sterling",
+        "lastName":  "Lockett",
+        "team":  "Kansas State",
+        "weight":  169,
+        "height":  70,
+        "jersey":  6,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Leawood",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.966673,
+        "homeLongitude":  -94.6169012,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "115081"
+                       ]
+    },
+    {
+        "id":  "4918414",
+        "firstName":  "Dylan",
+        "lastName":  "Edwards",
+        "team":  "Kansas State",
+        "weight":  170,
+        "height":  69,
+        "jersey":  3,
+        "year":  3,
+        "position":  "RB",
+        "homeCity":  "Derby",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5455735,
+        "homeLongitude":  -97.2689331,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+                           "111411"
+                       ]
+    },
+    {
+        "id":  "4920187",
+        "firstName":  "Will",
+        "lastName":  "Anciaux",
+        "team":  "Kansas State",
+        "weight":  250,
+        "height":  78,
+        "jersey":  80,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+                           "112549"
+                       ]
+    },
+    {
+        "id":  "4921515",
+        "firstName":  "Kanijal",
+        "lastName":  "Thomas",
+        "team":  "Kansas State",
+        "weight":  186,
+        "height":  71,
+        "jersey":  29,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Del City",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.442007,
+        "homeLongitude":  -97.4408709,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "4921519",
+        "firstName":  "Donovan",
+        "lastName":  "McIntosh",
+        "team":  "Kansas State",
+        "weight":  194,
+        "height":  75,
+        "jersey":  9,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Saint Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6264178,
+        "homeLongitude":  -90.1998378,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+                           "111755"
+                       ]
+    },
+    {
+        "id":  "4923029",
+        "firstName":  "Jordan",
+        "lastName":  "Allen",
+        "team":  "Kansas State",
+        "weight":  262,
+        "height":  76,
+        "jersey":  91,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Olathe",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8838856,
+        "homeLongitude":  -94.81887,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "111685"
+                       ]
+    },
+    {
+        "id":  "4923257",
+        "firstName":  "Wesley",
+        "lastName":  "Fair",
+        "team":  "Kansas State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  18,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+                           "112265"
+                       ]
+    },
+    {
+        "id":  "5031158",
+        "firstName":  "Andrew",
+        "lastName":  "Metzger",
+        "team":  "Kansas State",
+        "weight":  243,
+        "height":  77,
+        "jersey":  81,
+        "year":  2,
+        "position":  "TE",
+        "homeCity":  "Aurora",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.729432,
+        "homeLongitude":  -104.8319196,
+        "homeCountyFIPS":  "08005",
+        "recruitIds":  [
+                           "112787"
+                       ]
+    },
+    {
+        "id":  "5075546",
+        "firstName":  "Amos",
+        "lastName":  "Talalele",
+        "team":  "Kansas State",
+        "weight":  375,
+        "height":  76,
+        "jersey":  77,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Santa Clara",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.3541132,
+        "homeLongitude":  -121.9551744,
+        "homeCountyFIPS":  "06085",
+        "recruitIds":  [
+                           "111716"
+                       ]
+    },
+    {
+        "id":  "5078225",
+        "firstName":  "Jaron",
+        "lastName":  "Tibbs",
+        "team":  "Kansas State",
+        "weight":  212,
+        "height":  74,
+        "jersey":  12,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Indianapolis",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.7683331,
+        "homeLongitude":  -86.1583502,
+        "homeCountyFIPS":  "18097",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5078243",
+        "firstName":  "Jack",
+        "lastName":  "Fabris",
+        "team":  "Kansas State",
+        "weight":  195,
+        "height":  74,
+        "jersey":  36,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Bogart",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.949281,
+        "homeLongitude":  -83.534608,
+        "homeCountyFIPS":  "13219",
+        "recruitIds":  [
+                           "112915"
+                       ]
+    },
+    {
+        "id":  "5078916",
+        "firstName":  "Joe",
+        "lastName":  "Jackson",
+        "team":  "Kansas State",
+        "weight":  212,
+        "height":  72,
+        "jersey":  4,
+        "year":  2,
+        "position":  "RB",
+        "homeCity":  "Haines City",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.1067315,
+        "homeLongitude":  -81.6287423,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "111786"
+                       ]
+    },
+    {
+        "id":  "5079513",
+        "firstName":  "Ryan",
+        "lastName":  "Howard",
+        "team":  "Kansas State",
+        "weight":  297,
+        "height":  79,
+        "jersey":  72,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Downingtown",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0064958,
+        "homeLongitude":  -75.7032742,
+        "homeCountyFIPS":  "42029",
+        "recruitIds":  [
+                           "109687"
+                       ]
+    },
+    {
+        "id":  "5079651",
+        "firstName":  "DeVon",
+        "lastName":  "Rice",
+        "team":  "Kansas State",
+        "weight":  182,
+        "height":  69,
+        "jersey":  23,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Las Vegas",
+        "homeState":  "NV",
+        "homeCountry":  "USA",
+        "homeLatitude":  36.1672559,
+        "homeLongitude":  -115.1485163,
+        "homeCountyFIPS":  "32003",
+        "recruitIds":  [
+                           "109798"
+                       ]
+    },
+    {
+        "id":  "5079674",
+        "firstName":  "Navarro",
+        "lastName":  "Schunke",
+        "team":  "Kansas State",
+        "weight":  323,
+        "height":  78,
+        "jersey":  64,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Brandon",
+        "homeState":  "SD",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.594727,
+        "homeLongitude":  -96.572128,
+        "homeCountyFIPS":  "46099",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5079702",
+        "firstName":  "Jayshawn",
+        "lastName":  "Ross",
+        "team":  "Kansas State",
+        "weight":  222,
+        "height":  75,
+        "jersey":  15,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+                           "108872"
+                       ]
+    },
+    {
+        "id":  "5081830",
+        "firstName":  "JB",
+        "lastName":  "Nelson",
+        "team":  "Kansas State",
+        "weight":  325,
+        "height":  77,
+        "jersey":  54,
+        "year":  4,
+        "position":  "OL",
+        "homeCity":  "Pittsburgh",
+        "homeState":  "PA",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.4416941,
+        "homeLongitude":  -79.9900861,
+        "homeCountyFIPS":  "42003",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081903",
+        "firstName":  "Michael",
+        "lastName":  "Capria",
+        "team":  "Kansas State",
+        "weight":  295,
+        "height":  74,
+        "jersey":  66,
+        "year":  3,
+        "position":  "OL",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081904",
+        "firstName":  "Justice",
+        "lastName":  "Clemons",
+        "team":  "Kansas State",
+        "weight":  200,
+        "height":  70,
+        "jersey":  5,
+        "year":  4,
+        "position":  "CB",
+        "homeCity":  "West Columbia",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  29.1438582,
+        "homeLongitude":  -95.6452249,
+        "homeCountyFIPS":  "48039",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081905",
+        "firstName":  "Jet",
+        "lastName":  "Dineen",
+        "team":  "Kansas State",
+        "weight":  195,
+        "height":  70,
+        "jersey":  14,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Lawrence",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9719384,
+        "homeLongitude":  -95.2359496,
+        "homeCountyFIPS":  "20045",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081914",
+        "firstName":  "Mason",
+        "lastName":  "Olguin",
+        "team":  "Kansas State",
+        "weight":  230,
+        "height":  73,
+        "jersey":  16,
+        "year":  4,
+        "position":  "LS",
+        "homeCity":  "Edmond",
+        "homeState":  "OK",
+        "homeCountry":  "USA",
+        "homeLatitude":  35.6571367,
+        "homeLongitude":  -97.4649038,
+        "homeCountyFIPS":  "40109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081916",
+        "firstName":  "Uso",
+        "lastName":  "Seumalo",
+        "team":  "Kansas State",
+        "weight":  340,
+        "height":  75,
+        "jersey":  99,
+        "year":  4,
+        "position":  "DT",
+        "homeCity":  "Maunaloa",
+        "homeState":  "HI",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+                           "183470"
+                       ]
+    },
+    {
+        "id":  "5081917",
+        "firstName":  "Leyton",
+        "lastName":  "Simmering",
+        "team":  "Kansas State",
+        "weight":  173,
+        "height":  72,
+        "jersey":  96,
+        "year":  3,
+        "position":  "PK",
+        "homeCity":  "Rosemount",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.7391873,
+        "homeLongitude":  -93.12611,
+        "homeCountyFIPS":  "27037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5081920",
+        "firstName":  "Zach",
+        "lastName":  "Wittenberg",
+        "team":  "Kansas State",
+        "weight":  221,
+        "height":  74,
+        "jersey":  48,
+        "year":  4,
+        "position":  "LB",
+        "homeCity":  "El Dorado",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.81724,
+        "homeLongitude":  -96.8622524,
+        "homeCountyFIPS":  "20015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084043",
+        "firstName":  "Ryan",
+        "lastName":  "Davis",
+        "team":  "Kansas State",
+        "weight":  252,
+        "height":  76,
+        "jersey":  52,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Phoenix",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.4484367,
+        "homeLongitude":  -112.0741417,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5084891",
+        "firstName":  "Austin",
+        "lastName":  "Romaine",
+        "team":  "Kansas State",
+        "weight":  245,
+        "height":  74,
+        "jersey":  45,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Hillsboro",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.2322766,
+        "homeLongitude":  -90.5629034,
+        "homeCountyFIPS":  "29099",
+        "recruitIds":  [
+                           "112704"
+                       ]
+    },
+    {
+        "id":  "5085229",
+        "firstName":  "Chiddi",
+        "lastName":  "Obiazor",
+        "team":  "Kansas State",
+        "weight":  275,
+        "height":  78,
+        "jersey":  8,
+        "year":  2,
+        "position":  "DE",
+        "homeCity":  "Eden Prairie",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.8546856,
+        "homeLongitude":  -93.470786,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5086818",
+        "firstName":  "Asher",
+        "lastName":  "Tomaszewski",
+        "team":  "Kansas State",
+        "weight":  296,
+        "height":  76,
+        "jersey":  93,
+        "year":  2,
+        "position":  "DT",
+        "homeCity":  "Schererville",
+        "homeState":  "IN",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4789246,
+        "homeLongitude":  -87.4547605,
+        "homeCountyFIPS":  "18089",
+        "recruitIds":  [
+                           "113032"
+                       ]
+    },
+    {
+        "id":  "5092224",
+        "firstName":  "Simon",
+        "lastName":  "McClannan",
+        "team":  "Kansas State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  8,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Omaha",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.2587459,
+        "homeLongitude":  -95.9383758,
+        "homeCountyFIPS":  "31055",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5093137",
+        "firstName":  "Isaac",
+        "lastName":  "Koch",
+        "team":  "Kansas State",
+        "weight":  198,
+        "height":  73,
+        "jersey":  84,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Olathe",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8838856,
+        "homeLongitude":  -94.81887,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5104035",
+        "firstName":  "Travis",
+        "lastName":  "Bates",
+        "team":  "Kansas State",
+        "weight":  269,
+        "height":  75,
+        "jersey":  39,
+        "year":  3,
+        "position":  "DE",
+        "homeCity":  "Tomball",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.0971621,
+        "homeLongitude":  -95.6160549,
+        "homeCountyFIPS":  "48201",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5110518",
+        "firstName":  "Devin",
+        "lastName":  "Vass",
+        "team":  "Kansas State",
+        "weight":  308,
+        "height":  78,
+        "jersey":  79,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Bartow",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.885186599999997,
+        "homeLongitude":  -81.81408775862916,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "112484"
+                       ]
+    },
+    {
+        "id":  "5119663",
+        "firstName":  "Gus",
+        "lastName":  "Hawkins",
+        "team":  "Kansas State",
+        "weight":  314,
+        "height":  79,
+        "jersey":  70,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Shawnee",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0416718,
+        "homeLongitude":  -94.7202376,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "108933"
+                       ]
+    },
+    {
+        "id":  "5121334",
+        "firstName":  "Jayce",
+        "lastName":  "Brown",
+        "team":  "Kansas State",
+        "weight":  179,
+        "height":  72,
+        "jersey":  1,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Fort Walton Beach",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.4057552,
+        "homeLongitude":  -86.618842,
+        "homeCountyFIPS":  "12091",
+        "recruitIds":  [
+                           "112651"
+                       ]
+    },
+    {
+        "id":  "5122448",
+        "firstName":  "JB",
+        "lastName":  "Price",
+        "team":  "Kansas State",
+        "weight":  196,
+        "height":  70,
+        "jersey":  24,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Overland Park",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9742502,
+        "homeLongitude":  -94.6851702,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "109342"
+                       ]
+    },
+    {
+        "id":  "5124584",
+        "firstName":  "Blake",
+        "lastName":  "Barnett",
+        "team":  "Kansas State",
+        "weight":  220,
+        "height":  73,
+        "jersey":  13,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Erie",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.0146297,
+        "homeLongitude":  -105.10395109684542,
+        "homeCountyFIPS":  "08013",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5141580",
+        "firstName":  "Adonis",
+        "lastName":  "Moise",
+        "team":  "Kansas State",
+        "weight":  187,
+        "height":  70,
+        "jersey":  17,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Bradenton",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  27.4989278,
+        "homeLongitude":  -82.5748194,
+        "homeCountyFIPS":  "12081",
+        "recruitIds":  [
+                           "107059"
+                       ]
+    },
+    {
+        "id":  "5146153",
+        "firstName":  "Kyle",
+        "lastName":  "Rakers",
+        "team":  "Kansas State",
+        "weight":  294,
+        "height":  75,
+        "jersey":  55,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Norwalk",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  41.4755461,
+        "homeLongitude":  -93.6788304,
+        "homeCountyFIPS":  "19181",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5146768",
+        "firstName":  "Kaedin",
+        "lastName":  "Massey",
+        "team":  "Kansas State",
+        "weight":  315,
+        "height":  80,
+        "jersey":  73,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Lyndon",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6100099,
+        "homeLongitude":  -95.684429,
+        "homeCountyFIPS":  "20139",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5147722",
+        "firstName":  "Callen",
+        "lastName":  "Barta",
+        "team":  "Kansas State",
+        "weight":  188,
+        "height":  73,
+        "jersey":  15,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Topeka",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.049011,
+        "homeLongitude":  -95.677556,
+        "homeCountyFIPS":  "20177",
+        "recruitIds":  [
+                           "110037"
+                       ]
+    },
+    {
+        "id":  "5148634",
+        "firstName":  "Amarion",
+        "lastName":  "Fortenberry",
+        "team":  "Kansas State",
+        "weight":  178,
+        "height":  70,
+        "jersey":  0,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Columbia",
+        "homeState":  "MS",
+        "homeCountry":  "USA",
+        "homeLatitude":  31.2518439,
+        "homeLongitude":  -89.83758,
+        "homeCountyFIPS":  "28091",
+        "recruitIds":  [
+                           "110523"
+                       ]
+    },
+    {
+        "id":  "5148904",
+        "firstName":  "Jacques",
+        "lastName":  "Spradley-Demps",
+        "team":  "Kansas State",
+        "weight":  214,
+        "height":  73,
+        "jersey":  9,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Jarrell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.8249094,
+        "homeLongitude":  -97.604454,
+        "homeCountyFIPS":  "48491",
+        "recruitIds":  [
+                           "109790"
+                       ]
+    },
+    {
+        "id":  "5151074",
+        "firstName":  "Mikey",
+        "lastName":  "Bergeron",
+        "team":  "Kansas State",
+        "weight":  202,
+        "height":  74,
+        "jersey":  17,
+        "year":  2,
+        "position":  "S",
+        "homeCity":  "Shawnee",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0416718,
+        "homeLongitude":  -94.7202376,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151075",
+        "firstName":  "Teagan",
+        "lastName":  "Cobb",
+        "team":  "Kansas State",
+        "weight":  218,
+        "height":  74,
+        "jersey":  30,
+        "year":  2,
+        "position":  "P",
+        "homeCity":  "Rose Hill",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.5583517,
+        "homeLongitude":  -97.1350405,
+        "homeCountyFIPS":  "20015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151076",
+        "firstName":  "Daniel",
+        "lastName":  "Cobbs",
+        "team":  "Kansas State",
+        "weight":  190,
+        "height":  70,
+        "jersey":  4,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151080",
+        "firstName":  "Garrett",
+        "lastName":  "Harstad",
+        "team":  "Kansas State",
+        "weight":  220,
+        "height":  77,
+        "jersey":  19,
+        "year":  2,
+        "position":  "WR",
+        "homeCity":  "Loveland",
+        "homeState":  "CO",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.385549,
+        "homeLongitude":  -105.04436132094955,
+        "homeCountyFIPS":  "08069",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5151087",
+        "firstName":  "Rex",
+        "lastName":  "Van Wyhe",
+        "team":  "Kansas State",
+        "weight":  236,
+        "height":  77,
+        "jersey":  28,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Rock Rapids",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  43.427195,
+        "homeLongitude":  -96.17586,
+        "homeCountyFIPS":  "19119",
+        "recruitIds":  [
+                           "183253"
+                       ]
+    },
+    {
+        "id":  "5164321",
+        "firstName":  "Dillon",
+        "lastName":  "Duff",
+        "team":  "Kansas State",
+        "weight":  207,
+        "height":  73,
+        "jersey":  10,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "St. Louis",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6268039,
+        "homeLongitude":  -90.1994097,
+        "homeCountyFIPS":  "29510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5164346",
+        "firstName":  "Linkon",
+        "lastName":  "Cure",
+        "team":  "Kansas State",
+        "weight":  230,
+        "height":  77,
+        "jersey":  0,
+        "year":  1,
+        "position":  "TE",
+        "homeCity":  "Goodland",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.350833,
+        "homeLongitude":  -101.7101722,
+        "homeCountyFIPS":  "20181",
+        "recruitIds":  [
+                           "106228"
+                       ]
+    },
+    {
+        "id":  "5165797",
+        "firstName":  "Ralph",
+        "lastName":  "Ortiz",
+        "team":  "Kansas State",
+        "weight":  226,
+        "height":  73,
+        "jersey":  20,
+        "year":  3,
+        "position":  "LB",
+        "homeCity":  "Jacksonville",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  30.3321838,
+        "homeLongitude":  -81.655651,
+        "homeCountyFIPS":  "12031",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5189028",
+        "firstName":  "Zashon",
+        "lastName":  "Rich",
+        "team":  "Kansas State",
+        "weight":  209,
+        "height":  73,
+        "jersey":  25,
+        "year":  2,
+        "position":  "CB",
+        "homeCity":  "Minneapolis",
+        "homeState":  "MN",
+        "homeCountry":  "USA",
+        "homeLatitude":  44.9772995,
+        "homeLongitude":  -93.2654692,
+        "homeCountyFIPS":  "27053",
+        "recruitIds":  [
+                           "110619"
+                       ]
+    },
+    {
+        "id":  "5195735",
+        "firstName":  "Logan",
+        "lastName":  "Bartley",
+        "team":  "Kansas State",
+        "weight":  213,
+        "height":  73,
+        "jersey":  10,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Naples",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  26.1421976,
+        "homeLongitude":  -81.7942944,
+        "homeCountyFIPS":  "12021",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5201868",
+        "firstName":  "Brock",
+        "lastName":  "Heath",
+        "team":  "Kansas State",
+        "weight":  272,
+        "height":  77,
+        "jersey":  50,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Overland Park",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.9742502,
+        "homeLongitude":  -94.6851702,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5205098",
+        "firstName":  "Dalton",
+        "lastName":  "Knapp",
+        "team":  "Kansas State",
+        "weight":  223,
+        "height":  76,
+        "jersey":  40,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Grapevine",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9337381,
+        "homeLongitude":  -97.0788754,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "107293"
+                       ]
+    },
+    {
+        "id":  "5207659",
+        "firstName":  "Weston",
+        "lastName":  "Polk",
+        "team":  "Kansas State",
+        "weight":  221,
+        "height":  73,
+        "jersey":  34,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Coppell",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9552598,
+        "homeLongitude":  -97.0155703,
+        "homeCountyFIPS":  "48113",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5209749",
+        "firstName":  "Sawyer",
+        "lastName":  "Schilke",
+        "team":  "Kansas State",
+        "weight":  234,
+        "height":  74,
+        "jersey":  26,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Kearney",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.699478,
+        "homeLongitude":  -99.081858,
+        "homeCountyFIPS":  "31019",
+        "recruitIds":  [
+                           "107516"
+                       ]
+    },
+    {
+        "id":  "5211193",
+        "firstName":  "Will",
+        "lastName":  "Kemna",
+        "team":  "Kansas State",
+        "weight":  268,
+        "height":  76,
+        "jersey":  58,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Eldon",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.3494456,
+        "homeLongitude":  -92.5805241,
+        "homeCountyFIPS":  "29131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5212668",
+        "firstName":  "Dylan",
+        "lastName":  "Villarouel",
+        "team":  "Kansas State",
+        "weight":  315,
+        "height":  75,
+        "jersey":  71,
+        "year":  1,
+        "position":  "OL",
+        "homeCity":  "Cumming",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.2073196,
+        "homeLongitude":  -84.1401926,
+        "homeCountyFIPS":  "13117",
+        "recruitIds":  [
+                           "107450"
+                       ]
+    },
+    {
+        "id":  "5214516",
+        "firstName":  "Serious",
+        "lastName":  "Stinyard",
+        "team":  "Kansas State",
+        "weight":  180,
+        "height":  72,
+        "jersey":  12,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Lutz",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.1511243,
+        "homeLongitude":  -82.4614831,
+        "homeCountyFIPS":  "12057",
+        "recruitIds":  [
+                           "107164"
+                       ]
+    },
+    {
+        "id":  "5215206",
+        "firstName":  "Martel",
+        "lastName":  "Jackson",
+        "team":  "Kansas State",
+        "weight":  175,
+        "height":  73,
+        "jersey":  24,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+                           "107288"
+                       ]
+    },
+    {
+        "id":  "5215552",
+        "firstName":  "JoJo",
+        "lastName":  "Scott",
+        "team":  "Kansas State",
+        "weight":  173,
+        "height":  73,
+        "jersey":  21,
+        "year":  1,
+        "position":  "CB",
+        "homeCity":  "Lakeland",
+        "homeState":  "FL",
+        "homeCountry":  "USA",
+        "homeLatitude":  28.0394654,
+        "homeLongitude":  -81.9498042,
+        "homeCountyFIPS":  "12105",
+        "recruitIds":  [
+                           "107243"
+                       ]
+    },
+    {
+        "id":  "5216099",
+        "firstName":  "Maguire",
+        "lastName":  "Richman",
+        "team":  "Kansas State",
+        "weight":  219,
+        "height":  73,
+        "jersey":  49,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Leawood",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.966673,
+        "homeLongitude":  -94.6169012,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+                           "107597"
+                       ]
+    },
+    {
+        "id":  "5216316",
+        "firstName":  "Dominic",
+        "lastName":  "Mitchell",
+        "team":  "Kansas State",
+        "weight":  195,
+        "height":  72,
+        "jersey":  31,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Paradise Valley",
+        "homeState":  "AZ",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5428006,
+        "homeLongitude":  -111.9556001,
+        "homeCountyFIPS":  "04013",
+        "recruitIds":  [
+                           "107454"
+                       ]
+    },
+    {
+        "id":  "5217449",
+        "firstName":  "RJ",
+        "lastName":  "Collins",
+        "team":  "Kansas State",
+        "weight":  170,
+        "height":  71,
+        "jersey":  13,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Kansas City",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.100105,
+        "homeLongitude":  -94.5781416,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5217820",
+        "firstName":  "Monterrio",
+        "lastName":  "Elston Jr.",
+        "team":  "Kansas State",
+        "weight":  188,
+        "height":  67,
+        "jersey":  31,
+        "year":  1,
+        "position":  "RB",
+        "homeCity":  "Little Rock",
+        "homeState":  "AR",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.7464809,
+        "homeLongitude":  -92.2895948,
+        "homeCountyFIPS":  "05119",
+        "recruitIds":  [
+                           "107551"
+                       ]
+    },
+    {
+        "id":  "5218241",
+        "firstName":  "Ashton",
+        "lastName":  "Moore",
+        "team":  "Kansas State",
+        "weight":  211,
+        "height":  71,
+        "jersey":  41,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Louisburg",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.6195586,
+        "homeLongitude":  -94.6810214,
+        "homeCountyFIPS":  "20121",
+        "recruitIds":  [
+                           "107806"
+                       ]
+    },
+    {
+        "id":  "5219393",
+        "firstName":  "Malcolm",
+        "lastName":  "Alcorn-Crowder",
+        "team":  "Kansas State",
+        "weight":  305,
+        "height":  78,
+        "jersey":  55,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Brockton",
+        "homeState":  "MA",
+        "homeCountry":  "USA",
+        "homeLatitude":  42.0834335,
+        "homeLongitude":  -71.0183787,
+        "homeCountyFIPS":  "25023",
+        "recruitIds":  [
+                           "183043"
+                       ]
+    },
+    {
+        "id":  "5219394",
+        "firstName":  "Holden",
+        "lastName":  "Bass",
+        "team":  "Kansas State",
+        "weight":  295,
+        "height":  75,
+        "jersey":  75,
+        "year":  1,
+        "position":  "DT",
+        "homeCity":  "Seneca",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.834165,
+        "homeLongitude":  -96.064168,
+        "homeCountyFIPS":  "20131",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219397",
+        "firstName":  "Truman",
+        "lastName":  "Griffith",
+        "team":  "Kansas State",
+        "weight":  261,
+        "height":  74,
+        "jersey":  92,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Shawnee",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0416718,
+        "homeLongitude":  -94.7202376,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219398",
+        "firstName":  "Hudson",
+        "lastName":  "Hutcheson",
+        "team":  "Kansas State",
+        "weight":  179,
+        "height":  71,
+        "jersey":  18,
+        "year":  1,
+        "position":  "QB",
+        "homeCity":  "Lubbock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5635206,
+        "homeLongitude":  -101.879336,
+        "homeCountyFIPS":  "48303",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219401",
+        "firstName":  "Bryce",
+        "lastName":  "Noernberg",
+        "team":  "Kansas State",
+        "weight":  170,
+        "height":  70,
+        "jersey":  21,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Olathe",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8838856,
+        "homeLongitude":  -94.81887,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5219404",
+        "firstName":  "Ben",
+        "lastName":  "Wheeler",
+        "team":  "Kansas State",
+        "weight":  185,
+        "height":  72,
+        "jersey":  27,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Olathe",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  38.8838856,
+        "homeLongitude":  -94.81887,
+        "homeCountyFIPS":  "20091",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5224708",
+        "firstName":  "Qua",
+        "lastName":  "Moss",
+        "team":  "Kansas State",
+        "weight":  185,
+        "height":  70,
+        "jersey":  6,
+        "year":  3,
+        "position":  "S",
+        "homeCity":  "West Point",
+        "homeState":  "GA",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.8779056,
+        "homeLongitude":  -85.1832746,
+        "homeCountyFIPS":  "13285",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230290",
+        "firstName":  "Andrew",
+        "lastName":  "Johnson",
+        "team":  "Kansas State",
+        "weight":  228,
+        "height":  73,
+        "jersey":  33,
+        "year":  2,
+        "position":  "LS",
+        "homeCity":  "Lincoln",
+        "homeState":  "NE",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.8088861,
+        "homeLongitude":  -96.7077751,
+        "homeCountyFIPS":  "31109",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5230291",
+        "firstName":  "Joe",
+        "lastName":  "Vickers",
+        "team":  "Kansas State",
+        "weight":  291,
+        "height":  78,
+        "jersey":  68,
+        "year":  2,
+        "position":  "OL",
+        "homeCity":  "Dewitt",
+        "homeState":  "IA",
+        "homeCountry":  "USA",
+        "homeLatitude":  null,
+        "homeLongitude":  null,
+        "homeCountyFIPS":  null,
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5234257",
+        "firstName":  "Brad",
+        "lastName":  "Stanyer",
+        "team":  "Kansas State",
+        "weight":  271,
+        "height":  77,
+        "jersey":  90,
+        "year":  1,
+        "position":  "DE",
+        "homeCity":  "Grapevine",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.9337381,
+        "homeLongitude":  -97.0788754,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "107831"
+                       ]
+    },
+    {
+        "id":  "5245108",
+        "firstName":  "Darien",
+        "lastName":  "Whitaker Jr.",
+        "team":  "Kansas State",
+        "weight":  244,
+        "height":  75,
+        "jersey":  46,
+        "year":  1,
+        "position":  "LB",
+        "homeCity":  "Baltimore",
+        "homeState":  "MD",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.2908816,
+        "homeLongitude":  -76.610759,
+        "homeCountyFIPS":  "24510",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5257270",
+        "firstName":  "Larry",
+        "lastName":  "Porter IV",
+        "team":  "Kansas State",
+        "weight":  195,
+        "height":  73,
+        "jersey":  85,
+        "year":  1,
+        "position":  "WR",
+        "homeCity":  "Raytown",
+        "homeState":  "MO",
+        "homeCountry":  "USA",
+        "homeLatitude":  39.0168425,
+        "homeLongitude":  -94.4630468,
+        "homeCountyFIPS":  "29095",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5258269",
+        "firstName":  "Cub",
+        "lastName":  "Patton",
+        "team":  "Kansas State",
+        "weight":  190,
+        "height":  71,
+        "jersey":  27,
+        "year":  1,
+        "position":  "P",
+        "homeCity":  "Lubbock",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  33.5635206,
+        "homeLongitude":  -101.879336,
+        "homeCountyFIPS":  "48303",
+        "recruitIds":  [
+                           "108584"
+                       ]
+    },
+    {
+        "id":  "5294437",
+        "firstName":  "Jace",
+        "lastName":  "Adler",
+        "team":  "Kansas State",
+        "weight":  185,
+        "height":  74,
+        "jersey":  22,
+        "year":  1,
+        "position":  "S",
+        "homeCity":  "Andover",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.7139041,
+        "homeLongitude":  -97.1364294,
+        "homeCountyFIPS":  "20015",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294438",
+        "firstName":  "Jemyri",
+        "lastName":  "Davis",
+        "team":  "Kansas State",
+        "weight":  172,
+        "height":  72,
+        "jersey":  14,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Fort Worth",
+        "homeState":  "TX",
+        "homeCountry":  "USA",
+        "homeLatitude":  32.753177,
+        "homeLongitude":  -97.3327459,
+        "homeCountyFIPS":  "48439",
+        "recruitIds":  [
+                           "182965"
+                       ]
+    },
+    {
+        "id":  "5294439",
+        "firstName":  "Luis",
+        "lastName":  "Rodriguez",
+        "team":  "Kansas State",
+        "weight":  200,
+        "height":  73,
+        "jersey":  43,
+        "year":  2,
+        "position":  "PK",
+        "homeCity":  "Sylmar",
+        "homeState":  "CA",
+        "homeCountry":  "USA",
+        "homeLatitude":  34.3076252,
+        "homeLongitude":  -118.4492148,
+        "homeCountyFIPS":  "06037",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294440",
+        "firstName":  "Justin",
+        "lastName":  "Stephens",
+        "team":  "Kansas State",
+        "weight":  198,
+        "height":  74,
+        "jersey":  82,
+        "year":  3,
+        "position":  "WR",
+        "homeCity":  "Wichita",
+        "homeState":  "KS",
+        "homeCountry":  "USA",
+        "homeLatitude":  37.6922361,
+        "homeLongitude":  -97.3375448,
+        "homeCountyFIPS":  "20173",
+        "recruitIds":  [
+
+                       ]
+    },
+    {
+        "id":  "5294441",
+        "firstName":  "Patrick",
+        "lastName":  "Tackie",
+        "team":  "Kansas State",
+        "weight":  298,
+        "height":  75,
+        "jersey":  95,
+        "year":  3,
+        "position":  "DT",
+        "homeCity":  "Bronx",
+        "homeState":  "NY",
+        "homeCountry":  "USA",
+        "homeLatitude":  40.85048545,
+        "homeLongitude":  -73.84040355802088,
+        "homeCountyFIPS":  "36005",
+        "recruitIds":  [
+                           "182943"
+                       ]
+    }
+]
